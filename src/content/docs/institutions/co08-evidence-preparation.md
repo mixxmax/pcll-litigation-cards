@@ -6,35 +6,35 @@ type: derived
 created: "2026-10-01"
 material_snapshot: "2026-10-23"
 enrichment_snapshot: "2026-10-23"
-enriched: "2026-11-15"
-status: "已按问题与程序丰富，并经 2026-10-10 §18 全规格深化重构；材料边界见正文"
+enriched: "2026-12-09"
+status: "2026-12-09 制度节熔合：§1–§6 与重定向存根已并入 0B–0K；回流 SG04／SG06／SG09／SG10 黄色块及往届清单分栏、专家评分口径"
 preservation: "新增补充文件；原有凝结正文保留"
 深化重构: "2026-10-10（§18 全规格主卡：速读定位层＋本卡地图＋0B–0P 深节＋后果链总表）"
 涵盖LG:
-  - "PCLL8010 LG8"
-  - "PCLL8010 LG12"
+ - "PCLL8010 LG8"
+ - "PCLL8010 LG12"
 关联LG:
-  - "PCLL8010 LG4"
-  - "PCLL8010 LG7"
-  - "PCLL8010 LG15"
+ - "PCLL8010 LG4"
+ - "PCLL8010 LG7"
+ - "PCLL8010 LG15"
 LG课表安排:
-  - "PCLL8010 LG8：2026-09-29 19:00–21:00；出处 工作表5!C13:C18"
-  - "PCLL8010 LG12：2026-10-16 19:00–21:30；出处 工作表7!F13:F18"
-  - "PCLL8010 LG4：2026-09-09 19:00–21:00；出处 工作表2!D13:D18"
-  - "PCLL8010 LG7：2026-09-22 19:00–21:00；出处 工作表4!C13:C19"
-  - "PCLL8010 LG15A／LG15B：2026-11-02 19:00–21:00；出处 工作表10!B13:B19"
+ - "PCLL8010 LG8：2026-09-29 19:00–21:00；出处 工作表5!C13:C18"
+ - "PCLL8010 LG12：2026-10-16 19:00–21:30；出处 工作表7!F13:F18"
+ - "PCLL8010 LG4：2026-09-09 19:00–21:00；出处 工作表2!D13:D18"
+ - "PCLL8010 LG7：2026-09-22 19:00–21:00；出处 工作表4!C13:C19"
+ - "PCLL8010 LG15A／LG15B：2026-11-02 19:00–21:00；出处 工作表10!B13:B19"
 覆盖SG:
-  - "PCLL8010 SG3"
-  - "PCLL8010 SG4"
-  - "PCLL8010 SG5"
-  - "PCLL8010 SG6"
-  - "PCLL8010 SG7"
+ - "PCLL8010 SG3"
+ - "PCLL8010 SG4"
+ - "PCLL8010 SG5"
+ - "PCLL8010 SG6"
+ - "PCLL8010 SG7"
 SG课表安排:
-  - "PCLL8010 SG3：2026-10-08 19:00–21:00；出处 工作表6!E13:E27"
-  - "PCLL8010 SG4：2026-10-15 19:00–21:00；出处 工作表7!E13:E27"
-  - "PCLL8010 SG5：2026-10-22 19:00–21:00；出处 工作表8!E13:E33"
-  - "PCLL8010 SG6：2026-10-29 19:00–21:00；出处 工作表9!E15:E29"
-  - "Civil Litigation SG7（课程代码待核）：2026-11-05 19:00–21:00；原表E15=PCLL8050、E16=Civil Litigation、E17=SG7；并列记录，不擅改归属；出处 工作表10!E13:E27"
+ - "PCLL8010 SG3：2026-10-08 19:00–21:00；出处 工作表6!E13:E27"
+ - "PCLL8010 SG4：2026-10-15 19:00–21:00；出处 工作表7!E13:E27"
+ - "PCLL8010 SG5：2026-10-22 19:00–21:00；出处 工作表8!E13:E33"
+ - "PCLL8010 SG6：2026-10-29 19:00–21:00；出处 工作表9!E15:E29"
+ - "Civil Litigation SG7（课程代码待核）：2026-11-05 19:00–21:00；原表E15=PCLL8050、E16=Civil Litigation、E17=SG7；并列记录，不擅改归属；出处 工作表10!E13:E27"
 课表来源: "PCLL PT Yr1 (General)/2026-27 1st Sem PT YR1 PCLL Timetable (24.08.2026).xlsx"
 课表版本: "24.08.2026"
 课表核对日期: "2026-10-01"
@@ -44,16 +44,17 @@ SG课表安排:
 字幕校核范围: "定向补充与交叉核对；非整卷逐句审核"
 本轮更新: "2026-10-23：已入库材料回流；Moodle新增按用户选择后续接入"
 ---
+
 # 民事证据准备体系 披露 证人及专家
 
 ## 速读定位层
 
-> 本层为 2026-10-10 深化重构新增的开篇导引；具体规则、条件、例外与引注见下方 §0A（既有）与 §0B–§0P（本轮深化），按本层术语定位后直达。本卡主题为**证据准备（Evidence Preparation）**：从 pleadings 锁定争议，到文件、证言、专家意见三方面取证并进入审讯。 <small style="opacity: 0.55">〔CL12 L76 "Civil litigation operates on “cards on the table” basis"〕</small>
+> 本层为 2026-10-10 深化重构新增的开篇导引；具体规则、条件、例外与引注见下方 §0A（既有）与 [0B 证据准备总框架](#0B.%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%9A%E4%B8%89%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%94%AF%E6%9F%B1%E3%80%81%E6%97%B6%E5%BA%8F%E4%B8%BB%E5%B9%B2%E4%B8%8E%E7%A8%8B%E5%BA%8F%E6%8E%A8%E8%BF%9B)–§0P（本轮深化），按本层术语定位后直达。本卡主题为**证据准备（Evidence Preparation）**：从 pleadings 锁定争议，到文件、证言、专家意见三方面取证并进入审讯。 <small style="opacity: 0.55">〔CL12 L76 "Civil litigation operates on “cards on the table” basis"〕</small>
 
 ### 适用范围
 
 **覆盖（按程序时序）**——自诉答终结（close of pleadings）到证据齐备可交案件管理的完整"取证"链：
-1. **O.24 自动披露**：诉答终结后 14 日交换 List of Documents（Form 26）；文件定义（Cap.1 s.3＋PDSL 1.2 电子文件）、Peruvian Guano 相关性口径与 CJR 限缩（O.24 r.15A）、possession/custody/power、持续义务与补充清单。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
+1. **O.24 自动披露**：诉答终结后 14 日交换 List of Documents（Form 26）；文件定义（Cap.1 s.3＋PDSL 1.2 电子文件）、Peruvian Guano 相关性说法与 CJR 限缩（O.24 r.15A）、possession/custody/power、持续义务与补充清单。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
 2. **异议与特权**：without prejudice、legal advice privilege、litigation privilege、自陷罪特权；特权不免列单（Schedule I Part 2）与特权放弃六径。 <small style="opacity: 0.55">〔CL8 L40 "privileged documents must still be listed"〕</small>
 3. **查阅与真实性**：inspection（O.24 r.9）、付费副本（r.11A）、拒绝查阅救济（r.11）、文书中提及文件的查阅（r.10，4 日回复）、O.27 r.4 真实性视为承认。 <small style="opacity: 0.55">〔CL8 L45 "Discovery and inspection are 2 distinct concepts"〕</small>
 4. **补强路径**：Further and Better List（r.3(2)）与 specific discovery（r.7／r.8(2) 五要件＋负担转移＋否认誓章终局性）。 <small style="opacity: 0.55">〔CL8 L50 "Why the document sought is thought to exist"〕</small>
@@ -62,42 +63,42 @@ SG课表安排:
 7. **interrogatories（O.26）**：两次免许可、14 日反对窗、不少于 28 日答复期、r.6 制裁。 <small style="opacity: 0.55">〔CL8 L80 "The time allowed must be at least 28 days from the date of service."〕</small>
 8. **证人陈述（O.38 r.2A）**：交换方向、SoT、迟交／新增许可、stand as EIC 与传闻边界。 <small style="opacity: 0.55">〔CL12 L96 "The failure to file witness statement(s) according to directions given"〕</small>
 9. **专家证据（O.38 rr.35–38、r.4、r.4A）**：许可门槛、overriding duty、Code of Conduct、专家会议／联合声明、SJE 与反驳 SJE。 <small style="opacity: 0.55">〔CL12 L148 "parties need to obtain leave to adduce expert evidence"〕</small>
-10. **披露违规制裁与攻防**：unless order 交叉 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)、后果链总表（0J）、暗礁（0M）、SG 应用（0O）与材料矩阵（0P）。
+10. **披露违规制裁与攻防**：unless order 交叉 CO11 卡、后果链总表（0J）、常见错误（0M）、SG 应用（0O）与材料矩阵（0P）。
 
-**不覆盖（边界声明，相关主卡承担）**：① 排期问卷／CMS／CMC／里程碑／EOT／unless order 形式与 relief 十因素的主体规则（→ [CO11 案件管理卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)；本卡只在 0L 引接口）；② 诉答起草与 F&BP（→ [CO04-05 诉答卡](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)；F&BP 与质问书的分工见 0I.5）；③ 传票／誓章／命令起草本体（→ [CO07 传票卡](./%5BCO07%5D%20Drafting%20Summonses,%20Interlocutory%20Applications,%20Orders%20&%20Security%20for%20Costs.md)）；④ 临时救济（→ [CO13 临时救济卡](%5BCO13%5D%20Interim%20Relief%20and%20Risk%20Protection%20System.md)）；⑤ 审讯组织、trial bundles、缺席与 O.35（→ LG15 卡 0F）；⑥ Evidence Ordinance ss.46–55 传闻机制本体——库内无条例原文，本卡只按材料覆盖范围处理（见 0J.5 与 open 块）。
+**不覆盖（边界声明，相关主卡承担）**：① 排期问卷／CMS／CMC／里程碑／EOT／unless order 形式与 relief 十因素的主体规则（→ CO11 案件管理卡；本卡只在 0L 引衔接）；② 诉答起草与 F&BP（→ CO04-05 诉答卡；F&BP 与质问书的分工见 0I.5）；③ 传票／誓章／命令起草本体（→ CO07 传票卡）；④ 临时救济（→ CO13 临时救济卡）；⑤ 审讯组织、trial bundles、缺席与 O.35（→ LG15 卡 0F）；⑥ Evidence Ordinance ss.46–55 传闻机制本体——库内无条例原文，本卡只按材料覆盖范围处理（见 0J.5 与 open 块）。
 
 ### 术语
 
 | 术语 | 定义与章节 |
 | --- | --- |
-| Discovery（披露／文件透露） | 诉答终结后的法定文件开示程序：各方当事人依据 RHC O.24 把与诉答争议相关的涉案**文件**以 Form 26 清单形式向对方全面披露，开示对象严格限于文件本身而非抽象信息。 O.24 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "discovery is concerned with documents, and interrogatories with information"〕</small> |
-| Interrogatories（质问书） | 要求对方宣誓答复的法定书面质问：一方当事人依 RHC O.26 请求法庭许可，命令对方在指定时限内以誓章形式正式回答的**书面问题**；其调查对象严格为事实信息而非文件。 O.26 [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L20 "discovery is concerned with documents, and interrogatories with information"〕</small> |
-| Peruvian Guano test | 相关性起点：可合理推测文件所载信息能推进己方或损害对方，或可公平引向有此后果的调查线索。 (1882) 11 QBD 55 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "either to advance his own case or to damage that of his adversary"〕</small> |
-| O.24 r.15A 限缩 | CJR 下法院可把披露限缩至直接相关文件，排除仅引向调查线索者。 O.24 r.15A(a) [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "limit the scope of discovery to directly relevant documents only"〕</small> |
-| List of Documents（LoD，Form 26） | 披露载体：按法院格式列出持有／保管／权力内（或曾持有）相关文件的清单。 RHC App A Form 26 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "in his possession/custody/power (or was in his possession)"〕</small> |
-| Schedule I Part 1 | 现持有且**不反对**出示的相关文件。 O.24 r.2 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "to which disclosure to the other side is not objected"〕</small> |
-| Schedule I Part 2 | 现持有但**反对**出示（如特权）的相关文件。 O.24 r.5(2) [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "to which disclosure to the other side is objected"〕</small> |
-| Schedule II | 曾持有但现已不再持有的文件，须说明何时曾持有。 O.24 r.2 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "documents which were once in the possession of the party"〕</small> |
-| possession, custody or power | 持有／保管／权力三态：不以所有权为限，含保管中的他人文件与有权向他人索取的文件。 O.24 [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L30 "not restricted to actual ownership"〕</small> |
-| Specific discovery（特定披露） | 针对遗漏文件的强制开示程序：当一方有合理依据确信对方遗漏了特定关键文件时，可依据 RHC O.24 r.7 发出传票；申请法院下达命令，强制对方披露指明的文件或特定文件类别并准予查验。 O.24 r.7 [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L20 "the court orders a party to discover document specified by the court under O.24 r.7"〕</small> |
-| Further and Better List（补充完整清单） | 命令补交通用开示清单的救济：依据 RHC O.24 r.3(2)，当在案诉答文书或已披露文件明确表明对方必然还持有未披露的相关文件时，申请人可请求法庭命令对方限期补交一份更详尽完整的 Form 26 文件清单。 O.24 r.3(2) [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L45 "must have documents not yet disclosed"〕</small> |
-| Inspection（查阅） | 查验与复制开示文件的独立程序：当事人在交换 Form 26 清单后，依据 RHC O.24 r.9 正式要求在 7 天内查验对方持有的非特权文件原件并提取副本；查阅与清单披露属于两个前后独立的程序环节。 O.24 r.9 [§0E](#0E.%20%E6%9F%A5%E9%98%85%EF%BC%88Inspection%EF%BC%89%E3%80%81%E5%89%AF%E6%9C%AC%E4%B8%8E%E6%96%87%E4%BB%B6%E7%9C%9F%E5%AE%9E%E6%80%A7)。 <small style="opacity: 0.55">〔CL8 L45 "Discovery and inspection are 2 distinct concepts"〕</small> |
-| Implied undertaking（默示承诺） | 接收方对法院承担的法定保密承诺：当事人接收对方开示的文件时，依法对法庭作出默示保证：绝不将所获文件用于本诉讼正当推进以外的任何其他目的（尤其严禁用于外部商业或附随诉讼）。 普通法 [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕</small> |
-| Without prejudice 通讯 | 和解谈判特权保护：当事人为了真诚达成和解而进行的书面通讯与口头让步，在后续审讯中依法不予接纳为不利证据；法庭依通讯真实性质全盘判断，不受是否标注特权标签拘束。 普通法 [§0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "negotiations genuinely aimed at settlement"〕</small> |
-| Legal advice privilege（法律意见特权） | 律师与客户为取得法律意见的保密沟通，不限于已有诉讼。 LPP 一支 [§0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "Communications between lawyers and clients for the purpose of obtaining legal advice"〕</small> |
-| Litigation privilege（诉讼特权） | 以现有或可预期诉讼为 dominant purpose 的沟通，可涉第三方。 LPP 一支 [§0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "dominant purpose of existing or contemplated litigation"〕</small> |
-| Privilege against self-incrimination（自陷罪特权） | 免自证己罪（含配偶）的宪法性特权，须以誓章及时主张。 EO (Cap.8) s.65(1)(a) [§0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L40 "must be specifically claimed by filing an affidavit"〕</small> |
-| Form 27 誓章 | 对方在 CMS 前要求时，14 日内确认清单真确的誓章。 O.24 r.2(7)、r.5(3) [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> |
-| Witness statement（WS，证人陈述） | 事实证人的庭前书面主问证据：依据 RHC O.38 r.2A，由证人亲自签署、全面载明其将于审讯庭上陈述的全部事实事项的法定文件；开庭时通常作为主问证言并直接接受对方盘问。 O.38 r.2A [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L86 "a document including all matters which a witness is going to say at trial"〕</small> |
-| Statement of truth（SoT，属实声明） | 证言真实的法定签署担保：依据 RHC O.41A，由当事人或证人在诉答文书及证人陈述书末尾亲自签署的声明，确认内容完全真确；若签署人明知内容虚假仍签署，将构成刑事藐视法庭。 O.41A [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L88 "include a statement of truth signed by the witness: O.41A"〕</small> |
-| Stand as evidence-in-chief | 证人陈述书直接替代庭上主问的常规命令：法庭依据 RHC O.38 r.2A(7) 裁定以已交换的证人陈述书直接作为主问证据；开庭时证人无需在庭上朗读重复证言，出庭确认签名后直接接受对方律师盘问。 O.38 r.2A(7) [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L66 "ordered to “stand as evidence in chief”."〕</small> |
-| Subpoena ad testificandum | 强制证人出庭作证的令状。 O.38 r.14 [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L128 "Subpoena ad testificandum: O.38 r.14"〕</small> |
-| Subpoena duces tecum | 强制证人携文件出庭的令状，门槛严于 specific discovery。 O.38 r.14 [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L70 "requires the production of documents"〕</small> |
-| Norwich Pharmacal order | 针对第三方的纯披露衡平命令：当无辜第三方被动卷入或协助了他人的不法行为时，法院可命其向受害人披露侵权人身份或去向材料以协助受害人提起诉讼。 [1974] AC 133 [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L70 "gets “mixed up” in another person’s wrongdoing"〕</small> |
-| Expert evidence（专家证据） | 就需专门知识的争点提供的意见证据，援引须法院许可。 O.38 r.36 [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L68 "The Court’s leave is required to adduce expert evidence."〕</small> |
-| Code of Conduct（Appendix D，专家行为守则） | 聘方须在专家撰报告前提供、专家须声明受其约束的守则。 O.38 r.37B/37C [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L188 "Parties to provide Code of Conduct to their experts before the latter compile"〕</small> |
-| Single joint expert（SJE，单一联合专家） | 法院可命多方共委一名专家（或各方自委），直接向法庭提供证据。 O.38 r.4A [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L210 "The Court can appoint (or the parties can agree on"〕</small> |
-| Hearsay（传闻证据） | EO s.46 意义下的传闻；民事审讯原则上容许，除非法院另有命令。 EO Part IV；O.38 Part III [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL15 L424 "Hearsay is permitted in a civil trial save where the court orders otherwise"〕</small> |
+| Discovery（披露／文件透露） | 诉答终结后的法定文件开示程序：各方当事人依据 RHC O.24 把与诉答争议相关的涉案**文件**以 Form 26 清单形式向对方全面披露，开示对象严格限于文件本身而非抽象信息。 O.24 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "discovery is concerned with documents, and interrogatories with information"〕</small> |
+| Interrogatories（质问书） | 要求对方宣誓答复的法定书面质问：一方当事人依 RHC O.26 请求法庭许可，命令对方在指定时限内以誓章形式正式回答的**书面问题**；其调查对象严格为事实信息而非文件。 O.26 [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L20 "discovery is concerned with documents, and interrogatories with information"〕</small> |
+| Peruvian Guano test | 相关性起点：可合理推测文件所载信息能推进己方或损害对方，或可公平引向有此后果的调查线索。 (1882) 11 QBD 55 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "either to advance his own case or to damage that of his adversary"〕</small> |
+| O.24 r.15A 限缩 | CJR 下法院可把披露限缩至直接相关文件，排除仅引向调查线索者。 O.24 r.15A(a) [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "limit the scope of discovery to directly relevant documents only"〕</small> |
+| List of Documents（LoD，Form 26） | 披露载体：按法院格式列出持有／保管／权力内（或曾持有）相关文件的清单。 RHC App A Form 26 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L20 "in his possession/custody/power (or was in his possession)"〕</small> |
+| Schedule I Part 1 | 现持有且**不反对**出示的相关文件。 O.24 r.2 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "to which disclosure to the other side is not objected"〕</small> |
+| Schedule I Part 2 | 现持有但**反对**出示（如特权）的相关文件。 O.24 r.5(2) [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "to which disclosure to the other side is objected"〕</small> |
+| Schedule II | 曾持有但现已不再持有的文件，须说明何时曾持有。 O.24 r.2 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L25 "documents which were once in the possession of the party"〕</small> |
+| possession, custody or power | 持有／保管／权力三态：不以所有权为限，含保管中的他人文件与有权向他人索取的文件。 O.24 [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L30 "not restricted to actual ownership"〕</small> |
+| Specific discovery（特定披露） | 针对遗漏文件的强制开示程序：当一方有合理依据确信对方遗漏了特定关键文件时，可依据 RHC O.24 r.7 发出传票；申请法院下达命令，强制对方披露指明的文件或特定文件类别并准予查验。 O.24 r.7 [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L20 "the court orders a party to discover document specified by the court under O.24 r.7"〕</small> |
+| Further and Better List（补充完整清单） | 命令补交通用开示清单的救济：依据 RHC O.24 r.3(2)，当在案诉答文书或已披露文件明确表明对方必然还持有未披露的相关文件时，申请人可请求法庭命令对方限期补交一份更详尽完整的 Form 26 文件清单。 O.24 r.3(2) [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L45 "must have documents not yet disclosed"〕</small> |
+| Inspection（查阅） | 查验与复制开示文件的独立程序：当事人在交换 Form 26 清单后，依据 RHC O.24 r.9 正式要求在 7 天内查验对方持有的非特权文件原件并提取副本；查阅与清单披露属于两个前后独立的程序环节。 O.24 r.9 [0E](#0E.%20%E6%9F%A5%E9%98%85%EF%BC%88Inspection%EF%BC%89%E3%80%81%E5%89%AF%E6%9C%AC%E4%B8%8E%E6%96%87%E4%BB%B6%E7%9C%9F%E5%AE%9E%E6%80%A7)。 <small style="opacity: 0.55">〔CL8 L45 "Discovery and inspection are 2 distinct concepts"〕</small> |
+| Implied undertaking（默示承诺） | 接收方对法院承担的法定保密承诺：当事人接收对方开示的文件时，依法对法庭作出默示保证：绝不将所获文件用于本诉讼正当推进以外的任何其他目的（尤其严禁用于外部商业或附随诉讼）。 普通法 [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕</small> |
+| Without prejudice 通讯 | 和解谈判特权保护：当事人为了真诚达成和解而进行的书面通讯与口头让步，在后续审讯中依法不予接纳为不利证据；法庭依通讯真实性质全盘判断，不受是否标注特权标签拘束。 普通法 [0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "negotiations genuinely aimed at settlement"〕</small> |
+| Legal advice privilege（法律意见特权） | 律师与客户为取得法律意见的保密沟通，不限于已有诉讼。 LPP 一支 [0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "Communications between lawyers and clients for the purpose of obtaining legal advice"〕</small> |
+| Litigation privilege（诉讼特权） | 以现有或可预期诉讼为 dominant purpose 的沟通，可涉第三方。 LPP 一支 [0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L30 "dominant purpose of existing or contemplated litigation"〕</small> |
+| Privilege against self-incrimination（自陷罪特权） | 免自证己罪（含配偶）的宪法性特权，须以誓章及时主张。 EO (Cap.8) s.65(1)(a) [0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83)。 <small style="opacity: 0.55">〔CL8 L40 "must be specifically claimed by filing an affidavit"〕</small> |
+| Form 27 誓章 | 对方在 CMS 前要求时，14 日内确认清单真确的誓章。 O.24 r.2(7)、r.5(3) [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> |
+| Witness statement（WS，证人陈述） | 事实证人的庭前书面主问证据：依据 RHC O.38 r.2A，由证人亲自签署、全面载明其将于审讯庭上陈述的全部事实事项的法定文件；开庭时通常作为主问证言并直接接受对方盘问。 O.38 r.2A [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L86 "a document including all matters which a witness is going to say at trial"〕</small> |
+| Statement of truth（SoT，属实声明） | 证言真实的法定签署担保：依据 RHC O.41A，由当事人或证人在诉答文书及证人陈述书末尾亲自签署的声明，确认内容完全真确；若签署人明知内容虚假仍签署，将构成刑事藐视法庭。 O.41A [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L88 "include a statement of truth signed by the witness: O.41A"〕</small> |
+| Stand as evidence-in-chief | 证人陈述书直接替代庭上主问的常规命令：法庭依据 RHC O.38 r.2A(7) 裁定以已交换的证人陈述书直接作为主问证据；开庭时证人无需在庭上朗读重复证言，出庭确认签名后直接接受对方律师盘问。 O.38 r.2A(7) [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L66 "ordered to “stand as evidence in chief”."〕</small> |
+| Subpoena ad testificandum | 强制证人出庭作证的令状。 O.38 r.14 [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L128 "Subpoena ad testificandum: O.38 r.14"〕</small> |
+| Subpoena duces tecum | 强制证人携文件出庭的令状，门槛严于 specific discovery。 O.38 r.14 [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L70 "requires the production of documents"〕</small> |
+| Norwich Pharmacal order | 针对第三方的纯披露衡平命令：当无辜第三方被动卷入或协助了他人的不法行为时，法院可命其向受害人披露侵权人身份或去向材料以协助受害人提起诉讼。 [1974] AC 133 [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery)。 <small style="opacity: 0.55">〔CL8 L70 "gets “mixed up” in another person’s wrongdoing"〕</small> |
+| Expert evidence（专家证据） | 就需专门知识的争点提供的意见证据，援引须法院许可。 O.38 r.36 [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L68 "The Court’s leave is required to adduce expert evidence."〕</small> |
+| Code of Conduct（Appendix D，专家行为守则） | 聘方须在专家撰报告前提供、专家须声明受其约束的守则。 O.38 r.37B/37C [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L188 "Parties to provide Code of Conduct to their experts before the latter compile"〕</small> |
+| Single joint expert（SJE，单一联合专家） | 法院可命多方共委一名专家（或各方自委），直接向法庭提供证据。 O.38 r.4A [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL12 L210 "The Court can appoint (or the parties can agree on"〕</small> |
+| Hearsay（传闻证据） | EO s.46 意义下的传闻；民事审讯原则上容许，除非法院另有命令。 EO Part IV；O.38 Part III [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4)。 <small style="opacity: 0.55">〔CL15 L424 "Hearsay is permitted in a civil trial save where the court orders otherwise"〕</small> |
 
 
 ### 环节定位
@@ -122,74 +123,74 @@ SG课表安排:
 
 ## 🗺️ 本卡地图
 
+**查阅顺序**：考试时查规则看 [0B](#0B.%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%9A%E4%B8%89%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%94%AF%E6%9F%B1%E3%80%81%E6%97%B6%E5%BA%8F%E4%B8%BB%E5%B9%B2%E4%B8%8E%E7%A8%8B%E5%BA%8F%E6%8E%A8%E8%BF%9B) 至 [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4) 各节；时限倒排与执行前核对看 [0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92)（含 0I）；失误后果看 [0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C)；[0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95) 是 SG 练习与导师讲法，篇幅最大，复习时看。答题模板和子题见本卡「考试用法」。
+
 ```mermaid
 flowchart TD
-    A["以 pleaded issues 划定取证范围"] --> B{"需要文件、信息还是证言？"}
-    B --> C["O.24 disclosure、inspection 与 privilege"]
-    B --> D["不足：specific discovery 或 interrogatories"]
-    B --> E["材料在第三方：核 HCO ss.41／42 或 Norwich Pharmacal"]
-    B --> F["O.38 witness statements 与 expert leave"]
-    B -.-> W[["时限、权限或证据不足 → §0J"]]
+ Q{"题目问的是什么？"}
+ Q -->|"证据准备总流程"| N0["0B. 证据准备总框架"]
+ Q -->|"自动披露与文件清单"| N1["0C. O.24 自动披露"]
+ Q -->|"特权与保密"| N2["0D. 异议与特权"]
+ Q -->|"查阅"| N3["0E. 查阅"]
+ Q -->|"补充清单与特定披露"| N4["0F. 补充清单、Further & Bet"]
+ Q -->|"默示承诺、证人与专家"| N5["0G. Implied Undertakin"]
+ Q -.->|"做错了会怎样"| NJ[["0J. 程序失误及其后果"]]
 ```
 
 各方先用 pleaded issues 确定取证范围，再按文件、信息和证言分别选程序。文件交付后仍受 implied undertaking 约束；专家证据另须核许可和职责。
 
 | 任务 | 直达 |
 | --- | --- |
-| 证据准备总框架：三大核心支柱、时序主干与程序推进 | [§0B](#0B.%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%9A%E4%B8%89%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%94%AF%E6%9F%B1%E3%80%81%E6%97%B6%E5%BA%8F%E4%B8%BB%E5%B9%B2%E4%B8%8E%E7%A8%8B%E5%BA%8F%E6%8E%A8%E8%BF%9B) |
-| O.24 自动披露：范围、Peruvian Guano 口径与 List of Documents 结构 | [§0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84) |
-| 异议与特权：Without Prejudice、法律专业特权与自陷罪特权 | [§0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83) |
-| 查阅（Inspection）、副本与文件真实性 | [§0E](#0E.%20%E6%9F%A5%E9%98%85%EF%BC%88Inspection%EF%BC%89%E3%80%81%E5%89%AF%E6%9C%AC%E4%B8%8E%E6%96%87%E4%BB%B6%E7%9C%9F%E5%AE%9E%E6%80%A7) |
-| 补充清单、Further & Better List 与 Specific Discovery | [§0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery) |
-| Implied Undertaking：披露文件的使用边界与解除 | [§0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4) |
-| 文书与期限倒排 | [§0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92) |
-| 提交前核对 | [§0I](#0I.%20%E6%94%BB%E9%98%B2%E4%B8%8E%E6%89%A7%E8%A1%8C%E5%89%8D%E6%A0%B8%E5%AF%B9) |
-| 失误、制裁与补救 | [§0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) |
-| SG 实务应用 | [§0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E5%8F%A3%E5%BE%84) |
+| 证据准备总框架：三大核心支柱、时序主干与程序推进 | [0B](#0B.%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%9A%E4%B8%89%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%94%AF%E6%9F%B1%E3%80%81%E6%97%B6%E5%BA%8F%E4%B8%BB%E5%B9%B2%E4%B8%8E%E7%A8%8B%E5%BA%8F%E6%8E%A8%E8%BF%9B) |
+| O.24 自动披露：范围、Peruvian Guano 说法与 List of Documents 结构 | [0C](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84) |
+| 异议与特权：Without Prejudice、法律专业特权与自陷罪特权 | [0D](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83) |
+| 查阅（Inspection）、副本与文件真实性 | [0E](#0E.%20%E6%9F%A5%E9%98%85%EF%BC%88Inspection%EF%BC%89%E3%80%81%E5%89%AF%E6%9C%AC%E4%B8%8E%E6%96%87%E4%BB%B6%E7%9C%9F%E5%AE%9E%E6%80%A7) |
+| 补充清单、Further & Better List 与 Specific Discovery | [0F](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery) |
+| Implied Undertaking：披露文件的使用边界与解除 | [0G](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4) |
+| 文书与期限倒排 | [0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92) |
+| 提交前核对 | [0I](#0I.%20%E6%94%BB%E9%98%B2%E4%B8%8E%E6%89%A7%E8%A1%8C%E5%89%8D%E6%A0%B8%E5%AF%B9) |
+| 失误、制裁与补救 | [0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) |
+| SG 实务应用 | [0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95) |
 
-#### 核心参数与计算口径
-- **文件清单自动披露时限（List of Documents - O.24 r.2）**：诉答完结（Close of Pleadings）后 **14 天内**，当事人必须相互送达按表格 26 起草之文件清单。
+#### 核心参数与计算方法
+- **文件清单自动披露时限（List of Documents - O.24 r.2）**：诉答完结（Close of Pleadings）后 **14 天内**，当事人必须相互送达按表格 26 起草之文件清单。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO24 L22 "within 14 days after the pleadings"〕</small></small>
 - **Inspection（O.24 rr.9–10）**：列单方送达 List of Documents 时，应同时通知对方在送达后七日内可到指定地点查阅文件；如对方要求查阅的是 pleadings、affidavit、witness statement 或 expert report 提及的文件，收通知方须在四日内回复，列明反对及理由，并指定回复通知送达后七日内可查阅的时间。见 [RHC O.24 rr.9–10](https://www.elegislation.gov.hk/hk/cap4A)。
-- **Notice of Non-admission（O.27 r.4）**：从实际查阅或查阅期限届满中较迟一日起算 21 日。收单方在期限内送达通知，可要求列单方在正审证明真实性；若已在 pleading 中否认真实性，该项推定也不适用。
-- **默示承诺使用边界（Implied Undertaking - *Harman v Home Office*）**：依披露程序取得之文件只能用于本诉讼目的，在法庭公开审讯宣读或正式呈堂前，绝对严禁挪作任何他用（包括媒体曝光、用于其他独立仲裁或域外诉讼），违者构成藐视法庭（Contempt of court under O.52）。
-- **证人陈述书交换与失权（Witness Statements - O.38 r.2A）**：依案件管理指示（CMC Timetable）同步交换；未在陈述书中列明之证人或事实，未经法庭特别许可不得在正审主问中提出（No evidence without leave）。
-- **专家证据许可制度（Expert Evidence - O.38 r.36 & PD 18.3）**：未经法庭事先许可严禁呈交专家证据；法庭优先考虑单一联合专家（Single Joint Expert - SJE）；专家必须签署守则附录 D（Code of Conduct for Expert Witnesses）。
+- **Notice of Non-admission（O.27 r.4）**：从实际查阅或查阅期限届满中较迟一日起算 21 日。收单方在期限内送达通知，可要求列单方在正审证明真实性；若已在 pleading 中否认真实性，该项推定也不适用。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO27 L35 "If before the expiration of 21 days after inspection"〕</small></small>
+- **默示承诺使用边界（Implied Undertaking - *Harman v Home Office*）**：依披露程序取得之文件只能用于本诉讼目的，在法庭公开审讯宣读或正式呈堂前，绝对严禁挪作任何他用（包括媒体曝光、用于其他独立仲裁或域外诉讼），违者构成藐视法庭（Contempt of court under O.52）。 <small style="opacity: 0.55">（本行库内未见出处，待外部核实）</small>
+- **证人陈述书交换与失权（Witness Statements - O.38 r.2A）**：依案件管理指示（CMC Timetable）同步交换；未在陈述书中列明之证人或事实，未经法庭特别许可不得在正审主问中提出（No evidence without leave）。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO38 L27 "Exchange of witness statements (O. 38, r. 2A)"〕</small></small>
+- **专家证据许可制度（Expert Evidence - O.38 r.36 & PD 18.3）**：未经法庭事先许可严禁呈交专家证据；法庭优先考虑单一联合专家（Single Joint Expert - SJE）；专家必须签署守则附录 D（Code of Conduct for Expert Witnesses）。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO38 L296 "no expert evidence may be adduced at the trial"〕</small></small>
 
-<!-- BEGIN:cite-legend -->
-> [!info]- 引注图例
-> 
-> | 码 | 文件 | 层级 | 学年 |
-> |---|---|---|---|
-> | CL8 | [LG8 Discovery（本届大纲，04 Base 伴生 md，80 行长行版）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/LG8%20Discovery%20Lecture%20Outline.md) | 本届讲义 | 2026-27 |
-> | WC8 | [LG8 Discovery（同 CL8 所指文件；2026-10-05 字幕校核轮所用旧码，保留兼容）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/LG8%20Discovery%20Lecture%20Outline.md) | 本届讲义 | 2026-27 |
-> | CL8S | [LG8-Discovery 本届课堂幻灯伴生 md（476 行，39 张幻灯）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/LG8-Discovery.md) | 本届讲义 | 2026-27 |
-> | CL8D | [Sample List of Doc（本案卷宗范本清单，含 Notice of Inspection）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/Sample%20List%20of%20Doc.md) | 本届讲义 | 2026-27 |
-> | CAP-C8 | [PCLL8010 LG8 PT 课堂字幕（2026-09-29 授课，2725 行）](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/Panopto%20Captions%20%28local%20export%29/8010_LG08_PT.md) | 本届讲义 | 2026-27 |
-> | CL12 | [LG12 证人陈述与专家（99 镜像伴生 md，248 行；04 Base 本届库另有内容全同副本）](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG12%20Witness%20Statements%20and%20Expert%20Reports/LG12%20-%20Witness%20Statements%20and%20Expert%20Reports.md) | 本届讲义 | 2026-27 |
-> | CL12R | [LG12 Reference Material（RHC O.38 条文附载，Version date 1.10.2025，455 行）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG12%20Witness%20Statements%20and%20Expert%20Reports/LG12%20-Reference%20Material.md) | 本届讲义 | 2026-27 |
-> | CL15 | [LG15 - Trial Preparation Trial Procedure](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG15%20-%20Trial%20Preparation%20Trial%20Procedure.md) | 本届讲义 | 2026-27 |
-> | OLD-LG12O | [往届（2025-26）LG12 Witness Statements and Expert Evidence 大纲（278 行）](../../04%20Base%20Lectures/%5BLG12%5D%20Witness%20Statements%20and%20Expert%20Reports/2025-2026%20LG12%20-%20Witness%20Statements%20and%20Expert%20Reports%20%28Updated%206%20Oct%202025%29.md) | 往届官方 | 2025-26 |
-> | OLD-SET3L8 | [往届学生稿·Set 3「LG8 Discovery」（718 行·非官方）](../../06%20Base%20Exam%20Notes/Set%203/LG8%20Discovery.md) | 往届学生稿 | 2025-26 |
-> | OLD-SET3L12 | [往届学生稿·Set 3「LG12 Witness statement and expert reports」（494 行·非官方）](../../06%20Base%20Exam%20Notes/Set%203/LG12%20Witness%20statement%20and%20expert%20reports.md) | 往届学生稿 | 2025-26 |
-> | T12 | [8010_LG12_FT_8463578c.md](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG12%20Witness%20Statements%20and%20Expert%20Reports/Panopto%20Captions%20%28local%20export%29/8010_LG12_FT_8463578c.md) | 本届讲义 | 2026-27 |
-> | S6-AP | [1. SG6 (Civil Procedure 1)](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Small%20Group%20Activity%20Plans/1.%20SG6%20%28Civil%20Procedure%201%29.md) | 本届官方 | 2026-27 |
-> | S6-L8 | [LG8 Discovery Lecture Outline](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/LG8%20Discovery%20Lecture%20Outline.md) | 本届讲义 | 2026-27 |
-<!-- END:cite-legend -->
 
-> **2026-10-23本轮更新**：新增／校准落点 §0Q；当前材料链见[全科当前进度](../_meta/Current%20Progress%20and%20Material%20Uptake.md)。下方带日期的旧快照保留为历史。
-> **2026-10-10 §18 深化重构**：先读新增「速读定位层」与「🗺️ 本卡地图」取得全景，再按任务直达表进入 0B–0P 深节；既有 0A（2026-10-06）、§1–§8 五原则节与全部修订日志零删减保留。LG8 Discovery 已于 2026-09-29 授课（PT），课堂字幕已入库并全读；LG12 PT课表为2026-10-16，现已过；本届正式提供的FT替代录像（实际录制2026-10-09）整份本地字幕已读，新增解释及ASR校正在§0Q；不冒称PT实录。Moodle新增录像／PT字幕仍须恢复会话核对。
+
+> **2026-10-23本轮更新**：新增／校准对应位置见下方各节；当前材料链见全科当前进度。下方带日期的旧快照保留为历史。
+> **2026-10-10 §18 深化重构**：先读新增「速读定位层」与「🗺️ 本卡地图」取得全景，再按任务直达表进入 0B–0P 深节；2026-12-09 起，原 [1 法律关系与核心争点拆解](#1.%20%E6%B3%95%E5%BE%8B%E5%85%B3%E7%B3%BB%E4%B8%8E%E6%A0%B8%E5%BF%83%E4%BA%89%E7%82%B9%E6%8B%86%E8%A7%A3)–§6 与文末重定向存根已并入 0B–0K，不再单列；修订日志仍在文末审计区。LG8 Discovery 已于 2026-09-29 授课（PT），课堂字幕已入库并全读；LG12 PT课表为2026-10-16，现已过；本届正式提供的FT替代录像（实际录制2026-10-09）整份本地字幕已读，新增解释及 ASR 校正已并入相关各节；不冒称PT实录。Moodle新增录像／PT字幕仍须恢复会话核对。
 
 > **2026-10-06内容扩充**：先读新增“0A. 证据取得、保护及进入审讯的完整路径”，其中逐条展开条件、例外、证据、行动和后果；原有分析与引注保留。课堂字幕只作教师解释及核对，ASR内容与书面规则有别。
 
 
 > 制作时间：2026-10-01（Asia/Shanghai）；材料快照为制作时本地已入库文件。以topic为单位，编号是本课现行目录锚点，不限制辐射讲次。
-> 本文件是新增体系稿；相关旧卡的原文、引注和未决项仍保留。下述“学习建模／策略分析”是对已引规则的组织，不是新增法条或本届案情。
+> 本文件是新增体系稿；相关旧卡的原文、引注和未决项仍保留。下述「学习整理／策略分析」是对已引规则的组织，不是新增法条或本届案情。
+
+## 考试用法
+
+本卡各节对应的考试工具。知识卷答题：先在 EX02-K 模板 确定题型和段落结构，再到下表所列 EX01-K 子题取规则和现成句子。
+
+| 本卡章节 | EX01-K 子题 |
+| --- | --- |
+| [0C. O.24 自动披露：范围、Peruvian Guan](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84) | E3 命令、和解及执行措辞 · F0 先认文件类型（披露题入口） · F1 自动披露与遗失 · F2 保密与法律特权 · F9 清单不全与宣誓核实 |
+| [0D. 异议与特权：Without Prejudice、法律](#0D.%20%E5%BC%82%E8%AE%AE%E4%B8%8E%E7%89%B9%E6%9D%83%EF%BC%9AWithout%20Prejudice%E3%80%81%E6%B3%95%E5%BE%8B%E4%B8%93%E4%B8%9A%E7%89%B9%E6%9D%83%E4%B8%8E%E8%87%AA%E9%99%B7%E7%BD%AA%E7%89%B9%E6%9D%83) | F0 先认文件类型（披露题入口） · I1 和解通信 |
+| [0E. 查阅（Inspection）、副本与文件真实性](#0E.%20%E6%9F%A5%E9%98%85%EF%BC%88Inspection%EF%BC%89%E3%80%81%E5%89%AF%E6%9C%AC%E4%B8%8E%E6%96%87%E4%BB%B6%E7%9C%9F%E5%AE%9E%E6%80%A7) | F3 检视、真实性及使用 · F11 争议文件真伪 |
+| [0G. Implied Undertaking：披露文件的使](#0G.%20Implied%20Undertaking%EF%BC%9A%E6%8A%AB%E9%9C%B2%E6%96%87%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%A7%A3%E9%99%A4) | F3 检视、真实性及使用 · F7 新证人与传闻 · F8 专家与第二意见 · F10 证人不愿作证 |
+| [0F. 补充清单、Further & Better List](#0F.%20%E8%A1%A5%E5%85%85%E6%B8%85%E5%8D%95%E3%80%81Further%20&%20Better%20List%20%E4%B8%8E%20Specific%20Discovery) | F4 特定披露 · F5 第三方资料 · F6 质问与不遵从 · F9 清单不全与宣誓核实 |
+| [0J. 程序失误及其后果](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) | F6 质问与不遵从 |
 
 ## 0B. 证据准备总框架：三大核心支柱、时序主干与程序推进
 
-**此时案件处在什么状态？** Pleadings 刚告一段落（close of pleadings）：双方已经用起诉与答辩把"争什么"锁定，但彼此还没看到对方手里的证据材料。**本节在干嘛？** 给出从诉答终结到证据齐备的完整路线图——14 日内自动交换文件清单、特权审查、查阅、不够再补强，然后证人陈述与专家报告，最后移交案件管理轨道；每一步的产出都是下一步的前提，跳步就会在后面被卡住。**和谁区分？** 本卡管"证据怎么取得、怎么保护、怎么进入审讯"；排期问卷、里程碑与 unless order 的主体规则在 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)，本卡只在 0J 接口引接。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
+**所处阶段**： Pleadings 刚告一段落（close of pleadings）：双方已经用起诉与答辩把"争什么"锁定，但彼此还没看到对方手里的证据材料。**本节内容**： 给出从诉答终结到证据齐备的完整路线图——14 日内自动交换文件清单、特权审查、查阅、不够再补强，然后证人陈述与专家报告，最后移交案件管理轨道；每一步的产出都是下一步的前提，跳步就会在后面被卡住。**易混淆的程序**： 本卡管"证据怎么取得、怎么保护、怎么进入审讯"；排期问卷、里程碑与 unless order 的主体规则在 CO11 卡，本卡只在 0J 衔接引接。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
 
-> 本节为 2026-10-10 深化重构新增的主体之一（对应 §18.4 深节序列"总框架（含程序流转图）"）。主线：**close of pleadings → 14 日自动披露（交换 LoD）→ 异议/特权审查 → inspection → 补强路径（F&B list / specific discovery）→ 披露完成 → WS 交换 → 专家报告与专家会议 → 移交案件管理**；旁挂：**implied undertaking**（文件到手即受约束）与**违规→制裁→救济**回路（主体在 LG15 卡）。主体依据：本届 LG8 大纲、本届 LG8 幻灯（CL8S）、本案卷宗 Sample List of Doc（CL8D）、2026-09-29 课堂字幕（CAP-C8）、LG12 大纲＋O.38 条文附载（CL12/CL12R）；往届 LG12 大纲与 Set 3 笔记均带"往届仅参考"。 <small style="opacity: 0.55">〔CL8 L15 "Lecture (LG) 8 Lecture title Discovery"〕</small>
+阅读顺序：程序时序看 0B，做错的后果看 0J.2，与相邻程序的衔接写在各制度节，第一性筛选是 0C.7 的四个判断，流程核对落在 0H。
+
+> 本节为 2026-10-10 深化重构新增的主体之一（对应主规范 §18.4 深节序列"总框架（含程序流转图）"）。主线：**close of pleadings → 14 日自动披露（交换 LoD）→ 异议/特权审查 → inspection → 补强路径（F&B list / specific discovery）→ 披露完成 → WS 交换 → 专家报告与专家会议 → 移交案件管理**；旁挂：**implied undertaking**（文件到手即受约束）与**违规→制裁→救济**回路（主体在 LG15 卡）。主体依据：本届 LG8 大纲、本届 LG8 幻灯（CL8S）、本案卷宗 Sample List of Doc（CL8D）、2026-09-29 课堂字幕（CAP-C8）、LG12 大纲＋O.38 条文附载（CL12/CL12R）；往届 LG12 大纲与 Set 3 笔记均带"往届仅参考"。 <small style="opacity: 0.55">〔CL8 L15 "Lecture (LG) 8 Lecture title Discovery"〕</small>
 
 ### 0B.1 证据准备全流程一览：从诉答终结到证据齐备（Evidence Preparation Progression）
 
@@ -197,33 +198,33 @@ flowchart TD
 
 ```mermaid
 stateDiagram-v2
-    [*] --> 诉答终结: deemed close of pleadings
-    诉答终结 --> 自动披露: 14 日内交换 LoD（O.24 r.2）
-    自动披露 --> 特权审查: 异议文件入 Sch I Part 2（r.5(2)）
-    特权审查 --> 查阅阶段: 清单送达后 O.24 r.9／副本 r.11A
-    查阅阶段 --> 补强路径: F&B List（r.3(2)）／specific discovery（r.7/8(2)）
-    补强路径 --> 披露完成: 清单＋副本＋Form 27 誓章齐备
-    查阅阶段 --> 披露完成
-    披露完成 --> 证言交换: WS 按法院指定期交换（O.38 r.2A）
-    证言交换 --> 专家交换: 报告披露（r.37）＋专家会议（r.38）
-    专家交换 --> 备审移交: 排期问卷/CMC/trial bundle（→LG15 卡）
-    自动披露 --> 违约暴露: 不交/漏列/夸大特权
-    查阅阶段 --> 违约暴露: 拒绝查阅（r.11 申请）
-    证言交换 --> 违约暴露: 迟交 WS（r.2A(10) 许可闸）
-    违约暴露 --> unless制裁: unless order→自动生效（O.2 r.4，→LG15 卡）
-    unless制裁 --> 救济: 14 日内 relief（O.2 r.5，→LG15 卡）
-    救济 --> 披露完成: 获准后按新期补齐
+ [*] --> 诉答终结: deemed close of pleadings
+ 诉答终结 --> 自动披露: 14 日内交换 LoD（O.24 r.2）
+ 自动披露 --> 特权审查: 异议文件入 Sch I Part 2（r.5(2)）
+ 特权审查 --> 查阅阶段: 清单送达后 O.24 r.9／副本 r.11A
+ 查阅阶段 --> 补强路径: F&B List（r.3(2)）／specific discovery（r.7/8(2)）
+ 补强路径 --> 披露完成: 清单＋副本＋Form 27 誓章齐备
+ 查阅阶段 --> 披露完成
+ 披露完成 --> 证言交换: WS 按法院指定期交换（O.38 r.2A）
+ 证言交换 --> 专家交换: 报告披露（r.37）＋专家会议（r.38）
+ 专家交换 --> 备审移交: 排期问卷/CMC/trial bundle（→LG15 卡）
+ 自动披露 --> 违约暴露: 不交/漏列/夸大特权
+ 查阅阶段 --> 违约暴露: 拒绝查阅（r.11 申请）
+ 证言交换 --> 违约暴露: 迟交 WS（r.2A(10) 许可闸）
+ 违约暴露 --> unless制裁: unless order→自动生效（O.2 r.4，→LG15 卡）
+ unless制裁 --> 救济: 14 日内 relief（O.2 r.5，→LG15 卡）
+ 救济 --> 披露完成: 获准后按新期补齐
 ```
 
-**图后依据（逐项）**：①14 日自动交换；②特权文件仍须列单入 Sch I Part 2；③披露与查阅两概念、副本与拒绝救济；④补强两径；⑤Form 27 清单确认誓章；⑥WS 交换由法院在 CMS 定方向；⑦迟交 WS 许可闸；⑧专家报告披露与专家会议；⑨unless→自动生效→relief 回路主体在 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md) 0E（本卡 0L 引接口）。各"违约暴露"节点的后果链集中见 [§0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"；CL8S L108 "Parties must exchange documents within 14 days"〕〔CL8 L40 "privileged documents must still be listed"〕〔CL8 L45 "Discovery and inspection are 2 distinct concepts"；CL8 L45 "Upon undertaking to pay reasonable photocopying charges"〕〔CL8 L45 "must have documents not yet disclosed"；CL8 L50 "Why the document sought is thought to exist"〕〔CL8 L40 "in the form of RHC Appendix, Form 27"〕〔CL12R L44 "the Court shall direct every party to serve on the other parties, within such period as the Court may specify"〕〔CL12R L84 "he shall not be entitled to adduce evidence to which the direction related without the leave of the Court"〕〔CL12 L192 "Expert reports are disclosed and exchanged prior to trial"；CL12 L200 "direct “without prejudice” meetings between the experts prior to trial"〕</small>
+**图后依据（逐项）**：①14 日自动交换；②特权文件仍须列单入 Sch I Part 2；③披露与查阅两概念、副本与拒绝救济；④补强两径；⑤Form 27 清单确认誓章；⑥WS 交换由法院在 CMS 定方向；⑦迟交 WS 许可闸；⑧专家报告披露与专家会议；⑨unless→自动生效→relief 回路主体在 CO11 卡 0E（本卡 0L 引衔接）。各"违约暴露"节点的后果链集中见 [0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"；CL8S L108 "Parties must exchange documents within 14 days"〕〔CL8 L40 "privileged documents must still be listed"〕〔CL8 L45 "Discovery and inspection are 2 distinct concepts"；CL8 L45 "Upon undertaking to pay reasonable photocopying charges"〕〔CL8 L45 "must have documents not yet disclosed"；CL8 L50 "Why the document sought is thought to exist"〕〔CL8 L40 "in the form of RHC Appendix, Form 27"〕〔CL12R L44 "the Court shall direct every party to serve on the other parties, within such period as the Court may specify"〕〔CL12R L84 "he shall not be entitled to adduce evidence to which the direction related without the leave of the Court"〕〔CL12 L192 "Expert reports are disclosed and exchanged prior to trial"；CL12 L200 "direct “without prejudice” meetings between the experts prior to trial"〕</small>
 
 ### 0B.2 每一步交什么文书、期限几天（披露面时限）
 
-**此时案件处在什么状态？** 披露程序已经启动或正准备交文书；程序丢分最多的地方就是死线的起算点与天数。**本表在干嘛？** 把披露面每一步"交什么文书、期限几天、依据哪条"排成速查表——先找行为，再看起算事件，最后核表式。**怎么用？** 背数字不如记方法：起算事件 → 期间 → 日历日 → 查公众假期（0C.3 课堂演示）；法院另有命令时以实际命令为准（0C.4 范本备注）。
+**所处阶段**： 披露程序已经启动或正准备交文书；程序丢分最多的地方就是期限的起算点与天数。**本表内容**： 把披露面每一步"交什么文书、期限几天、依据哪条"排成速查表——先找行为，再看起算事件，最后核表式。**怎么用？** 背数字不如记方法：起算事件 → 期间 → 日历日 → 查公众假期（0C.3 课堂演示）；法院另有命令时以实际命令为准（0C.4 范本备注）。
 
-| 文书／行为 | 时限（起算点 → 死线） | 表式／依据 | 性质与备注 |
+| 文书／行为 | 时限（起算点 → 期限） | 表式／依据 | 性质与备注 |
 | --- | --- | --- | --- |
-| 交换 List of Documents（各方） | 诉答终结后 **14 日**内。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small> | RHC App A **Form 26**；O.24 r.2、r.5(1)。 <small style="opacity: 0.55">〔CL8 L20 "in the form of RHC Appendix A, Form 26"〕</small> | 自动披露，无需命令；课堂另提醒：PD 5.2 下不等管理方向即推进披露（→LG15 卡 0C）（字幕口径）。 <small style="opacity: 0.55">〔CAP-C8 L520 "Right by filing and serving a list of document in the automatic discovery."〕</small> |
+| 交换 List of Documents（各方） | 诉答终结后 **14 日**内。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small> | RHC App A **Form 26**；O.24 r.2、r.5(1)。 <small style="opacity: 0.55">〔CL8 L20 "in the form of RHC Appendix A, Form 26"〕</small> | 自动披露，无需命令；课堂另提醒：PD 5.2 下不等管理方向即推进披露（→LG15 卡 0C）（字幕说法）。 <small style="opacity: 0.55">〔CAP-C8 L520 "Right by filing and serving a list of document in the automatic discovery."〕</small> |
 | Form 27 清单确认誓章 | 对方在 **CMS 前**请求后 **14 日**内。 <small style="opacity: 0.55">〔CL8 L40 "within 14 days of the request to swear to the truth and accuracy"〕</small> | RHC App **Form 27**；O.24 r.2(7)、r.5(3)。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> | 被迫以誓章担保清单真确——清单造假的成本从"重列"升级为"宣誓作假" |
 | 补充清单（Supplemental List） | 新相关文件到手后**持续**补交，无固定天数。 <small style="opacity: 0.55">〔CL8 L40 "has a continuous duty to discover documents. This"〕</small> | *Vernon v Bosley (No.2)*。 <small style="opacity: 0.55">〔CL8 L40 "Supplemental List(s) of Documents: Vernon v Bosley (No.2)"〕</small> | 首次清单不是终点；庭审前新文件到手即触发 |
 | 查阅（inspection） | 列单时一并送达查阅通知；通知指定送达后七日内的查阅时间。 <small style="opacity: 0.55">〔CAP-C8 L1525 "I think that should be seven days after receiving the list of document"〕</small> | O.24 r.9 | 拒绝查阅 → 对方向法院申请 O.24 r.11。 <small style="opacity: 0.55">〔CL8 L45 "If inspection is refused, then the other party can apply to Court"〕</small> |
@@ -234,15 +235,15 @@ stateDiagram-v2
 | 答复 interrogatories | 质问书所载期限，且**不少于送达起 28 日**。 <small style="opacity: 0.55">〔CL8 L80 "The time allowed must be at least 28 days from the date of service."〕</small> | O.26 r.2(2) | 以誓章逐条作答；特权异议另以誓章提出（r.5(1)） |
 | WS 交换 | 法院在 CMS 指定期内；**O.3 r.5(3) 书面同意延期不适用**。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small> | O.38 r.2A(2) | 多起案件为"同时进行"交换。 <small style="opacity: 0.55">〔CL12R L58 "where they are to be served by more than one party, be exchanged simultaneously"〕</small> |
 
-**逾期的代价**：本条时限不履／逾期的后果链集中列于 [§0J 后果链总表](#0J.%20环节%20×%20不做后果%20×%20依据：后果链总表（2026-10-10%20深化））行 1、4、5、9。
+**逾期的代价**：本条时限不履／逾期的后果链集中列于 [0J 后果链总表](#0J.%20环节%20×%20不做后果%20×%20依据：后果链总表（2026-10-10%20深化））行 1、4、5、9。
 
 ### 0B.3 三类证据的分工：文件（documents）／证言（witness statements）／专家意见（expert reports）
 
-**为什么要先分三类？** 每类证据走不同的准入闸门：文件靠披露与查阅取得，证言靠按时交换的证人陈述加证人到庭，专家意见须先取得法院许可——混着走就会在准入环节被拦下。**和谁区分？** 文件回答"有什么书面材料"，证人陈述回答"亲历者看到了什么"，专家报告回答"专门问题上怎么看"；一个案件常常三样都要，但取得路径互不替代。 <small style="opacity: 0.55">〔CL12 L148 "parties need to obtain leave to adduce expert evidence"〕</small>
+**为什么要先分三类？** 每类证据有各自的取得和使用程序：文件靠披露与查阅取得，证言靠按时交换的证人陈述加证人到庭，专家意见须先取得法院许可——混着走就会在准入环节被拦下。**易混淆的程序**： 文件回答"有什么书面材料"，证人陈述回答"亲历者看到了什么"，专家报告回答"专门问题上怎么看"；一个案件常常三样都要，但取得路径互不替代。 <small style="opacity: 0.55">〔CL12 L148 "parties need to obtain leave to adduce expert evidence"〕</small>
 
 本届 LG8 课堂开宗明义把民事证据分三类： documentary（走 discovery）、witness（走 WS＋出庭盘问）、expert（走许可＋报告）；这与 LG12 大纲"cards on the table"下告知证据的三条途径（pleadings／discovery／WS）互证。分工具的意义：**每类证据有自己的准入闸**——文件的相关性闸与特权闸（0C/0D）、证言的交换方向闸与出庭闸（0J）、专家的许可闸与职责闸（0K）；拿错闸=证据进不了法庭。 <small style="opacity: 0.55">〔CAP-C8 L130 "documentary evidence thereof in discovery witness evidence dealt with by way of the witness statement and expert evidence."〕〔CL12 L76 "Civil litigation operates on “cards on the table” basis"〕</small>
 
-**总表索引**：本节各环节"不做/逾期"后果集中见 [§0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。
+**总表索引**：本节各环节"不做/逾期"后果集中见 [0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。
 
 
 ### 0B.4 先分清要取得的是文件、信息、证言还是意见
@@ -271,15 +272,15 @@ flowchart TD
 
 ### 制度原理与个案核验
 
-民事证据准备要同时解决“有什么材料、对方能取得什么、哪些需要保护、审讯时如何使用”。披露、查阅、证人陈述和专家意见是不同闸门；把文件放进bundle不是证明相关事实，也不是取得使用专家的许可。
+民事证据准备要同时解决“有什么材料、对方能取得什么、哪些需要保护、审讯时如何使用”。披露、查阅、证人陈述和专家意见是各自独立的程序；把文件放进bundle不是证明相关事实，也不是取得使用专家的许可。
 
 **2026-10-10 实质化增补（解释框架，不冒充独立法源；法律结论仍以 0B–0J 引注为准）**：三问串成本卡全部证据机制与程序工具——①**为什么披露是强制的**：民事以"cards on the table"为基础，争议由 pleadings 锁定后，双方须把相关文件摆上台面，防止证据埋伏并促成早和解；②**为什么又要设特权与 implied undertaking 两重闸**：没有特权，律师—客户沟通与和解谈判会被披露义务吞掉（LAP/LP 护法律求助、WP 护和解空间）；没有 undertaking，交文件的一方会因文件外流而抗拒披露——所以制度以"列出义务＋使用限制"换取"敢交"；③**为什么 WS 与专家要走"交换＋许可"**：WS 交换把口头证据书面化以压缩审讯意外、而证人仍须到庭受盘问（口头证据原则 O.38 r.1）；专家则因"意见"天然影响裁判，须先经许可闸过滤必要性、比例性与独立性。制度代价：合规方便宜、拖延方与滥用方贵——这正与 CO11 卡诉讼文化转变（Change in Litigation Culture）及制裁机制同源。 <small style="opacity: 0.55">〔CL12 L76 "Civil litigation operates on “cards on the table” basis"；CAP-C8 L70 "you need to play with your hands open."〕〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕〔CL12R L24 "shall be proved by the examination of the witnesses orally and in open court"；CL12 L148 "parties need to obtain leave to adduce expert evidence"〕</small>
 
-## 0C. O.24 自动披露：范围、Peruvian Guano 口径与 List of Documents 结构
+## 0C. O.24 自动披露：范围、Peruvian Guano 说法与 List of Documents 结构
 
-**此时案件处在什么状态？** 诉答刚终结，法院没有下发任何命令——O.24 的自动披露义务已经"自行启动"：各方须在 14 日内把相关文件清单交给对方。**本制度在干嘛？** 把"cards on the table"落到实处：将与争点相关、自己持有／保管或有权取得的文件列成 List of Documents（Form 26），让对方不必靠猜。**和谁区分？** 自动披露是无需申请的默认义务，不同于要向法院申请的特定披露（0F）；清单只交代"存在与持有状况"，本身不是证据——对方在 CMS 前还可要求以 Form 27 誓章担保其真确（0C.4）；"列出来"也不等于"给你看"，看文件另走查阅（0E）。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
+**所处阶段**： 诉答刚终结，法院没有下发任何命令——O.24 的自动披露义务已经"自行启动"：各方须在 14 日内把相关文件清单交给对方。**本节内容**： 把"cards on the table"落到实处：将与争点相关、自己持有／保管或有权取得的文件列成 List of Documents（Form 26），让对方不必靠猜。**易混淆的程序**： 自动披露是无需申请的默认义务，不同于要向法院申请的特定披露（0F）；清单只交代"存在与持有状况"，本身不是证据——对方在 CMS 前还可要求以 Form 27 誓章担保其真确（0C.4）；"列出来"也不等于"给你看"，看文件另走查阅（0E）。 <small style="opacity: 0.55">〔CL8 L25 "within 14 days of the close of the pleadings"〕</small>
 
-> 对应 §18.6"细节穷尽"：披露范围四问（是什么文件／是否相关／在谁手里／有无拒绝基础）逐条落表，每条带可回查引注。既有 0C.7 四判断为本节的浓缩版，此处展开。
+> 对应主规范 §18.6"细节穷尽"：披露范围四问（是什么文件／是否相关／在谁手里／有无拒绝基础）逐条落表，每条带可回查引注。既有 0C.7 四判断为本节的浓缩版，此处展开。
 
 ### 0C.1 什么是文件：Cap.1 s.3 与 PDSL 1.2 电子文件
 
@@ -292,17 +293,54 @@ flowchart TD
 
 **实务含义（实务推演）**："我打印出来看了没有"不是检索标准——元数据、已删未覆写文件、云端副本都在定义内；设计检索范围时按"信息载体"而非"纸"思考。课堂用例（幻灯）：A 售电脑予 B、B 以瑕疵拒付，书面合同、瑕疵质检报告、显示 A 交货前已得质检报告的消息，均是相关性判断的操练对象。 <small style="opacity: 0.55">〔CL8S L92 "A sell a computer to B in consideration of $10,000."；CL8S L93 "Whether the following documents are discoverable?"〕</small>
 
-### 0C.2 Peruvian Guano 口径与 CJR 限缩
+<!-- BEGIN:answer-block F0 -->
+**答题块 F0｜先认文件类型（披露题入口）**（本卡 0C.1 什么是文件；考试时在 EX01-K 同号子题下抄写）
 
-1. **起点（Peruvian Guano）**：可合理推测该文件所含信息**能推进己方或损害对方**，或**可公平引向其有任一后果的调查线索**。课堂口径：该判例"remains a very good law"、相关性不限于直接相关——间接相关（引向调查线索）也相关。 <small style="opacity: 0.55">〔CL8 L20 "enable the party either to advance his own case or to damage that of his adversary"；CL8 L20 "may fairly lead him to a train of inquiry"〕〔CAP-C8 L268 "remains a very good law, applicable for now deciding what is relevant"；CAP-C8 L271 "relevancy is not limited to direct relevant documents directly relevant"〕</small>
+**题面信号**：题面列出几份文件，问应否披露、列在清单哪一栏或可否反对查阅。先按下表逐份定性，再进入对应模块取英文段。每份文件分开写：文件本身与其附件、事实与附件要分别判断。
+
+**规则要点**
+| 题面出现的文件 | 法律定性 | 结论与清单位置 | 英文段 |
+| --- | --- | --- | --- |
+| 客户为取得法律意见写给律师的电邮或律师回复 | 法律意见特权 | Sch 1 Pt 2：列出、反对查阅 <small style="opacity: 0.55">〔CO08 L481 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small> | F2 · A |
+| 该电邮所附、诉讼前已存在的商业报告、检测报告 | 不因附于特权电邮而取得特权（pre-existing document） | Sch 1 Pt 1：须披露、可查阅 <small style="opacity: 0.55">〔CO08 L532 "先有文件（pre-existing document）"〕</small> | F2 · B |
+| 合理预期诉讼后，为诉讼目的委托第三方制作的报告（理算师、调查员） | 诉讼特权：现有或可预期诉讼、dominant purpose | Sch 1 Pt 2；预期诉讼没有时间上限，但须说明当时已预期诉讼 <small style="opacity: 0.55">〔CO08 L517 "为 dominant purpose 的沟通"〕</small> | F2 · D |
+| 主要为日常商业目的制作的内部报告、品检报告 | 无特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L494 "保密不是拒绝披露的理由"〕</small> | F2 · C |
+| 标明 Confidential 的文件 | 保密本身不是特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L494 "保密不是拒绝披露的理由"〕</small> | F2 · C |
+| 对客户不利的文件 | 有利不利都要披露；律师须提醒客户 | 按性质列 Sch 1 Pt 1 或 Pt 2，不能漏列 <small style="opacity: 0.55">〔CO08 L308 "均须披露；课堂强调要提醒客户"〕</small> | F2 · C |
+| 曾经持有、现已销毁或遗失的文件 | 仍要列出并说明下落 | Sch 2（写明何时不再持有及去向） <small style="opacity: 0.55">〔CO08 L309 "已毁文件入 Schedule II"〕</small> | F1 · B |
+| 原件已失但仍有副本 | 副本本身是文件 | 按性质列入 Sch 1；原件下落写入 Sch 2 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F1 · B |
+| 由第三方保管但客户有权索取的文件（代理人、会计师、银行） | 属客户的 power | 须列出；不在客户控制内的才考虑第三方披露 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F5 · A |
+| Without prejudice 和解函 | 和解谈判特权 | Sch 1 Pt 2；不得在实体审讯出示 <small style="opacity: 0.55">〔CO08 L86 "和解谈判特权保护"〕</small> | I1 · A |
+| Without prejudice save as to costs 函（Calderbank） | 实体裁决前受保护，讼费问题可出示 | Sch 1 Pt 2；讼费阶段再引用 <small style="opacity: 0.55">〔CO14 L64 "实体问题裁决前受 WP 保护，裁决后可在讼费问题上出示"〕</small> | I1 · C |
+| 质疑对方披露文件的真伪（认为伪造） | 真确性争议 | 查阅后 21 日内按 O.27 r.4 发通知要求证明 <small style="opacity: 0.55">〔CO08 L110 "O.27 r.4 视为承认，21 日内可争议"〕</small> | F11 · A |
+| 承认文件真实但争议内容是否属实 | 内容真伪是证据问题，不是 O.27 r.4 | 以证人或专家证据反驳，不必发真确性通知 <small style="opacity: 0.55">〔CO08 L110 "O.27 r.4 视为承认，21 日内可争议"〕</small> | F11 · D |
+| 想把对方披露的文件用于另一宗诉讼或报警 | implied undertaking | 须先取得法庭许可或对方同意，否则属藐视 <small style="opacity: 0.55">〔CO08 L60 "披露文件只限本诉讼使用、违反即 contempt"〕</small> | F3 · C |
+
+**写法提醒**　每份文件一段：先写结论（列哪一栏），再写一至两句理由，理由须具体到本案争点（例如「与约定交货日期的争议相关」），不能只写「相关」。<small style="opacity: 0.55">〔CO08 L481 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small>
+
+**期限句**
+- F0-T1　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
+
+**连带考点**：B8 期限计算（期限计算）；F1 自动披露与遗失（子题内引用）；F2 保密与法律特权（不让对方看到己方的某些文件、子题内引用）；F3 检视、真实性及使用（子题内引用）；F5 第三方资料（子题内引用）；F11 争议文件真伪（子题内引用）；I1 和解通信（子题内引用）；Master「算日方法」
+<!-- END:answer-block F0 -->
+
+### 0C.2 Peruvian Guano 说法与 CJR 限缩
+
+1. **起点（Peruvian Guano）**：可合理推测该文件所含信息**能推进己方或损害对方**，或**可公平引向其有任一后果的调查线索**。课堂讲法：该判例"remains a very good law"、相关性不限于直接相关——间接相关（引向调查线索）也相关。 <small style="opacity: 0.55">〔CL8 L20 "enable the party either to advance his own case or to damage that of his adversary"；CL8 L20 "may fairly lead him to a train of inquiry"〕〔CAP-C8 L268 "remains a very good law, applicable for now deciding what is relevant"；CAP-C8 L271 "relevancy is not limited to direct relevant documents directly relevant"〕</small>
 2. **CJR 限缩（O.24 r.15A(a)）**：法院**有权**限缩至直接相关文件，排除仅引向调查线索者；无硬性规则，常见于（a）文件所涉争点仅属边缘、（b）某争点的争议范围窄；法院常援引 O.1A 基本原则支持限缩（*Sunny Tadjudin v Bank of America NA*）。 <small style="opacity: 0.55">〔CL8 L25 "limit the scope of discovery to directly relevant documents only"；CL8 L25 "if the issue to which the documents are related are only peripheral"〕</small>
-3. **不得滥用**：广义相关性**不是**无限搜索权；拿"train of inquiry"当借口扩检，会被 r.15A 与比例原则截回；往届 Set 3 笔记同口径（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL8 L25 "There is no hard and fast rule on when discovery will be restricted"〕〔OLD-SET3L8 L100 "Court has the power to limit the scope of discovery to only directly relevant documents"·往届仅参考〕</small>
+3. **不得滥用**：广义相关性**不是**无限搜索权；拿"train of inquiry"当借口扩检，会被 r.15A 与比例原则截回；往届 Set 3 笔记同一标准（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL8 L25 "There is no hard and fast rule on when discovery will be restricted"〕〔OLD-SET3L8 L100 "Court has the power to limit the scope of discovery to only directly relevant documents"·往届仅参考〕</small>
 
 ### 0C.3 何时披露：14 日自动交换与时点算术
 
 规则：争议只能由 pleadings 确定，故披露在 pleadings 结束后进行；终结后 **14 日**内自动交换 LoD（O.24 r.2）。 <small style="opacity: 0.55">〔CL8 L25 "discovery takes place after pleadings are closed"；CL8 L25 "within 14 days of the close of the pleadings"；CL8S L102 "Disputes between parties are identified through pleadings"〕</small>
 
-**时点算术（2026-09-29 课堂演示，上届知识卷题型）**：答辩于 1 月 6 日送达、客户不交 Reply → pleadings 于答辩送达后 28 日（2 月 3 日）视为终结 → 加 14 日即 2 月 17 日 → 17 日逢农历新年公众假期 → 顺延至下一工作日 2 月 20 日为 LoD 死线；Timetabling Questionnaire 则按 28 日（终结后 28 日即 3 月 3 日，交叉 LG15 卡）。**方法**：起算事件 → 期间 → 日历日 → 查公众假期，四步缺一不可（课堂原话提醒）。 <small style="opacity: 0.55">〔CAP-C8 L2572 "28 days after the service of the defense."；CAP-C8 L2590 "do you remember to check whether there is a public holiday?"；CAP-C8 L2596 "So the next working day should be the 20th of February."；CAP-C8 L2620 "the timeline is 28 days from the close of pleadings"〕〔CAP-C8 L2590 "Whenever you check a deadline, do you remember to check"〕</small>
+**时点算术（2026-09-29 课堂演示，上届知识卷题型）**：答辩于 1 月 6 日送达、客户不交 Reply → pleadings 于答辩送达后 28 日（2 月 3 日）视为终结 → 加 14 日即 2 月 17 日 → 17 日逢农历新年公众假期 → 顺延至下一工作日 2 月 20 日为 LoD 期限；Timetabling Questionnaire 则按 28 日（终结后 28 日即 3 月 3 日，交叉 LG15 卡）。**方法**：起算事件 → 期间 → 日历日 → 查公众假期，四步缺一不可（课堂原话提醒）。 <small style="opacity: 0.55">〔CAP-C8 L2572 "28 days after the service of the defense."；CAP-C8 L2590 "do you remember to check whether there is a public holiday?"；CAP-C8 L2596 "So the next working day should be the 20th of February."；CAP-C8 L2620 "the timeline is 28 days from the close of pleadings"〕〔CAP-C8 L2590 "Whenever you check a deadline, do you remember to check"〕</small>
+
+**本届 SG10 Q1 黄色块（教授说法）**：list of documents 须在诉答期终结后 14 天内提交及送达；无 reply 时，诉答期于抗辩书送达后 28 天终结（O.18 r.20(1)(b)）。本案抗辩书 1 月 6 日提交，终结日 2 月 3 日。黄色块写到条文与日期的对应，没有写公众假期。 <small style="opacity: 0.55">〔S10Q1 L18 "list of documents 须在诉答期终结后 14 天内"〕〔S10Q1 L18 "诉答期于抗辩书送达后"〕〔S10Q1 L18 "本案抗辩书 1 月 6 日提交，终结日 2 月 3 日"〕</small>
+
+**同一时间戳的转录回查（教授 Speaker 1）**：14 日算至 2026 年 2 月 17 日。教授接着说明 17 日为农历新年假期，下一办公日为 2026 年 2 月 20 日（转录未逐日说出 18、19 日），并口头点到 Order 3 rule 4（转写为 "Order Three, Rule Four"，款项以规则原文为准）。这段与上文 LG8 字幕的 2 月 20 日顺延同向。黄色块没有收进假期这几句，故此处标明是转录回查。 <small style="opacity: 0.55">〔S10TR L131 "brings us to the 17th of February, 2026"〕〔S10TR L131 "the next open day will be Friday, the 20th of February 2026"〕〔S10TR L131 "under Order Three, Rule Four"〕</small>
+
+**同题学习答案稿并列（该稿在同一文件后部，不是黄色块，也不是上面这段教授口述）**：稿内认为交换清单不是在法院办事处完成的行为，清单宜在 2 月 16 日前送达，O.3 r.4 的顺延不当然适用。LG8 字幕、SG10 转录与该学习答案稿三份记载并列，本卡不作取舍。 <small style="opacity: 0.55">〔S10Q1 L200 "exchanging lists is not an act done at a court office"〕〔S10Q1 L200 "the list should be served by 16 February"〕〔S10Q1 L99 "稳妥做法是16Feb前完成"〕</small>
 
 ### 0C.4 List of Documents 结构逐栏：Schedule I 两栏 · Schedule II · Form 27
 
@@ -322,7 +360,60 @@ flowchart TD
 
 **范本时点备注**：本案卷宗范本注明"in compliance with the Case Management Directions of Master Liu dated 23rd November 2021"——真实案件中 LoD 亦常按案件管理命令所定时限交换，而非死板 14 日；起草时以**实际命令**为准。 <small style="opacity: 0.55">〔CL8D L16 "in compliance with the Case Management Directions of Master Liu dated 23rd November 2021"〕</small>
 
-**总表索引**：不交换／漏列清单的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 1。
+**总表索引**：不交换／漏列清单的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 1。
+
+→ 文书层：List of Documents（待建，由文书卡负责人处理）
+
+<!-- BEGIN:answer-block F1 -->
+**答题块 F1｜自动披露与遗失**（本卡 0C.4 List of Documents 结构逐栏；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：诉答已关闭，有已销毁凭证、私人手机或不利报告。
+
+**规则要点**
+- O.24 r.2 通常关闭后 14 日互送 list。
+- 按已诉争点、相关性及现有或曾有 possession, custody or power 分类。
+- 找有权取回的副本。<small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+
+**给分句**
+- F1-1　List [document] because it bears on [pleaded issue] or opens a relevant train of inquiry. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+- F1-2　Exchange lists within 14 days after close of pleadings under O.24 r.2. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+- F1-3　If the original was destroyed, identify it in Schedule 2, state when and how possession was lost and explain its present whereabouts if known. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+- F1-4　Search for copies and check the right to obtain bank records. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+- F1-5　List any available non-privileged copy separately in Schedule 1, Part 1. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+
+**期限句**
+- F1-T1　(1) Subject to the provisions of this rule and of rule 4 , the parties to an action between whom pleadings are closed must make discovery by exchanging lists of documents and, accordingly, each party must, within 14 days after the pleadings in the action are deemed to be closed as between him and any other party, make and serve on that other party a list of the documents which are or have been in <small style="opacity: 0.55">〔R24 L22 "(1) Subject to the provisions of this rule and of rule 4 , t"〕</small>　Master 期限表「自动披露」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- 1/1 现有可看，1/2 现有反对查阅，Schedule 2 曾有现无并交代去向。
+- 持续补充，绝不能因不利而销毁。<small style="opacity: 0.55">〔CO08 L280–L324 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔J1 L103–L137 "结论：转账凭证须披露，原件毁了也要披露。Jocelyn要在文件清单里"〕</small>
+
+**范文**
+
+**【现仍持有】**
+
+List [文件名] because it bears on [已诉争点名称], even if it damages our case. Pleadings closed on [关闭日期]. Exchange Form 26 lists by [14日后应交换日] under O.24 r.2 and keep discovery under review.
+
+**【原件已失】**
+
+Identify [文件名] in Schedule 2, stating that it was last held on [最后持有时间] and that [遗失或销毁经过]. Check whether a copy can still be obtained as of right. List a non-privileged copy separately in Schedule 1, Part 1.
+
+**【首次漏列】**
+
+Serve a supplemental list now. Destruction of the original did not remove the duty to account for a previously controlled document.
+
+<small style="opacity: 0.55">〔J1 L103–L137 "结论：转账凭证须披露，原件毁了也要披露。Jocelyn要在文件清单里"〕〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
+
+
+> **事实改变时**　The list should explain the loss of the original even if a copy can still be obtained. The copy requires a separate decision on control and inspection. <small style="opacity: 0.55">〔CO08 L280–L324 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔J1 L103–L137 "结论：转账凭证须披露，原件毁了也要披露。Jocelyn要在文件清单里"〕</small>
+
+**往届考法**
+- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
+- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
+- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
+
+**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；D4 正式承认与分期（2023-07 Q5）；D9 认责、失权与重新报价（2023-07 Q5）；F2 保密与法律特权（2022-01 Q5、文件不是同一件事）；F3 检视、真实性及使用（2022-01 Q5）；F4 特定披露（文件不是同一件事）；F11 争议文件真伪（2023-07 Q5）；G1 诉答关闭至 CMS（2026-01 Q1）；G3 普通延期与里程碑（2026-01 Q1）；J1 谁是真正胜方（子题内引用）；Master「算日方法」
+<!-- END:answer-block F1 -->
 
 ### 0C.5 "Possession, custody or power"：持有三态的边界
 
@@ -341,16 +432,20 @@ flowchart TD
 - **律师两道职责**：正确告知披露义务＋主动追问客户是否尚有其他相关文件；往届笔记另记"须对法庭坦诚——曾持有而后销毁也要交代"（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL8 L45 "have to probe the client’s case to see whether there are further relevant documents"〕〔OLD-SET3L8 L328 "need to be frank to the court; it was once there but was later destroyed"·往届仅参考〕</small>
 - **迟披露代价（课堂警告）**：临审才披露，文件可能不获接纳或致押后＋费用。 <small style="opacity: 0.55">〔CAP-C8 L1459 "late disclosure of the document may lead to the document not to be accepted by the court."〕</small>
 
-**总表索引**：持续义务违反（迟披露）与不补清单的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 1、行 9。
+- **本届 SG06 Q2 黄色块（教授为 Speaker 2，Speaker 1 为学生）**：向客户说明不得继续毁灭与争点相关的文件；解释 "relevant" 时用 Peruvian Guano，不利文件同样须披露，除非有特权。 <small style="opacity: 0.55">〔SG6Q2 L24 "当事人不得继续毁灭与争点相关的文件"〕〔SG6Q2 L24 "不利文件同样须披露"〕</small>
+- **特权仍要列、已毁文件入 Schedule II（同一黄色块，转写断续）**：特权文件（如法律意见）无须交出查阅，但仍须在清单 part 2 列明；已毁灭或不再管有的文件入 schedule 2，并说明情况。黄色块标明该段转写断续、按上下文整理，卡内不补录音里没有的细则。 <small style="opacity: 0.55">〔SG6Q2 L25 "特权文件（如法律意见）无须交出查阅"〕〔SG6Q2 L25 "已毁灭/不再管有的文件入 schedule 2"〕〔SG6Q2 L25 "转写断续，按上下文整理"〕</small>
+- **本届 SG09 Q3 黄色块（客户离港半年）**：文件与证人陈述的正本可快递至外地签署；接案初期即告知披露义务、list of documents 的期限和持续披露义务，并尽早向客户收集披露文件。 <small style="opacity: 0.55">〔SG9Q3 L21 "正本经快递签署"〕〔SG9Q3 L21 "尽早向客户收集披露文件"〕〔SG9Q3 L21 "持续披露义务"〕</small>
+
+**总表索引**：持续义务违反（迟披露）与不补清单的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 1、行 9。
 
 
 
 #### *Peruvian Guano* [1882] 广义相关性测试与文件清单结构
 - **广义相关性（Peruvian Guano Relevance）**：凡是直接支持或削弱任何一方案情的文件，或者**有理由相信可能直接或间接促成该方推进其自身案情或损害对方案情的文件，或可能引出线索探寻此类文件的文件（Train of inquiry）**，均属必须披露之相关文件。
 - **表格 26 文件清单（List of Documents, Form 26）三栏结构**：
-  ① Schedule 1 Part 1：当事人管有、保管或支配且不主张特权之文件（必须提供查阅）；
-  ② Schedule 1 Part 2：当事人管有但主张特权（Privilege）拒绝提供查阅之文件；
-  ③ Schedule 2：当事人曾经管有但现已不再管有之文件（必须说明文件下落及何时由谁接收）。
+ ① Schedule 1 Part 1：当事人管有、保管或支配且不主张特权之文件（必须提供查阅）；
+ ② Schedule 1 Part 2：当事人管有但主张特权（Privilege）拒绝提供查阅之文件；
+ ③ Schedule 2：当事人曾经管有但现已不再管有之文件（必须说明文件下落及何时由谁接收）。
 
 
 
@@ -380,9 +475,37 @@ flowchart TD
 
 > **Exam / Drafting Formulation:** "The List of Documents identifies discoverable documents, privileged documents and documents no longer in the party's possession, custody or power."
 
+### 0C.9 往届讲评与评分说法：清单分栏、补充清单与 specific discovery
+
+以下各条都是往届评分材料，标明届别，不替代本届 LG8／LG12。与本届讲义或课堂讲法并排时，只登记两侧，不在本卡里取舍。
+
+往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律师为取得法律意见的电邮入 Schedule 1 Part 2（legal advice privilege）；诉讼开始前、并非为诉讼制作的报告入 Schedule 1 Part 1，附在有特权的电邮上并不因此取得特权（Ventouris v. Mountain）；标为 confidential 的内部质检报告入 Schedule 1 Part 1，保密不足以反对披露，报告可能损害己方案情也不是免列理由。往届评分稿的分栏行与上述要点相同。投诉往来信在该稿中列入 Part 1，理由写的是 Peruvian Guano 下明显相关。损坏但仍存在、且相关的文件仍列入 Sch.1 Part 1；因电脑系统损坏而不再存在的记录列入 Sch.2，并说明原因。 <small style="opacity: 0.55">〔📄OLD-MS25 p.2·往届仅参考〕〔OLD-CIVMK L45 "By attaching it to a privileged document (the email) will not attract privilege"·往届仅参考〕〔OLD-CIVMK L46 "Confidentiality is insufficient to oppose discovery"·往届仅参考〕〔OLD-CIVMK L47 "Clearly relevant documents: Peruvian Guano"·往届仅参考〕〔OLD-CIVMK L43 "still need to be listed in Sch.1 Part 1"·往届仅参考〕〔OLD-CIVMK L43 "no longer as a result of the damaged computer system"·往届仅参考〕</small>
+
+往届 2023-07 知识卷 Q5(c)：原招股书已不在手时，提交 Supplemental List of Documents，把原件列入 Schedule II，并写明最后管有时间（评分要点写 January 2022）；持续披露义务单独给分。Q5(d)：未在诉答中争议真伪的，须在查阅后 21 日内按 O.27 r.4 发出不承认真伪的通知。Q4(b)：先按 O.29 r.2 申请保全标的以便检验，再申请援引关于交付当时品质的专家证据。同卷 Q2(a) 另给分的做法，是委任 single joint expert 估算月租，用以节省各方各自聘专家、再争辩专家意见的时间与费用。 <small style="opacity: 0.55">〔📄OLD-MS23 p.3·往届仅参考〕〔📄OLD-MS23 p.2·往届仅参考〕〔📄OLD-MS23 p.1·往届仅参考〕〔OLD-CIVMK L52 "A party has a continuing duty to discover documents"·往届仅参考〕〔OLD-CIVMK L52 "State the time by which P/D has last possession"·往届仅参考〕〔OLD-CIVMK L53 "within 21 days after inspection"·往届仅参考〕〔OLD-CIVMK L62 "Appoint Single Joint Expert to provide an estimate on monthly rental"·往届仅参考〕</small>
+
+往届 2025-08 知识卷评分指引：Q2(a) 考请求 specific discovery 的方法，以及 discovery 与 inspection 的区分——specific discovery 不等于把副本交给对方；对方并无应披露文件时，答案里写明这一点也有分数。先致函、遭拒再申请，是往届评分稿里的起手步骤。Q4(b)：要传唤没有证人陈述的证人，先取得足以找到该人的信息，再发 subpoena ad testificandum；interrogatories 取的是信息，specific discovery 取的是载有该信息的文件。 <small style="opacity: 0.55">〔📄OLD-MG25 p.9·往届仅参考〕〔📄OLD-MG25 p.10·往届仅参考〕〔OLD-CIVMK L54 "if refused, take out an application for specific discovery"·往届仅参考〕〔OLD-CIVMK L56 "Issue writ of subpoena ad testificandum against W to attend trial"·往届仅参考〕〔OLD-CIVMK L56 "Specific Discovery of the last known address"·往届仅参考〕</small>
+
+往届 2024-01 Q5(b)：评分认为一段网上视频不必披露，因为它不满足 Peruvian Guano，与诉答所揭示的争议无关。是否准许修改抗辩不在本卡。 <small style="opacity: 0.55">〔OLD-QB1 L187 "Does not satisfy the Peruvian Guano test as not relevant to the dispute as revealed by the pleadings"·往届仅参考〕</small>
+
+
+### 往届知识卷讲评补读（2026-12-11）
+
+以下各条出自往届知识卷讲评录像字幕（自动转写，引文照录原字），属往届评分说法，只作参照，不替代本届讲义与本届考试安排。
+
+- **文件清单的分栏（2025-01）。** 往届讲评：客户为取法律意见致律师的电邮列 Sch 1 Pt 2；诉前检测报告即使附于该电邮，也不因此成为特权文件，列 Sch 1 Pt 1；内部 QC 报告「保密不是拒绝披露的理由」，列 Sch 1 Pt 1。 <small style="opacity: 0.55">〔PP2501V L319 "covered by legal advice privilege"·往届仅参考〕〔PP2501V L334 "it does not make the email itself privileged"·往届仅参考〕〔PP2501V L343 "confidentiality is not a bar to discovery"·往届仅参考〕</small>
+- **专家报告获接纳的条件。** 往届讲评：须按 O.38 r.37B 与 Appendix D 向专家书面提供行为守则，报告内载其已读、明白并同意受约束的声明。 <small style="opacity: 0.55">〔PP2501V L592 "provided with a copy of the code of conduct in writing"·往届仅参考〕</small>
+- **取得资料用质询书。** 往届讲评：specific discovery 只取文件；要取得对方代表姓名等资料应申请质询书，并须知道其地址才能送达传召出庭令；对方雇员不会成为本方证人。 <small style="opacity: 0.55">〔REV24 L754 "interrogatories information specific discovery documents"·往届仅参考〕</small>
+- **目视检查不需专家。** 往届讲评：目视所见人人可以检查，相关意见不属专家证据；不能仅因对方专家证据对己方不利而反对。 <small style="opacity: 0.55">〔PP23CAP L400 "has nothing to do with expert evidence"·往届仅参考〕〔PP23CAP L457 "you cannot simply object to the other side's expert evidence"·往届仅参考〕</small>
+- **口头证据与文件分开处理（2022-01）。** 往届讲评：并列分项的答案应各不相同：口头证据以证人陈述书提出，文件走披露程序；第三方持有的文件可申请第三方披露；不知设计者身份时，先以 Norwich Pharmacal 命令查明。问「如何提出为证据」要写方法与步骤（证人在时间表问卷列名；专家报告须申请许可，通常在时间表问卷中提出），不必复述证人陈述书与专家报告的全部规则。 <small style="opacity: 0.55">〔PP22CAP L796 "oral evidence and documents should have different answers"·往届仅参考〕〔PP22CAP L802 "we can simply ask for third party discovery"·往届仅参考〕〔PP22CAP L844 "name the witness in the timetabling questionnaire"·往届仅参考〕</small>
+- **相关性要指明争点。** 往届讲评：清单题须写明 Sch 1 Pt 1、Sch 1 Pt 2 或 Sch 2，并具体说明文件与哪项争点相关（例如约定交付日期、交付时手机是否已有故障），只写「与争点相关」会扣分。照片在法律上属文件。 <small style="opacity: 0.55">〔PP22CAP L913 "So you have to specifically name. Schedule one."·往届仅参考〕〔PP22CAP L946 "How relevant? Or in what way?"·往届仅参考〕〔PP22CAP L994 "legally speaking, it is classified as a document"·往届仅参考〕</small>
+- **预期诉讼没有时间限制。** 往届讲评：损失理算师报告比令状早约两年，诉讼特权是否成立取决于当时是否已预期诉讼；聘请理算师本身是支持理由。诉状已承认的事项（如商业登记）不属争议，不必披露。 <small style="opacity: 0.55">〔PP22CAP L1090 "You don't have to only contemplate litigation the night before"·往届仅参考〕〔PP22CAP L1114 "was not a dispute as revealed from the pleadings"·往届仅参考〕</small>
+- **附件与 train of inquiry。** 往届讲评：律师与客户之间的通讯不论内容都享法律意见特权（账单除外）；附件原本无特权的，不因随特权文件发送而取得特权，须另判相关性。本身无相关资料的去信若会引出相关文件（对方回复），按 Peruvian Guano 第二分支属可披露文件。 <small style="opacity: 0.55">〔PP22CAP L1156 "would not obtain privilege simply because they are sent under the cover of a privileged document"·往届仅参考〕〔PP22CAP L1195 "as the train of inquiry documents"·往届仅参考〕</small>
+- **审讯中出现的录像与调查员电邮（2024-07）。** 往届讲评：录像属文件，相关的须以补充文件清单披露，无特权；调查员为本案调查而致当事人的电邮属诉讼特权，审讯已开始，不必讨论是否预期诉讼。 <small style="opacity: 0.55">〔PP2407V L1042 "the video is a document"·往届仅参考〕〔PP2407V L1048 "supplemental list of documents"·往届仅参考〕</small>
+- **质疑文件真确性。** 往届讲评：认为对方披露的文件是伪造的，须在查阅后 21 天内按 O.27 r.4 发出通知。 <small style="opacity: 0.55">〔PP2407V L1288 "21 days after inspection of the documents"·往届仅参考〕</small>
+
 ## 0D. 异议与特权：Without Prejudice、法律专业特权与自陷罪特权
 
-**此时案件处在什么状态？** 双方已交换文件清单，现在处理"哪些文件可以拒绝交出"。**本制度在干嘛？** 特权是在"全面披露"原则上开出的有限豁口：法律意见特权护律师与客户为取得法律意见的沟通，诉讼特权护为诉讼向第三方取得的材料，without prejudice 护真正的和解谈判，自陷罪特权护"不必交出可能让自己入罪的东西"。**和谁区分？** "保密"不是特权——第三方保密交付不足以反对披露；特权只免"交出"、不免"列单"；特权还可能因自己的行为丧失（0D.4），比如在庭上主动使用特权材料。 <small style="opacity: 0.55">〔CL8 L35 "this is insufficient to oppose discovery"〕〔CL8 L40 "privileged documents must still be listed in the List of Documents"〕</small>
+**所处阶段**： 双方已交换文件清单，现在处理"哪些文件可以拒绝交出"。**本节内容**： 特权是在"全面披露"原则上开出的有限豁口：法律意见特权护律师与客户为取得法律意见的沟通，诉讼特权护为诉讼向第三方取得的材料，without prejudice 护真正的和解谈判，自陷罪特权护"不必交出可能让自己入罪的东西"。**易混淆的程序**： "保密"不是特权——第三方保密交付不足以反对披露；特权只免"交出"、不免"列单"；特权还可能因自己的行为丧失（0D.4），比如在庭上主动使用特权材料。 <small style="opacity: 0.55">〔CL8 L35 "this is insufficient to oppose discovery"〕〔CL8 L40 "privileged documents must still be listed in the List of Documents"〕</small>
 
 > 披露义务以"相关＋在持有三态"为前提；**反对出示**的理由只有讲义所及的有限几类。课堂顺序提醒：先判断是否 discoverable（相关＋持有），**不满足就不用讨论特权**——"they are not discoverable in the first place"。既有 0D.7 为浓缩版，此处展开。 <small style="opacity: 0.55">〔CAP-C8 L865 "they are not discoverable in the first place"〕</small>
 
@@ -411,6 +534,58 @@ flowchart TD
 3. **副本规则（Sumitomo）**：原件不具特权时，副本仅在（i）为诉讼／求意见而制作 **且**（ii）该方从未持有原件时，才可获特权；课堂版：有原件再印十份，原件无特权副本亦然；无原件而副本专为求意见制作，则可受保护。 <small style="opacity: 0.55">〔CL8 L35 "a copy of an original document, which is not itself privileged, can only become privileged"；CL8 L35 "the party has never had possession of the original document"〕〔CAP-C8 L1147 "If the original doesn't subject to any privilege, how would the copies subject to the privilege?"；CAP-C8 L1159 "but that's on the condition that you don't have the original."〕</small>
 4. **第三方保密交付不足反对**：见 0D.1 表（Alfred Crompton）。 <small style="opacity: 0.55">〔CL8 L35 "Even if the document is supplied to a party in confidence by a 3rd party"〕</small>
 
+<!-- BEGIN:answer-block F2 -->
+**答题块 F2｜保密与法律特权**（本卡 0D.3 LPP 的四个细分规则；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：律师邮件带商业报告，另有内部调查、和解函和职员通信。
+
+**规则要点**
+- 法律意见特权保护保密索取或提供法律意见的通信。
+- litigation privilege 要合理预期对抗诉讼及制作主导目的。
+- 真和解另核 WP。<small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+
+**给分句**
+- F2-1　List the request for legal advice in Schedule 1, Part 2 and claim legal advice privilege. <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+- F2-2　List the pre-existing commercial attachment in Part 1 because forwarding it did not make it privileged (Ventouris v Mountain). <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+- F2-3　For [third-party report], identify when litigation was reasonably contemplated and whether its dominant purpose was that litigation. <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+- F2-4　Confidentiality alone does not protect the adverse internal report. <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+- F2-5　Seek controlled inspection if commercial sensitivity warrants it. <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+
+**常见错误**
+- 区分每个附件及原件。
+- 仅盖 Confidential 不够。
+- 表列时说明拒绝理由，不泄露法律意见。<small style="opacity: 0.55">〔CO08 L481–L533 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
+
+**范文**
+
+**【客户为索取法律意见】**
+
+List [文件名称] in Schedule 1, Part 2. The confidential communication from [谁给谁] sought legal advice. Claim legal advice privilege and object to inspection.
+
+**【原有商业附件】**
+
+List [文件名称] in Schedule 1, Part 1. It was prepared on [制作日] for [商业目的如例行检验], before litigation was contemplated on [可合理预期诉讼日]. Forwarding it to solicitors did not confer privilege (Ventouris v Mountain).
+
+**【内部不利文件】**
+
+List [文件名称] in Part 1. Its adverse contents make it material. The confidentiality marking alone gives no privilege.
+
+**【主要目的为已预期诉讼】**
+
+Claim litigation privilege in Part 2. Proceedings were reasonably contemplated by [可合理预期诉讼日], and obtaining evidence for them was the dominant purpose of [文件名称].
+
+<small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
+
+
+> **事实改变时**　If the report was commissioned later, identify its dominant purpose at creation. Its date alone will not establish litigation privilege. <small style="opacity: 0.55">〔CO08 L481–L533 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
+
+**往届考法**
+- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
+- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
+
+**连带考点**：F0 先认文件类型（披露题入口）（不让对方看到己方的某些文件）；F1 自动披露与遗失（2022-01 Q5、文件不是同一件事）；F3 检视、真实性及使用（2022-01 Q5）；F4 特定披露（文件不是同一件事）；I3 接受、撤回及提款（2025-01 Q2）；M2 CFI 法官与区院上诉（2025-01 Q2）
+<!-- END:answer-block F2 -->
+
 ### 0D.4 特权放弃与丧失（Giving up LPP）
 
 *Mohammed v Ministry of Defence* 总结的六径（大纲）： <small style="opacity: 0.55">〔CL8 L35 "The law relating when will a party lose the claim to LPP has been summarized"〕</small>
@@ -427,7 +602,7 @@ flowchart TD
 
 - **基础**：宪法性权利——刑事责任由控方证明；可就暴露自己（及配偶）任何刑事罪责的文件主张特权（Evidence Ordinance (Cap.8) s.65(1)(a)）；课堂从"presumed innocent／no duty to help prosecution"展开。 <small style="opacity: 0.55">〔CL8 L40 "one can claim privilege against documents which may expose the guilt of himself"〕〔CAP-C8 L1348 "the client is entitled to claim the privilege against self-incrimination"〕</small>
 - **IP 例外**：不及于披露侵犯知识产权的责任（HCO s.44A）。 <small style="opacity: 0.55">〔CL8 L40 "does not extend to disclosing any liability for infringing IP rights"〕</small>
-- **程序与时点**：须**以誓章具体主张**；**且须在交出可能自陷的材料时即主张**——*Techtronic Product Development Ltd v Fauteux* [2024] HKCFI 518：遵披露令交出时未主张者，不得事后据此反对解除 implied undertaking；课堂同口径：先交出再反对"cannot be done"。 <small style="opacity: 0.55">〔CL8 L40 "privilege against self-incrimination must be claimed at the time the potentially incriminating material is supplied"；CL8 L40 "must be specifically claimed by filing an affidavit"〕〔CAP-C8 L1366 "you should do it when you are required to produce the document."〕</small>
+- **程序与时点**：须**以誓章具体主张**；**且须在交出可能自陷的材料时即主张**——*Techtronic Product Development Ltd v Fauteux* [2024] HKCFI 518：遵披露令交出时未主张者，不得事后据此反对解除 implied undertaking；课堂同一标准：先交出再反对"cannot be done"。 <small style="opacity: 0.55">〔CL8 L40 "privilege against self-incrimination must be claimed at the time the potentially incriminating material is supplied"；CL8 L40 "must be specifically claimed by filing an affidavit"〕〔CAP-C8 L1366 "you should do it when you are required to produce the document."〕</small>
 
 ### 0D.6 主张特权的程序纪律
 
@@ -435,19 +610,19 @@ flowchart TD
 - **概括描述即可**：无需载明每份特权文件性质，类别性描述足够（O.24 r.5(2)）；课堂示范类别写法："without prejudice correspondence between the solicitors of the plaintiff and solicitors of the defendant"；范本 Schedule I Part 2 类别串见 0C.4。 <small style="opacity: 0.55">〔CL8 L40 "a general description of the class of documents is sufficient"〕〔CAP-C8 L1387 "You can just give a general description of the document."〕〔CL8D L35 "correspondence with, and proofs of evidence obtained from witnesses"〕</small>
 - **Form 27 担保**：CMS 前对方可要求 14 日内以 Form 27 誓章确认清单真确（见 0C.4）。 <small style="opacity: 0.55">〔CL8 L40 "within 14 days of the request to swear to the truth and accuracy"〕</small>
 
-**总表索引**：夸大／误主张特权与特权程序失误的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 2。
+**总表索引**：夸大／误主张特权与特权程序失误的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 2。
 
 
 
 #### 法律专业特权（LPP）双轨分流测试标准
 1. 法律咨询特权（Legal Advice Privilege - LAP）：
-   - 仅保护客户（Client）与事务律师/大律师之间的机密沟通，其主要目的是寻求或提供法律意见；
-   - 关键判例：*Three Rivers DC (No 5)* 确立「狭义客户规则」，仅公司内部被专门授权负责法律联络的小组成员才算客户，其他员工陈述不享有 LAP！
+ - 仅保护客户（Client）与事务律师/大律师之间的机密沟通，其主要目的是寻求或提供法律意见；
+ - 关键判例：*Three Rivers DC (No 5)* 确立「狭义客户规则」，仅公司内部被专门授权负责法律联络的小组成员才算客户，其他员工陈述不享有 LAP！
 2. 诉讼特权（Litigation Privilege - LP）：
-   - 适用于与第三方（如证人、专家）的沟通或获取之材料；
-   - 严格双要件（*Waugh v British Railways Board* [1980]）：
-     ① 沟通之时诉讼处于合理期待或进行中（Reasonable prospect of litigation）；
-     ② 材料产生的主要目的（Dominant purpose）是供诉讼中使用。
+ - 适用于与第三方（如证人、专家）的沟通或获取之材料；
+ - 严格双要件（*Waugh v British Railways Board* [1980]）： <small style="opacity: 0.55">（本行库内未见出处，待外部核实）</small>
+ ① 沟通之时诉讼处于合理期待或进行中（Reasonable prospect of litigation）；
+ ② 材料产生的主要目的（Dominant purpose）是供诉讼中使用。
 
 
 
@@ -469,15 +644,67 @@ flowchart TD
 
 ## 0E. 查阅（Inspection）、副本与文件真实性
 
-**此时案件处在什么状态？** 双方的 List of Documents 已交换——但清单只告诉你"有什么文件"，还没让你看到内容。**本制度在干嘛？** 查阅把清单变成"能读到的证据"：r.9 查原件，r.11A 承诺付合理影印费取副本，r.10 索取诉答、誓章等文书中提及的文件；O.27 r.4 再把"不在期限内争真伪"变成默认承认真伪。**和谁区分？** 披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、没安排查阅的文件，你实际拿不到。 <small style="opacity: 0.55">〔CL8 L45 "Discovery and inspection are 2 distinct concepts"〕</small>
+**所处阶段**： 双方的 List of Documents 已交换——但清单只告诉你"有什么文件"，还没让你看到内容。**本节内容**： 查阅把清单变成"能读到的证据"：r.9 查原件，r.11A 承诺付合理影印费取副本，r.10 索取诉答、誓章等文书中提及的文件；O.27 r.4 再把"不在期限内争真伪"变成默认承认真伪。**易混淆的程序**： 披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、没安排查阅的文件，你实际拿不到。 <small style="opacity: 0.55">〔CL8 L45 "Discovery and inspection are 2 distinct concepts"〕</small>
 
 ### 0E.1 披露 ≠ 查阅：三个规则号三种工具
 
 | 工具 | 规则 | 要点 | 引注 |
 | --- | --- | --- | --- |
 | 查阅（inspection） | O.24 r.9 | 清单交换后有权查阅对方清单内文件（原件）；课堂：清单描述未写 copy 即推定原件，查阅时须交原件。 <small style="opacity: 0.55">〔CL8 L45 "After the parties have served and exchanged their respective Lists of Documents, parties can inspect"〕〔CAP-C8 L1486 "entitled to inspect the document listed in the list of documents, the original of those documents."〕</small> | 拒绝查阅 → r.11 申请法院命令；违令再犯即 contempt（字幕）。 <small style="opacity: 0.55">〔CL8 L45 "If inspection is refused, then the other party can apply to Court"〕〔CAP-C8 L1519 "any further breach of the order will be a contempt of court"〕</small> |
-| 副本（copies） | O.24 r.11A | 承诺付合理影印费即可索取副本；课堂：实务上约九成九案件只取副本不看原件，除非争真伪。 <small style="opacity: 0.55">〔CL8 L45 "Upon undertaking to pay reasonable photocopying charges, parties may also request copies"〕〔CAP-C8 L1501 "generally 99% of the case you don't really inspect the document"；CAP-C8 L1507 "upon paying of appropriate photocopying fees"〕</small> | 往届笔记口径：只有争真伪才需原件（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔OLD-SET3L8 L340 "May only request original when they dispute the authenticity of the doc"·往届仅参考〕</small> |
+| 副本（copies） | O.24 r.11A | 承诺付合理影印费即可索取副本；课堂：实务上约九成九案件只取副本不看原件，除非争真伪。 <small style="opacity: 0.55">〔CL8 L45 "Upon undertaking to pay reasonable photocopying charges, parties may also request copies"〕〔CAP-C8 L1501 "generally 99% of the case you don't really inspect the document"；CAP-C8 L1507 "upon paying of appropriate photocopying fees"〕</small> | 往届笔记说法：只有争真伪才需原件（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔OLD-SET3L8 L340 "May only request original when they dispute the authenticity of the doc"·往届仅参考〕</small> |
 | 文书中提及文件 | O.24 r.10 | 可要求查阅对方 pleadings／誓章／WS／专家报告中**提及**的文件；对方收请求后 **4 日**内须回复是否反对。 <small style="opacity: 0.55">〔CL8 L45 "which are referred to in the other party’s pleadings, affidavits, witness statements, or expert reports"；CL8 L45 "must within 4 days send a notice"〕</small> | 课堂例：SoC 引述的书面买卖协议，未待披露即可先按 r.10 索阅。 <small style="opacity: 0.55">〔CAP-C8 L1585 "B can request inspection of that particular sale and purchase agreement"〕</small> |
+
+<!-- BEGIN:answer-block F3 -->
+**答题块 F3｜检视、真实性及使用**（本卡 0E.1 披露 ≠ 查阅；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：收到清单、诉状提及信件，客户想外传披露文件。
+
+**规则要点**
+- O.24 r.9 同送检视通知定 7 日内检视。
+- r.10 明确提及文件另书面要求，4 日内回复，拟在回复后 7 日内检视。<small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+
+**给分句**
+- F3-1　Serve the inspection notice with the list under O.24 r.9. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+- F3-2　For a document specifically referred to in [pleading], request inspection under r.10 and require a reply within four days. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+- F3-3　Identify any privilege objection. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+- F3-4　If authenticity is disputed, serve notice under O.27 r.4 within 21 days after inspection or expiry of the inspection period, whichever is later. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+- F3-5　Do not use a compulsorily disclosed document in another action without first establishing release or obtaining leave. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+
+**期限句**
+- F3-T1　A party who has served a list of documents on any other party, whether in compliance with rule 2 or with an order under rule 3 , must allow the other party to inspect the documents referred to in the list (other than any which he objects to produce) and to take copies thereof and, accordingly, he must when he serves the list on the other party also serve on him a notice stating a time within 7 day <small style="opacity: 0.55">〔R24 L111 "A party who has served a list of documents on any other part"〕</small>　Master 期限表「文件检视」行（期限表；算日按 Master「算日方法」八步）
+- F3-T2　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- O.27 r.4 真实性异议一般在实际检视与期满较迟日起 21 日内提出。
+- 真实性不等于内容属实。
+- 另案使用须查 implied undertaking 及解除。<small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L676–L707 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+
+**范文**
+
+**【清单所列】**
+
+The list served on [清单送达日] should be accompanied by notice specifying inspection on [检视日期] within the seven-day period under O.24 r.9.
+
+**【在诉状中提及】**
+
+Request inspection of [正文提及文件名称] under O.24 r.10. Require a reply by [书面请求后4日期限] specifying arrangements by [回复后7日内的日期] or the precise objection.
+
+**【想用在另一宗案】**
+
+Do not use [正文提及文件名称] for that collateral purpose merely because inspection has occurred. Check whether the implied undertaking has been released and seek leave where necessary.
+
+<small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+
+
+> **事实改变时**　Production for inspection does not release the recipient from the implied undertaking. Seek permission before using the document for collateral publicity. <small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L676–L707 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+
+**往届考法**
+- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
+- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
+- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
+
+**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；E2 讼费担保（2024-07 Q4）；F1 自动披露与遗失（2022-01 Q5）；F2 保密与法律特权（2022-01 Q5）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）；L4 押记与出售（2024-01 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+<!-- END:answer-block F3 -->
 
 ### 0E.2 真实性：O.27 r.4 视为承认与 21 日争议窗
 
@@ -486,13 +713,68 @@ flowchart TD
 - **争议后负担**：出示文件一方须证明其为真，而非对方证明其为假。 <small style="opacity: 0.55">〔CAP-C8 L1621 "the party who produced the document bear the obligation to prove that it is authentic"〕</small>
 - **攻防含义（实务推演）**：不抓 21 日真伪争议窗，清单文件即全数成真；收到清单后第一件事是按 0E.1 取副本并逐件核真伪，把争议决定写进日历。
 
-**总表索引**：拒绝查阅与真伪争议逾窗的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 7、行 8。
+**总表索引**：拒绝查阅与真伪争议逾窗的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 7、行 8。
 
 > **Exam / Drafting Formulation:** "The receiving party requires inspection and copies of the documents identified in Schedule I, Part 1."
 
+<!-- BEGIN:answer-block F11 -->
+**答题块 F11｜争议文件真伪**（本卡 0E.2 真实性；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：收到对方版本的招股书或签名，想保留伪造抗辩。
+
+**规则要点**
+- O.27 r.4 先查已否在诉状否认真实性。
+- 否则在检视或可检视期满两者较迟后 21 日内，送达不承认真伪及要求庭上证明的通知。<small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+
+**给分句**
+- F11-1　Identify the disputed version and check whether authenticity was denied in the pleading. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- F11-2　If not, serve notice under O.27 r.4 specifying the document, denying admission of authenticity and requiring proof at trial. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- F11-3　Calculate 21 days from the later of inspection and expiry of the inspection period. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- F11-4　For a separate notice under r.5 respond within 21 days of service to avoid deemed admission. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- F11-5　Determine separately whether the contents prove the allegation. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+
+**期限句**
+- F11-T1　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- r.4 未覆盖的文件，r.5 可于 setting down 后 21 日内要求承认真伪。
+- 受通知者另有 21 日回应。
+- 承认真伪不等于承认内容属实。<small style="opacity: 0.55">〔CO08 L646–L669 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
+
+**范文**
+
+**【清单中已有，诉状未否认】**
+
+Serve a notice under O.27 r.4 identifying [争议版本名称及日期], denying admission of authenticity and requiring proof at trial. Compare [实际检视日] and [检视期限届满日]. The later date gives a deadline of [两日期较迟者加21日].
+
+**【诉状已否认真伪】**
+
+Authenticity of [争议版本名称及日期] has already been denied in the pleading. Preserve that issue and secure evidence of provenance.
+
+**【收到 r.5 通知】**
+
+For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] or risk deemed admission. Authenticity and the truth of the contents remain different issues.
+
+
+**【承认文件是真的，只争内容是否属实】**
+
+[The opposing party] does not dispute that [争议版本名称及日期] is genuine. The deemed admission under O.27 r.4 concerns authenticity only; it does not admit that the contents of [争议版本名称及日期] are true. The accuracy of its contents will be challenged by witness [or expert] evidence at trial, so no notice under O.27 r.4 is required for that purpose. <small style="opacity: 0.55">〔O27 L30 "was printed, written, signed or executed as it purports respectively to have been"〕</small>
+
+<small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+
+
+> **事实改变时**　Even if authenticity is admitted, reserve the separate contention that the figures are inaccurate or the document does not bear the meaning alleged. <small style="opacity: 0.55">〔CO08 L646–L669 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
+
+**往届考法**
+- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
+- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
+
+**连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5）；D9 认责、失权与重新报价（2023-07 Q5、Dotcon 三次换工具）；F1 自动披露与遗失（2023-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5）；Master「算日方法」
+<!-- END:answer-block F11 -->
+
 ## 0F. 补充清单、Further & Better List 与 Specific Discovery
 
-**此时案件处在什么状态？** 对方清单已到手，读完发现它没覆盖你要的关键材料。**本制度在干嘛？** 给两条补强路径：能指明具体文件或类别的走 specific discovery；确定对方还有未披露文件、但说不出具体是什么的走 Further and Better List。材料不在对方手里而在案外人手里时，另走诉前／第三方披露（0F.7）。**和谁区分？** 0C 的自动披露是无需命令的默认义务，这里相反——是对方披露不足时向法院申请的命令；要的是文件走本节，要的是对方须宣誓回答的信息改用质问书（0F.8）。
+**所处阶段**： 对方清单已到手，读完发现它没覆盖你要的关键材料。**本节内容**： 给两条补强路径：能指明具体文件或类别的走 specific discovery；确定对方还有未披露文件、但说不出具体是什么的走 Further and Better List。材料不在对方手里而在案外人手里时，另走诉前／第三方披露（0F.7）。**易混淆的程序**： 0C 的自动披露是无需命令的默认义务，这里相反——是对方披露不足时向法院申请的命令；要的是文件走本节，要的是对方须宣誓回答的信息改用质问书（0F.8）。
 
 ### 0F.1 对方清单不足时的两条补强路径对照
 
@@ -502,6 +784,51 @@ flowchart TD
 | 何时用 | 从（a）清单（b）pleadings（c）清单内文件可读知对方**必有未披露文件**，但说不出具体是什么。 <small style="opacity: 0.55">〔CL8 L45 "the other party must have documents not yet disclosed"〕</small> | **能识别**具体文件或类别。 <small style="opacity: 0.55">〔CL8 L55 "identified at least by a class or category"〕</small> | 课堂取舍："能识别就用 specific discovery；真的说不出是什么才用 F&B list"。 <small style="opacity: 0.55">〔CAP-C8 L1684 "then a much better way to get a document is to use specific discovery instead."；CAP-C8 L1690 "If you really cannot tell what the document is."〕</small> |
 | 弱点 | 补交的清单**仍由对方制作**——"still the other party to decide what it's going to put in"。 <small style="opacity: 0.55">〔CAP-C8 L1666 "It's still the other party to decide what it's going to put in that further and better list of document."〕</small> | 五要件举证（0F.2） | — |
 | 先行步骤 | 先函件请求；被拒再传票。 <small style="opacity: 0.55">〔CL8 L45 "should first request a Further and Better List by way of correspondence"〕</small> | 同样先函件请求（0F.3） | — |
+
+<!-- BEGIN:answer-block F9 -->
+**答题块 F9｜清单不全与宣誓核实**（本卡 0F.1 对方清单不足；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：对方收到 list 后认为整份清单不可靠，没有指定单项遗漏。
+
+**规则要点**
+- O.24 r.2(7) 在取出 CMS 前可发核实通知。
+- 受通知方送达后 14 日内作出并存档核实誓章、送副本。
+- Form 26 是清单，Form 27 是核实。<small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+
+**给分句**
+- F9-1　Require verification of the list before the case management summons is taken out. <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+- F9-2　The recipient must make and file the verifying affidavit and serve a copy within 14 days of service of the notice under O.24 r.2. <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+- F9-3　Use Form 27 to verify the Form 26 list. <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+- F9-4　If a specific missing class is identifiable, state the grounds for believing it was held and seek the narrower order under r.7. <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+
+**期限句**
+- F9-T1　(1) Subject to the provisions of this rule and of rule 4 , the parties to an action between whom pleadings are closed must make discovery by exchanging lists of documents and, accordingly, each party must, within 14 days after the pleadings in the action are deemed to be closed as between him and any other party, make and serve on that other party a list of the documents which are or have been in <small style="opacity: 0.55">〔R24 L22 "(1) Subject to the provisions of this rule and of rule 4 , t"〕</small>　Master 期限表「自动披露」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- 第三方程序、道路车辆碰撞诉讼中的被告及法定罚款案先核例外。
+- 若已经宣誓及有反证，指明具体缺口再用 F4。<small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L780–L807 "Further and Better List of Documents"〕</small>
+
+**范文**
+
+**【尚未发 CMS】**
+
+Require verification of the list of [清单交换日] before the CMS under O.24 r.2(7). Service of the notice on [核实通知送达日] requires the recipient to make and file the Form 27 affidavit and serve a copy by [通知后14日].
+
+**【已经发 CMS】**
+
+The CMS was taken out on [CMS 取出日或尚未发出]. The pre-summons notice route is no longer available. Seek directions and, if appropriate, targeted discovery of [遗漏的指定类别].
+
+**【非一般案件】**
+
+Check O.24 r.2 exceptions before asserting automatic discovery, particularly in third party proceedings and the specified collision and penalty claims.
+
+<small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
+
+
+> **事实改变时**　If the summons has already been taken out, explain why this notice procedure is no longer available and seek appropriate discovery directions. <small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L780–L807 "Further and Better List of Documents"〕</small>
+
+**连带考点**：B8 期限计算（期限计算）；F4 特定披露（拿到对方漏列的文件、子题内引用）；Master「算日方法」
+<!-- END:answer-block F9 -->
 
 ### 0F.2 Specific discovery：五要件、举证负担与负担转移
 
@@ -517,12 +844,61 @@ flowchart TD
 | 4 | 必要性 | 为公平处理本案或节省费用所必需（O.24 r.8(2)）；法院考虑 RHC/RDC 基本原则（成本效益、迅速、比例、程序经济、公平）。 <small style="opacity: 0.55">〔CL8 L50 "The order is necessary either for fairly disposing of the matter or for saving costs"〕</small> | 反例：要求**大量**类别（oppressive）可被拒绝；文件保密性可纳入考量（*Tullett Prebon*）。 <small style="opacity: 0.55">〔CL8 L50 "If the specific discovery being sought is oppressive"；CL8 L50–L54 "whether the documents are … confidential in nature"〕</small> |
 | 5 | 具体性 | 至少可按类别识别；大纲给传票措辞示范："file an affidavit stating whether he is and/or has been in possession of the written contract signed between the Plaintiff and the Defendant dated 1 June 2009"。 <small style="opacity: 0.55">〔CL8 L55 "It must be able to be identified at least by a class or category"〕〔CL8 L55 "the written contract signed between the Plaintiff and the Defendant dated 1 June 2009"〕</small> | — |
 
-**负担转移（课堂口径）**：申请人先证相关性＋存在＋持有，满足后负担转移到反对一方，由其说明为何不必为公平处理／节省费用而交出；法院对披露有裁量，纵三要件齐备仍可拒绝。 <small style="opacity: 0.55">〔CAP-C8 L1912 "Once those are satisfied, the burden shifts on the respondent."〕〔CAP-C8 L1885 "Still, the court has the discretion to refuse disclosure because discovery again actually falls within the discretionary power of the court."〕</small>
+**负担转移（课堂讲法）**：申请人先证相关性＋存在＋持有，满足后负担转移到反对一方，由其说明为何不必为公平处理／节省费用而交出；法院对披露有裁量，纵三要件齐备仍可拒绝。 <small style="opacity: 0.55">〔CAP-C8 L1912 "Once those are satisfied, the burden shifts on the respondent."〕〔CAP-C8 L1885 "Still, the court has the discretion to refuse disclosure because discovery again actually falls within the discretionary power of the court."〕</small>
+
+<!-- BEGIN:answer-block F4 -->
+**答题块 F4｜特定披露**（本卡 0F.2 Specific discovery；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：对方漏列销售账簿，客户要求过去十年所有通信。
+
+**规则要点**
+- 先写信。
+- 清单整体失实考虑进一步清单。
+- 指定文件用 O.24 r.7，誓章界定类别、期间、存在根据、控制、关联及公平处理或节省费用的必要性。<small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+
+**给分句**
+- F4-1　Seek specific discovery of [defined class and dates] under O.24 r.7 after a focused written request. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+- F4-2　The reference in [invoice] gives grounds to believe the records exist or existed in D’s possession, custody or power. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+- F4-3　They go directly to [net profits] and would avoid [expense]. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+- F4-4　Ask for an affidavit stating what is or was held and what became of missing documents. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+- F4-5　Resist the wider demand for all correspondence as disproportionate and unrelated to the issues. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+
+**常见错误**
+- 用已见附件、账项或法定义务证明。
+- 若已宣誓否认，要指出客观矛盾。
+- 不能笼统搜证。<small style="opacity: 0.55">〔CO08 L774–L830 "0F. 补充清单、Further & Better List 与 S"〕</small>
+
+**范文**
+
+**【有根据的缺漏】**
+
+Write first requesting [所需文件类别] for [限定起止日]. If refused, apply under O.24 r.7 with an affidavit. The reference in [出现该文件的原始账项或附件名] supports the belief that D holds or held them. They bear directly on [诉状争议项目] and would avoid reconstructing the figures at trial.
+
+**【过宽】**
+
+Resist the request for all correspondence. Restrict it to [所需文件类别] during [限定起止日]. Require proof of necessity for fair disposal or saving costs.
+
+**【同意要求】**
+
+Identify on affidavit what was held and what became of missing documents. Discovery and providing copies for inspection are separate steps. D complies by serving a supplemental list of documents, or an affidavit stating that no such document exists or has ever been in its possession, custody or power. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "supplemental list of documents"·往届仅参考〕〔OLD-R25 L27 "an affidavit stating that no such document exists"·往届仅参考〕</small>
+
+<small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
+
+
+> **事实改变时**　If no responsive document was ever held, say so on oath and explain the search. Discovery of a class is distinct from immediate delivery of copies. <small style="opacity: 0.55">〔CO08 L774–L830 "0F. 补充清单、Further & Better List 与 S"〕</small>
+
+**往届考法**
+- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
+- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
+
+**连带考点**：F1 自动披露与遗失（文件不是同一件事）；F2 保密与法律特权（文件不是同一件事）；F7 新证人与传闻（2022-08 Q4）；F9 清单不全与宣誓核实（拿到对方漏列的文件）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；J2 中间费用词义（2025-08 Q2）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
+<!-- END:answer-block F4 -->
 
 ### 0F.3 函件先行的实务纪律
 
 - **非强制但强烈建议**：先以函件指明文件并设回复期限（课堂示范："I know there is a sale and purchase agreement, and which has not been disclosed in your list of documents. Please disclose that within seven days"）；课堂答问：不视为 mandatory，但无紧急情况应先行——否则对方交出文件后可能就**费用**反咬你"没先问"。 <small style="opacity: 0.55">〔CAP-C8 L1732 "which has not been disclosed in your list of documents."；CAP-C8 L1735 "Please disclose that within seven days."〕〔CAP-C8 L1801 "I won't say that it's mandatory, but generally speaking, you should do so."〕</small>
 - **对方配合的落地动作**：补交 **supplemental list**、入 Schedule I Part 1（课堂走位）。 <small style="opacity: 0.55">〔CAP-C8 L1759 "File a supplemental list of document."；CAP-C8 L1765 "One part one. You are not opposing. So put that in schedule one, part one."〕</small>
+- **本届 SG09 Q4 黄色块（O.24 r.7 的论证顺序）**：先识别所求文件，再论证相关性、存在性，以及文件在对方 possession、custody 或 power 之内；通常先致函要求，不成再申请。答题要展现对披露程序和条文的理解。函件先行的课堂纪律见上一条，此处补的是黄色块给出的四项内容。 <small style="opacity: 0.55">〔SG9Q4 L21 "先识别所求文件、论证其相关性"〕〔SG9Q4 L21 "通常先致函要求，不成再申请"〕</small>
 
 ### 0F.4 抗辩方：否认存在誓章的终局性与唯一救济
 
@@ -534,7 +910,7 @@ flowchart TD
 
 O.24 命令可因**充分因由**被撤销或变更：*Chan May May v Raymond Yu*（命令过宽且履行困难→收窄）；对比 *Bruce James Stinson v Gu Ming Gao*（拒绝在同一申请中重审披露决定→拒绝变更）。 <small style="opacity: 0.55">〔CL8 L60 "may be revoked or varied on sufficient cause being shown"；CL8 L60 "an earlier discovery order was narrowed down because the judge thought it was too wide"〕</small>
 
-**总表索引**：申请失误（fishing／不具体）与命令后违规的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 5。
+**总表索引**：申请失误（fishing／不具体）与命令后违规的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 5。
 
 
 ### 0F.6 对方说没有文件：specific discovery要怎样证明
@@ -549,14 +925,14 @@ O.24 命令可因**充分因由**被撤销或变更：*Chan May May v Raymond Yu
 
 ### 0F.7 诉前与第三方披露：HCO ss.41/42、Norwich Pharmacal 与 Subpoena Duces Tecum
 
-**此时案件处在什么状态？** 你要的文件根本不在诉讼对方手里——可能还没起诉（连被告身份都没确定），也可能在案外人手里。**本制度在干嘛？** 按对象与时点分路径：起诉前对潜在当事人用 HCO s.41；诉讼开始后对第三方用 s.42；第三方是无辜卷入他人不法行为的人，可用 Norwich Pharmacal 令要其披露不法者身份；审讯时强制证人携文件到庭则用 subpoena duces tecum。**和谁区分？** 诉前披露的范围窄于 Peruvian Guano（限直接相关）；subpoena 的门槛严于 specific discovery，法院倾向走正式第三方披露——让对方有陈词机会。 <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"〕〔CL8 L70 "more stringent than a specific discovery application"〕</small>
+**所处阶段**： 你要的文件根本不在诉讼对方手里——可能还没起诉（连被告身份都没确定），也可能在案外人手里。**本节内容**： 按对象与时点分路径：起诉前对潜在当事人用 HCO s.41；诉讼开始后对第三方用 s.42；第三方是无辜卷入他人不法行为的人，可用 Norwich Pharmacal 令要其披露不法者身份；审讯时强制证人携文件到庭则用 subpoena duces tecum。**易混淆的程序**： 诉前披露的范围窄于 Peruvian Guano（限直接相关）；subpoena 的门槛严于 specific discovery，法院倾向走正式第三方披露——让对方有陈词机会。 <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"〕〔CL8 L70 "more stringent than a specific discovery application"〕</small>
 
 #### 0F.7.1 HCO s.41（诉前）vs HCO s.42（第三方）对照
 
 | 维度 | HCO s.41／DCO s.47A（诉前对潜在当事人） | HCO s.42／DCO s.47B（诉后对第三方） | 引注 |
 | --- | --- | --- | --- |
 | 时点 | 任何诉讼**开始前**。 <small style="opacity: 0.55">〔CL8 L65 "Governs discovery against a potential party before the commencement"〕</small> | 诉讼**已开始后**。 <small style="opacity: 0.55">〔CL8 L65 "Governs discovery against 3rd parties after an action has been commenced"〕</small> | — |
-| 范围 | **直接相关**：可能对拟针对该潜在当事人之申索所生争点直接相关；且限于（a）任何一方可能在证据中依赖、或（b）支持或不利于任何一方之案件者（s.41(2)）——**窄于** Peruvian Guano。 <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"；CL8 L65 "supports or adversely affects any party’s case"〕</small> | 与既诉双方申索所生争点相关——**回到** Peruvian Guano 正常口径，但受 O.24 r.15A 限缩权约束；课堂：不限直接相关，但仍考必要性。 <small style="opacity: 0.55">〔CL8 L65 "It should follow the normal Peruvian Guano test but subject to the Court’s power to limit discovery"〕〔CAP-C8 L2143 "third party discovery is not restricted to direct relevant evidence."；CAP-C8 L2152 "whether those documents are necessary for the fair disposal of the case"〕</small> | 第三方交出文件不违反《个人资料（私隐）条例》（*Tse Lai Yin Lily*）。 <small style="opacity: 0.55">〔CL8 L65 "does not contravene the Personal Data (Privacy) Ordinance"〕</small> |
+| 范围 | **直接相关**：可能对拟针对该潜在当事人之申索所生争点直接相关；且限于（a）任何一方可能在证据中依赖、或（b）支持或不利于任何一方之案件者（s.41(2)）——**窄于** Peruvian Guano。 <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"；CL8 L65 "supports or adversely affects any party’s case"〕</small> | 与既诉双方申索所生争点相关——**回到** Peruvian Guano 正常说法，但受 O.24 r.15A 限缩权约束；课堂：不限直接相关，但仍考必要性。 <small style="opacity: 0.55">〔CL8 L65 "It should follow the normal Peruvian Guano test but subject to the Court’s power to limit discovery"〕〔CAP-C8 L2143 "third party discovery is not restricted to direct relevant evidence."；CAP-C8 L2152 "whether those documents are necessary for the fair disposal of the case"〕</small> | 第三方交出文件不违反《个人资料（私隐）条例》（*Tse Lai Yin Lily*）。 <small style="opacity: 0.55">〔CL8 L65 "does not contravene the Personal Data (Privacy) Ordinance"〕</small> |
 | 形式 | **originating summons**（尚无诉讼）＋支持誓章。 <small style="opacity: 0.55">〔CL8 L65 "by originating summons (s.41) or summons (s.42) together with supporting Affidavit"〕</small> | **summons**＋支持誓章；须送达该第三方（课堂）。 <small style="opacity: 0.55">〔CAP-C8 L2173 "But of course you need to serve that on the third party."〕</small> | O.24 r.7A |
 | 誓章内容 | s.41 须另说明被申请人**为何可能成为**后续诉讼一方；其余基础同 specific discovery 各要件。 <small style="opacity: 0.55">〔CL8 L65 "Why the respondent is likely to become a party in subsequent proceedings to be issued"〕</small> | 同 specific discovery 基础。 <small style="opacity: 0.55">〔CL8 L65 "The basis for the application – same as any other specific discovery application"〕</small> | — |
 
@@ -572,10 +948,10 @@ O.24 命令可因**充分因由**被撤销或变更：*Chan May May v Raymond Yu
 - **定位**：法院可发 subpoena 强制证人到庭作证（ad testificandum）或**携文件**到庭（duces tecum）。 <small style="opacity: 0.55">〔CL8 L70 "compel witnesses to attend trial to give oral evidence (subpoena ad testificandum), or to produce documents"〕</small>
 - **实务流程**：证人于"notional first date of trial"到庭交文件，随后审讯押后至真实审期（*Khanna v Lovell White Durrant*）；课堂同述。 <small style="opacity: 0.55">〔CL8 L70 "the witness will come on a day assigned as the “notional first date of trial”"；CL8 L70 "the “trial” will be adjourned to the actual dates fixed for the trial"〕〔CAP-C8 L2242 "the court will fix a notional trial date so that the witness could attend court"〕</small>
 - **门槛**：**严于** specific discovery——须向法院说明要向证人取得的特定文件。 <small style="opacity: 0.55">〔CL8 L70 "more stringent than a specific discovery application"〕</small>
-- **与第三方披露的关系（课堂口径）**：功能相近，实务上法院**倾向**走正式第三方披露——subpoena 经 ex parte 申请，第三方披露则让对方有陈词机会；纵已发 subpoena，对方仍可申请撤销。 <small style="opacity: 0.55">〔CAP-C8 L2260 "the court would ask you to use the third party discovery instead of issuing the subpoena"；CAP-C8 L2266 "It's an ex parte application while the third party discovery is in the party."〕</small>
+- **与第三方披露的关系（课堂讲法）**：功能相近，实务上法院**倾向**走正式第三方披露——subpoena 经 ex parte 申请，第三方披露则让对方有陈词机会；纵已发 subpoena，对方仍可申请撤销。 <small style="opacity: 0.55">〔CAP-C8 L2260 "the court would ask you to use the third party discovery instead of issuing the subpoena"；CAP-C8 L2266 "It's an ex parte application while the third party discovery is in the party."〕</small>
 - **程序细节（O.38 r.14 附载）**：发令须法官／聆案官批准并缴存 **$500** 证人费用按金；令状须**面交**，12 周内送达方有效，且不迟于出庭日前 4 日。 <small style="opacity: 0.55">〔CL12R L270 "the sum of $500 shall be deposited in the Registry"；CL12R L294 "must be served personally and, subject to rule 19, the service shall not be valid unless effected within 12 weeks"〕</small>
 
-**总表索引**：误用 subpoena 替代披露程序的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 10。
+**总表索引**：误用 subpoena 替代披露程序的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 10。
 
 
 
@@ -593,9 +969,49 @@ O.24 命令可因**充分因由**被撤销或变更：*Chan May May v Raymond Yu
 
 Interrogatories要求对方而非潜在证人宣誓回答；围绕争点、公平处理及节省费用，不能拿来提前交叉盘问或索取对方怎样证明整个案件。须区分反对期限、答复期限及需不需要许可，不能把它当普通来往信件。 <small style="opacity: 0.55">〔CL8 L75 "not some other (potential) witnesses"〕〔CL8 L75 "to cross-examine the other party"〕〔CL8 L80 "at least 28 days from the date of service"〕</small>
 
+<!-- BEGIN:answer-block F5 -->
+**答题块 F5｜第三方资料**（本卡 0F.7 诉前与第三方披露；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：银行知道收款户身份，未能识别被告，或诉前需文件。
+
+**规则要点**
+- 区分对现有当事人的 O.24 与无辜参与者 Norwich Pharmacal。
+- 证明可争辩错误行为、第三方卷入并有资料、为寻求救济确有需要且合比例。<small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+
+**给分句**
+- F5-1　Seek a Norwich Pharmacal order against [intermediary] for [specific identifiers]. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+- F5-2　The transfers disclose an arguable wrong. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+- F5-3　By processing them the intermediary became involved and holds information needed to identify the wrongdoer. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+- F5-4　The order obtains information. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+- F5-5　It neither freezes the account nor establishes beneficial ownership. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+
+**后果句**
+- F5-R1　Explain why [other enquiries] failed, limit disclosure to what is necessary and offer reasonable compliance costs. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+
+**常见错误**
+- 单纯证人不够。
+- 诉前或非当事人另核 HCO ss.41–42 的适用要求。
+- 仅需审讯出示考虑 subpoena。<small style="opacity: 0.55">〔CO08 L925–L970 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+
+**范文**
+
+**【参与交易的中介】**
+
+Seek a Norwich Pharmacal order against [交易中介姓名]. By processing [收款流水号] it became involved in the apparent wrong. After [已无果的查询] failed, the information in [索取的开户或转账资料] is needed to identify the defendant. Confine disclosure to those records and offer reasonable compliance costs.
+
+**【只是独立证人】**
+
+[交易中介姓名] merely witnessed the event. Consider non-party production or a subpoena instead. A disclosure order would not freeze funds or establish title.
+
+<small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
+
+
+> **事实改变时**　If the bank is merely a witness, identify a proper production route. Do not turn the request for information into a restraint on the bank’s own property. <small style="opacity: 0.55">〔CO08 L925–L970 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+<!-- END:answer-block F5 -->
+
 ### 0F.8 Interrogatories（O.26）：质问书的取得、反对与执行
 
-**此时案件处在什么状态？** 缺的不是文件而是"对方掌握的信息"——例如口头协议里到底是谁代表订约。**本制度在干嘛？** 允许你向对方发出书面问题，对方必须以誓章宣誓作答；准入口径与披露相同：争点相关＋公平处理或节省费用所必需。**和谁区分？** 它是强制的——这一点与 witness statement 不同：WS 里给不给、给多少是自愿的；也与 F&BP 不同：F&BP 补的是 pleadings，答案成为诉答的一部分，质问书的答案成为证据的一部分。 <small style="opacity: 0.55">〔CL8 L75 "The written questions must be ones which are to be answered by the other party, but not some other (potential) witnesses"〕</small>
+**所处阶段**： 缺的不是文件而是"对方掌握的信息"——例如口头协议里到底是谁代表订约。**本节内容**： 允许你向对方发出书面问题，对方必须以誓章宣誓作答；准入说法与披露相同：争点相关＋公平处理或节省费用所必需。**易混淆的程序**： 它是强制的——这一点与 witness statement 不同：WS 里给不给、给多少是自愿的；也与 F&BP 不同：F&BP 补的是 pleadings，答案成为诉答的一部分，质问书的答案成为证据的一部分。 <small style="opacity: 0.55">〔CL8 L75 "The written questions must be ones which are to be answered by the other party, but not some other (potential) witnesses"〕</small>
 
 #### 0F.8.1 定位与准入测试
 
@@ -622,17 +1038,65 @@ Interrogatories要求对方而非潜在证人宣誓回答；围绕争点、公�
 | 情形 | 后果 | 引注 |
 | --- | --- | --- |
 | 免许可质问（无法院命令） | 发问方可按 O.26 r.6(1) 申请制裁（如剔除诉讼、登录判决）；法院按一切情况定何为"just"（*Hui Sui Hop*）。 <small style="opacity: 0.55">〔CL8 L80 "for sanctions (e.g. striking out an action, entering judgment)"〕</small> | — |
-| 经命令质问（ordered interrogatories） | 不答可被**藐视法庭**传究（O.26 r.6(2)）；课堂同口径。 <small style="opacity: 0.55">〔CL8 L80 "If the receiving party does not answer the ordered interrogatories, then it may be cited for contempt"〕〔CAP-C8 L2416 "any breach of the order is a contempt of court."〕</small> | — |
+| 经命令质问（ordered interrogatories） | 不答可被**藐视法庭**传究（O.26 r.6(2)）；课堂同一标准。 <small style="opacity: 0.55">〔CL8 L80 "If the receiving party does not answer the ordered interrogatories, then it may be cited for contempt"〕〔CAP-C8 L2416 "any breach of the order is a contempt of court."〕</small> | — |
 
-#### 0F.8.5 与 F&BP 的分工（课堂口径）
+#### 0F.8.5 与 F&BP 的分工（课堂讲法）
 
-F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一部分；interrogatories 针对**信息**——答案成为**证据**一部分。F&BP 本体规则在 [CO04-05 诉答卡](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)，本卡不展开。 <small style="opacity: 0.55">〔CAP-C8 L2350 "the answer, or further and better particular, will become part of the pleading."；CAP-C8 L2359 "The answer will become part of the evidence."〕</small>
+F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一部分；interrogatories 针对**信息**——答案成为**证据**一部分。F&BP 本体规则在 CO04-05 诉答卡，本卡不展开。 <small style="opacity: 0.55">〔CAP-C8 L2350 "the answer, or further and better particular, will become part of the pleading."；CAP-C8 L2359 "The answer will become part of the evidence."〕</small>
 
-**总表索引**：不答质问书的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 5。
+**总表索引**：不答质问书的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 5。
+
+<!-- BEGIN:answer-block F6 -->
+**答题块 F6｜质问与不遵从**（本卡 0F.8 Interrogatories；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：证明某项事实可以省去证人，对方却拒答或拒交文件。
+
+**规则要点**
+- O.26 用来固定必要事实，通常留至少 28 日宣誓答复，反对一般 14 日内申请。
+- 对披露失责按 O.24 r.16 寻求限期履行及制裁。<small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+
+**给分句**
+- F6-1　Serve a focused interrogatory asking whether [material fact] occurred. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-2　An admission would remove the need for [witness or proof]. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-3　Allow at least 28 days for an affidavit in answer. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-4　The recipient should challenge oppressive or irrelevant questions within the applicable 14-day period. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-5　For a separate breach of a discovery direction seek compliance under O.24 r.16, with a precise deadline and proportionate sanction if necessary. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+
+**期限句**
+- F6-T1　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- 不得借 interrogatories 打探证据、特权或盘问。
+- 已触发 unless 后改走 relief，不重复申请普通延期。<small style="opacity: 0.55">〔CO08 L1011–L1042 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1069–L1095 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+
+**范文**
+
+**【索事实】**
+
+Ask by interrogatory whether [待确认的单一事实]. An admission would dispense with [可省下的证人或报告]. Following service on [质问送达日], allow at least 28 days for an answer on affidavit by [宣誓答复日期] under O.26.
+
+**【答辩方】**
+
+Apply by [反对期限] to challenge the oppressive questions. They demand the evidence by which the case will be proved rather than a necessary admission of fact.
+
+**【其实索文件】**
+
+Use discovery for the underlying records. For failure to comply with an existing discovery direction seek an order under O.24 r.16.
+
+<small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+
+
+> **事实改变时**　If the answer sought is a transaction date, ask for the fact. If what matters is the supporting ledger, seek discovery of that record. <small style="opacity: 0.55">〔CO08 L1011–L1042 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1069–L1095 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+
+**往届考法**
+- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
+
+**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；F3 检视、真实性及使用（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4、让不愿作证的证人出庭）；L4 押记与出售（2024-01 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+<!-- END:answer-block F6 -->
 
 ## 0G. Implied Undertaking：披露文件的使用边界与解除
 
-**此时案件处在什么状态？** 你刚从对方手里拿到一批披露文件——拿到了，但使用方式从此受限。**本制度在干嘛？** implied undertaking 是收受方对法院的默示承诺：披露文件及从中衍生的信息只能用于本诉讼；想拿去报警、报税务局、用在别案或公开，都要先获得解除（release）或等文件在公开法庭使用。**和谁区分？** 它保护的不是文件的秘密性，而是强制披露制度本身——正因为有这层约束，当事人才敢把不利文件交出来。 <small style="opacity: 0.55">〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕</small>
+**所处阶段**： 你刚从对方手里拿到一批披露文件——拿到了，但使用方式从此受限。**本节内容**： implied undertaking 是收受方对法院的默示承诺：披露文件及从中衍生的信息只能用于本诉讼；想拿去报警、报税务局、用在别案或公开，都要先获得解除（release）或等文件在公开法庭使用。**易混淆的程序**： 它保护的不是文件的秘密性，而是强制披露制度本身——正因为有这层约束，当事人才敢把不利文件交出来。 <small style="opacity: 0.55">〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕</small>
 
 ### 0G.1 承诺范围：谁受约束、约束什么
 
@@ -651,23 +1115,25 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 | open court 失效（O.24 r.14A） | 文件被向法院读出或在公开法庭被提及后，承诺不再适用：①庭上朗读（*The Cambridgeshire*）；②在 skeleton／口头陈词中提及（*Derby & Co v Weldon*）；③法官为预备或裁决而读阅（*SmithKline Beecham*；*Barings*）。 <small style="opacity: 0.55">〔CL8 L60 "ceases to apply after the document has been read to or by the Court, or referred to in open court"；CL8 L60 "Documents which the judge read in preparation or in determination of the case"〕</small> | 课堂：成为 public document，可自由使用。 <small style="opacity: 0.55">〔CAP-C8 L2038 "it becomes a public document now and no longer subject to the implied undertaking."〕</small> |
 | release（固有管辖） | 法院可在**例外情况**下解除承诺，以传票申请；罕准（*Miller v Scorrey*："rare"）；*Techtronic*：须 **cogent and persuasive reasons and special circumstances**；获准两例：用于外国平行程序（实为同一申索）、用于追踪原诉讼标的财产之他案；公益打击严重跨境欺诈可压倒 collateral use 管控（*Unicredit Bank Austria v Dragon Wise*）。 <small style="opacity: 0.55">〔CL8 L60 "release a party from the implied undertaking in exceptional circumstances"；CL8 L60 "it would be rare that such implied undertaking can be relaxed"；CL8 L60 "must show cogent and persuasive reasons and special circumstances"〕〔CL8 L60 "The public interest in combating serious and extra-territorial fraud took precedence"〕</small> | 课堂补充平行程序例：被告在两法域作矛盾答辩，可用本案文件质其可信性。 <small style="opacity: 0.55">〔CAP-C8 L2086 "Then you can apply for leave to use the document in the following parallel proceedings."〕</small> |
 
-**攻防含义（实务推演）**：把"诉讼里见过"当"公开"是 0M 暗礁之一；要用披露文件于别案／举报，**先 release 后使用**，次序不可倒。
+**攻防含义（实务推演）**：把"诉讼里见过"当"公开"是 0M 所列常见错误之一；要用披露文件于别案／举报，**先 release 后使用**，次序不可倒。
 
-**总表索引**：擅自使用披露文件的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 3。
+**总表索引**：擅自使用披露文件的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 3。
 
 
 
 #### *Harman v Home Office* [1983] 默示承诺规则与例外
 - **绝对保密义务**：当事人因诉讼程序强制披露取得的文件，受衡平法默示承诺约束，不得用于诉讼以外之任何附带商业利益、媒体通报或第三方维权。
 - **解除条件**：
-  ① 文件已在公开法庭上被宣读或正式呈堂作为证据（Open court exception under O.24 r.14A）；
-  ② 获得法庭事先特别许可（Leave of the court，必须证明存在特殊情事 Special circumstances）。
+ ① 文件已在公开法庭上被宣读或正式呈堂作为证据（Open court exception under O.24 r.14A）； <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO24 L160 "14A."〕</small></small>
+ ② 获得法庭事先特别许可（Leave of the court，必须证明存在特殊情事 Special circumstances）。
 
 
 
 ### 0G.4 事实证人陈述（Witness Statements under O.38 r.2A）
 
-**此时案件处在什么状态？** 披露阶段结束、案件管理会议已排定方向，法院命令各方在指定期内交换证人陈述。**本制度在干嘛？** WS 把口头证据提前书面化：审讯前对方就知道你的证人要说什么，法院据此排期；开庭时陈述书通常直接 stand as evidence-in-chief，证人到庭确认后接受盘问。**和谁区分？** WS ≠ 誓章——誓章经宣誓可以作为中间程序证据，WS 本身不是证据，靠的是证人到庭；证人不到庭，法院不考虑其陈述；未按时交换的证人不得传唤，除非对方同意或法院许可。事实证人说亲历事实，专家证人（0G.5）就专门争点发表意见且须法院许可。 <small style="opacity: 0.55">〔CL12 L100 "A party may not call a witness if a witness statement of that witness has not been previously served"〕〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕〔CL15 L342 "Evidence by affidavit (O. 38, r. 2)"〕</small>
+**所处阶段**： 披露阶段结束、案件管理会议已排定方向，法院命令各方在指定期内交换证人陈述。**本节内容**： WS 把口头证据提前书面化：审讯前对方就知道你的证人要说什么，法院据此排期；开庭时陈述书通常直接 stand as evidence-in-chief，证人到庭确认后接受盘问。**易混淆的程序**： WS ≠ 誓章——誓章经宣誓可以作为中间程序证据，WS 本身不是证据，靠的是证人到庭；证人不到庭，法院不考虑其陈述；未按时交换的证人不得传唤，除非对方同意或法院许可。事实证人说亲历事实，专家证人（0G.5）就专门争点发表意见且须法院许可。 <small style="opacity: 0.55">〔CL12 L100 "A party may not call a witness if a witness statement of that witness has not been previously served"〕〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕〔CL15 L342 "Evidence by affidavit (O. 38, r. 2)"〕</small>
+
+→ 文书层：证人陈述书（待建，由文书卡负责人处理）
 
 > 【O.38 r.2A 证人陈述书规则与庭审失权】
 > - **陈述书替代主问（Statement stands as evidence-in-chief）**：证人出庭宣誓核实其陈述书后，陈述书直接作为其主问证言，通常不允许律师再进行详尽口头主问。
@@ -679,8 +1145,11 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 
 - **cards on the table**：民事诉讼以摊牌为基础，各方须告知将在审讯依赖的证据（O.38 r.2A(2)）；告知证据的三条途径：pleadings、discovery、交换 WS。WS 指载明证人将于庭上所述**全部事项**的文件。 <small style="opacity: 0.55">〔CL12 L76 "Civil litigation operates on “cards on the table” basis"〕〔CL12 L86 "a document including all matters which a witness is going to say at trial"〕</small>
 - **方向与交换**：CMS 定案时法院**应**命各方于指定期内相互送达 WS；多方送达时**同时交换**；各方在排期问卷中报证人名单并协商交换时表（交叉 LG15 卡 0C 栏 F）。 <small style="opacity: 0.55">〔CL12R L44 "the Court shall direct every party to serve on the other parties, within such period as the Court may specify"〕〔CL12R L58 "where they are to be served by more than one party, be exchanged simultaneously"〕〔CL12 L92 "Parties are to name witnesses to be called in their respective timetabling questionnaires"〕</small>
-- **O.3 r.5(3) 排除**：法院指定的 WS 交换期**不能**以书面同意私延——这是 non-milestone 中最硬的一日（LG15 卡 0E.5 行 3 同口径）。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."；CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
+- **本届 SG04 黄色块（问卷列名，存疑）**：教授称在 timetabling questionnaire 列名，作用之一是通知对方预作准备，并提到宜多列。同一段转写同时出现 "if you put it in, you definitely need to call" 与 "there's no hard and fast rule"，列名是否等于必须传召，黄色块标明无法确定，以规则原文为准。 <small style="opacity: 0.55">〔SG4EX1 L168 "there's no hard and fast rule"〕</small>
+- **O.3 r.5(3) 排除**：法院指定的 WS 交换期**不能**以书面同意私延——这是 non-milestone 中最硬的一日（LG15 卡 0E.5 行 3 同一标准）。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."；CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
+- **往届评分与本届条文并列（证人陈述期限能否以同意延长）**：往届 2025-01 Q3(d) 与 2023-07 Q2(b) 把该期限写成 non-milestone，可先以同意信或 consent order 延长，对方不同意再传票，并认为二十八日延期不牵动两个月后的 CMC。本届附载写明法院指定期间不适用 O.3 r.5(3)。两套记载并列，本卡不作取舍。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕〔OLD-QB1 L292 "Filing a witness statement is a non-milestone date and it can be varied by consent"·往届仅参考〕〔OLD-QB1 L294 "The above are possible because the date set out in the order is a non-milestone date."·往届仅参考〕</small>
 - **形式要件（r.2A(4)）**：注明日期；除有充分理由（随函说明）外由证人**签署**；按 O.41A 以 **statement of truth** 核证；充分识别所提及文件。往届笔记细化（往届学生稿，仅参考）：第一人称、证人自己的语言、编年排列、不含不可采内容（不相关／意见）。 <small style="opacity: 0.55">〔CL12R L54 "be signed by the intended witness and must be verified by a statement of truth in accordance with Order 41A"；CL12 L88 "include a statement of truth signed by the witness: O.41A"〕〔OLD-SET3L12 L132 "hearsay evidence is now generally permissible, it is of less weight than evidence on matters within the witness’s own knowledge"·往届仅参考〕</small>
+- **属实声明的效力与后果（O.41A）**：证人陈述及专家报告的属实声明，表示作出者相信所述事实属实，以及（如适用）所表达的意见是真诚持有的；须由作出者本人签署，不由律师代签。诉状可由律师代签，此时其签署表示：当事人已授权；签署前已向当事人解释签署等于确认其相信事实属实；已告知当事人若事后显示其并非真诚相信，可能有什么后果（r.4(3)）。不核实的后果分三种：诉状可被剔除（r.6）；证人陈述或专家报告不可采，除非法院另有命令（r.7）；法院可命有关人士补行核实（r.8）。在已核实的文件中作出或促使作出虚假陈述，而没有真诚相信其属实，可被提起藐视法庭程序（r.9）——但须法院许可，且法院须信纳藐视的惩罚与该虚假陈述相称及恰当；本届 PPT 列出的考虑因素有案情强弱、陈述的重要性、作出者是否理解后果、阻吓作用，以及迟延和公众利益。属实声明的作用：令证人对内容负责、使其面对藐视风险、影响分量与可信度、提醒文件的严肃性。 <small style="opacity: 0.55">〔R41A L95 "the maker of the witness statement or expert report believes that the facts stated in the document are true"〕〔R41A L102 "before signing he had explained to the party that in signing the statement of truth"〕〔R41A L128 "The Court may by order strike out a pleading that is not verified by a statement of truth."〕〔R41A L133 "the witness statement or expert report is not admissible in evidence unless otherwise ordered by the Court"〕〔R41A L137 "The Court may order a person who has failed to verify a document"〕〔R41A L143 "without an honest belief in its truth"〕〔R41A L150 "the punishment for contempt of court is proportionate and appropriate"〕〔📄PPT12 Slide 15〕〔📄PPT12 Slide 53〕〔📄PPT12 Slide 54〕〔📄PPT12 Slide 55〕</small>
 - **WS ≠ 证据**：与誓章不同——誓章经宣誓可直接作证据，WS 未经出庭采纳**不是**证据（往届学生稿对比，仅参考）；一般原则：以令状开始的诉讼，事实须由证人**口头公开**证明（O.38 r.1）；誓章证据的特别路径（O.38 r.2）见 LG15 卡 0F.5。 <small style="opacity: 0.55">〔OLD-SET3L12 L54 "Affidavit: evidence tendered by someone + certified by a person that it was true"·往届仅参考；OLD-SET3L12 L56 "Witness statement: what I said + statement of trust BUT there is no officer certify its truth"·往届仅参考〕〔CL12R L24 "shall be proved by the examination of the witnesses orally and in open court"〕〔CL15 L342 "Evidence by affidavit (O. 38, r. 2)"〕</small>
 - **每位证人一份**：通常每位拟传唤证人一份 WS；程序要求合规下各方可自由决定传什么证据（*Chan Cheung Ming Jacky*）。 <small style="opacity: 0.55">〔CL12 L98 "each party to file 1 witness statement for each of the witness(es) it intends to call"〕〔CL12 L94 "a party is at liberty to call whatever evidence he or she considers necessary"〕</small>
 
@@ -689,6 +1158,9 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 - **未交不得传唤**：未事先送达该证人 WS 者，**不得传唤**该证人（r.2A(10)）；想加新证人或补交陈述，须**对方同意**或**法院许可**；不遵交换方向者非经许可不得援引相关证据；往届笔记补充：未经许可不得迟传该证人，许可须 good cause（*Woonsing*，往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL12 L100 "A party may not call a witness if a witness statement of that witness has not been previously served"〕〔CL12R L84 "he shall not be entitled to adduce evidence to which the direction related without the leave of the Court"〕〔OLD-SET3L12 L230 "may not later call that witness at trial, without leave of the Court"·往届仅参考〕</small>
 - **许可权衡**：公共利益（全部相关证据在庭，助得正确结论）↔ 迟交损害（审讯受阻、他方损害、违 CJR 目标）；若对方可经**押后＋费用**充分补偿，通常无损害。 <small style="opacity: 0.55">〔CL12 L108 "potential disruption of trial; (ii) prejudice to other parties; (iii) contrary to the underlying objectives of CJR"；CL12 L110 "no prejudice will be caused if the other party can be sufficiently compensated by suitable adjournment"〕</small>
 - **迟交实务**：越到 set down 后越难——不得以补充陈述提出**新案件**（*Parsad*；PD 5.2 §31）；须非常强理由／例外原因（如迟发现证据、原证据因前任律师无能而有缺陷）；申请附**拟交陈述草稿＋誓章**全叙迟交原因与应获采纳理由（*Liu Chen v Chan Poon Wing*）；往届笔记：补充陈述以法院固有权力批 leave（*Allington Investments*，往届学生稿，仅参考）；若在 PTR 才申请，可单以延误被驳（PD 5.2 §34，往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL12 L114 "Once the case has reached the stage of setting down, it becomes increasingly difficult for a party to raise a new case"〕〔CL12 L116 "Very strong grounds and/or exceptional reasons would be required"〕〔CL12 L118 "there should be a draft witness statement, together with an affidavit setting out the full account on the lateness"〕〔OLD-SET3L12 L214 "Court has inherent power to grant leave to serve supplemental statements"·往届仅参考〕〔OLD-SET3L12 L494 "if the application is only made at PTR, the Court can dismiss it because of delay alone"·往届仅参考〕</small>
+
+- **本届 SG10 Q3 黄色块（新证人）**：Ronald 属新证人，其证人陈述是第一份而非 supplemental；申请传票须附证人陈述草稿，申请方通常负担该申请讼费。黄色块没有把"法院是否已经作出证人陈述方向"写成前提；题面沉默时，这一点只作为假设标出。 <small style="opacity: 0.55">〔S10Q3 L20 "其证人陈述是第一份而非 supplemental"〕〔S10Q3 L20 "申请传票须附证人陈述草稿"〕〔S10Q3 L20 "申请方通常负担该申请讼费"〕</small>
+- **往届 2022-01 讲评的常见失分**：证人陈述题若把已知内容整段倾倒，而不按问题写程序步骤，会丢分。 <small style="opacity: 0.55">〔OLD-CAP22 L883 "regurgitate every single thing that you know about witness statements"·往届仅参考〕</small>
 
 ##### 0G.4.3 庭上使用：stand as EIC、top-up 与"不叫到庭即不看"
 
@@ -706,7 +1178,7 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 
 本卡**材料范围内**的传闻依据只有三层：①O.38 Part III 条文附载——rr.20–22：传闻证据指 EO s.46 意义下的传闻；一方法庭上不传唤陈述人而以传闻提交时，法院可准许他方传唤并盘问该陈述人、或传附加证据攻其可靠性；②r.2A(9)：WS 适用 EO 时 r.2A(6)(7) 受 EO 与 Part III/IV 规限，送达 WS 不当然等于 EO 通知——若仅凭 EO 可采，须随陈述送达相应通知；③LG15 大纲一句：民事审讯原则上容许传闻，除非法院另有命令；往届笔记补一句：传闻可采但**权重低于**亲历事项（往届学生稿，仅参考）。**EO ss.46–55 原文不在库内**，通知格式、多重传闻与权重细则登记 open 块 O-E4，不展开。 <small style="opacity: 0.55">〔CL12R L322 "means evidence consisting of hearsay within the meaning of section 46 of the Ordinance"〕〔CL12R L330 "allow another party to call and cross-examine the person who made the statement on its contents"〕〔CL12R L80 "paragraphs (6) and (7) shall take effect subject to the provisions of that Ordinance"〕〔CL15 L424 "Hearsay is permitted in a civil trial save where the court orders otherwise"〕〔OLD-SET3L12 L132 "it is of less weight than evidence on matters within the witness’s own knowledge"·往届仅参考〕</small>
 
-**总表索引**：迟交／未交 WS 的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 4。
+**总表索引**：迟交／未交 WS 的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 4。
 
 
 > 
@@ -726,11 +1198,164 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 
 ---
 
+<!-- BEGIN:answer-block F7 -->
+**答题块 F7｜新证人与传闻**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：交换后冒出 Ronald，转述职员说过的话。
+
+**规则要点**
+- 记录亲见与听闻的区别。
+- 查 O.38 r.2A 交换期限，先取签署陈述，逾期附拟稿申请许可并说明迟延、重要性、补救及审期。<small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+
+**给分句**
+- F7-1　Take Ronald’s signed statement now. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+- F7-2　Distinguish what he saw from what he heard and identify the speaker, exact words and circumstances. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+- F7-3　If relying on the truth of the statement, address civil hearsay notice and weight and try to call the speaker. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+- F7-4　If exchange has passed, seek leave under O.38 r.2A with the proposed statement and explain the timing. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+- F7-5　Offer responsive evidence and cross-examination without losing the trial date. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+
+**期限句**
+- F7-T1　Master 期限表「Witness statements／exper」行（期限表；算日按 Master「算日方法」八步）：O.38 r.2A 及专家 directions：按命令日期，无固定 56 日 实际交换、专家会谈及 joint statement 分别登记；O.38 r.2A 法院指定交换期不得按 O.3 r.5(3) 私延 <small style="opacity: 0.55">〔M1 L88 "Witness statements／e"〕</small>
+
+**常见错误**
+- 若用原话证明内容，处理 hearsay 通知、来源、无法传召理由及权重。
+- 提议让对方补证及盘问。<small style="opacity: 0.55">〔CO08 L1131–L1198 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+
+**范文**
+
+**【自己看见】**
+
+Take [新证人姓名]’s signed statement now. The direct observation that [亲眼所见事实] is evidence from personal knowledge.
+
+**【转述他人】**
+
+[新证人姓名] can prove that [说话者] said “[原话]”. If tendered for its truth, address civil hearsay notice, the ability to call [说话者] and the weight of the account.
+
+**【已过交换期】**
+
+The witness only came forward on [获悉证人的日期], after exchange on [原交换日]. Seek leave under O.38 r.2A with the statement. Explain the timing and offer responsive evidence and cross-examination without losing trial.
+
+<small style="opacity: 0.55">〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+
+
+> **事实改变时**　The witness can prove what he personally heard. If the statement is used to establish the truth of the words, address the hearsay route separately. <small style="opacity: 0.55">〔CO08 L1131–L1198 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+
+**往届考法**
+- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
+- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
+- 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
+
+**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2026-01 Q3）；F4 特定披露（2022-08 Q4）；F8 专家与第二意见（2022-01 Q4、2026-01 Q3）；F10 证人不愿作证（2022-01 Q4、2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；J3 讼费基础及即时评定（子题内引用）；Master「算日方法」
+<!-- END:answer-block F7 -->
+
+<!-- BEGIN:answer-block F10 -->
+**答题块 F10｜证人不愿作证**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：离职职员地址不明、对方交换 WS 后决定不叫该人。
+
+**规则要点**
+- 先问地址，必要时请求人事记录中相关部分或提出质问。
+- 接触后索签署陈述。
+- 不合作时以说明拟证事项的文件申请 subpoena ad testificandum，带文件另核 duces tecum。<small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+
+**给分句**
+- F10-1　Obtain the witness’s last known address through focused discovery or interrogatories and ask for a signed statement. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+- F10-2　File the praecipe and authorising note and pay the required fee and deposit. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+- F10-3　Serve personally within 12 weeks of issue and at least four days before attendance unless the court fixes a different period. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+- F10-4　An unused exchanged statement is not automatically evidence. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+
+**后果句**
+- F10-R1　If he refuses, identify the material facts he can prove and seek authority to issue a subpoena ad testificandum. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+
+**期限句**
+- F10-T1　Master 期限表「Witness statements／exper」行（期限表；算日按 Master「算日方法」八步）：O.38 r.2A 及专家 directions：按命令日期，无固定 56 日 实际交换、专家会谈及 joint statement 分别登记；O.38 r.2A 法院指定交换期不得按 O.3 r.5(3) 私延 <small style="opacity: 0.55">〔M1 L88 "Witness statements／e"〕</small>
+
+**常见错误**
+- 按高院 O.38 r.14(5) 交 praecipe、授权便条、500 元证人开支按金和费用。
+- 对方不传唤不使其 WS 自动成为己方证据。<small style="opacity: 0.55">〔CO08 L1170–L1186 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1274–L1280 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+
+**范文**
+
+**【下落未明】**
+
+Seek [不合作证人姓名]’s last known address from [雇主或知址人] by targeted discovery or interrogatories. Ask for a signed statement on [可证明的争点].
+
+**【找到但不配合】**
+
+Seek authority for a subpoena ad testificandum. File a praecipe with the authorising note, fee and HK$500 deposit under O.38 r.14(5). Serve personally on [拟亲送日], within twelve weeks of issue and at least four days before [出庭日] unless otherwise directed.
+
+**【需携文件】**
+
+Specify the required records in a subpoena duces tecum. Compelling attendance does not make a previously exchanged statement evidence by itself.
+
+<small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+
+
+> **事实改变时**　A subpoena compels attendance. It does not compel a witness to adopt our account or remove the need to explain a late witness. <small style="opacity: 0.55">〔CO08 L1170–L1186 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1274–L1280 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+
+**往届考法**
+- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
+- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
+- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
+- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
+
+**连带考点**：A1 诉权与法院（2025-08 Q4）；A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2022-08 Q4）；F6 质问与不遵从（2024-01 Q4、让不愿作证的证人出庭）；F7 新证人与传闻（2022-01 Q4、2022-08 Q4）；F8 专家与第二意见（2022-01 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；I8 连续报价计算（2025-08 Q4）；L4 押记与出售（2024-01 Q4）；M6 被上诉人与终审法院（2025-08 Q4）；Master「算日方法」
+<!-- END:answer-block F10 -->
+
+<!-- BEGIN:answer-block F12 -->
+**答题块 F12｜证人在境外**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：证人远行、只在假期回港，客户与证人是不同主体。
+
+**规则要点**
+- 先问海外期间是否本人必须到场。
+- 尽快保全证言并确定争点。
+- 须在香港聆讯作证时，依 PD 29 先查技术档期和各方意见，再申请 video link。<small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+
+**给分句**
+- F12-1　Preserve the evidence by taking a statement before departure. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+- F12-2　Identify the issues requiring oral evidence. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+- F12-3　For a video link at a Hong Kong hearing, check availability with the Clerk of Court, seek the parties’ views and apply promptly under PD 29. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+- F12-4　Explain the witness’s location, proposed facilities, savings and safeguards for cross-examination. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+- F12-5　If credibility is central, address the prejudice of remote testimony and offer realistic dates for attendance. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+
+**常见错误**
+- 说明重要性、信用争议、不能到庭原因、费用及对盘问的影响。
+- 单名证人视频与整场 remote hearing 分开。
+- 不要假设法院会为一名证人迁就审期。<small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+
+**范文**
+
+**【只须处理文书】**
+
+[证人姓名] can give instructions from [所在地区]. Obtain a signed statement before [离港日]. Absence from Hong Kong does not itself prevent the solicitors from progressing the action.
+
+**【须到庭作证】**
+
+Apply early for a video link under PD 29. Check the Clerk’s availability, consult the other parties and explain how cross-examination on [其证言涉及的争点] can be conducted from [所在地区].
+
+**【可信性关键】**
+
+Personal attendance is preferable if the outcome turns on [证人姓名]’s credibility. Offer [可回港时间] but do not assume the court will move the trial to suit the witness.
+
+<small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+
+
+> **事实改变时**　If cross-examination in person is important, explain which contested issue turns on credibility and how the proposed arrangements address it. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
+
+**往届考法**
+- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
+
+**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）
+<!-- END:answer-block F12 -->
+
 ### 0G.5 专家证据（Expert Evidence under O.38 r.36 & PD 18.3）
 
-**此时案件处在什么状态？** 争议里出现了法律之外的技术问题（货是否符合约定标准、损失如何量化），而法院不会替你请专家。**本制度在干嘛？** 专家证据要过三道闸：先拿法院许可（leave）；专家受行为守则约束、首要职责是帮助法院而非帮聘方；报告经 statement of truth 核证并审前交换。**和谁区分？** 事实证人凭亲历作证、无需许可；专家就专门争点发表意见、除法院许可或各方同意外不得援引；单一联合专家（SJE）是多方共委一名专家的省钱选项，但其意见不必然被法院接受。 <small style="opacity: 0.55">〔CL12R L368 "Except with the leave of the Court or where all parties agree, no expert evidence may be adduced"〕〔CL12 L224 "his opinion will not be necessarily accepted by the Court"〕</small>
+**所处阶段**： 争议里出现了法律之外的技术问题（货是否符合约定标准、损失如何量化），而法院不会替你请专家。**本节内容**： 专家证据要过三道闸：先拿法院许可（leave）；专家受行为守则约束、首要职责是帮助法院而非帮聘方；报告经 statement of truth 核证并审前交换。**易混淆的程序**： 事实证人凭亲历作证、无需许可；专家就专门争点发表意见、除法院许可或各方同意外不得援引；单一联合专家（SJE）是多方共委一名专家的省钱选项，但其意见不必然被法院接受。 <small style="opacity: 0.55">〔CL12R L368 "Except with the leave of the Court or where all parties agree, no expert evidence may be adduced"〕〔CL12 L224 "his opinion will not be necessarily accepted by the Court"〕</small>
 
-> 已于2026-10-23完成本届FT替代字幕全文阅读，见§0Q；旧版“未授课”状态作废。既有 0A.9 为浓缩版，此处展开。任务书点名 O.38 r.35–36 与 SJE，本节按"何时需要 → 许可门槛 → 职责机制 → 会议与 SJE"展开。
+→ 文书层：专家报告（待建，由文书卡负责人处理）
+
+> 已于2026-10-23完成本届FT替代字幕全文阅读，见相关各节；旧版“未授课”状态作废。既有 0A.9 为浓缩版，此处展开。任务书点名 O.38 r.35–36 与 SJE，本节按"何时需要 → 许可门槛 → 职责机制 → 会议与 SJE"展开。
 
 ##### 0G.5.1 何时需要专家与法院的不能强制
 
@@ -751,23 +1376,78 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 
 - **首要职责**：帮助法院解决其专长范围内事项；**优于**对指示方／付款方的义务（O.38 r.35A；*The Ikarian Reefer*；*Chinachem Charitable Foundation*）。 <small style="opacity: 0.55">〔CL12R L360 "It is the duty of an expert witness to help the Court on the matters within his expertise."；CL12R L362 "overrides any obligation to the person from whom the expert witness has received instructions"〕</small>
 - **机制链（四件）**：①聘方在专家撰报告前提供 **Code of Conduct**（Appendix D；书面指示必须随附）；②报告须含 r.37C **声明**（已读守则、同意受约束、明白并已履行对法院之责）——**无声明不可采**；以誓章给专家证据亦宜附同意守则（*Chen Ha Ping Hepburn*）；③报告须按 O.41A **statement of truth** 核证（r.37A）；④报告**审前披露交换**（r.37）。 <small style="opacity: 0.55">〔CL12 L188 "Parties to provide Code of Conduct to their experts before the latter compile their expert reports"；CL12R L396 "If the instruction is in writing, it must be accompanied by a copy of the code of conduct"〕〔CL12R L402 "is not admissible in evidence unless the report contains a declaration by the expert witness"〕〔CL12 L188 "even if expert evidence is provided in the form of an affidavit rather than an expert report"〕〔CL12 L190 "Experts are required to sign a statement of truth for their expert reports"〕〔CL12 L192 "Expert reports are disclosed and exchanged prior to trial"；CL12R L380 "it shall direct that the substance of the evidence be disclosed in the form of a written report"〕</small>
-- **责任外缘**：严重失职的专家可被判付对方讼费（*Philips v Symes (No.2)*）；专家不享诉讼豁免、可被委聘方起诉（*Jones v Kaney* [2011] UKSC 13）。 <small style="opacity: 0.55">〔CL12 L194 "The expert may be ordered to pay the costs of the opposite party"〕〔CL12 L196 "expert witnesses are not immune from being sued"〕</small>
+- **专家本人的责任**：严重失职的专家可被判付对方讼费（*Philips v Symes (No.2)*）；专家不享诉讼豁免、可被委聘方起诉（*Jones v Kaney* [2011] UKSC 13）。 <small style="opacity: 0.55">〔CL12 L194 "The expert may be ordered to pay the costs of the opposite party"〕〔CL12 L196 "expert witnesses are not immune from being sued"〕</small>
+- **往届评分稿的专家文书得分点（不替代上列本届规则）**：书面指示须附 Code of Conduct，报告须有专家声明，并以 statement of truth 核实。 <small style="opacity: 0.55">〔OLD-CIVMK L61 "Expert report contains a declaration by the expert witness"·往届仅参考〕</small>
 
 ##### 0G.5.5 专家会议、联合声明与 SJE
 
 - **专家会议（r.38）**：法院可指示专家于审前作 **without prejudice** 会议，识别证据中真正有争部分，并可备**联合声明**列明同意与不同意之处；会议价值：法院按逻辑与一致性取舍（*Chinachem* para.491）；往届笔记引 *Leung Wai Kee*：联合声明须**说明不同意之理由**，只复述分歧结论即违反专家首要职责（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL12 L200 "direct “without prejudice” meetings between the experts prior to trial"；CL12R L430 "for the purpose of identifying those parts of their evidence which are in issue"〕〔CL12 L208 "decide whose expert evidence to prefer, based on the logic and consistency"〕〔OLD-SET3L12 L415 "state the reasons for any non-agreement"·往届仅参考〕</small>
 - **SJE（O.38 r.4A）**：法院可命两方以上共委**单一联合专家**，争议人选时法院可从双方名单挑选或指定选法；纵一方不同意，法院经考虑（争点可否预定、争议程度、申索价值与分聘成本比较、已聘专家费用、选人与指示困难）并给其陈词机会后仍可任命。 <small style="opacity: 0.55">〔CL12 L210 "The Court can appoint (or the parties can agree on their own) a single joint expert"；CL12R L142 "order 2 or more parties to the action to appoint a single joint expert witness"；CL12R L156 "whether the issues requiring expert evidence can readily be identified in advance"〕</small>
 - **SJE 适用情景**：争点窄、申索金额低、知识领域成熟无需取样多种意见、复杂案件可共委 lead expert 汇总各方专家意见、PI 案件。 <small style="opacity: 0.55">〔CL12 L212 "Single joint expert (SJE) is useful in the following situations:-"〕</small>
-- **SJE 非终局**：意见通常获重视，但法院不必然接受（*Coopers Payer*）；任后可准各方另聘专家反驳——不满须**非 "fanciful"**（*Daimler AG v Leiduck*；HKCP 2023 §38/4A/6），考量九项因素：争议性质、需专家争点数、要第二专家的理由、标的金额、对审讯进行的影响、申请迟延、对审期之延误、其他特别情况、整体公正；纵不同意 SJE 任命，法院亦可事后撤销任命并准各自聘专家。 <small style="opacity: 0.55">〔CL12 L224 "his opinion will not be necessarily accepted by the Court"〕〔CL12 L226 "if the party’s dissatisfaction was not “fanciful”"；CL12 L228 "The factors to be considered when the Court is deciding whether parties should be allowed to instruct their own experts"〕〔CL12R L174 "it may set aside the order and allow the parties concerned to appoint their own expert witnesses"〕</small>
+- **SJE 非终局**：意见通常获重视，但法院不必然接受（*Coopers Payen*）；任后可准各方另聘专家反驳——不满须**非 "fanciful"**（*Daimler AG v Leiduck*；HKCP 2023 §38/4A/6），考量九项因素：争议性质、需专家争点数、要第二专家的理由、标的金额、对审讯进行的影响、申请迟延、对审期之延误、其他特别情况、整体公正；纵不同意 SJE 任命，法院亦可事后撤销任命并准各自聘专家。 <small style="opacity: 0.55">〔CL12 L224 "his opinion will not be necessarily accepted by the Court"〕〔CL12 L226 "if the party’s dissatisfaction was not “fanciful”"；CL12 L228 "The factors to be considered when the Court is deciding whether parties should be allowed to instruct their own experts"〕〔CL12R L174 "it may set aside the order and allow the parties concerned to appoint their own expert witnesses"〕</small>
 - **往届教学答案（往届官方讲义内嵌示范，仅参考）**：受雇友人的独立性会被盘问——建议另聘独立专家；WS／专家报告交换期属 non-milestone，可先求同意再申请，且不得牵动 CMC 里程碑。 <small style="opacity: 0.55">〔OLD-LG12O L49 "filing WS is not a milestone date; does not affect CMC date try to get consent / court application"·往届仅参考〕</small>
 
-**总表索引**：未获许可用专家证据的后果链见 [§0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 6。
+- **本届 SG04 黄色块（许可时机、联合检验、联合报告；存疑保留）**：专家证据须经法庭许可或双方同意方可援引；许可申请有时需时数月，应尽早提出，并在问卷中说明已聘请专家。录音中 "induced" 一词，黄色块标为疑似 "adduced" 的误转，存疑。本案标的是已按 2021-07-19 同意命令封存的 T 恤等动产，双方专家各自检验即可，无必要安排两名专家同场联合检验；这不同于医疗疏忽案件中对伤者身体的检查。费用一句的转写是 "your company has to pay"，黄色块注明疑为 your client 之误，存疑；同段英文摘录另有 "your client has to pay"。此例限于该批已封存的动产，不推成一切动产都不必联合检验。现阶段安排联合报告为时过早；通常先各自出具报告，联合报告属其后阶段的事。其后阶段的具体条件，黄色块标明转写断续、存疑。 <small style="opacity: 0.55">〔SG4EX1 L177 "专家证据须经法庭许可或双方同意方可援引"〕〔SG4EX1 L177 "许可申请有时需时数月"〕〔SG4EX1 L179 "无必要安排两名专家同场联合检验"〕〔SG4EX1 L179 "这不同于医疗疏忽案件中对伤者身体的检查"〕〔SG4EX1 L179 "your client has to pay"〕〔SG4EX1 L179 "疑为 your client 之误，存疑"〕〔SG4EX1 L181 "通常先各自出具报告"〕〔SG4EX1 L181 "联合报告属其后阶段的事"〕〔SG4EX1 L181 "转写断续、具体条件存疑"〕</small>
+- **本届 SG10 Q3 黄色块（SJE，录音内部矛盾保留）**：SJE 由双方共同委任，致函专家的通讯内容须经双方同意；录音紧随其后的一句是 "they can approach the expert unilaterally"，与前句矛盾，无法确定教授本意，存疑。对 SJE 报告不满，不当然有权援引进一步专家证据，须另行申请并论证。本届讲义的门槛是不满须非 "fanciful" 才可另聘（见上一条）；口头这句与讲义门槛并列，不把不满写成自动权利，也不抹掉讲义上的门槛。 <small style="opacity: 0.55">〔S10Q3 L19 "致函专家的通讯内容须经双方同意"〕〔S10Q3 L19 "they can approach the expert unilaterally"〕〔S10Q3 L19 "与前句矛盾，无法确定教授本意，存疑"〕〔S10Q3 L19 "须另行申请并论证"〕</small>
+
+**总表索引**：未获许可用专家证据的后果链见 [0J 总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) 行 6。
 
 
 > 
+<!-- BEGIN:answer-block F8 -->
+**答题块 F8｜专家与第二意见**（本卡 0G.5 专家证据；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：单一共同专家估值低，客户希望另聘熟人。
+
+**规则要点**
+- 先取共同指示、数据和方法，提出书面问题。
+- 明确仍未解决的专业缺陷，依 O.38 申请允许依赖另一报告并提时间、费用和专业资格。<small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+
+**给分句**
+- F8-1　Ask the single joint expert to explain [stale comparables and omitted characteristics] and supply the underlying assumptions. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+- F8-2　If the answers leave a material methodological gap, seek permission under O.38 to rely on a further expert, addressing the stakes, delay and cost. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+- F8-3　Disclose [candidate’s prior dealings] and demonstrate specialised expertise and independence. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+- F8-4　A disappointing figure alone does not justify duplication. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+- F8-5　Provide for exchange, a joint meeting and a statement of agreement and disagreement. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+
+**常见错误**
+- 不满数字不足。
+- 核独立性、过往交易、专长、Code of Conduct、报告交换与会议。
+- 私聘咨询不等于可呈堂。<small style="opacity: 0.55">〔CO08 L1351–L1396 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+
+**范文**
+
+**【先要求澄清】**
+
+Ask the joint expert why page [报告页码] uses comparables from [使用的旧数据日期] and makes no adjustment for [遗漏属性如材质或成色]. Request the underlying data and a supplementary calculation. Disappointment with the valuation alone is insufficient.
+
+**【缺陷仍未消除】**
+
+Seek permission under O.38 to rely on further evidence specifically about [遗漏属性如材质或成色]. Explain the value in dispute, cost and timetable. Disclose [拟聘专家姓名]’s [过往交易关系] and demonstrate specialist knowledge and independence.
+
+**【只是私下咨询】**
+
+Private advice from [拟聘专家姓名] may help frame questions. It does not by itself confer permission to adduce a second report.
+
+<small style="opacity: 0.55">〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
+
+
+> **事实改变时**　State which technical issue the second expert can resolve and how much delay the new report would cause. A different figure alone does not demonstrate a defect. <small style="opacity: 0.55">〔CO08 L1351–L1396 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+
+**往届考法**
+- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
+- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
+- 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
+- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
+- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
+- 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
+
+**连带考点**：C4 第三方与分担（2026-01 Q3）；C6 修改与过时效（2024-01 Q5）；C8 改令状与改认收（2025-01 Q3）；F7 新证人与传闻（2022-01 Q4、2026-01 Q3）；F10 证人不愿作证（2022-01 Q4）；G1 诉答关闭至 CMS（2025-01 Q3）；G3 普通延期与里程碑（2023-07 Q2、2025-01 Q3）；I2 正式要约与付款（2023-01 Q2）；I3 接受、撤回及提款（2024-01 Q5）；I4 被告付款与判决（2024-01 Q5）；J3 讼费基础及即时评定（子题内引用）；J7 费用获判、评定与支付（2023-01 Q2）
+<!-- END:answer-block F8 -->
+
 ### 0G.6 课堂例：证言、专家指示与举证顺序
 
-本节按“证据准备能否真正进入审讯”串接§0J／§0K。已读整份T12（860条字幕正文，至课末答疑），排除休息与无实质内容，不把自动转录中的误词当法条。
+本节按“证据准备能否真正进入审讯”串接[0J 程序失误及其后果](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C)／[0K SG 实务应用与导师讲法](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95)。已读整份T12（860条字幕正文，至课末答疑），排除休息与无实质内容，不把自动转录中的误词当法条。
 
 #### 0G.6.1 把文件、事实和证人串成可核的故事
 
@@ -785,7 +1465,7 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 
 通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-up并接受盘问；有争议的可信性问题不自动逼每案重做全部主问。扩展或新事项依r.2A(7)(b)、(7A)须许可。 <small style="opacity: 0.55">〔T12 L974 "confirm whether it's the signature"〕〔T12 L1046 "good reason not to limit the scope"〕</small>
 
-**撤回错误扩大解释**：字幕L1076口语可被读成“对方连该证人也不能叫”，准确规则是另一方不能径把已交换但未获传唤者的WS投入证据；独立依法传唤证人、或适用EO／O.38传闻路径，是不同问题。§0J.3“不叫到庭即不看”须服从其传闻例外，不能当绝对规则。字幕L365“hearsay not generally permissible”同样不能取代本卡已引的民事传闻法。 <small style="opacity: 0.55">〔T12 L1079 "except by way of hearsay evidence allowable under the evidence ordinance."〕</small>
+**撤回错误扩大解释**：字幕L1076口语可被读成“对方连该证人也不能叫”，准确规则是另一方不能径把已交换但未获传唤者的WS投入证据；独立依法传唤证人、或适用EO／O.38传闻路径，是不同问题。[0G.6.2 到庭与传闻的区别](#0G.6.2%20%E5%88%B0%E5%BA%AD%E3%80%81top-up%E3%80%81%E6%9C%AA%E4%BC%A0%E5%94%A4%E5%8F%8A%E4%BC%A0%E9%97%BB%E7%9A%84%E5%8C%BA%E5%88%AB)所说“不叫到庭即不看”须服从其传闻例外，不能当绝对规则。字幕L365“hearsay not generally permissible”同样不能取代本卡已引的民事传闻法。 <small style="opacity: 0.55">〔T12 L1079 "except by way of hearsay evidence allowable under the evidence ordinance."〕</small>
 
 #### 0G.6.3 从争点倒推专家方向与指示信
 
@@ -798,11 +1478,11 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 | 专家会议 | 分开初步报告、WP会议及joint statement；每一分歧须理由，不只是把两结论并排。 <small style="opacity: 0.55">〔T12 L1838 "state their reasons for any non agreement."〕</small> | 数量调查例：300项缩至20争项，是缩争效果示例，不是固定比例或本届卷宗数字。 |
 | 不服SJE | 具体找过时公式、被替代教材、无依据假设等缺陷，再依非fanciful标准求准另聘。 <small style="opacity: 0.55">〔T12 L2045 "the expert actually is using a formula that has been outdated."〕</small> | 不满意金额本身不够；另核迟延、费用、对审期影响与整体公正。 |
 
-#### 0G.6.4 课堂问题的回答结构与SG06接口
+#### 0G.6.4 课堂问题的回答结构与SG06衔接
 
-- **Larry／Brown延期题（课堂示例，不是SG06事实）**：先分WS／专家报告；量化所需延期，再验CMC及中间证据链是否受影响；及时求同意→法院认可，给理由、草稿／证据、回应期与费用。教师认为短延期可能获准，是题面判断，不是一般保证。 <small style="opacity: 0.55">〔T12 L2321 "must act promptly. Delay is a significant factor."〕</small>
-- **好友专家题**：先讲overriding duty，再讲三项保障（Code、声明、SoT），随后才用密切关系和“支持意见”指示解释为何建议另找独立专家；只答“不是独立所以别聘”会漏课堂明确考点。 <small style="opacity: 0.55">〔T12 L2471 "don't miss these three things"〕〔T12 L2477 "you will miss all of those other points"〕</small>
-- **SG06 Q2 Norman**：把同一结构用于本届专家与已毁fax；但先定fax真实性／内容、报告身份、是否在possession、毁弃时点和LPP条件，不能从“朋友”推定fax受特权。披露与销毁后果回§0C–0F，证据独立性回本节。
+- **Larry／Brown延期题（课堂示例，不是SG06事实）**：本届 PPT 题设：CMS 指示 2025-11-15 前交证人陈述、2026-01-10 前交专家报告、2026-02-21 CMC；证人 Larry 11 月底前无法提供，专家 Mr Brown 的报告要到 1 月中。〔📄PPT12 Slide 56〕〔📄PPT12 Slide 58〕先分WS／专家报告；量化所需延期，再验CMC及中间证据链是否受影响；及时求同意→法院认可，给理由、草稿／证据、回应期与费用。教师认为短延期可能获准，是题面判断，不是一般保证。 <small style="opacity: 0.55">〔T12 L2321 "must act promptly. Delay is a significant factor."〕</small>
+- **专家是当事人好友的题型**：先讲overriding duty，再讲三项保障（Code、声明、SoT），随后才用密切关系和“支持意见”指示解释为何建议另找独立专家；只答“不是独立所以别聘”会漏课堂明确考点。 <small style="opacity: 0.55">〔T12 L2471 "don't miss these three things"〕〔T12 L2477 "you will miss all of those other points"〕</small>
+- **SG06 Q2 Norman**：把同一结构用于本届专家与已毁fax；但先定fax真实性／内容、报告身份、是否在possession、毁弃时点和LPP条件，不能从“朋友”推定fax受特权。披露与销毁后果回[0C O.24 自动披露](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E8%AF%B4%E6%B3%95%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)–0F，证据独立性回本节。
 - **进一步通知**：教师课末承诺另补counterclaim／contribution notice说明；尚未取得不能自行把其未回答问题写成定论，CO10已有登记。 <small style="opacity: 0.55">〔T12 L2600 "I will give you an extra note"〕</small>
 
 ### 0G.7 文件已经拿到，仍不等于可以任意使用
@@ -812,26 +1492,15 @@ Discovery取得的文件及其衍生信息受implied undertaking约束，原则�
 > **Exam / Drafting Formulation:** "The disclosed documents may be used only for the purposes of these proceedings unless the Court grants leave or the undertaking otherwise ends."
 
 
-> ### 材料回流记录
+> ### 材料并入记录
 > 
 > T12整份已读并在上述表格落实；不是新增一条链接即视为融合。字幕指示信样本页码自我更正“C26–30”且承诺核实，而本卡既有矩阵列Contract C31–32，二者**尚未核定为同一文件**，不修改原件页码；正式引用按实际案卷标签为准。Moodle新增／PT版字幕及本地SG03录音未取得可读文字者继续列缺口。
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
 
-**此时案件处在什么状态？** 制度规则都清楚了，现在要落地办件：算期限、备文书、定送达顺序。**本节在干嘛？** 把 0B–0G 的规则折成操作顺序——从目标日期倒排，每步列出应备文书与期限起算点。**易混切割：** 本节的默认期限会被法院个案命令改动（范本清单即按 Master 的案件管理指示定时限），操作时永远以实际命令核对默认值。
+**所处阶段**： 制度规则都清楚了，现在要落地办件：算期限、备文书、定送达顺序。**本节内容**： 把 0B–0G 的规则折成操作顺序——从目标日期倒排，每步列出应备文书与期限起算点。**易混切割：** 本节的默认期限会被法院个案命令改动（范本清单即按 Master 的案件管理指示定时限），操作时永远以实际命令核对默认值。
 
-先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。下图从目标日期倒排；确定日期后，再按下表顺序办理。
-
-```mermaid
-flowchart TD
-    E["目标日期：核对法定期限与法院命令"]
-    E --> A5["合规使用及补救<br/>继续补列新发现文件；遵守 implied undertaking，迟交及时申请 directions 或 leave"]
-    A5 --> A4["准备庭审证据<br/>按 directions 交换 witness statements；expert evidence 先核 leave、问题范围和联合声明"]
-    A4 --> A3["取得材料<br/>按对象及用途选 inspection、specific discovery、第三方／诉前披露或 interrogatories"]
-    A3 --> A2["披露与保护<br/>O.24 自动交换清单；可披露与可查阅不同，privilege 项按清单栏位处理"]
-    A2 --> A1["以诉答界定范围<br/>按争点查 possession, custody or power，保留电子文件及证明资料"]
-    A1 -.-> W[["时限或文书未核 → §0J"]]
-```
+先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。先从目标日期倒排；确定日期后，按下表顺序办理。
 
 | 步骤 | 应备文书及操作 |
 | --- | --- |
@@ -857,7 +1526,7 @@ flowchart TD
 | undertaking 延伸 | implied undertaking 及于律师与经手人、及于衍生信息。 | <small style="opacity: 0.55">〔CL8 L55 "The implied undertaking binds not only the receiving party but also his solicitors"〕</small> |
 | 自陷罪时点 | 自陷罪特权须在交出可能自陷材料时以誓章主张，不得事后追补。 | <small style="opacity: 0.55">〔CL8 L40 "must be claimed at the time the potentially incriminating material is supplied"〕</small> |
 | 副本特权两条件 | 原件无特权时，副本仅在"为诉讼／求意见而作＋从未持有原件"时可获特权。 | <small style="opacity: 0.55">〔CL8 L35 "the party has never had possession of the original document"〕</small> |
-| 诉前披露范围 | HCO s.41 诉前披露限直接相关文件，窄于 Peruvian Guano；s.42 第三方披露回到正常口径。 | <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"〕</small> |
+| 诉前披露范围 | HCO s.41 诉前披露限直接相关文件，窄于 Peruvian Guano；s.42 第三方披露回到正常说法。 | <small style="opacity: 0.55">〔CL8 L65 "the scope of discovery is much more restricted than the Peruvian Guano test"〕</small> |
 | WS 交换硬期 | O.38 r.2A 指定交换期不适用 O.3 r.5(3) 书面同意延期。 | <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small> |
 | 不叫到庭即不看 | 证人终不到庭，法院不考虑其 WS。 | <small style="opacity: 0.55">〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕</small> |
 | 专家报告准入声明 | 无 r.37C 声明的专家报告不可采。 | <small style="opacity: 0.55">〔CL12R L402 "is not admissible in evidence unless the report contains a declaration by the expert witness"〕</small> |
@@ -865,7 +1534,7 @@ flowchart TD
 
 ### 程序交接与具体步骤
 
-以下是学习与办案准备的顺向模型；每一闸门的实际法律条件回到第3节对应规则，不能仅凭箭头推定程序已完成。
+以下按时间顺序列出学习与办案准备的步骤；每一步的法律条件见 0C–0G 对应制度节，不能仅凭箭头推定程序已完成。
 
 1. 由pleadings建立争议清单，再对应文件、证人和专业问题。
 2. 搜索曾经或现在possess/custody/power的资料，检查相关性和特权。
@@ -902,79 +1571,78 @@ flowchart TD
 | 实际专长 | 行业工作经验不当然等于对拟解问题有充分expertise。 | <small style="opacity: 0.55">〔CL12 L174 "particular trade does not equate to sufficient expertise in that"〕</small> |
 | joint expert | 本届讲义提供single joint expert的适用情景，应与争议及费用一起判断。 | <small style="opacity: 0.55">〔CL12 L212 "Single joint expert (SJE) is useful in the"〕</small> |
 
-## 0I. 攻防与执行前核对
+### 0I. 攻防与执行前核对
 
-**此时案件处在什么状态？** 规则与操作都齐了，换一个防错视角：同一个制度，申请方与被申请方要盯的点完全不同。**本节在干嘛？** 0I.1–0I.3 给双方立场与签署、送达前的核对，0I.4 的"暗礁十条"把考场与实务高频失误逐一列出，每条带依据。**和谁区分？** 与 0J 互补：0J 按"环节 × 不做的后果"检索，0I 按"谁在操作、哪一步易错"检索。
+**所处阶段**： 规则与操作都齐了，换一个防错视角：同一个制度，申请方与被申请方要盯的点完全不同。**本节内容**： 0I.1–0I.3 给双方立场与签署、送达前的核对，0I.4 的「十项常见错误」把考场与实务高频失误逐一列出，每条带依据。**易混淆的程序**： 与 0J 互补：0J 按"环节 × 不做的后果"检索，0I 按"谁在操作、哪一步易错"检索。
 
-### 0I.1 申请人或原告的准备与核对
+#### 0I.1 申请人或原告的准备与核对
 
 申请人逐项把文件类别与争点、持有情况和必要性连起来，并选择侵扰较低的取证手段。
 
-### 0I.2 答辩人、被告与第三方的应对
+#### 0I.2 答辩人、被告与第三方的应对
 
 答辩人可说明不持有、类别过宽或适用 privilege，并提出范围、查阅方式及保密的替代方案。
 
-### 0I.3 签署、送达或执行前的最终核对
+#### 0I.3 签署、送达或执行前的最终核对
 
 送单前分清列明、拒绝查阅与已不持有；提交专家材料前核 leave、声明及实际命令范围。
 
-### 0I.4 实务核对：披露异议与执行
+#### 0I.4 实务核对：披露异议与执行
 
-> 对应 §18.4"实务 playbook 与暗礁"。考场与实务高频失误，逐条带依据；库内无明文的两处（redaction 边界、inadvertent inspection 补救细则）如实登记，进 open 块。
+> 对应主规范 §18.4（实务操作与常见错误）。考场与实务高频失误，逐条带依据；库内无明文的两处（redaction 边界、inadvertent inspection 补救细则）如实登记，进 open 块。
 
-### 0I.4.1 暗礁十条
+#### 0I.4.1 十项常见错误
+* [ ] **错误 1：把披露范围想成"有利才交"**。相关包括有利**或**不利；抽起不利文件违反持续双向义务。 <small style="opacity: 0.55">〔CL8 L40 "whether they are useful or harmful to his own case"；CAP-C8 L1441 "it also means that documents that may damage your case"〕</small>
+* [ ] **错误 2：特权就完全不列**。特权只免**交出**不免**列入**——须入 Sch I Part 2、类别描述即可；漏列即清单不实。 <small style="opacity: 0.55">〔CL8 L40 "privileged documents must still be listed in the List of Documents"〕</small>
+* [ ] **错误 3：只看标签**。贴 "without prejudice" 不创设保护，内容才是真正和解才算；反之真正和解信不贴标也受保护。 <small style="opacity: 0.55">〔CL8 L30 "the whole content of the document will be considered, irrespective of whether privilege was claimed"；CAP-C8 L886 "the contents of the document rather than the label"〕</small>
+* [ ] **错误 4：把"保密"当特权**。第三方保密交付不抗披露（Alfred Crompton）；保密已由 implied undertaking 保障。 <small style="opacity: 0.55">〔CL8 L35 "this is insufficient to oppose discovery"；CAP-C8 L1186 "The confidentiality is already protected by the implied undertaking."〕</small>
+* [ ] **错误 5：擅自使用披露文件**。拿去报警、报 IRD、用于别案即 contempt；**先 release 后使用**。 <small style="opacity: 0.55">〔CAP-C8 L2020 "You cannot use the document to make a report of crime to the police"；CAP-C8 L2011 "so breach of the implied undertaking is a contempt of court."〕</small>
+* [ ] **错误 6：迟交 WS 想靠同意书私延**。O.38 r.2A 指定期明文排除 O.3 r.5(3)——私延无效，只能求法院方向。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
+* [ ] **错误 7：把 specific discovery 当捕鱼竿**。用以试探可否新 plead 指控即 fishing expedition，不批；只为损毁对方信誉也不批。 <small style="opacity: 0.55">〔CL8 L50 "cannot be used to seek documents in order to see whether an allegation can be pleaded"〕</small>
+* [ ] **错误 8：原件副本混写**。描述不写 copy 即推定原件——查阅时拿不出原件就要澄清或改清单；寄出信件的原件入 Sch II、自备副本入 Sch I Part 1。 <small style="opacity: 0.55">〔CAP-C8 L628 "it will be presumed to be the original document"；CAP-C8 L700 "and that copy of the letter is still discoverable."〕</small>
+* [ ] **错误 9：错过 21 日的真伪争议期限**。逾窗即清单文件全数视为真确，也就失去在审讯中质疑其真伪的机会。 <small style="opacity: 0.55">〔CL8 L45 "21 days after inspection, or 21 days after the time limited for inspection, whichever is later"〕</small>
+* [ ] **错误 10：临审才披露／迟交证据**。文件可不获接纳；或押后＋费用自负。 <small style="opacity: 0.55">〔CAP-C8 L1459 "late disclosure of the document may lead to the document not to be accepted by the court."〕</small>
 
-* [ ] **暗礁 1：把披露范围想成"有利才交"**。相关包括有利**或**不利；抽起不利文件违反持续双向义务。 <small style="opacity: 0.55">〔CL8 L40 "whether they are useful or harmful to his own case"；CAP-C8 L1441 "it also means that documents that may damage your case"〕</small>
-* [ ] **暗礁 2：特权就完全不列**。特权只免**交出**不免**列入**——须入 Sch I Part 2、类别描述即可；漏列即清单不实。 <small style="opacity: 0.55">〔CL8 L40 "privileged documents must still be listed in the List of Documents"〕</small>
-* [ ] **暗礁 3：标签迷信**。贴 "without prejudice" 不创设保护，内容才是真正和解才算；反之真正和解信不贴标也受保护。 <small style="opacity: 0.55">〔CL8 L30 "the whole content of the document will be considered, irrespective of whether privilege was claimed"；CAP-C8 L886 "the contents of the document rather than the label"〕</small>
-* [ ] **暗礁 4：把"保密"当特权**。第三方保密交付不抗披露（Alfred Crompton）；保密已由 implied undertaking 兜底。 <small style="opacity: 0.55">〔CL8 L35 "this is insufficient to oppose discovery"；CAP-C8 L1186 "The confidentiality is already protected by the implied undertaking."〕</small>
-* [ ] **暗礁 5：擅自使用披露文件**。拿去报警、报 IRD、用于别案即 contempt；**先 release 后使用**。 <small style="opacity: 0.55">〔CAP-C8 L2020 "You cannot use the document to make a report of crime to the police"；CAP-C8 L2011 "so breach of the implied undertaking is a contempt of court."〕</small>
-* [ ] **暗礁 6：迟交 WS 想靠同意书私延**。O.38 r.2A 指定期明文排除 O.3 r.5(3)——私延无效，只能求法院方向。 <small style="opacity: 0.55">〔CL12R L48 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
-* [ ] **暗礁 7：把 specific discovery 当捕鱼竿**。用以试探可否新 plead 指控即 fishing expedition，不批；只为损毁对方信誉也不批。 <small style="opacity: 0.55">〔CL8 L50 "cannot be used to seek documents in order to see whether an allegation can be pleaded"〕</small>
-* [ ] **暗礁 8：原件副本混写**。描述不写 copy 即推定原件——查阅时拿不出原件就要澄清或改清单；寄出信件的原件入 Sch II、自备副本入 Sch I Part 1。 <small style="opacity: 0.55">〔CAP-C8 L628 "it will be presumed to be the original document"；CAP-C8 L700 "and that copy of the letter is still discoverable."〕</small>
-* [ ] **暗礁 9：睡过 21 日真伪争议窗**。逾窗即清单文件全数视为真确，盘问弹药自废。 <small style="opacity: 0.55">〔CL8 L45 "21 days after inspection, or 21 days after the time limited for inspection, whichever is later"〕</small>
-* [ ] **暗礁 10：临审才披露／迟交证据**。文件可不获接纳；或押后＋费用自负。 <small style="opacity: 0.55">〔CAP-C8 L1459 "late disclosure of the document may lead to the document not to be accepted by the court."〕</small>
-
-### 0I.4.2 Redaction（遮盖）边界：库内无明文登记
+#### 0I.4.2 Redaction（遮盖）边界：库内无明文登记
 
 实务中"相关文件中遮盖不相关／特权部分"的 redaction 边界，**本届 LG8 大纲、幻灯、字幕、Sample List、往届 LG8/LG12 材料与 Set 3 笔记均未涉及**（本轮 rg 全库仅在 LG7 字幕与凝结层索引出现该词，均非本主题规则）。如实登记：**库内无明文**，进 open 块 O-E2，不臆造规则。
 
-### 0I.4.3 Inadvertent inspection／误交特权文件的补救：材料覆盖范围
+#### 0I.4.3 Inadvertent inspection／误交特权文件的补救：材料覆盖范围
 
 库内材料只有两点：①大纲把"对方（纵未经同意）取得特权材料"列为 LPP 丧失途径之一，并括注 **subject to argument on inadvertent discovery**；②课堂以回收纸事故说明误交后果——特权丧失＋专业疏忽风险，并要求团队操作谨慎。**误交后的具体补救路径**（如 return／injunction／禁止使用之申请要件）在库内无明文，进 open 块 O-E3；可按 0D.4 先行预防（文件送出前的特权复核流程）。 <small style="opacity: 0.55">〔CL8 L40 "even without the knowledge or consent of the other party (subject to argument on inadvertent discovery)"〕〔CAP-C8 L1294 "your privilege will be lost by providing to the other party accidentally."；CAP-C8 L1300 "This is a typical case of professional negligence."〕</small>
 
 
 
-### 核对项目及缺口补救
+#### 核对项目及缺口补救
 
-**建模目的**：把“读过讲义”变成可检查的状态。法定条件见第3节；这里记录信息输入、闸门及失败后的反馈动作。
+**本表用途**：把「读过讲义」变成可逐项核对的清单。法定条件见 0C–0G；这里列出要核对的对象、要问的问题，以及不符合时怎么办。
 
-| 状态变量 | 检查闸门 | 未通过时的反馈 |
+| 核对对象 | 要核对的问题 | 不符合时怎么办 |
 | --- | --- | --- |
 | 材料控制 | 是否在占有保管权力范围 | 没有拥有权不等于无披露义务 |
 | 特权状态 | 是否应列出但反对提供 | 不要将列明与实际提供混为一谈 |
 | 证人状态 | 有statement是否仍需出庭 | 把出庭、采用及盘问安排列为独立检查 |
 | 专家状态 | 是否获许可且资格与问题适配 | 不能靠聘用专家自行制造可接纳性 |
 
-**办案全周期控制链（2026-10-10 增补）**：案件状态 → 触发事实 → 审查要点 → 申请行动 → 程序制裁反馈 → 救济申请（Relief）。与 [§0B.1 证据准备全流程一览](#0B.1%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E5%85%A8%E6%B5%81%E7%A8%8B%E4%B8%80%E8%A7%88%EF%BC%9A%E4%BB%8E%E8%AF%89%E7%AD%94%E7%BB%88%E7%BB%93%E5%88%B0%E8%AF%81%E6%8D%AE%E9%BD%90%E5%A4%87%EF%BC%88Evidence%20Preparation%20Progression%EF%BC%89) 相互对应；每行后果归并 [§0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。
+**办案全周期控制链（2026-10-10 增补）**：案件状态 → 触发事实 → 审查要点 → 申请行动 → 程序制裁反馈 → 救济申请（Relief）。与 [0B.1 证据准备全流程一览](#0B.1%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E5%85%A8%E6%B5%81%E7%A8%8B%E4%B8%80%E8%A7%88%EF%BC%9A%E4%BB%8E%E8%AF%89%E7%AD%94%E7%BB%88%E7%BB%93%E5%88%B0%E8%AF%81%E6%8D%AE%E9%BD%90%E5%A4%87%EF%BC%88Evidence%20Preparation%20Progression%EF%BC%89) 相互对应；每行后果归并 [0J 后果链总表](#0J.2%20%E7%8E%AF%E8%8A%82%20%C3%97%20%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%20%C3%97%20%E4%BE%9D%E6%8D%AE%EF%BC%9A%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8)。
 
-| 状态变量 | 触发事实（输入信号） | 决策点 | 行动 | 反馈（制裁） | 补救（relief） |
+| 核对对象 | 触发事实 | 要决定的问题 | 应做的事 | 不做的后果（制裁） | 补救（relief） |
 | --- | --- | --- | --- | --- | --- |
-| **L：清单台账**（14 日死线、Sch 分类、原件/副本标注） | 死线逼近而检索未完；新文件到手 | 先交后补还是申请延期？ | 检索按"possession/custody/power"三态做全；清单按 0C.4 逐栏 | 漏列被对方 Form 27 逼签＋unless 暴露。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> | supplemental list 即补；已 unless 化走 O.2 r.5（→LG15 卡） |
+| **L：清单台账**（14 日期限、Sch 分类、原件/副本标注） | 期限将届而检索未完；新文件到手 | 先交后补还是申请延期？ | 检索按"possession/custody/power"三态做全；清单按 0C.4 逐栏 | 漏列被对方 Form 27 逼签＋unless 暴露。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> | supplemental list 即补；已 unless 化走 O.2 r.5（→LG15 卡） |
 | **P：特权审查**（Sch I Part 2 类别） | 特权主张被挑战；误交对方 | 类别是否成立？waiver 风险多大？ | 按 0D.1 四类逐个文件定档；送出前复核 | 夸大被挑战→费用；庭上故意使用→同一事项 waiver。 <small style="opacity: 0.55">〔CL8 L35 "Deliberately using privileged material in Court will cause the loss of LPP on that material"〕</small> | inadvertent discovery 之争（库内无明文→open O-E3）；事前流程预防 |
 | **U：使用合规**（implied undertaking） | 想把披露文件用于别案／举报 | open court 失效还是 release？ | 先查 r.14A 三形态；否则传票申请 release | 擅自使用即 contempt。 <small style="opacity: 0.55">〔CAP-C8 L2011 "so breach of the implied undertaking is a contempt of court."〕</small> | release 须 cogent reasons＋special circumstances。 <small style="opacity: 0.55">〔CL8 L60 "must show cogent and persuasive reasons and special circumstances"〕</small> |
 | **W：证人链**（WS 交换期、SoT、出庭安排） | 交换期将到而陈述未成；证人不配合 | 求同意、求许可，还是 subpoena？ | 按 0J.1 形式要件定稿；迟交即备草稿＋迟因誓章 | 不得传唤（r.2A(10)）／O.32 r.11B 制裁。 <small style="opacity: 0.55">〔CL12R L84 "he shall not be entitled to adduce evidence to which the direction related without the leave of the Court"〕</small> | 许可权衡：公共利益 vs 损害；set down 后极难 |
 | **X：专家链**（live issue、许可、独立性） | 技术争点浮现；对方申报 SJE | 自有专家还是同意 SJE？ | PD 5.2 §20 三项申报（专业领域、专家姓名、精确争点）；守则＋SoT＋37C 声明齐备 | 未许可不得援引（r.36）。 <small style="opacity: 0.55">〔CL12R L368 "Except with the leave of the Court or where all parties agree, no expert evidence may be adduced"〕</small> | 反驳 SJE 须非 fanciful（0K.5）；越界段落可剔除 |
 
-**四类常见实务失误（重点防范）**：(1) 把"不相关/不在手"当特权问题讨论——先 discoverable 后 privilege（字幕口径）；(2) 把 Sch I Part 2 当"不列清单"；(3) 把 WS 当证据本身——未到庭不采纳；(4) 把聘专家当获许可——leave 是独立闸。 <small style="opacity: 0.55">〔CAP-C8 L865 "they are not discoverable in the first place"〕〔CL8 L40 "privileged documents must still be listed"〕〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕〔CL12 L68 "The Court’s leave is required to adduce expert evidence."〕</small>
+**四类常见实务失误（重点防范）**：(1) 把"不相关/不在手"当特权问题讨论——先 discoverable 后 privilege（字幕说法）；(2) 把 Sch I Part 2 当"不列清单"；(3) 把 WS 当证据本身——未到庭不采纳；(4) 把聘专家当获许可——leave 是独立闸。 <small style="opacity: 0.55">〔CAP-C8 L865 "they are not discoverable in the first place"〕〔CL8 L40 "privileged documents must still be listed"〕〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕〔CL12 L68 "The Court’s leave is required to adduce expert evidence."〕</small>
 
 ## 0J. 程序失误及其后果
 
-**此时案件处在什么状态？** 不是每一步都会按时做完——本节回答"没做会怎样、对方会怎么利用、还有没有回头路"。**本节在干嘛？** 0J.1 按违规形态对应制裁路径；0J.2 的后果链总表按"环节 × 不做后果 × 依据"一站查清，正文各环节末尾的"总表索引"行号直接跳到本表。**和谁区分？** unless order 的形式要件、自动生效与 relief 十因素的主体规则在 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)，本节只作接口与本环节适用对照。
+**所处阶段**： 不是每一步都会按时做完——本节回答"没做会怎样、对方会怎么利用、还有没有回头路"。**本节内容**： 0J.1 按违规形态对应制裁路径；0J.2 的后果链总表按"环节 × 不做后果 × 依据"集中查阅，正文各环节末尾的"总表索引"行号直接跳到本表。**易混淆的程序**： unless order 的形式要件、自动生效与 relief 十因素的主体规则在 CO11 卡，本节只作衔接与本环节适用对照。
 
 ### 0J.1 披露违规的制裁（交叉 LG15 卡）
 
-> 本卡范围是**证据准备环节的违规形态**；unless order 的形式要件（O.42 r.2(1)＋PD 16.5）、自动生效（O.2 r.4）、relief 十四日窗与十因素（O.2 r.5）的**主体规则在 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md) 0E**，此处只作接口登记与本环节适用对照，不复制。
+> 本卡范围是**证据准备环节的违规形态**；unless order 的形式要件（O.42 r.2(1)＋PD 16.5）、自动生效（O.2 r.4）、relief 十四日窗与十因素（O.2 r.5）的**主体规则在 CO11 卡 0E**，此处只作衔接登记与本环节适用对照，不复制。
 
 ### 0J.1.1 本环节违规形态 → 制裁路径对照
 
@@ -987,21 +1655,21 @@ flowchart TD
 | 不遵 WS 交换方向 | 非经许可不得援引该证据；可被禁传证人、判费用，重则剔除 claim/defence | O.38 r.2A(10)；O.32 r.11B；*Chow Kwok Fai* | <small style="opacity: 0.55">〔CL12R L84 "he shall not be entitled to adduce evidence to which the direction related without the leave of the Court"；CL12 L96 "may result in an order barring that party from calling witnesses, or an order for costs, or worse still, striking out of his claim/defence"〕</small> |
 | 擅自使用披露文件 | implied undertaking 违反即 contempt（committal 程序） | 普通法 | <small style="opacity: 0.55">〔CAP-C8 L2011 "so breach of the implied undertaking is a contempt of court."〕</small> |
 
-### 0J.1.2 unless order 接口（三段式，详见 LG15 卡）
+### 0J.1.2 unless order 衔接（三段式，详见 LG15 卡）
 
-1. **作出／下达（Making of Order）**：法院作命令可载明不遵后果（O.1B r.1(3)）；CMS 后除特殊情况**须**载后果（O.32 r.11B(2)）——本环节的披露／WS 期限均属可被 unless 化的"方向"。
-2. **生效**：逾期不遵，制裁**自动即时生效**，对方无需再申请（O.2 r.4）。
-3. **救济**：唯一回头路：违后 **14 日**内传票＋誓章申请 relief from sanction（O.2 r.5 十因素）；逾期仍有延展裁量但加背延迟因素。
-以上三段的逐条引注与程序流转在 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md) 0E.1–0E.4；本卡 0J 行 1/4/5 的"制裁暴露"均回到该回路。
+1. **作出／下达（Making of Order）**：法院作命令可载明不遵后果（O.1B r.1(3)）；CMS 后除特殊情况**须**载后果（O.32 r.11B(2)）——本环节的披露／WS 期限均属可被 unless 化的"方向"。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG11 L135 "O1B, O.2 rr.4&5, O.3 r.5, O.25, O.32, O.42"〕</small></small>
+2. **生效**：逾期不遵，制裁**自动即时生效**，对方无需再申请（O.2 r.4）。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG11 L681 "takes effect automatically and immediately upon default"〕</small></small>
+3. **救济**：唯一回头路：违后 **14 日**内传票＋誓章申请 relief from sanction（O.2 r.5 十因素）；逾期仍有延展裁量但加背延迟因素。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG11 L683 "be made within 14 days of the failure"〕</small></small>
+以上三段的逐条引注与程序流转在 CO11 卡 0E.1–0E.4；本卡 0J 行 1/4/5 的"制裁暴露"均回到该回路。
 
 ### 0J.1.3 与本卡时限的衔接提示（实务推演）
 
-披露面死线（14 日 LoD、4 日 r.10 回复、21 日真伪争议窗、28 日质问答复）在 CJR 诉讼文化转变（Change in Litigation Culture）与严苛制裁机制下不是软目标：**预见逾期先磋商／申请延期**（O.3 r.5 的三条延期途径，CO11 卡 0D），**不要**等对方 unless 化后再救——relief 常带 indemnity 讼费代价（CO11 卡 0E.3）。
+披露阶段的期限（14 日 LoD、4 日 r.10 回复、21 日真伪争议窗、28 日质问答复）在 CJR 诉讼文化转变（Change in Litigation Culture）与严苛制裁机制下不是软目标：**预见逾期先磋商／申请延期**（O.3 r.5 的三条延期途径，CO11 卡 0D），**不要**等对方 unless 化后再救——relief 常带 indemnity 讼费代价（CO11 卡 0E.3）。
 
 
 ### 0J.2 环节 × 不做后果 × 依据：后果链总表
 
-> 对应 §18.6"逆向后果"：本卡各程序环节"不做／做错会怎样"一站查清；正文各环节以"总表索引"回点本表行号。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利命令；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽。库内无明文者如实标注并进 open 块。
+> 对应主规范 §18.6（做错的后果）：本卡各程序环节"不做／做错会怎样"集中查阅；正文各环节以"总表索引"回点本表行号。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利命令；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽。库内无明文者如实标注并进 open 块。
 
 | # | 失误 | 后果及下一步 |
 | --- | --- | --- |
@@ -1012,17 +1680,19 @@ flowchart TD
 | 5 | 不答 interrogatories／披露命令：逾 28 日下限不答，或不遵披露命令 | 【制裁暴露】无命令质问：O.26 r.6(1) 制裁申请（剔除诉讼、登录判决），法院按一切情况定"just"（*Hui Sui Hop*）；有命令质问：r.6(2) contempt。披露命令层面：unless order 自动生效（→LG15 卡 0E）。【举证负担】反对者须在 14 日窗内申请（r.3(2)），证明无关或非必要。【救济门槛】特权异议以誓章提出（r.5(1)）；不足答案可被 F&BP（r.5(3)）。 <small style="opacity: 0.55">〔CL8 L80 "for sanctions (e.g. striking out an action, entering judgment)"；CL8 L80 "it may be cited for contempt"；CL8 L75 "has to apply to the Court within 14 days of the receipt of the interrogatories"；CL8 L80 "may take objection formally by way of an affidavit setting out the objection"〕</small> |
 | 6 | 未获许可援引专家证据：未申请 leave 或超许可范围用专家报告 | 【自动后果】O.38 r.36：除许可或各方同意外不得援引——报告进不了法庭。【制裁暴露】未获批先取证据，费用自担（PD 5.2 §20(2)，交叉 LG15 卡 0C 栏 G）；越界报告段落乃至全份可剔除（*Wong Hoi Fung*）；严重失职专家本人可被判付对方费用（*Philips v Symes*）、可被诉（*Jones v Kaney*）。【举证负担】live issue＋fair and proportionate＋necessary/relevant/probative 三重说服。【救济门槛】迟申请适用与 WS 相同权衡；人数与 SJE 由法院按 r.4/r.4A 控制。 <small style="opacity: 0.55">〔CL12R L368 "Except with the leave of the Court or where all parties agree, no expert evidence may be adduced"；CL12 L178 "the offending paragraphs (or even the whole report) can be struck out"；CL12 L152 "Expert evidence is required to resolve a live issue between the parties"〕</small> |
 | 7 | 拒绝查阅／不交副本：列入 Sch I Part 1 却拒绝查阅 | 【制裁暴露】对方向法院申请查阅命令（O.24 r.11）；违令即 contempt、committal 程序。【举证负担】拒绝方须交代合法反对基础（如特权——但特权文件本应在 Part 2）。【救济门槛】以 r.11 命令化解；实务九成九案件以 r.11A 副本处理。 <small style="opacity: 0.55">〔CL8 L45 "If inspection is refused, then the other party can apply to Court"；CAP-C8 L1519 "any further breach of the order will be a contempt of court and subject to the committal proceedings to be commenced."〕</small> |
-| 8 | 真伪争议逾窗：未在 21 日窗内争清单文件真伪 | 【自动后果】视为承认清单文件为真（O.27 r.4）——盘问弹药自废。【救济门槛】可申延期（课堂口径），但须解释；争议须**明示**（pleadings 或通知）。 <small style="opacity: 0.55">〔CL8 L45 "21 days after inspection, or 21 days after the time limited for inspection, whichever is later"；CAP-C8 L1633 "you need to spell it out to let other parties know you are disputing the authenticity."〕</small> |
+| 8 | 真伪争议逾窗：未在 21 日窗内争清单文件真伪 | 【自动后果】视为承认清单文件为真（O.27 r.4）——也就失去在审讯中质疑其真伪的机会。【救济门槛】可申延期（课堂讲法），但须解释；争议须**明示**（pleadings 或通知）。 <small style="opacity: 0.55">〔CL8 L45 "21 days after inspection, or 21 days after the time limited for inspection, whichever is later"；CAP-C8 L1633 "you need to spell it out to let other parties know you are disputing the authenticity."〕</small> |
 | 9 | 持续义务违反（迟披露）：文件早已在手，临审才披露 | 【制裁暴露】文件可不获接纳；或押后审理＋由披露方付对方费用（课堂警告）。【举证负担】须解释迟延并求许可。【救济门槛】发现即补 supplemental list——越早越轻。 <small style="opacity: 0.55">〔CAP-C8 L1459 "late disclosure of the document may lead to the document not to be accepted by the court."；CL8 L40 "has a continuous duty to discover documents. This"〕</small> |
 | 10 | 误用 subpoena duces tecum 替代披露：以传召令绕过第三方披露程序 | 【制裁暴露】门槛严于 specific discovery，须特定文件；法院倾向第三方披露（inter partes），对方可申请撤销 subpoena。【举证负担】申请人须说明文件特定性与必要性。【救济门槛】改走 HCO s.42／O.24 r.7A 第三方披露。 <small style="opacity: 0.55">〔CL8 L70 "more stringent than a specific discovery application"；CAP-C8 L2260 "the court would ask you to use the third party discovery instead of issuing the subpoena"〕</small> |
 
-**使用口径**：任务书点名四行——**行 1（不交换清单）、行 2（夸大特权）、行 3（擅自使用披露文件）、行 4（迟交 WS）**——与 0M 暗礁 1/2/5/6 互为表里；各行回到正文 0C–0L 对应小节展开。
+**使用说法**：任务书点名四行——**行 1（不交换清单）、行 2（夸大特权）、行 3（擅自使用披露文件）、行 4（迟交 WS）**——与 0M 常见错误 1/2/5/6 互为表里；各行回到正文 0C–0L 对应小节展开。
 
-## 0K. SG 实务应用与导师口径
+## 0K. SG 实务应用与导师讲法
 
-**本届 SG09 完整应用：** [Hogwarts Q4](../../01%20SG/SG09%20Civil%20Procedure%202%20%28Knowledge%29/04%20Question%204%20-%20Summary%20Judgment%20and%20Discovery.md)。
+**本届 SG10 完整应用：** Q1 · Q3。
 
-**此时案件处在什么状态？** 知识齐备，要接到本届 SG 的具体题目上。**本节在干嘛？** 0K.1 承接 SG06 的披露题（Norman 传真、Gary 法律意见、Joey 信逐项判断特权与披露），0K.2 对照 SG07 的誓章起草，把规则变成答题步骤与导师红线。**怎么用？** 规则主述仍在 0B–0J；本节是应用层，答题细节以链接的完整答案文件为准。
+**本届 SG09 完整应用：** Hogwarts Q4。
+
+**所处阶段**： 知识齐备，要接到本届 SG 的具体题目上。**本节内容**： 0K.1 承接 SG06 的披露题（Norman 传真、Gary 法律意见、Joey 信逐项判断特权与披露），0K.2 对照 SG07 的誓章起草；0K.3–0K.5 把 SG04、SG09、SG10 的导师讲法指回 0C、0F、0G。**怎么用？** 规则正文仍在 0B–0J；本节只保留题目上的应用和存疑，不把规则留在链接里。
 
 ### 0K.1 SG06：Discovery Timeline & Specific Discovery（文件清单交换、Specific Discovery 传票与争议裁决）
 
@@ -1030,11 +1700,11 @@ flowchart TD
 - **文件隐匿与特定文件索要僵局**：原告或被告在文件清单（Form 26）中遗漏关键交易记录、电子通讯记录或内部账簿，对方依据线索主张其管有且相关，申请 Specific Discovery under O.24 r.7。
 - **核心争议**：申请文件是否属于 Peruvian Guano 相关性范畴；被申请人辩称「文件已销毁/不存在」或「主张法律专业特权 LPP」之审查。
 
-#### 2. 答题/起草要件映射与操作落点
+#### 2. 答题/起草要件映射与操作位置
 - **Specific Discovery 传票与誓章起草**：
-  1. 准确列明索要的特定文件或文件类别（Class of documents）；
-  2. 誓章阐明有坚实理由相信对方曾经或现在管有该文件（Prima facie evidence that documents exist in D's possession）；
-  3. 阐明该文件对公正审讯之必要性（Necessary for fair disposal of the cause）。
+ 1. 准确列明索要的特定文件或文件类别（Class of documents）；
+ 2. 誓章阐明有坚实理由相信对方曾经或现在管有该文件（Prima facie evidence that documents exist in D's possession）；
+ 3. 阐明该文件对公正审讯之必要性（Necessary for fair disposal of the cause）。
 - **SG06 本届课堂校准实录**：
 **Norman传真与Gary意见必须分别判断。** 技术调查先于求法律意见；现有事实不证明制作fax的dominant purpose为合理预期诉讼。pre-existing无特权文件不因发律师而变有特权。20Jun正本已毁须Schedule II交代实际日期及处置，现存非特权copy在Schedule I Part1；存于Gary案卷而在client power内也不排除。 <small style="opacity: 0.55">〔S6-AP L75 "fax to Sam on 20 June 2026"〕〔S6-L8 L30 "dominant purpose of existing or contemplated litigation"〕〔S6-L8 L35 "Any pre-existing, unprivileged document"〕〔S6-L8 L25 "the original is a document once in possession (Schedule II)"〕</small>
 
@@ -1042,13 +1712,13 @@ flowchart TD
 
 **Joey信**：WP标签不决定；实际拒绝停工、保险说法及威胁索损，未见真正协商交换，故本题主张公开可用。仍核上下文；若整条沟通确属真实和解，不能只为“显示不合理”而破WP，也不把普通索损威胁硬说成blackmail例外。 <small style="opacity: 0.55">〔S6-AP L113 "I see no ground for your demand"〕〔S6-L8 L30 "irrespective of whether privilege was claimed by marking"〕</small>
 
-[Question 2完整答案](../../01%20SG/SG06%20Civil%20Procedure%201/02%20Question%202%20-%20Sam,%20Default%20Judgment%20and%20Discovery.md) · [Question 4完整答案](../../01%20SG/SG06%20Civil%20Procedure%201/04%20Question%204%20-%20Vivian,%20Injunction%20and%20Without%20Prejudice.md) · [课堂任务与双时间轴](../../01%20SG/SG06%20Civil%20Procedure%201/00%20Classroom%20&%20Desk.md) · [Q2材料与法源](../../01%20SG/SG06%20Civil%20Procedure%201/02%20Question%202%20-%20Sam,%20Default%20Judgment%20and%20Discovery.md#%E6%9D%90%E6%96%99%E7%9F%A9%E9%98%B5%E4%B8%8E%E5%AE%9E%E9%99%85%E4%BD%BF%E7%94%A8) · [Q4材料与法源](../../01%20SG/SG06%20Civil%20Procedure%201/04%20Question%204%20-%20Vivian,%20Injunction%20and%20Without%20Prejudice.md#%E6%9D%90%E6%96%99%E7%9F%A9%E9%98%B5%E4%B8%8E%E5%AE%9E%E9%99%85%E4%BD%BF%E7%94%A8)
+Question 2完整答案 · Question 4完整答案 · 课堂任务与双时间轴 · Q2材料与法源 · Q4材料与法源
 
-本节为已入库本届AP的应用回流；规则主述仍在本卡既有深节。旧材料日期及历史快照保留，不把本节学习分析当导师反馈。
+本节为已入库本届AP的应用已并入；规则正文仍在本卡既有深节。旧材料日期及历史快照保留，不把本节学习分析当导师反馈。
 
 > **Exam / Drafting Formulation:** "The Applicant seeks specific discovery of [class] because the documents are necessary to resolve [pleaded issue]."
 
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
+#### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
 - **绝不发出「钓鱼式取证传票」（No Fishing Expedition）**：传票索要之文件必须有证据链依托，严禁笼统请求「所有与项目相关的内部电邮与会议记录」。
 
 ---
@@ -1061,181 +1731,64 @@ flowchart TD
 - **事实证人证据固化**：以第一人称起草证人陈述书（Witness Statement），叙述亲身经历事实，满足法庭直接主问之要求。
 - **专家指定与独立性**：专家证人对法庭负有超越指示委托人的压倒性职责（Overriding duty to the court）。
 
-#### 2. 答题/起草要件映射与操作落点
+#### 2. 答题/起草要件映射与操作位置
 - **证人陈述书结构规范**：
-  1. Title & Action Number;
-  2. 证人全名、地址、职业及与当事人关系；
-  3. 事实陈述（按严格时间先后排序，每一段仅叙述一个明确事实）；
-  4. 结尾包含真实声明（Statement of Truth）并由证人亲笔签字。
+ 1. Title & Action Number;
+ 2. 证人全名、地址、职业及与当事人关系；
+ 3. 事实陈述（按严格时间先后排序，每一段仅叙述一个明确事实）；
+ 4. 结尾包含真实声明（Statement of Truth）并由证人亲笔签字。
 - **SG 应用映射与练习精析（自原第 0O 节归拢）**：
 #### 0O.1 SG06（Civil Procedure 1，Knowledge，2026-10-29）：本卡最直接的知识型挂接
 
-- **定位**：SG06 主控明示本场为"民事诉讼程序实务研讨课（涵盖送达、缺席判决及**文件披露**）"，其核心讲义链接含本届 LG8 Discovery 大纲；该句原为2026-10-06历史状态，**2026-10-28作废**：本届AP已入库，四题16问已完整制作，要求课前书面准备但未列另行上传deadline——本卡 0B–0I（披露全线）即其披露部分的知识底座，0J 总表为其"违规后果"题型的断点清单。
-- **题型预告（课堂口径）**：2026-09-29 LG8 课堂末段即演上届知识卷真题——答辩送达日 → deemed close（28 日）→ LoD 死线（14 日）→ 公众假期顺延 → 问卷死线（28 日）的连环计算（详见 0C.3 时点算术）；此类"程序日历算术"正是知识卷的得分点，备考时把 0B.2 时限表当公式表用。 <small style="opacity: 0.55">〔CAP-C8 L2572 "28 days after the service of the defense."；CAP-C8 L2596 "So the next working day should be the 20th of February."〕</small>
-- **挂接入口**：[SG06 主控](../../01%20SG/SG06%20Civil%20Procedure%201/00%20Classroom%20&%20Desk.md)（AP 到货后按本卡 0C–0I 定位答案骨架）。
+- **定位**：SG06 主控明示本场为"民事诉讼程序实务研讨课（涵盖送达、缺席判决及**文件披露**）"，其核心讲义链接含本届 LG8 Discovery 大纲；该句原为2026-10-06历史状态，**2026-10-28作废**：本届AP已入库，四题16问已完整制作，要求课前书面准备但未列另行上传deadline——本卡 0B–0I（披露全线）即其披露部分的知识底座，0J 总表为其"违规后果"题型的出错环节清单。
+- **题型预告（课堂讲法）**：2026-09-29 LG8 课堂末段即演上届知识卷真题——答辩送达日 → deemed close（28 日）→ LoD 期限（14 日）→ 公众假期顺延 → 问卷期限（28 日）的连环计算（详见 0C.3 时点算术）；此类"程序日历算术"正是知识卷的得分点，备考时把 0B.2 时限表当公式表用。 <small style="opacity: 0.55">〔CAP-C8 L2572 "28 days after the service of the defense."；CAP-C8 L2596 "So the next working day should be the 20th of February."〕</small>
+- **挂接入口**：SG06 主控（AP 到货后按本卡 0C–0I 定位答案骨架）。
 
 #### 0O.2 SG3–SG5、SG7 的辐射用法
 
-| SG | 与本卡的接口 | 用法 |
+| SG | 与本卡的衔接 | 用法 |
 | --- | --- | --- |
 | SG03（2026-10-08 已上，SoC I Contract） | 争议事实分解 → 证据清单；SoC 中提及的文件已可被 r.10 索阅 | 起草时同步建"文件地图"：每个 pleaded fact 对应手上有／对方有／第三方有的文件（0B.4 路径图；0E.1 r.10）。 <small style="opacity: 0.55">〔CL8 L45 "which are referred to in the other party’s pleadings, affidavits, witness statements, or expert reports"〕</small> |
-| SG04（2026-10-15，SoC II Negligence） | 排期问卷 F 栏（证人）／G·H 栏（专家）申报——证人名单即盘问地图，专家申报三项（姓名／领域／精确争点）＋SJE 评审 | 交叉 [CO11 卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md) 0C 栏 F/G/H 与 0H.1 逐栏映射；本卡 0J.1／0K.2 给规则底座 |
+| SG04（2026-10-15，SoC II Negligence） | 排期问卷 F 栏（证人）／G·H 栏（专家）申报——证人名单即盘问地图，专家申报三项（姓名／领域／精确争点）＋SJE 评审 | 交叉 CO11 卡 0C 栏 F/G/H 与 0H.1 逐栏映射；本卡 0J.1／0K.2 给规则底座 |
 | SG05（2026-10-22，DCC Contract） | 抗辩／反诉后争议范围重定 → 披露范围跟着 pleadings 走（0C.2） | DCC 落笔前重跑 Peruvian Guano 四问（0C.7），确认披露范围未随新诉答漂移 |
 | SG07（2026-11-05，Affidavit & Order） | 誓章与 WS 的分界：中间程序用誓章（O.38 r.2 特别路径），审讯主证据用 WS＋出庭 | 起草案情誓章时区分"中间申请证据"与"审讯证据"（0J.1；往届学生稿对比仅参考）。 <small style="opacity: 0.55">〔OLD-SET3L12 L54 "Affidavit: evidence tendered by someone + certified by a person that it was true"·往届仅参考〕</small> |
 
-**使用纪律**：本届 SG 题面未到者只作辐射定位（§0 快照口径）；不得把往届 SG 案情代入本届。
+**使用纪律**：本届 SG 题面未到者只作辐射定位（§0 快照说法）；不得把往届 SG 案情代入本届。
 
 > **Exam / Drafting Formulation:** "The expert’s overriding duty is to assist the Court on matters within their expertise."
 
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
+#### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
 - **严禁代证人编造事实**：陈述书文字必须符合证人自身教育程度与用词习惯，严禁律师使用高度复杂的法律术语包装证人证言；若发现伪证，律师将面临严重职业纪律惩处。
 
-## 1. 第一性原理
+### 0K.3 SG04：专家许可、联合检验与问卷列名
 
-| 问题 | 比较方法 |
-| --- | --- |
-| 本阶段先控制什么风险？ | 申请人逐项把文件类别与争点、持有情况和必要性连起来，并选择侵扰较低的取证手段。 |
-| 对方怎样暴露错误？ | 答辩人可说明不持有、类别过宽或适用 privilege，并提出范围、查阅方式及保密的替代方案。 |
-| 两条相近程序如何区分？ | 文件清单交代材料存在及持有状况；witness statement 交代证人将作出的事实证言。 |
-| 如何把结果变成下一步？ | 继续补列新发现文件；遵守 implied undertaking，迟交及时申请 directions 或 leave |
+规则在 [0G.5.5](#0G.5.5%20%E4%B8%93%E5%AE%B6%E4%BC%9A%E8%AE%AE%E3%80%81%E8%81%94%E5%90%88%E5%A3%B0%E6%98%8E%E4%B8%8E%20SJE) 与 [0G.4.1](#0G.4.1%20%E4%BD%93%E7%B3%BB%E4%B8%8E%E6%96%87%E4%B9%A6%E8%A6%81%E6%B1%82)。黄色块三层都保留存疑：尽早申请许可（"induced" 疑为 adduced）；已封存的 T 恤不必强行同场联合检验，费用主体 company／client 存疑，且不推成通则；联合报告在各自报告之后，具体时点存疑。问卷列名是否等于必须传召，转写两个方向相反，存疑。split trial 与问卷协助义务不在本卡展开。 <small style="opacity: 0.55">〔SG4EX1 L177 "专家证据须经法庭许可或双方同意方可援引"〕〔SG4EX1 L179 "无必要安排两名专家同场联合检验"〕〔SG4EX1 L181 "联合报告属其后阶段的事"〕〔SG4EX1 L168 "there's no hard and fast rule"〕</small>
 
-## 2. 顺向推进
+### 0K.4 SG06 Q2 与 SG09：停止销毁、持续披露与 O.24 r.7
 
-| 步骤 | 参与者完成的工作 | 交接物 |
-| --- | --- | --- |
-| 确认目标 | 律师确认客户要取得的结果及当前程序状态。 | 行动范围 |
-| 核法律入口 | 按争点查 possession, custody or power，保留电子文件及证明资料 | 事实与权源清单 |
-| 选程序 | O.24 自动交换清单；可披露与可查阅不同，privilege 项按清单栏位处理 | 程序与期限记录 |
-| 准备材料 | 按对象及用途选 inspection、specific discovery、第三方／诉前披露或 interrogatories | 文书与支持证据 |
-| 检查对方立场 | 答辩人可说明不持有、类别过宽或适用 privilege，并提出范围、查阅方式及保密的替代方案。 | 异议和回应 |
-| 完成下一步骤 | 按 directions 交换 witness statements；expert evidence 先核 leave、问题范围和联合声明 | 送达记录、法院命令或已完成的步骤 |
-| 管理余项 | 继续补列新发现文件；遵守 implied undertaking，迟交及时申请 directions 或 leave | 更新后的时间表 |
-| 确认执行与补救 | 送单前分清列明、拒绝查阅与已不持有；提交专家材料前核 leave、声明及实际命令范围。 | 交接及待办记录 |
+SG06 Q2 第 3、4 点在 [0C.6](#0C.6%20%E6%8C%81%E7%BB%AD%E4%B9%89%E5%8A%A1%E4%B8%8E%E5%BE%8B%E5%B8%88%E8%81%8C%E8%B4%A3)：停止销毁、Peruvian Guano 含不利文件、特权仍列 part 2、已毁文件入 schedule 2（转写断续）。第 1、2 点是缺席判决与送达，不在本卡。SG09 Q3 的离港安排同在 0C.6：快递签署、尽早收集、告知持续披露义务。SG09 Q4 的 O.24 r.7 四步在 [0F.3](#0F.3%20%E5%87%BD%E4%BB%B6%E5%85%88%E8%A1%8C%E7%9A%84%E5%AE%9E%E5%8A%A1%E7%BA%AA%E5%BE%8B)：识别文件、相关性、存在、持有，然后先函后申请。Norman 传真、Gary 意见与 Joey 信仍在 0K.1。 <small style="opacity: 0.55">〔SG6Q2 L24 "不利文件同样须披露"〕〔SG9Q3 L21 "尽早向客户收集披露文件"〕〔SG9Q4 L21 "通常先致函要求，不成再申请"〕</small>
 
-## 3. 本届规则与操作边界
+### 0K.5 SG10 Q1 与 Q3：14 日清单、假期并列、SJE 存疑与新证人
 
-| 客户所求 / 核心规则节点 | 与本卡主制度的区别及操作边界 |
-| --- | --- |
-| 文件与证言 | 文件清单交代材料存在及持有状况；witness statement 交代证人将作出的事实证言。 |
-| 专家与事实 | 专家意见在许可范围内协助法院；事实证人陈述自己能够证明的事实。 |
-
-## 4. 办案流程控制与关键节点核查（Procedural Control & Case Verification）
-
-| 核对项 | 当事人如何核对 | 发现缺口后的行动 |
-| --- | --- | --- |
-| 以诉答界定范围 | 按争点查 possession, custody or power，保留电子文件及证明资料 | 申请人逐项把文件类别与争点、持有情况和必要性连起来，并选择侵扰较低的取证手段。 |
-| 取得材料 | 按对象及用途选 inspection、specific discovery、第三方／诉前披露或 interrogatories | 答辩人可说明不持有、类别过宽或适用 privilege，并提出范围、查阅方式及保密的替代方案。 |
-| 合规使用及补救 | 继续补列新发现文件；遵守 implied undertaking，迟交及时申请 directions 或 leave | 送单前分清列明、拒绝查阅与已不持有；提交专家材料前核 leave、声明及实际命令范围。 |
-
-## 5. 横向程序联动与机制衔接（Inter-Procedural Coordination & Interface）
-
-| 接口 | 两个程序如何衔接 |
-| --- | --- |
-| 文件与证言 | 文件清单交代材料存在及持有状况；witness statement 交代证人将作出的事实证言。 |
-| 专家与事实 | 专家意见在许可范围内协助法院；事实证人陈述自己能够证明的事实。 |
-| Pleadings ↔ 披露范围 | 诉答一改，Peruvian Guano 四问要重跑；乱 plead 构造不了相关性；*Allington Investments*：经分析不相关的 averment 不支撑 specific discovery；诉答规则→[CO04-05 卡](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)。 <small style="opacity: 0.55">〔CL8 L50 "no specific discovery is allowed based on that plea"〕</small> |
-| 排期问卷 ↔ 证人／专家申报 | 问卷 F/G/H 栏申报即 WS 与专家方向的起点，晚申报天然低分；证人名单与交换时表在问卷；专家申报三项（领域／姓名／精确争点）；逐栏映射→LG15 卡 0C/0H.1。 <small style="opacity: 0.55">〔CL12 L92 "Parties are to name witnesses to be called in their respective timetabling questionnaires"〕〔CL12 L160 "The parties will first state their need to call expert evidence (and the identity of such expert) in the questionnaire"〕</small> |
-| 案件管理 ↔ 披露死线 | 14 日自动披露是默认值；实际案件常按管理命令定死线（范本即按 Master 命令）；范本 LoD 注明按 2021-11-23 案件管理命令；unless/relief→LG15 卡 0E。 <small style="opacity: 0.55">〔CL8D L16 "in compliance with the Case Management Directions of Master Liu dated 23rd November 2021"〕</small> |
-| 誓章 ↔ WS | 中间程序以誓章举证，审讯以 WS＋出庭；两套文书不可互替；O.38 r.2 特别路径；0J.1 WS ≠ 证据对照。 <small style="opacity: 0.55">〔CL15 L342 "Evidence by affidavit (O. 38, r. 2)"〕</small> |
-| Interrogatories ↔ WS／F&BP | 质问书取"whole story"（强制）；WS 自愿；F&BP 补 pleadings 非证据；*Re Parfums YSL*；课堂分工。 <small style="opacity: 0.55">〔CL8 L75 "Information in a witness statement, if provided at all, is given voluntarily"〕〔CAP-C8 L2359 "The answer will become part of the evidence."〕</small> |
-| Discovery ↔ trial bundle | 披露完成度决定 bundle 内容；迟披露直接冲击 PTR 与审期；LG15 卡 0F；迟披露后果。 <small style="opacity: 0.55">〔CAP-C8 L1459 "late disclosure of the document may lead to the document not to be accepted by the court."〕</small> |
-| 第三方披露 ↔ 私隐／费用 | 向第三方取证不违私隐条例；但 Norwich 申请人付遵令费用；*Tse Lai Yin Lily*；费用。 <small style="opacity: 0.55">〔CL8 L65 "does not contravene the Personal Data (Privacy) Ordinance"〕〔CL8 L70 "the applicants for a Norwich Pharmacal order have to pay costs of the respondent"〕</small> |
-
-## 6. 目标倒推与实务应对策略（Goal-Driven Strategy & Strategic Remedies）
-
-| 客户目标 | 从目标倒推所需材料与行动 |
-| --- | --- |
-| 取得缺失证据 | 先确认文件是否由当事人控制；如由非当事人持有，另核适当权源与准入条件。 |
-| 把证据带入庭审 | 从审讯日倒排证人到庭、证言交换、专家许可和联合声明，并保留逾期补救时间。 |
-| 取得对方资料 | 先检查相关性与文件存在基础，再用specific discovery；不能进行fishing expedition。 |
-| 保护敏感材料 | 分清保密、without prejudice与法律专业特权；仅保密不当然产生特权。 |
-| 证明专业问题 | 说明expert evidence的必要性并获得permission；多找专家不一定提高效率或可接纳性。 |
-| 减少证人出庭 | 先看真实同意与审讯命令；单靠交换statement不能代替必要的出庭程序。 |
-| **A 拿到对方关键文件** | 副本到手 → r.11A／r.9 查阅 → 清单列明 → 补强：能识别走 specific discovery、不能走 F&B list → 函件先行；断环 1：直接传票不先函件→费用反咬（0F.3）；断环 2：誓章四要件缺一→申请被驳。对策：函件指明文件＋誓章备齐相关/存在/持有/必要；0F；0J 行 5。 <small style="opacity: 0.55">〔CAP-C8 L1801 "I won't say that it's mandatory, but generally speaking, you should do so."〕</small> |
-| **B 守住己方敏感文件** | 文件不交出 → 特权成立 → 正确入 Sch I Part 2 → 类别描述 → 不被挑战；断环 1：保密误当特权（0D.1）；断环 2：庭上故意使用→同一事项 waiver；断环 3：误交对方→inadvertent 之争（库内无明文）。对策：送出前特权复核流程；0D；0J 行 2。 <small style="opacity: 0.55">〔CL8 L35 "this is insufficient to oppose discovery"〕</small> |
-| **C 证据链完整上庭** | 证人出庭采纳 → WS 已按时交换＋SoT → 专家已获 leave＋37C 声明 → 报告已交换；断环 1：WS 期私延无效（0J.1）；断环 2：证人不到庭即陈述不看；断环 3：专家未许可即不得援引。对策：死线倒排＋出庭确认清单；0J/0K；0J 行 4/6。 <small style="opacity: 0.55">〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕</small> |
-| **D 防止披露文件外溢** | 文件只用在本案 → implied undertaking 合规 → 需他用时先 release；断环：把"诉讼里见过"当公开→contempt。对策：任何外用前先核 r.14A 失效情形，否则申请 release 并备 cogent reasons；0G；0J 行 3。 <small style="opacity: 0.55">〔CL8 L60 "must show cogent and persuasive reasons and special circumstances"〕</small> |
+Q1 的 14 日、O.18 r.20(1)(b) 与终结日 2 月 3 日在 [0C.3](#0C.3%20%E4%BD%95%E6%97%B6%E6%8A%AB%E9%9C%B2%EF%BC%9A14%20%E6%97%A5%E8%87%AA%E5%8A%A8%E4%BA%A4%E6%8D%A2%E4%B8%8E%E6%97%B6%E7%82%B9%E7%AE%97%E6%9C%AF)。假期有三份本届记载：LG8 字幕与 SG10 转录都说到 2 月 20 日；同题学习答案稿写 2 月 16 日。并列在 0C.3，本卡不作取舍。Q1 的 milestone 与延期申请不在本卡。Q3 的 SJE 矛盾与"不满不当然取得进一步专家证据"在 0G.5.5；新证人的第一份陈述、草稿与讼费在 0G.4.2。set-off 与 counterclaim 不在本卡。 <small style="opacity: 0.55">〔S10Q1 L18 "本案抗辩书 1 月 6 日提交，终结日 2 月 3 日"〕〔S10TR L131 "the next open day will be Friday, the 20th of February 2026"〕〔S10Q3 L19 "they can approach the expert unilaterally"〕〔S10Q3 L20 "其证人陈述是第一份而非 supplemental"〕</small>
 
 
-###### 0C. O.24 自动披露：范围、Peruvian Guano 口径与 List of Documents 结构（2026-10-10 深化）
 
-见 [现行章节](#0C.%20O.24%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%EF%BC%9A%E8%8C%83%E5%9B%B4%E3%80%81Peruvian%20Guano%20%E5%8F%A3%E5%BE%84%E4%B8%8E%20List%20of%20Documents%20%E7%BB%93%E6%9E%84)。
 
-###### 0J. 证人陈述（O.38 r.2A）：交换、迟交与庭上使用（2026-10-10 深化）
-
-见 [现行章节](#0G.4%20%E4%BA%8B%E5%AE%9E%E8%AF%81%E4%BA%BA%E9%99%88%E8%BF%B0%EF%BC%88Witness%20Statements%20under%20O.38%20r.2A%EF%BC%89)。
-
-###### 0K. 专家证据：许可、职责、Code of Conduct 与 SJE（2026-10-10 深化）
-
-见 [现行章节](#0G.5%20%E4%B8%93%E5%AE%B6%E8%AF%81%E6%8D%AE%EF%BC%88Expert%20Evidence%20under%20O.38%20r.36%20&%20PD%2018.3%EF%BC%89)。
-
-###### 0A. 证据取得、保护及进入审讯的完整路径
-
-见 [现行章节](#0B.%20%E8%AF%81%E6%8D%AE%E5%87%86%E5%A4%87%E6%80%BB%E6%A1%86%E6%9E%B6%EF%BC%9A%E4%B8%89%E5%A4%A7%E6%A0%B8%E5%BF%83%E6%94%AF%E6%9F%B1%E3%80%81%E6%97%B6%E5%BA%8F%E4%B8%BB%E5%B9%B2%E4%B8%8E%E7%A8%8B%E5%BA%8F%E6%8E%A8%E8%BF%9B)。
-
-###### 0Q. LG12完整课堂解释回流（2026-10-23）
-
-见 [现行章节](#0G.6%20%E8%AF%BE%E5%A0%82%E4%BE%8B%EF%BC%9A%E8%AF%81%E8%A8%80%E3%80%81%E4%B8%93%E5%AE%B6%E6%8C%87%E7%A4%BA%E4%B8%8E%E4%B8%BE%E8%AF%81%E9%A1%BA%E5%BA%8F)。
-
-###### 0A.1 先分清要取得的是文件、信息、证言还是意见
-
-见 [现行章节](#0B.4%20%E5%85%88%E5%88%86%E6%B8%85%E8%A6%81%E5%8F%96%E5%BE%97%E7%9A%84%E6%98%AF%E6%96%87%E4%BB%B6%E3%80%81%E4%BF%A1%E6%81%AF%E3%80%81%E8%AF%81%E8%A8%80%E8%BF%98%E6%98%AF%E6%84%8F%E8%A7%81)。
-
-###### 0A.2 一般discovery的四个实质判断
-
-见 [现行章节](#0C.7%20%E4%B8%80%E8%88%ACdiscovery%E7%9A%84%E5%9B%9B%E4%B8%AA%E5%AE%9E%E8%B4%A8%E5%88%A4%E6%96%AD)。
-
-###### 0A.3 List of Documents如何分类，出错后影响什么
-
-见 [现行章节](#0C.8%20List%20of%20Documents%E5%A6%82%E4%BD%95%E5%88%86%E7%B1%BB%EF%BC%8C%E5%87%BA%E9%94%99%E5%90%8E%E5%BD%B1%E5%93%8D%E4%BB%80%E4%B9%88)。
-
-###### 0A.4 三类保护不能混用
-
-见 [现行章节](#0D.7%20%E4%B8%89%E7%B1%BB%E4%BF%9D%E6%8A%A4%E4%B8%8D%E8%83%BD%E6%B7%B7%E7%94%A8)。
-
-###### 0A.5 对方说没有文件：specific discovery要怎样证明
-
-见 [现行章节](#0F.6%20%E5%AF%B9%E6%96%B9%E8%AF%B4%E6%B2%A1%E6%9C%89%E6%96%87%E4%BB%B6%EF%BC%9Aspecific%20discovery%E8%A6%81%E6%80%8E%E6%A0%B7%E8%AF%81%E6%98%8E)。
-
-###### 0A.7 文件已经拿到，仍不等于可以任意使用
-
-见 [现行章节](#0G.7%20%E6%96%87%E4%BB%B6%E5%B7%B2%E7%BB%8F%E6%8B%BF%E5%88%B0%EF%BC%8C%E4%BB%8D%E4%B8%8D%E7%AD%89%E4%BA%8E%E5%8F%AF%E4%BB%A5%E4%BB%BB%E6%84%8F%E4%BD%BF%E7%94%A8)。
-
-###### 0M. 攻防与暗礁：披露攻防十条与实务陷阱
-
-见 [现行章节](#0I.4%20%E5%AE%9E%E5%8A%A1%E6%A0%B8%E5%AF%B9%EF%BC%9A%E6%8A%AB%E9%9C%B2%E5%BC%82%E8%AE%AE%E4%B8%8E%E6%89%A7%E8%A1%8C)。
-
-###### 0M.1 暗礁十条
-
-见 [现行章节](#0I.4.1%20%E6%9A%97%E7%A4%81%E5%8D%81%E6%9D%A1)。
-
-###### 0M.2 Redaction（遮盖）边界：库内无明文登记
-
-见 [现行章节](#0I.4.2%20Redaction%EF%BC%88%E9%81%AE%E7%9B%96%EF%BC%89%E8%BE%B9%E7%95%8C%EF%BC%9A%E5%BA%93%E5%86%85%E6%97%A0%E6%98%8E%E6%96%87%E7%99%BB%E8%AE%B0)。
-
-###### 0M.3 Inadvertent inspection／误交特权文件的补救：材料覆盖范围
-
-见 [现行章节](#0I.4.3%20Inadvertent%20inspection%EF%BC%8F%E8%AF%AF%E4%BA%A4%E7%89%B9%E6%9D%83%E6%96%87%E4%BB%B6%E7%9A%84%E8%A1%A5%E6%95%91%EF%BC%9A%E6%9D%90%E6%96%99%E8%A6%86%E7%9B%96%E8%8C%83%E5%9B%B4)。
-
-###### 0L. 披露违规的制裁（交叉 LG15 卡）
-
-见 [现行章节](#0J.1%20%E6%8A%AB%E9%9C%B2%E8%BF%9D%E8%A7%84%E7%9A%84%E5%88%B6%E8%A3%81%EF%BC%88%E4%BA%A4%E5%8F%89%20LG15%20%E5%8D%A1%EF%BC%89)。
-
-###### 0L.1 本环节违规形态 → 制裁路径对照
-
-见 [现行章节](#0J.1.1%20%E6%9C%AC%E7%8E%AF%E8%8A%82%E8%BF%9D%E8%A7%84%E5%BD%A2%E6%80%81%20%E2%86%92%20%E5%88%B6%E8%A3%81%E8%B7%AF%E5%BE%84%E5%AF%B9%E7%85%A7)。
-
-###### 0L.2 unless order 接口（三段式，详见 LG15 卡）
-
-见 [现行章节](#0J.1.2%20unless%20order%20%E6%8E%A5%E5%8F%A3%EF%BC%88%E4%B8%89%E6%AE%B5%E5%BC%8F%EF%BC%8C%E8%AF%A6%E8%A7%81%20LG15%20%E5%8D%A1%EF%BC%89)。
-
-###### 0L.3 与本卡时限的衔接提示（实务推演）
-
-见 [现行章节](#0J.1.3%20%E4%B8%8E%E6%9C%AC%E5%8D%A1%E6%97%B6%E9%99%90%E7%9A%84%E8%A1%94%E6%8E%A5%E6%8F%90%E7%A4%BA%EF%BC%88%E5%AE%9E%E5%8A%A1%E6%8E%A8%E6%BC%94%EF%BC%89)。
-
+<!-- 2026-12-09：以下为旧章节号跳转桩，供外部旧链接解析（README、SG Desk、Master Archive 等仍指向这些锚点）；熔合时被误删，审计后自备份恢复。 -->
 <!-- === AUDIT_ZONE_START (DO NOT SEND BELOW THIS LINE TO GPT) === -->
 > [!abstract]- 审计留痕：材料矩阵、待核事项与历史修订记录
 > 
+
+> **2026-12-09 链接修复。** 熔合会话把文末 19 个「###### 旧节号 → 见现行章节」跳转桩随旧骨架一并删除，导致 README、SG06/SG09 Desk、Master Archive 等 10 处外部链接锚点失效；已自改前备份原样恢复（目标锚点经 check_one 核验全部可解析）。
+> 
+> **2026-12-09 审计修正（独立只读审计后由编排者修正，审计报告见 _workspace/backup-2026-12-09-civil-condensation-rebuild/audits/）。** 0C.3 引注 S10Q1 L346（位于该文件已撤回块内）→ S10Q1 L99 现行段；「不能笼统改为 2 月 20 日」→「宜在 2 月 16 日前送达，O.3 r.4 的顺延不当然适用」；转录回查句「17、18、19 日为农历新年假期」→「17 日为农历新年假期（转录未逐日说出 18、19 日）」；图例 OLD-MS25 显示名 Comment Sheet→Mark Sheet。
+> 
+> 
+> **2026-12-13 用语清理。** 框架词节名（第一性原理、控制闸门、顺向推进、反馈机制、横向联动、建模闸门表）与压缩标签（暗礁、红线、铁律、死穴、打法、武器、弹药、兜底、黄金、死线等）改为白话描述，同名锚点全库同步；无出处的速查行标「待核」。见 `_workspace/backup-2026-12-13-plain-language/`，改前备份同目录。
+>
+> **2026-12-11 收尾。** 新增往届知识卷讲评补读 10 条（并入 0C.9）；自造词 2 处改写。见 `_workspace/backup-2026-12-11-condensation-finish/CHANGELOG.md`，改前备份同目录。
+>
 > **2026-11-15 修订（可读性重构：接通逻辑断头路＋还原制度真实功能＋清除伪黑话）。** ①20 个主节新增三问式导语（0C 清单不是证据、列出≠给你看；0D 保密≠特权、免交不免列；0G 拿文件之日即受 implied undertaking 限制；0G.4 WS≠誓章、未交换不得传唤等），原导语合并保留；②清除「母题/三件套/三渠道/三层判断/制裁谱系/流转全景」等黑话（14 处命中全量处理）；③改后自锚断链 0，全库入站锚经扫描无外部引用；④引注守恒 496→513，旧引注逐条比对 0 缺失。改名 7 条：`0B.1 证据准备程序流转全景：… → 0B.1 证据准备全流程一览：…`；`0B.2 文书链与时限链一览（披露面时限记忆） → 0B.2 每一步交什么文书、期限几天（披露面时限）`；`0B.3 证据三件套的分工（文件／证言／意见） → 0B.3 三类证据的分工：文件（documents）／证言（witness statements）／专家意见（expert reports）`；`0D.2 Without prejudice 的三层判断与例外 → 0D.2 Without prejudice 保护的判断层次与例外`；`0H. 申请与操作工程：文书、送达和期限 → 0H. 实务操作清单：文书、送达与时限倒排`；`0J.1 披露违规的制裁谱系（交叉 LG15 卡） → 0J.1 披露违规的制裁（交叉 LG15 卡）`；`0L. 披露违规的制裁谱系（交叉 LG15 卡） → 0L. 披露违规的制裁（交叉 LG15 卡）（重定向存根）`。门禁：cite_check error 0／warn 33（与基线持平）；check_one non-ok 0（改前 1，本轮修复既有坏自锚后改善）。备份：`_workspace/backup-2026-11-15-co-readable-batch/`。
 >
 > **本轮修订**：按现行节号统一正文及跳转标签，归并高阶模型表，补全程序行动句，并将原引注移至段末、列表项末或相应单元格末。
@@ -1249,19 +1802,19 @@ flowchart TD
 > | 辐射 | 对应课程及用途 |
 > |---|---|
 > | LG | 主辐射LG8、LG12；接口LG4争议范围、LG7申请、LG15审讯准备 |
-> | SG03 | [工作台](../../01%20SG/SG03%20Drafting%20SoC%20I%20-%20Contract/02%20Exercise%202%20-%20Statement%20of%20Claim%20&%20Case%20Analysis.md)；把争议事实分解为证据清单；材料状态：本届AP已见 |
-> | SG04 | [工作台](../../01%20SG/SG04%20Drafting%20SoC%20II%20-%20Negligence/00%20Classroom%20&%20Desk.md)；疏忽案责任与损失证据；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
-> | SG05 | [工作台](../../01%20SG/SG05%20Drafting%20DCC%20-%20Contract/00%20Classroom%20&%20Desk.md)；抗辩后确定争议和证据；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
-> | SG06 | [工作台](../../01%20SG/SG06%20Civil%20Procedure%201/00%20Classroom%20&%20Desk.md)；披露和程序工具应用；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
-> | SG07 | [工作台](../../01%20SG/SG07%20Drafting%20Affidavit%20and%20Order%20%28Affirmation%20of%20Service%29/00%20Classroom%20&%20Desk.md)；誓章的事实与证据边界；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
+> | SG03 | 工作台；把争议事实分解为证据清单；材料状态：本届AP已见 |
+> | SG04 | 工作台；疏忽案责任与损失证据；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
+> | SG05 | 工作台；抗辩后确定争议和证据；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
+> | SG06 | 工作台；披露和程序工具应用；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
+> | SG07 | 工作台；誓章的事实与证据边界；材料状态：2026-10-28本届SG06 AP四题16问已核齐；完整答案与新增应用见本卡末（SG09状态另列） |
 > 
 > **底层材料快照**：本届Discovery讲义、课件和List of Documents范本已见；LG12本届日期讲义及Reference Material、Batch C已见，但LG12仍在99且页眉旧年。没有把完整专家报告、实际证人出庭和后续SG答疑视为齐全。
 > 
 > | 已到源文 | 版本和用途 |
 > |---|---|
-> | [LG8 Discovery](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG8%EF%BC%9A%20Discovery/LG8%20Discovery%20Lecture%20Outline.md) | 本届发布／2026-27；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
-> | [LG12 证人陈述与专家](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG12%20Witness%20Statements%20and%20Expert%20Reports/LG12%20-%20Witness%20Statements%20and%20Expert%20Reports.md) | 本届2026授课日期；内页仍写2025-2026；尚在99镜像；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
-> | [LG4 Pleadings](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG4%20-%20Pleadings.md) | 本届发布／2026-27；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
+> | LG8 Discovery | 本届发布／2026-27；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
+> | LG12 证人陈述与专家 | 本届2026授课日期；内页仍写2025-2026；尚在99镜像；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
+> | LG4 Pleadings | 本届发布／2026-27；本卡按所选段落核引，不以文件存在宣称全部法源/课堂补充已核完。 |
 > 
 > **总体判断**：书面讲义可支撑下列规则和体系，但本届材料链不视为全齐。具体缺口列在末尾open块；未发本届SG题面只登记辐射用途，不套用往届案情。
 > 
@@ -1289,10 +1842,10 @@ flowchart TD
 > 
 > ## 7. 既有卡片关系和使用方法
 > 
-> **本轮新增接口**：[Pleadings与诉讼文书体系 本届增补（已并入 LG04-05 主卡）](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)；[案件管理与审讯组织体系](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)。先看相邻体系的边界，再回本卡规则表核查。
+> **本轮新增接口**：Pleadings与诉讼文书体系 本届增补（已并入 LG04-05 主卡）；案件管理与审讯组织体系。先看相邻体系的边界，再回本卡规则表核查。
 > 
 > **已有节点**：
-> - [CO04–05–10 诉答、抗辩、反申索与第三方程序主卡](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)：仅作已有脉络与原未决的入口；本卡法律规则仍由图例中的底层材料承重。
+> - CO04–05–10 诉答、抗辩、反申索与第三方程序主卡：仅作已有脉络与原未决的入口；本卡法律规则仍由图例中的底层材料承重。
 > - [LG07\] Drafting Summonses, Interlocutory Applications, Orders & Security for Costs\](%5BLG07%5D%20Drafting%20Summonses%2C%20Interlocutory%20Applications%2C%20Orders%20%26%20Security%20for%20Costs.m](%5BCO07%5D%20Drafting%20Summonses,%20Interlocutory%20Applications,%20Orders%20&%20Security%20for%20Costs.md)：仅作已有脉络与原未决的入口；本卡法律规则仍由图例中的底层材料承重。
 > 
 > **SG练习使用**：先明确本届题面与客户角色，再在第3节定位所需规则；把未知事实列成取指示问题；沿顺向模型定步骤，按控制表找缺失输入；最后用逆向表比较至少两个可能工具。相关SG尚无本届题面时，这套方法只用于制度练习。
@@ -1313,25 +1866,6 @@ flowchart TD
 > **标签不创造without-prejudice保护。** 要看整份通信内容是否真正为了和解谈判，不能仅靠信头。（根据字幕：PCLL8010 LG8 PT，00:34:57–00:35:26；〔CAP-C8 L886 "the contents of the document rather than the label"〕） 已对照本届LG8第14段：〔WC8 L30 "negotiations genuinely aimed at settlement of a dispute"〕。留在文件清单中的事实、是否列出与能否要求inspection须分别判断；不因标签直接推断保密后果。
 > 
 > 
-> <!-- BEGIN:open -->
-> ### ❓ 制作时未齐的材料与待核事项
-> - LG12课堂口头补充、具体专家指示及全部SG后续题面未齐；只用讲义中可核的制度范围。
-> - Discovery PDF阅读版按整页长行转换；行号引用同时应回原PDF相应页看完整条件。
-> - 没有对本次未读取的原医疗/技术报告或每份判例作内容断言；具体报告和判例要旨仍须原件核查。
-> - 未来新讲义、修订稿、课堂答疑及本届SG题面到货时，按本卡已登记来源定位补丁；不可用“本届”目录名消解原件内的学年或版本差异。
-> 
-> - **【O-E1｜2026-10-23更新】** LG12本地FT替代字幕已全文消化，原“未授课／无字幕”状态撤回。仍未核Moodle是否另有PT实录／后续教师更正；会话已过期，现有浏览器接口超时。此缺口影响新增平台材料完整性，不影响已读本届Notes、Reference及FT字幕的身份。
-> - **【O-E2｜2026-10-10】Redaction（遮盖）边界库内无明文**：相关文件中遮盖不相关／特权部分的容许度与程序，本届 LG8 大纲、幻灯、字幕、Sample List、往届 LG8/LG12 材料与 Set 3 笔记均未涉及（本轮 rg 全库仅 LG7 字幕与凝结层索引出现该词，均非本主题规则）。如需规则级依据须到库外 Blue Book／条文核字句；已如实登记，不臆造（0M.2）。
-> - **【O-E3｜2026-10-10】Inadvertent inspection／误交特权文件的补救路径无明文**：库内仅两点——大纲把"对方取得特权材料"列为 LPP 丧失途径并括注 "subject to argument on inadvertent discovery"〔CL8 L40 "even without the knowledge or consent of the other party (subject to argument on inadvertent discovery)"〕；课堂以回收纸事故说明后果〔CAP-C8 L1294 "your privilege will be lost by providing to the other party accidentally."〕。误交后 return／injunction／禁止使用之申请要件库内无载，不编造（0M.3）。
-> - **【O-E4｜2026-10-10】Hearsay 机制覆盖范围**：本届 LG12 大纲正文未展开传闻；库内覆盖＝CL12R 附载 O.38 rr.20–22 与 r.2A(9)＋LG15 大纲一句＋Set 3 笔记一句（0J.5）。EO (Cap.8) ss.46–55 原文、通知格式与权重细则不在库内，判案使用前须核官方版本。
-> - **【O-E5｜2026-10-10】条文原文版面**：除 O.38 经 CL12R 附载（Version date 1.10.2025）外，O.24／O.26／O.27、HCO ss.41/42、DCO ss.47A/47B、PDSL 1.2 的官方原文不在库内；本卡一切条文内容沿本届讲义与附载转述，判案使用应先核 e-legislation 定本。判例要旨均沿讲义转述，判词不在库内。
-> - **【O-E6｜2026-10-10】往届 [LG08] Discovery 夹身份核验**：该夹 outline pdf／pptx／两 md 经本轮实机 diff 与本届文件全同（疑 Moodle 同步刷新所致），**不作往届独立来源引注**；仅 `LG8 Discovery Lecture Outline.docx`（2025-12 修改）为真 2025-26 版（FT 2025-09-26／PT 2025-09-30，讲师同 Sam Liu）——内容约为本届大纲子集，缺本届新增四则判例（Baroness Lawrence／Techtronic／MK v DLA／Wong Wai Keung）。该 docx 无 md 伴生，仅作版本链登记（0P 材料矩阵），未逐条引注。
-> 
-> > **2026-10-06 SG-USE材料状态更正**：本届LG11现已入99镜像，[📄本届原件](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/1.%20LG11%20LECTURE%20OUTLINE%20%282026-2027%29.docx)封面与课程日期已核。此前“未核齐／未到货”不再代表有无原件的现状；SG04 Questionnaire已接入其Timetabling Questionnaire及case-management directions章节。正文未因本次到货而冒称已逐句融合整份LG11。
-> 
-> 
-> - **【O-R1】O-R1｜2026-11-15｜§0B.2 后一处改前即存在的畸形链接「[§0J 后果链总表](#0J. 环节 ×…（2026-10-10 深化））」：收括号为全角、锚点目标与现行 0J.2 标题不符，check_one 解析器不识别该形式故未计断链；建议后续改指 0J.2 并改用 ASCII 右括号。另「三段式」（0J.1.2／Form 26／0L.2）与 CO11 口径一致、机制链（四件）等未纳入本轮词表，保留。**
-> <!-- END:open -->
 > ## 2026-10-05 复审修订留痕
 > 
 > **F5／C1-01**：更正28日下限，区分自行送达与ordered interrogatories，不修改原讲义。
@@ -1351,7 +1885,7 @@ flowchart TD
 > 
 > 旧文和此前未决事项保留；本次增加的规则分别回到本届底层来源，例子标注为自拟，不代入未取得的本届案情。
 > 
-> > **2026-10-06 链接修复留痕**：按本机Obsidian内部链接解析修正编码、跨库或定位问题；本次仅调整链接与技术标注，原有正文行序保留。逐处记录见课程总库 `output/reviews/Obsidian Link Repair - 2026-10-06.md`。 [完整修复记录](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Freviews%2FObsidian%20Link%20Repair%20-%202026-10-06.md)
+> > **2026-10-06 链接修复留痕**：按本机Obsidian内部链接解析修正编码、跨库或定位问题；本次仅调整链接与技术标注，原有正文行序保留。逐处记录见课程总库 `output/reviews/Obsidian Link Repair - 2026-10-06.md`。 完整修复记录
 > 
 > ## 2026-10-10 深化重构记录（本轮）
 > 
@@ -1382,3 +1916,158 @@ flowchart TD
 > 
 > </details>
 > 
+> 
+> ## 2026-11-28 LG12 PPT 回流修订记录
+> 
+> - 吸收本届 `NEW LG12 - PPT_01.pptx`（62 张，此前未引）：§0G.4 新增 O.41A 属实声明的效力与后果（r.4(3)、rr.6–9）；Larry／Brown 题补入 PPT 题设；其余 PPT 要点经逐张比对已由本届讲义 CL12 覆盖，不重复。
+> - 更正 *Coopers Payer* → *Coopers Payen*（PPT Slide 49）。
+> - 技术尾部按 Architecture「技术性尾部统一规范（2026-11-28）」整理：引注图例由正文中段移至审计区之后，open 块移至文末；内容未改。旧稿见 `_workspace/backup-2026-11-28-civil-sync/`。
+
+
+> ## 2026-12-09 重构
+>
+> 旧骨架 §1 第一性原理、§2 顺向推进、§3 本届规则与操作边界、§4 办案流程控制、§5 横向程序联动、§6 目标倒推，以及其后 ###### 重定向存根（0C／0J／0K／0A／0Q／0A.1–0A.5／0A.7／0M／0M.1–0M.3／0L／0L.1–0L.3），整段从正文撤下。五条分析线改为一句读法，放在 0B 开篇。§5、§6 各行引注在撤下前已核对：同一摘录已在 0C.4、0D、0F.3、0F.7、0G.3、0G.4、0I 出现，属整段重复，不另迁。存根只有“见现行章节”，无独立规则。
+>
+> 旧句「回到第3节对应规则」「法定条件见第3节」——新句改为回到 0C–0G。依据：§3 已解散，规则在制度节。
+>
+> 旧句 0C.3 只有 LG8 字幕的二月二十日算术——新句并列三份本届记载：黄色块只写终结日二月三日与十四日期限；转录回查写二月十七日及假期后的二月二十日（Order 3 rule 4）；同题学习答案稿写二月十六日，理由是交换清单不是法院办事处行为。依据：S10Q1 L18、S10TR L131、S10Q1 L200／L346、既有 CAP-C8。本卡不作取舍。
+>
+> 新增 0C.6 的停止销毁、不利文件、part 2／schedule 2（转写断续保留）、离港快递与持续披露。依据：SG6Q2 L24–L25、SG9Q3 L21。
+>
+> 新增 0C.9。依据：2025-01 Mark Sheet p.2、2023-07 Knowledge Exam Mark Sheet p.1–p.3、2025-08 Marking Guide p.9–p.10，以及往届评分稿 Civ Lit MARKING.md 对应行。均标往届。
+>
+> 新增 0F.3 的 specific discovery 四步（识别、相关、存在、持有，先函后申请）。依据：SG9Q4 L21。
+>
+> 新增 0G.4.1 问卷列名存疑、0G.4.2 新证人第一份陈述、0G.5.5 联合检验／联合报告存疑与 SJE 单方接触矛盾。依据：SG4EX1 L168／L177–L181、S10Q3 L19–L20。不满不当然取得进一步专家证据，与讲义「非 fanciful」并列。
+>
+> 文书层锚点三处：List of Documents（0C.4 后）、证人陈述书（0G.4）、专家报告（0G.5）。无活链接，无起草细则。
+>
+> 补入往届题库两点，均标往届、与本届规则并列：2024-01 Q5(b) 网上视频因与诉答争议无关而不必披露；2025-01 Q3(d)／2023-07 Q2(b) 把证人陈述期限写成可以同意延长，与本届 CL12R 排除第三号令第五条规则第(3)款书面同意并列。依据：Question Bank.md L187、L292、L294。
+>
+<!-- BEGIN:cite-legend -->
+> [!info]- 引注图例
+> 
+> | 码 | 文件 | 层级 | 学年 |
+> |---|---|---|---|
+> | CL8 | LG8 Discovery（本届大纲，04 Base 伴生 md，80 行长行版） | 本届讲义 | 2026-27 |
+> | WC8 | LG8 Discovery（同 CL8 所指文件；2026-10-05 字幕校核轮所用旧码，保留兼容） | 本届讲义 | 2026-27 |
+> | CL8S | LG8-Discovery 本届课堂幻灯伴生 md（476 行，39 张幻灯） | 本届讲义 | 2026-27 |
+> | CL8D | Sample List of Doc（本案卷宗范本清单，含 Notice of Inspection） | 本届讲义 | 2026-27 |
+> | CAP-C8 | PCLL8010 LG8 PT 课堂字幕（2026-09-29 授课，2725 行） | 本届讲义 | 2026-27 |
+> | CL12 | LG12 证人陈述与专家（99 镜像伴生 md，248 行；04 Base 本届库另有内容全同副本） | 本届讲义 | 2026-27 |
+> | CL12R | LG12 Reference Material（RHC O.38 条文附载，Version date 1.10.2025，455 行） | 本届讲义 | 2026-27 |
+> | CL15 | LG15 - Trial Preparation Trial Procedure | 本届讲义 | 2026-27 |
+> | OLD-LG12O | 往届（2025-26）LG12 Witness Statements and Expert Evidence 大纲（278 行） | 往届官方 | 2025-26 |
+> | OLD-SET3L8 | 往届学生稿·Set 3「LG8 Discovery」（718 行·非官方） | 往届学生稿 | 2025-26 |
+> | OLD-SET3L12 | 往届学生稿·Set 3「LG12 Witness statement and expert reports」（494 行·非官方） | 往届学生稿 | 2025-26 |
+> | T12 | 8010_LG12_FT_8463578c.md | 本届讲义 | 2026-27 |
+> | S6-AP | 1. SG6 (Civil Procedure 1) | 本届官方 | 2026-27 |
+> | S6-L8 | LG8 Discovery Lecture Outline | 本届讲义 | 2026-27 |
+> | PPT12 | NEW LG12 - PPT_01.pptx（62 张；同夹 NEW LG12 - PPT.pptx 损坏） | 本届讲义 | 2026-27 |
+> | R41A | RHC O41A.md | 库外法源 | 2026-27 |
+> | PP22CAP | 2022-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2021-22 |
+> | PP23CAP | 2023-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2022-23 |
+> | PP2407V | 2024-07 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2023-24 |
+> | PP2501V | 2025-01 Knowledge Paper Review 字幕（ASR） | 往届官方 | 2024-25 |
+> | REV24 | 2024-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2023-24 |
+> | RO24 | RHC O24.md | 库外法源 | 2026-27 |
+> | RO27 | RHC O27.md | 库外法源 | 2026-27 |
+> | RO38 | RHC O38.md | 库外法源 | 2026-27 |
+> | TLG11 | 1. LG11 LECTURE OUTLINE (2026-2027).md.md) | 本届官方 | 2026-27 |
+> | CO08 | CO08 Evidence Preparation System - Discovery Witnesses and Experts.md | 凝结层 | 2026-27 |
+> | CO14 | CO14 Settlement, Sanctioned Offers and Discontinuance.md | 凝结层 | 2026-27 |
+> | G93 | 03 Question 3 - Six Month Timeline and Singapore Attendance.md/03%20Question%203%20-%20Six%20Month%20Timeline%20and%20Singapore%20Attendance.md) | 本层自拟 | 2026-27 |
+> | J1 | 01 Question 1 - Jocelyn Deadlines Discovery and Extension.md/01%20Question%201%20-%20Jocelyn%20Deadlines%20Discovery%20and%20Extension.md) | 本层自拟 | 2026-27 |
+> | J3 | 03 Question 3 - Mandy Third Parties Experts and Ronald.md/03%20Question%203%20-%20Mandy%20Third%20Parties%20Experts%20and%20Ronald.md) | 本层自拟 | 2026-27 |
+> | K1 | Civil Litigation Revision Lecture - Model Answers (Final).md.md) | 本届讲义 | 2026-27 |
+> | M0 | 00 Master Overview & Flowcharts.md | 凝结层 | 2026-27 |
+> | M1 | 01 Master Deadlines & Case Matrix.md | 凝结层 | 2026-27 |
+> | O24 | RHC O24.md | 库外法源 | 2026-27 |
+> | O26 | RHC O26.md | 库外法源 | 2026-27 |
+> | O27 | RHC O27.md | 库外法源 | 2026-27 |
+> | O38 | RHC O38.md | 库外法源 | 2026-27 |
+> | OLD-BANK | Question Bank.md | 往届学生稿 | 往届 |
+> | OLD-K25 | 1. Knowledge Paper (Aug 2025).pdf.pdf) | 往届官方 | 2024-25 |
+> | OLD-K25C | 8010_LECTURE_PT_2813cb4f.md/8010_LECTURE_PT_2813cb4f.md) | 往届官方 | 2024-25 |
+> | OLD-M23-07 | 5. Knowledge Exam Mark Sheet (July 2023).pdf.pdf) | 往届官方 | 2022-23 |
+> | OLD-R25 | 14.1 Aug 2025 Answer Scoresheet_01.md | 往届官方 | 2024-25 |
+> | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
+> | R24 | RHC O24.md | 库外法源 | 2026-27 |
+> | R27 | RHC O27.md | 库外法源 | 2026-27 |
+
+> | SG4EX1 | SG04 Exercise 1 Timetabling Questionnaire（黄色块） | 本届讲义 | 2026-27 |
+> | SG6Q2 | SG06 Question 2（黄色块） | 本届讲义 | 2026-27 |
+> | SG9Q3 | SG09 Question 3（黄色块） | 本届讲义 | 2026-27 |
+> | SG9Q4 | SG09 Question 4（黄色块） | 本届讲义 | 2026-27 |
+> | S10Q1 | SG10 Question 1（黄色块及同文件学习答案稿） | 本届讲义 | 2026-27 |
+> | S10Q3 | SG10 Question 3（黄色块） | 本届讲义 | 2026-27 |
+> | S10TR | SG10 Otter 转录（回查） | 本届讲义 | 2026-27 |
+> | OLD-MS25 | 2025-01 Mark Sheet | 往届官方 | 2024-25 |
+> | OLD-MS23 | 2023-07 Knowledge Exam Mark Sheet | 往届官方 | 2022-23 |
+> | OLD-MG25 | 2025-08 Knowledge Paper Marking Guide | 往届官方 | 2024-25 |
+> | OLD-CIVMK | Civ Lit MARKING（往届评分要点汇编） | 往届学生稿 | 2025-26 |
+> | OLD-CAP22 | 2022-01 讲评字幕 | 往届官方 | 2021-22 |
+> | OLD-QB1 | Set 1 Question Bank（往届评分要点） | 往届学生稿 | 2025-26 |
+<!-- END:cite-legend -->
+
+<!-- BEGIN:open -->
+### ❓ 制作时未齐的材料与待核事项
+- LG12课堂口头补充、具体专家指示及全部SG后续题面未齐；只用讲义中可核的制度范围。
+- Discovery PDF阅读版按整页长行转换；行号引用同时应回原PDF相应页看完整条件。
+- 没有对本次未读取的原医疗/技术报告或每份判例作内容断言；具体报告和判例要旨仍须原件核查。
+- 未来新讲义、修订稿、课堂答疑及本届SG题面到货时，按本卡已登记来源定位补丁；不可用“本届”目录名消解原件内的学年或版本差异。
+
+- **【O-E1｜2026-10-23更新】** LG12本地FT替代字幕已全文消化，原“未授课／无字幕”状态撤回。仍未核Moodle是否另有PT实录／后续教师更正；会话已过期，现有浏览器接口超时。此缺口影响新增平台材料完整性，不影响已读本届Notes、Reference及FT字幕的身份。
+- **【O-E2｜2026-10-10】Redaction（遮盖）边界库内无明文**：相关文件中遮盖不相关／特权部分的容许度与程序，本届 LG8 大纲、幻灯、字幕、Sample List、往届 LG8/LG12 材料与 Set 3 笔记均未涉及（本轮 rg 全库仅 LG7 字幕与凝结层索引出现该词，均非本主题规则）。如需规则级依据须到库外 Blue Book／条文核字句；已如实登记，不臆造（0M.2）。
+- **【O-E3｜2026-10-10】Inadvertent inspection／误交特权文件的补救路径无明文**：库内仅两点——大纲把"对方取得特权材料"列为 LPP 丧失途径并括注 "subject to argument on inadvertent discovery"〔CL8 L40 "even without the knowledge or consent of the other party (subject to argument on inadvertent discovery)"〕；课堂以回收纸事故说明后果〔CAP-C8 L1294 "your privilege will be lost by providing to the other party accidentally."〕。误交后 return／injunction／禁止使用之申请要件库内无载，不编造（0M.3）。
+- **【O-E4｜2026-10-10】Hearsay 机制覆盖范围**：本届 LG12 大纲正文未展开传闻；库内覆盖＝CL12R 附载 O.38 rr.20–22 与 r.2A(9)＋LG15 大纲一句＋Set 3 笔记一句（0J.5）。EO (Cap.8) ss.46–55 原文、通知格式与权重细则不在库内，判案使用前须核官方版本。
+- **【O-E5｜2026-10-10】条文原文版面**：除 O.38 经 CL12R 附载（Version date 1.10.2025）外，O.24／O.26／O.27、HCO ss.41/42、DCO ss.47A/47B、PDSL 1.2 的官方原文不在库内；本卡一切条文内容沿本届讲义与附载转述，判案使用应先核 e-legislation 定本。判例要旨均沿讲义转述，判词不在库内。
+- **【O-E6｜2026-10-10】往届 [LG08] Discovery 夹身份核验**：该夹 outline pdf／pptx／两 md 经本轮实机 diff 与本届文件全同（疑 Moodle 同步刷新所致），**不作往届独立来源引注**；仅 `LG8 Discovery Lecture Outline.docx`（2025-12 修改）为真 2025-26 版（FT 2025-09-26／PT 2025-09-30，讲师同 Sam Liu）——内容约为本届大纲子集，缺本届新增四则判例（Baroness Lawrence／Techtronic／MK v DLA／Wong Wai Keung）。该 docx 无 md 伴生，仅作版本链登记（0P 材料矩阵），未逐条引注。
+
+> **2026-10-06 SG-USE材料状态更正**：本届LG11现已入99镜像，📄本届原件封面与课程日期已核。此前“未核齐／未到货”不再代表有无原件的现状；SG04 Questionnaire已接入其Timetabling Questionnaire及case-management directions章节。正文未因本次到货而冒称已逐句融合整份LG11。
+
+
+- **【O-R1】O-R1｜2026-11-15｜§0B.2 后一处改前即存在的畸形链接「[§0J 后果链总表](#0J. 环节 ×…（2026-10-10 深化））」：收括号为全角、锚点目标与现行 0J.2 标题不符，check_one 解析器不识别该形式故未计断链；建议后续改指 0J.2 并改用 ASCII 右括号。另「三段式」（0J.1.2／Form 26／0L.2）与 CO11 口径一致、机制链（四件）等未纳入本轮词表，保留。**
+- [ ] **O-08-L12-1｜PPT 条号错误**：本届 PPT（Slide 25）写“O.38 r.2A(7B) – granting leave”，规则定本没有 (7B)，补充作证的许可条件在 r.2A(7A)；本卡按 (7A) 写。PPT Slide 41 写“O.38 r.5A”，专家对法院责任的条文是 r.35A。
+- [ ] **O-08-L12-2｜材料缺口**：`NEW LG12 - PPT.pptx`（2026-11-02，65KB）文件损坏无法打开，已用同夹 `NEW LG12 - PPT_01.pptx`（62 张）；本届 LG12 只有 FT 字幕，没有 PT 字幕。
+- [x] **O-08-L12-3｜盘点更正**：第一步盘点表记“LG12 本届讲义 0 次”有误——CL12 链接到 99 镜像伴生 md（与 04 Base 本届副本内容相同），本卡已引约 78 次；真正未吸收的只有 PPT，已于 2026-11-28 补入。
+
+- **【O-08-DATE｜2026-12-09】** 清单 14 日的假期：LG8 字幕与 SG10 转录（0:40:40，教授 Speaker 1）都落到 2026-02-20，转录口头点 Order 3 rule 4（转写 "Order Three, Rule Four"）。SG10 Q1 黄色块只写终结日 2 月 3 日与 14 日，没有假期。同文件学习答案稿写 2 月 16 日，理由是交换清单不是法院办事处行为。三份并列，未取舍（0C.3）。
+- **【O-08-SJE｜2026-12-09】** SG10 Q3 黄色块：致专家的通讯须双方同意，紧随一句 "they can approach the expert unilaterally"，黄色块标明与前句矛盾、存疑。不满 SJE 报告不当然有权援引进一步专家证据；与讲义「非 fanciful」并列，未合并成一条规则（0G.5.5）。
+- **【O-08-SG04｜2026-12-09】** SG04 黄色块存疑保留：induced 疑为 adduced；联合检验费用 "your company" 疑为 your client；联合报告其后阶段的具体条件转写断续；问卷列名 "definitely need to call" 与 "no hard and fast rule" 方向相反。均未确定化（0G.4.1、0G.5.5）。
+- **【O-08-WS-EXT｜2026-12-09】** 证人陈述交换期：本届 CL12R 写明法院指定期间不适用 O.3 r.5(3)；往届 2025-01 Q3(d)、2023-07 Q2(b) 评分写该日为 non-milestone、可以同意延长。并列，未取舍（0G.4.1）。
+<!-- END:open -->
+
+> [!note]- 旧节号跳转记录（2026-12-13 移出正文；原链入已改指现行章节）
+>
+> - 0C. O.24 自动披露：范围、Peruvian Guano 说法与 List of Documents 结构（2026-10-10 深化） → 0C. O.24 自动披露：范围、Peruvian Guano 说法与 List of Documents 结构
+> - 0J. 证人陈述（O.38 r.2A）：交换、迟交与庭上使用（2026-10-10 深化） → 0G.4 事实证人陈述（Witness Statements under O.38 r.2A）
+> - 0K. 专家证据：许可、职责、Code of Conduct 与 SJE（2026-10-10 深化） → 0G.5 专家证据（Expert Evidence under O.38 r.36 & PD 18.3）
+> - 0A. 证据取得、保护及进入审讯的完整路径 → 0B. 证据准备总框架：三大核心支柱、时序主干与程序推进
+> - 0Q. LG12完整课堂解释并入（2026-10-23） → 0G.6 课堂例：证言、专家指示与举证顺序
+> - 0A.1 先分清要取得的是文件、信息、证言还是意见 → 0B.4 先分清要取得的是文件、信息、证言还是意见
+> - 0A.2 一般discovery的四个实质判断 → 0C.7 一般discovery的四个实质判断
+> - 0A.3 List of Documents如何分类，出错后影响什么 → 0C.8 List of Documents如何分类，出错后影响什么
+> - 0A.4 三类保护不能混用 → 0D.7 三类保护不能混用
+> - 0A.5 对方说没有文件：specific discovery要怎样证明 → 0F.6 对方说没有文件：specific discovery要怎样证明
+> - 0A.7 文件已经拿到，仍不等于可以任意使用 → 0G.7 文件已经拿到，仍不等于可以任意使用
+> - 0M. 攻防与常见错误：披露攻防十条 → 0I.4 实务核对：披露异议与执行
+> - 0M.1 十项常见错误 → 0I.4.1 十项常见错误
+> - 0M.2 Redaction（遮盖）边界：库内无明文登记 → 0I.4.2 Redaction（遮盖）边界：库内无明文登记
+> - 0M.3 Inadvertent inspection／误交特权文件的补救：材料覆盖范围 → 0I.4.3 Inadvertent inspection／误交特权文件的补救：材料覆盖范围
+> - 0L. 披露违规的制裁（交叉 LG15 卡） → 0J.1 披露违规的制裁（交叉 LG15 卡）
+> - 0L.1 本环节违规形态 → 制裁路径对照 → 0J.1.1 本环节违规形态 → 制裁路径对照
+> - 0L.2 unless order 衔接（三段式，详见 LG15 卡） → 0J.1.2 unless order 衔接（三段式，详见 LG15 卡）
+> - 0L.3 与本卡时限的衔接提示（实务推演） → 0J.1.3 与本卡时限的衔接提示（实务推演）
+
+> [!note]- 2026-12-13 结构与用语整理（修订记录）
+>
+> - 正文残留的框架词与压缩标签（闸门、暗礁、断点、回数、熔入、回流、主述、落点、接口、红线等）按语境改写；「口径」按语境改为「讲法」「做法」「写法」「说法」或「同一标准」。
+> - 各节导语中的「此时案件处在什么状态？／本制度在干嘛？／和谁区分？」改为「所处阶段／本节内容／易混淆的程序」。
+> - 旧节号跳转标题（######）移出正文，链入改指现行章节，对照见上方「旧节号跳转记录」（如有）。
+> - 正文「§0C」式内部编号改为写出节名的链接；指向主规范或其他文件的编号保留原样。
+> - 标题改名、行号变动后，全库锚点与引注行号已同步；改前版本见 `_workspace/backup-2026-12-13-institutions/`。
+> - 复查后修改（2026-12-13）：本卡地图后新增「考试用法」节（本卡章节 → EX01-K 子题；起草相关卡另列 EX01-D／EX02-D 文书节）；「核心参数」等原标「待核」的规则行补上 RHC 原文或本届讲义出处，库内无出处者改标「待外部核实」。
+> - CO01–CO13：本卡地图加「查阅顺序」；0I 降为 0H 下的子节（锚点不变）。
+> - 图示调整（2026-12-13）：删除 0H 时限倒排单线图；本卡地图改为按考试问题分流的判断图。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
+> - 答题块（2026-12-13）：本卡新增 13 个答题块（F0–F8），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。

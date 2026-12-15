@@ -4,35 +4,35 @@ description: "香港民事诉讼接案面谈、诉前尽职调查、管辖与时
 cohort: "2026-27"
 type: derived
 enrichment_snapshot: "2026-10-23"
-enriched: "2026-11-15"
-status: "2026-10-10 已并入 [LG01-02] Topic Supplement 全部实质内容（接案面谈 0A 节等）；原卡正文零删减；材料边界见正文"
+enriched: "2026-12-09"
+status: "2026-12-09 凝结层重构：分析线标题、骨架熔合，并回流 SG03 LBA 讲评、SG06 澳门路径、SG09 竞业剩余期限、SG10 偿付能力及 2023 Jul 评分表"
 preservation: "原有凝结正文保留；Supplement 原址留重定向存根；双备份见 _workspace/backup-2026-10-10-8010-institutions/ 与 backup-2026-10-09-8010-condensation/"
 涵盖LG:
-  - "PCLL8010 LG1"
-  - "PCLL8010 LG2"
+ - "PCLL8010 LG1"
+ - "PCLL8010 LG2"
 关联LG:
-  - "PCLL8010 LG3"
-  - "PCLL8010 LG4"
-  - "PCLL8010 LG5"
-  - "PCLL8010 LG13"
+ - "PCLL8010 LG3"
+ - "PCLL8010 LG4"
+ - "PCLL8010 LG5"
+ - "PCLL8010 LG13"
 LG课表安排:
-  - "PCLL8010 LG1A／LG1B：2026-09-04 19:00–21:30；出处 工作表1 (1st Sem)!F13:F21"
-  - "PCLL8010 LG2：2026-09-07 19:00–21:00；出处 工作表2!B13:B18"
-  - "PCLL8010 LG3：2026-09-08 19:00–21:00；出处 工作表2!C13:C18"
-  - "PCLL8010 LG4：2026-09-09 19:00–21:00；出处 工作表2!D13:D18"
-  - "PCLL8010 LG5：2026-09-14 19:00–21:30；出处 工作表3!B13:B18"
-  - "PCLL8010 LG13A／LG13B：2026-10-24 12:00–14:00；出处 工作表8!G13:G21"
+ - "PCLL8010 LG1A／LG1B：2026-09-04 19:00–21:30；出处 工作表1 (1st Sem)!F13:F21"
+ - "PCLL8010 LG2：2026-09-07 19:00–21:00；出处 工作表2!B13:B18"
+ - "PCLL8010 LG3：2026-09-08 19:00–21:00；出处 工作表2!C13:C18"
+ - "PCLL8010 LG4：2026-09-09 19:00–21:00；出处 工作表2!D13:D18"
+ - "PCLL8010 LG5：2026-09-14 19:00–21:30；出处 工作表3!B13:B18"
+ - "PCLL8010 LG13A／LG13B：2026-10-24 12:00–14:00；出处 工作表8!G13:G21"
 覆盖SG:
-  - "PCLL8010 SG1"
-  - "PCLL8010 SG2"
-  - "PCLL8010 SG3"
+ - "PCLL8010 SG1"
+ - "PCLL8010 SG2"
+ - "PCLL8010 SG3"
 SG课表安排:
-  - "PCLL8010 SG1：2026-09-10 19:00–21:00；Gp72–73及75–80；Gp74和Gp71另列改期；出处 工作表2!E13:E28"
-  - "PCLL8010 SG1：2026-09-16 19:00–21:00；仅Gp74；出处 工作表3!D13:D19"
-  - "PCLL8010 SG1：2026-09-24 19:00–21:00；仅Gp71；出处 工作表4!E13:E19"
-  - "PCLL8010 SG2 Interviewing Exercise (A)：2026-09-17 09:00–21:30；全日面谈安排／教室预约窗口，不是个人上课时段；须另看通知；出处 工作表3!E13:E23"
-  - "PCLL8010 SG2 Interviewing Exercise (B)：2026-09-18 09:00–21:30；全日面谈安排／教室预约窗口，不是个人上课时段；须另看通知；出处 工作表3!F13:F23"
-  - "PCLL8010 SG3：2026-10-08 19:00–21:00；出处 工作表6!E13:E27"
+ - "PCLL8010 SG1：2026-09-10 19:00–21:00；Gp72–73及75–80；Gp74和Gp71另列改期；出处 工作表2!E13:E28"
+ - "PCLL8010 SG1：2026-09-16 19:00–21:00；仅Gp74；出处 工作表3!D13:D19"
+ - "PCLL8010 SG1：2026-09-24 19:00–21:00；仅Gp71；出处 工作表4!E13:E19"
+ - "PCLL8010 SG2 Interviewing Exercise (A)：2026-09-17 09:00–21:30；全日面谈安排／教室预约窗口，不是个人上课时段；须另看通知；出处 工作表3!E13:E23"
+ - "PCLL8010 SG2 Interviewing Exercise (B)：2026-09-18 09:00–21:30；全日面谈安排／教室预约窗口，不是个人上课时段；须另看通知；出处 工作表3!F13:F23"
+ - "PCLL8010 SG3：2026-10-08 19:00–21:00；出处 工作表6!E13:E27"
 课表来源: "PCLL PT Yr1 (General)/2026-27 1st Sem PT YR1 PCLL Timetable (24.08.2026).xlsx"
 课表版本: "24.08.2026"
 课表核对日期: "2026-10-01"
@@ -41,11 +41,12 @@ SG课表安排:
 字幕校核范围: "定向补充与交叉核对；非整卷逐句审核"
 本轮更新: "2026-10-23：已入库材料回流；Moodle新增按用户选择后续接入"
 ---
+
 # [CO01] Taking Instructions, Pre-Action Conduct & Drafting LBA
 
 ## 速读定位层
 
-> 本层为 2026-10-10 §18 整卡重构新增的开篇导引（同日 [LG01-02] Supplement 并主）。各环节的规则、条件、例外与逐条引注见下方 0B–0K 各深节；溯源库与修订日志在文末审计区。正文中残留的旧编号按此对照读：§一→0B、§二→0C、§三→0D、§四→0E、§五→0F、§六→0G、§七→「七、 往届真题与期末考点回溯」；原 Supplement 0A 深节已并入 0B（0A.4 记录格式→0B.3、0A.5 意见分界→0B.4、0A.6 功能性段落→0E.1）。
+> 本层为 2026-10-10 §18 整卡重构新增的开篇导引（同日 [LG01-02] Supplement 并主）。各环节的规则、条件、例外与逐条引注见下方 0B–0K 各深节；溯源库与修订日志在文末审计区。正文中残留的旧编号按此对照读：§一→0B、§二→0C、§三→0D、§四→0E、§五→0F、§六→0G、[七 往届真题与期末考点回溯](#%E4%B8%83%E3%80%81%20%E5%BE%80%E5%B1%8A%E7%9C%9F%E9%A2%98%E4%B8%8E%E6%9C%9F%E6%9C%AB%E8%80%83%E7%82%B9%E5%9B%9E%E6%BA%AF)→「七、 往届真题与期末考点回溯」；原 Supplement 0A 深节已并入 0B（0A.4 记录格式→0B.3、0A.5 意见分界→0B.4、0A.6 功能性段落→0E.1）。2026-12-09 起，0B 内原「原则一」至「原则五」改为白话分析线标题，原表与引注仍留在各节。
 
 ### 适用范围
 
@@ -56,30 +57,30 @@ SG课表安排:
 4. **程序三核验**：管辖（SCT ≤HK$75,000／DC ≤HK$3 million（净额）／CFI $3 million 以上＋DCO s.43(3) 移交）、时效（Cap. 347：合同与一般侵权 6 年、盖印契约 12 年、人身伤害 3 年）＋保护性令状（O.6 r.8 十二个月送达期）、当事人适格（独资／合伙 O.81／公司 O.5A r.2／直接受损主体／共同被告 O.15 r.4）。 <small style="opacity: 0.55">〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"；INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"；INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
 5. **LBA 起草与发出**：六段结构写法、双版本完整范本、合理期限 14–28 天（无法定答复期）、PD 18.1 仅限人身伤害、O.62 r.5(1)(e)/(2)(d) 诉前行为进入讼费裁量。 <small style="opacity: 0.55">〔LG1V L431 "Reasonable time limit: 14 – 28 days"；LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
 6. **等待回应与分流决断**：对方沉默无程序后果；和解终结／保护性令状锁时效／正式向区域法院立案。 <small style="opacity: 0.55">〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕</small>
-7. **攻防与 SG 应用**：七大红线与 0B 后果总表、SG01（起草 LBA）／SG02（SCIA 面谈）／SG03（面谈所得转 SoC）挂接、材料矩阵与 open 待补（见 0B／0C 与文末 open 块）。
+7. **攻防与 SG 应用**：七项不能出错之处与 0B 后果总表、SG01（起草 LBA）／SG02（SCIA 面谈）／SG03（面谈所得转 SoC）挂接、材料矩阵与 open 待补（见 0B／0C 与文末 open 块）。
 
-**不覆盖（边界声明，相关主卡承担）**：① 送达与认收 AOS（→ [CO03 送达与 AOS 卡](%5BCO03%5D%20Service%20and%20AOS.md)）；② 诉答文书起草、修改与剔除本体（→ [CO04-05 诉答卡](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md)；其 0A 深化节已并入主卡（→ [CO04-05 诉答卡 0A 节](./%5BCO04-05-10%5D%20Pleadings,%20Defence,%20Counterclaims%20and%20Third%20Party%20Proceedings.md#0B.%20%E8%AF%89%E7%AD%94%E5%8A%9F%E8%83%BD%E3%80%81material%20facts%20%E4%B8%8E%E8%AF%81%E6%8D%AE%E8%BE%B9%E7%95%8C)）；本卡仅引其 O.18 r.19 作为「告错原告」的后果）；③ 临时救济与资产保全本体（Mareva／Anton Piller → [CO13 临时救济卡](%5BCO13%5D%20Interim%20Relief%20and%20Risk%20Protection%20System.md)；本卡仅引「发信惊动对方转移资产」的交叉点）；④ 讼费实体评定细则（O.62 r.28 三档正文库内仅见往届 LG17 讲义，本届未发放 LG17——见 §五 3 与 §0 学年提示）；⑤ 诉答终结后的案件管理与排期（→ [CO11 案件管理卡](%5BCO11%5D%20Case%20Management%20and%20Trial%20Organisation%20System.md)）。
+**不覆盖（边界声明，相关主卡承担）**：① 送达与认收 AOS（→ CO03 送达与 AOS 卡）；② 诉答文书起草、修改与剔除本体（→ CO04-05 诉答卡；其 0A 深化节已并入主卡（→ CO04-05 诉答卡 0A 节）；本卡仅引其 O.18 r.19 作为「告错原告」的后果）；③ 临时救济与资产保全本体（Mareva／Anton Piller → CO13 临时救济卡；本卡仅引「发信惊动对方转移资产」的交叉点）；④ 讼费实体评定细则（O.62 r.28 三档正文库内仅见往届 LG17 讲义，本届未发放 LG17——见 §五 3 与 §0 学年提示）；⑤ 诉答终结后的案件管理与排期（→ CO11 案件管理卡）。
 
 ### 术语
 
 | 术语 | 定义与章节 |
 | --- | --- |
-| 聘用／委托（Retainer） | 客户与律所之间的委托关系及其范围；案卷中以接案会谈记录与委托条款函为书面形态。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔📄BATCH-A p.1 "Attendance Note"〕</small> |
-| 利益冲突检索（Conflict Check） | 执业利益回避审查：律师在正式接受委托之前，必须先行核查本所与现存或潜在客户之间是否存在利益冲突；若查出实质冲突且无法通过豁免排除，则律所必须拒绝接受委托。 §三 流程图节点 A2 [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5) |
-| 董事会书面决议（Board Resolution） | 公司内部授权文件：当公司作为诉讼当事人委托律师时，必须通过董事会决议明确授权特定代表委托律师并对外发出诉讼指示；本案 A17 即授权 George Po。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕</small> |
-| 指示（Instructions） | 客户对律师的实体行动授权：客户明确向律师下达的委托内容与授权权限；在起草 LBA 时，律师严禁擅自威胁起诉，只有当获得客户明确指示时方可载明不付款即起诉。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L473 "not comply (if so instructed) | Other points"〕</small> |
-| 标准化客户面谈考核（SCIA，Standardised Client Interviewing Exercise／Assessment） | SG2 举行的客户面谈考核，LG2 的学习目标即为该考核作准备。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG2V L35 "the Standardised Client Interviewing Exercise (SCIA) conducted at SG2"；LG2V L39 "Overview of SG2 – the Standardised Client Interview Assessment (SCIA)"〕</small> |
-| PG-FLAP 五阶段模型 | 本届 LG1 的法律问题解决流程：Problem/goal identification → Fact investigation → Legal issue identification → Advice and decision making → Planning and implementation。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L325 "The 5-stage Process Model of Legal Problem Solving (PG-FLAP)"〕</small> |
-| 五层案情分析（5-level Case Analysis Model） | 法律领域→诉因／救济→法律要件→每一要件的 material facts→每一 material fact 的证据与证明方法。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L195 "the material facts for each legal ingredient"〕</small> |
-| 漏斗提问（Funnel Question Technique） | 由开放问题到逐步收窄的半封闭问题、最后以封闭／yes-no 问题核对理解的提问技术。  [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG2V L291 "Funnel Question Technique - you may then move the client or witness"〕</small> |
-| 诉前律师函（Letter Before Action，LBA） | 起诉前向对方载明索赔背景、诉因、金额与解决建议的函件；财产案非强制、无标准格式、无法定答复期。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；LG1V L421 "Is there a standard form / are there specific requirements for the content of a letter before action"〕</small> |
-| 保护性令状（Protective Writ） | 防范时效届满的保全令状：当时效即将届满但事实调查尚未完成时，原告可先行向法院申请发出令状以中断诉讼时效；发出后原告享有 12 个月送达有效期以继续开展调查。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small> |
-| 时效（Limitation） | 法定起诉期间限制：法律规定原告提起诉讼的有效时限；若原告逾期未发出令状，则被告享有绝对抗辩权且诉权灭失：合同与一般侵权为 6 年、盖印契约 12 年、人身伤害 3 年（Cap. 347）。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"〕</small> |
-| 管辖金额门槛（jurisdictional monetary limits） | SCT ≤$75,000；DC $75,001–$3 million（净额，不计法定利息与讼费）；CFI $3 million 以上。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO1 L137 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims"；INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕</small> |
-| 转承责任（Vicarious Liability） | 雇主的法定替代责任：当雇员在执行职务过程中因疏忽侵权致人损害时，法律规定雇主须承担替代连带责任；原告主张转承责任时，须证明雇员存在侵权疏忽且发生于受雇工作过程。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔📄BATCH-A p.64 "the Company should be vicariously liable for his negligence"〕</small> |
-| 共同疏忽（Contributory Negligence） | 原告自担过错的赔偿扣减抗辩：若原告自身的过失行为促成了损害的发生或扩大，则法院可依据过错比例按份扣减被告应承担的赔偿金额；本案线索为到场警员供词所记录的地面肥皂泡。  [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔📄BATCH-A p.67 "PC Ho had mentioned in his statement that he saw some bubbles on the floor when he arrived at the accident scene"〕</small> |
-| 讼费评定基准（taxation bases：party and party／common fund／indemnity） | O.62 r.28 的三档讼费评定基准；库内条文文本仅见往届讼费讲义（往届仅参考）。  [§0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E7%BA%A2%E7%BA%BF)。 <small style="opacity: 0.55">〔LG17 L590 "costs to which this rule applies shall be taxed on the party and party basis" ·往届仅参考〕</small> |
-| 弥偿基准（indemnity basis） | 惩罚性诉讼费用评定基准：法院裁定败诉方承担胜诉方支出的所有诉讼费用，除证明金额不合理或产生无正当理由外一律予以准许；若当事人在诉前阶段存在极不合理的行为，法院可在结案时判处该方按弥偿基准支付讼费。  [§0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E7%BA%A2%E7%BA%BF)。 <small style="opacity: 0.55">〔LG17 L595 "all costs shall be allowed except insofar as they are of an unreasonable amount or have been unreasonably incurred" ·往届仅参考；LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
+| 聘用／委托（Retainer） | 客户与律所之间的委托关系及其范围；案卷中以接案会谈记录与委托条款函为书面形态。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔📄BATCH-A p.1 "Attendance Note"〕</small> |
+| 利益冲突检索（Conflict Check） | 执业利益回避审查：律师在正式接受委托之前，必须先行核查本所与现存或潜在客户之间是否存在利益冲突；若查出实质冲突且无法通过豁免排除，则律所必须拒绝接受委托。 §三 流程图节点 A2 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5) |
+| 董事会书面决议（Board Resolution） | 公司内部授权文件：当公司作为诉讼当事人委托律师时，必须通过董事会决议明确授权特定代表委托律师并对外发出诉讼指示；本案 A17 即授权 George Po。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕</small> |
+| 指示（Instructions） | 客户对律师的实体行动授权：客户明确向律师下达的委托内容与授权权限；在起草 LBA 时，律师严禁擅自威胁起诉，只有当获得客户明确指示时方可载明不付款即起诉。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L473 "not comply (if so instructed) | Other points"〕</small> |
+| 标准化客户面谈考核（SCIA，Standardised Client Interviewing Exercise／Assessment） | SG2 举行的客户面谈考核，LG2 的学习目标即为该考核作准备。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG2V L35 "the Standardised Client Interviewing Exercise (SCIA) conducted at SG2"；LG2V L39 "Overview of SG2 – the Standardised Client Interview Assessment (SCIA)"〕</small> |
+| PG-FLAP 五阶段模型 | 本届 LG1 的法律问题解决流程：Problem/goal identification → Fact investigation → Legal issue identification → Advice and decision making → Planning and implementation。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L325 "The 5-stage Process Model of Legal Problem Solving (PG-FLAP)"〕</small> |
+| 五层案情分析（5-level Case Analysis Model） | 法律领域→诉因／救济→法律要件→每一要件的 material facts→每一 material fact 的证据与证明方法。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG1V L195 "the material facts for each legal ingredient"〕</small> |
+| 漏斗提问（Funnel Question Technique） | 由开放问题到逐步收窄的半封闭问题、最后以封闭／yes-no 问题核对理解的提问技术。 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG2V L291 "Funnel Question Technique - you may then move the client or witness"〕</small> |
+| 诉前律师函（Letter Before Action，LBA） | 起诉前向对方载明索赔背景、诉因、金额与解决建议的函件；财产案非强制、无标准格式、无法定答复期。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；LG1V L421 "Is there a standard form / are there specific requirements for the content of a letter before action"〕</small> |
+| 保护性令状（Protective Writ） | 防范时效届满的保全令状：当时效即将届满但事实调查尚未完成时，原告可先行向法院申请发出令状以中断诉讼时效；发出后原告享有 12 个月送达有效期以继续开展调查。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small> |
+| 时效（Limitation） | 法定起诉期间限制：法律规定原告提起诉讼的有效时限；若原告逾期未发出令状，则被告享有绝对抗辩权且诉权灭失：合同与一般侵权为 6 年、盖印契约 12 年、人身伤害 3 年（Cap. 347）。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"〕</small> |
+| 管辖金额门槛（jurisdictional monetary limits） | SCT ≤$75,000；DC $75,001–$3 million（净额，不计法定利息与讼费）；CFI $3 million 以上。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔INTRO1 L137 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims"；INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕</small> |
+| 转承责任（Vicarious Liability） | 雇主的法定替代责任：当雇员在执行职务过程中因疏忽侵权致人损害时，法律规定雇主须承担替代连带责任；原告主张转承责任时，须证明雇员存在侵权疏忽且发生于受雇工作过程。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔📄BATCH-A p.64 "the Company should be vicariously liable for his negligence"〕</small> |
+| 共同疏忽（Contributory Negligence） | 原告自担过错的赔偿扣减抗辩：若原告自身的过失行为促成了损害的发生或扩大，则法院可依据过错比例按份扣减被告应承担的赔偿金额；本案线索为到场警员供词所记录的地面肥皂泡。 [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC)。 <small style="opacity: 0.55">〔📄BATCH-A p.67 "PC Ho had mentioned in his statement that he saw some bubbles on the floor when he arrived at the accident scene"〕</small> |
+| 讼费评定基准（taxation bases：party and party／common fund／indemnity） | O.62 r.28 的三档讼费评定基准；库内条文文本仅见往届讼费讲义（往届仅参考）。 [0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E4%B8%8D%E8%83%BD%E5%87%BA%E9%94%99%E4%B9%8B%E5%A4%84)。 <small style="opacity: 0.55">〔LG17 L590 "costs to which this rule applies shall be taxed on the party and party basis" ·往届仅参考〕</small> |
+| 弥偿基准（indemnity basis） | 惩罚性诉讼费用评定基准：法院裁定败诉方承担胜诉方支出的所有诉讼费用，除证明金额不合理或产生无正当理由外一律予以准许；若当事人在诉前阶段存在极不合理的行为，法院可在结案时判处该方按弥偿基准支付讼费。 [0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E4%B8%8D%E8%83%BD%E5%87%BA%E9%94%99%E4%B9%8B%E5%A4%84)。 <small style="opacity: 0.55">〔LG17 L595 "all costs shall be allowed except insofar as they are of an unreasonable amount or have been unreasonably incurred" ·往届仅参考；LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
 
 
 ### 环节定位
@@ -103,92 +104,130 @@ SG课表安排:
 
 ## 🗺️ 本卡地图
 
+**查阅顺序**：考试时查规则看 [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5) 至 [0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E4%B8%8D%E8%83%BD%E5%87%BA%E9%94%99%E4%B9%8B%E5%A4%84) 各节；时限倒排与执行前核对看 [0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92)（含 0I）；失误后果看 [0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C)；[0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95) 是 SG 练习与导师讲法，篇幅最大，复习时看。答题模板和子题见本卡「考试用法」。
+
 ```mermaid
 flowchart TD
-    A["客户要求追偿或止损"] --> B{"授权与 material facts"}
-    B --> C["诉因、limitation 和正确当事人"]
-    B --> D["发出 Letter Before Action"]
-    B --> E["时效迫近：评估 protective writ"]
-    B --> F["核 PD 18.1、人身伤害与讼费"]
-    B -.-> W[["时限、权限或证据不足 → §0J"]]
+ Q{"题目问的是什么？"}
+ Q -->|"接案、授权与事实调查"| N0["0B. 接案、Retainer 与 PG-F"]
+ Q -->|"哪个法院、告谁、时效"| N1["0C. 管辖、时效与当事人适格"]
+ Q -->|"起诉前先做什么"| N2["0D. 诉前调查与行动分流"]
+ Q -->|"诉前信怎么写、给几天"| N3["0E. Letter Before Acti"]
+ Q -->|"人身伤害诉前程序"| N4["0F. PD 18.1 与诉前行为"]
+ Q -->|"费用与能否执行"| N5["0G. 费用、执行风险与诉前不能出错之处"]
+ Q -.->|"做错了会怎样"| NJ[["0J. 程序失误及其后果"]]
 ```
 
 律师先查客户能否授权、谁有权起诉，再核 limitation 及法院管辖。普通诉前沟通不能暂停时效；时效迫近时须先决定是否发出 protective writ，并另算送达期限。
 
 | 任务 | 直达 |
 | --- | --- |
-| 接案、Retainer 与 PG-FLAP 事实调查 | [§0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5) |
-| 管辖、时效与当事人适格 | [§0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC) |
-| 诉前调查与行动分流 | [§0D](#0D.%20%E8%AF%89%E5%89%8D%E8%B0%83%E6%9F%A5%E4%B8%8E%E8%A1%8C%E5%8A%A8%E5%88%86%E6%B5%81) |
-| Letter Before Action 起草 | [§0E](#0E.%20Letter%20Before%20Action%20%E8%B5%B7%E8%8D%89) |
-| PD 18.1 与诉前行为 | [§0F](#0F.%20PD%2018.1%20%E4%B8%8E%E8%AF%89%E5%89%8D%E8%A1%8C%E4%B8%BA) |
-| 费用、执行风险与诉前红线 | [§0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E7%BA%A2%E7%BA%BF) |
-| 文书与期限倒排 | [§0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92) |
-| 提交前核对 | [§0I](#0I.%20%E6%94%BB%E9%98%B2%E4%B8%8E%E6%89%A7%E8%A1%8C%E5%89%8D%E6%A0%B8%E5%AF%B9) |
-| 失误、制裁与补救 | [§0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) |
-| SG 实务应用 | [§0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E5%8F%A3%E5%BE%84) |
+| 接案、Retainer 与 PG-FLAP 事实调查 | [0B](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5) |
+| 管辖、时效与当事人适格 | [0C](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC) |
+| 诉前调查与行动分流 | [0D](#0D.%20%E8%AF%89%E5%89%8D%E8%B0%83%E6%9F%A5%E4%B8%8E%E8%A1%8C%E5%8A%A8%E5%88%86%E6%B5%81) |
+| Letter Before Action 起草 | [0E](#0E.%20Letter%20Before%20Action%20%E8%B5%B7%E8%8D%89) |
+| PD 18.1 与诉前行为 | [0F](#0F.%20PD%2018.1%20%E4%B8%8E%E8%AF%89%E5%89%8D%E8%A1%8C%E4%B8%BA) |
+| 费用、执行风险与诉前不能出错之处 | [0G](#0G.%20%E8%B4%B9%E7%94%A8%E3%80%81%E6%89%A7%E8%A1%8C%E9%A3%8E%E9%99%A9%E4%B8%8E%E8%AF%89%E5%89%8D%E4%B8%8D%E8%83%BD%E5%87%BA%E9%94%99%E4%B9%8B%E5%A4%84) |
+| 文书与期限倒排 | [0H](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92) |
+| 提交前核对 | [0I](#0I.%20%E6%94%BB%E9%98%B2%E4%B8%8E%E6%89%A7%E8%A1%8C%E5%89%8D%E6%A0%B8%E5%AF%B9) |
+| 失误、制裁与补救 | [0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) |
+| SG 实务应用 | [0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95) |
 
-#### 核心参数与计算口径
+#### 核心参数与计算方法
 - **诉讼时效门槛（Limitation Periods - Cap. 347）**：人身伤害索赔（Personal Injuries）一般为 3 年（Cap. 347 s.27，从 accrual 与 date of knowledge 中较迟一日算起）；合同违约（Contract）与一般侵权财产损害（Tort - Property Damage）为 6 年（Cap. 347 s.4(1)）；Fatal Accidents Ordinance 下受养人索赔的三年期限见 [Limitation Ordinance（Cap. 347）s.28](https://www.elegislation.gov.hk/hk/cap347)，从死亡日与受益人的 date of knowledge 中较迟一日算起。
-- **Letter Before Action 的期限**：普通催告函没有统一的法定答复期。LG1 以 14–28 天作为合理答复期的实务范围；人身伤害的 Letter of Claim 按 PD 18.1（人身伤害诉前程序）另算：被告或保险人应在一个月内作 constructive reply；如按期答复，双方随后三个月交换责任及金额材料。
+- **Letter Before Action 的期限**：普通催告函没有统一的法定答复期。LG1 以 14–28 天作为合理答复期的实务范围；人身伤害的 Letter of Claim 按 PD 18.1（人身伤害诉前程序）另算：被告或保险人应在一个月内作 constructive reply；如按期答复，双方随后三个月交换责任及金额材料。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG1 L433 "Reasonable time limit: 14"〕</small></small>
 - **法院民事职能管辖上限（Civil Jurisdictional Limits）**：小额钱债审裁处（Small Claims Tribunal）上限 HK$75,000；区域法院（District Court）管辖超过 HK$75,000 至 HK$3,000,000；高等法院原讼法庭（CFI）超过 HK$3,000,000（无上限）。
-- **雇主替代责任核心法定测试词（English Tests）**：Course of employment / Close connection test / Unauthorised mode of authorised act / Frolic of his own (Lister v Hesley Hall / Wong Kwok Wah).
+- **雇主替代责任核心法定测试词（English Tests）**：Course of employment / Close connection test / Unauthorised mode of authorised act / Frolic of his own (Lister v Hesley Hall / Wong Kwok Wah). <small style="opacity: 0.55">（本行库内未见出处，待外部核实）</small>
 
 <!-- BEGIN:cite-legend -->
 > [!info]- 引注图例（出处码 → 文件；点开折叠）
 > 
 > | 码 | 文件 | 层级 | 学年 |
 > |---|---|---|---|
-> | LG1V | [LG1 Lecture Outline (PT) 2026-2027（本届大纲）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1%20LECTURE%20OUTLINE%20%28PT%29%20%282026-2027%29.md) | 本届讲义 | 2026-27 |
-> | LG4V | [LG4 - Pleadings（本届讲义·剔除诉状部分）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG4%20-%20Pleadings.md) | 本届讲义 | 2026-27 |
-> | LG5V | [LG5 - Drafting SOC（本届讲义·PD 18.1 出现在人身伤害环节）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG5%20-%20Drafting%20SOC.md) | 本届讲义 | 2026-27 |
-> | LG1P | [LG1B Lecture Powerpoints（本届幻灯·32 页 PDF·含文字层）](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1B%20Lecture%20Powerpoints.pdf) | 本届讲义 | 2026-27 |
-> | LG1B | [LG1B Lecture Ppt.md（往届同稿幻灯·行号级可检）](../../04%20Base%20Lectures/%5BLG01%5D%20Taking%20Instructions%20on%20a%20New%20Case%20&%20Drafting%20LBA/LG1B%20Lecture%20Ppt.md) | 往届官方 | 2025-26 |
-> | BATCH-A | [Negligence Batch A（本届 Moodle 镜像案卷·145 页 PDF）](../../99%20Moodle%20Mirror/Case%20Files/Negligence%20Case%20File/Negligence_Batch_A.pdf) | 本届官方 | 2026-27 |
-> | SAMPLE | [SG1 (Sample LBA)（往届官方 LBA 范本）](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/SG1%20%28Sample%20LBA%29.md) | 往届官方 | 2025-26 |
-> | SG1AP | [SG1 Activity Plan（往届官方活动计划）](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/SG1%20Activity%20Plan.md) | 往届官方 | 2025-26 |
-> | INTRO1 | [Introductory Video Lecture 1 大纲（本届 Moodle 发放）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%201%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2025%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%201.md) | 本届官方 | 2026-27 |
-> | INTRO2 | [Introductory Video Lecture 2 大纲（本届 Moodle 发放）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%202%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%202.md) | 本届官方 | 2026-27 |
-> | INTRO3 | [Introductory Video Lecture 3 大纲（本届 Moodle 发放）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%203%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%203.md) | 本届官方 | 2026-27 |
-> | INTRO3P | [Intro3 PPTX原件（Slide7已核）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%203%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20PPT%20-%20Introductory%20Video%20Lecture%203.pptx) | 本届官方 | 2026-27 |
-> | LG17 | [LG17 Costs (Substantive)（往届讼费讲义·本届未发放 LG17）](../../04%20Base%20Lectures/%5BLG17%5D%20Costs%20%28Substantive%29/LG17%20-%20Costs%20%28Substantive%29.md) | 往届官方 | 2025-26 |
-> | OLD-SET1 | [往届 Set 1 SG1 学生稿](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/Set%201/Civil%20Litigation_SG1.md) | 往届学生稿 | 2025-26 |
-> | OLD-25S | [2025 Aug Answer Scoresheet（2024-25 补考评分表）](../../02%20Past%20Papers/2025-08%20Aug/Answer%20Scoresheet.md) | 往届官方 | 2024-25 |
-> | OLD-25K | [2025 Aug Knowledge Paper（2024-25 补考卷）](../../02%20Past%20Papers/2025-08%20Aug/1.%20Knowledge%20Paper%20%28Aug%202025%29.md) | 往届官方 | 2024-25 |
-> | OLD-24J | [4. 2024 JAN.pdf（库内仅 pdf）](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN.pdf) | 往届官方 | 2023-24 |
-> | OLD-24JM | [4. 2024 JAN - Mark Sheet.pdf（库内仅 pdf）](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN%20-%20Mark%20Sheet.pdf) | 往届官方 | 2023-24 |
-> | OLD-24L | [5. 2024 JULY.pdf（库内仅 pdf）](../../02%20Past%20Papers/2024-07%20Jul/5.%202024%20JULY.pdf) | 往届官方 | 2023-24 |
-> | OLD-23JM | [3. 2023 JULY - Mark Sheet.pdf（库内仅 pdf）](../../02%20Past%20Papers/2023-07%20Jul/3.%202023%20JULY%20-%20Mark%20Sheet.pdf) | 往届官方 | 2022-23 |
-> | MASTER1 | [01 时限表（凝结层·本库自撰）](../_meta/Master%20Archive%202026-11-14/01%20Deadlines%20and%20Time%20Limits.md) | 凝结层 | 2026-27 |
-> | CAP-C1A | [PCLL8010 LG1A FT](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1%20-%20LG1A%20and%20LG1B/Panopto%20Captions%20%28local%20export%29/8010_LG01A_FT.md) | 本届讲义 | 2026-27 |
-> | CAP-C1B | [PCLL8010 LG1B PT](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1%20-%20LG1A%20and%20LG1B/Panopto%20Captions%20%28local%20export%29/8010_LG01B_PT.md) | 本届讲义 | 2026-27 |
-> | LG2V | [LG2 Lecture Outline（本届大纲·内页自署 2025-2026，授课日期 2026）](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG2%20Lecture%20Outline.md) | 本届讲义 | 2026-27 |
-> | CAP-C2 | [PCLL8010 LG2 PT](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG2%20-%20Client%20Interviewing/Panopto%20Captions%20%28local%20export%29/8010_LG02_PT.md) | 本届讲义 | 2026-27 |
-> | CAP-C2S | [PCLL8010 LGS02 PT Sample Student Video](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG2%20-%20Client%20Interviewing/Panopto%20Captions%20%28local%20export%29/8010_LGS02_PT_3d6faac2.md) | 本届讲义 | 2026-27 |
+> | LG1V | LG1 Lecture Outline (PT) 2026-2027（本届大纲） | 本届讲义 | 2026-27 |
+> | LG4V | LG4 - Pleadings（本届讲义·剔除诉状部分） | 本届讲义 | 2026-27 |
+> | LG5V | LG5 - Drafting SOC（本届讲义·PD 18.1 出现在人身伤害环节） | 本届讲义 | 2026-27 |
+> | LG1P | LG1B Lecture Powerpoints（本届幻灯·32 页 PDF·含文字层） | 本届讲义 | 2026-27 |
+> | LG1B | LG1B Lecture Ppt.md（往届同稿幻灯·行号级可检） | 往届官方 | 2025-26 |
+> | BATCH-A | Negligence Batch A（本届 Moodle 镜像案卷·145 页 PDF） | 本届官方 | 2026-27 |
+> | SAMPLE | SG1 (Sample LBA)（往届官方 LBA 范本） | 往届官方 | 2025-26 |
+> | SG1AP | SG1 Activity Plan（往届官方活动计划） | 往届官方 | 2025-26 |
+> | INTRO1 | Introductory Video Lecture 1 大纲（本届 Moodle 发放） | 本届官方 | 2026-27 |
+> | INTRO2 | Introductory Video Lecture 2 大纲（本届 Moodle 发放） | 本届官方 | 2026-27 |
+> | INTRO3 | Introductory Video Lecture 3 大纲（本届 Moodle 发放） | 本届官方 | 2026-27 |
+> | INTRO3P | Intro3 PPTX原件（Slide7已核） | 本届官方 | 2026-27 |
+> | LG17 | LG17 Costs (Substantive)（往届讼费讲义·本届未发放 LG17） | 往届官方 | 2025-26 |
+> | OLD-SET1 | 往届 Set 1 SG1 学生稿 | 往届学生稿 | 2025-26 |
+> | OLD-25S | 2025 Aug Answer Scoresheet（2024-25 补考评分表） | 往届官方 | 2024-25 |
+> | OLD-25K | 2025 Aug Knowledge Paper（2024-25 补考卷） | 往届官方 | 2024-25 |
+> | OLD-24J | 4. 2024 JAN.pdf（库内仅 pdf） | 往届官方 | 2023-24 |
+> | OLD-24JM | 4. 2024 JAN - Mark Sheet.pdf（库内仅 pdf） | 往届官方 | 2023-24 |
+> | OLD-24L | 5. 2024 JULY.pdf（库内仅 pdf） | 往届官方 | 2023-24 |
+> | OLD-23JM | 3. 2023 JULY - Mark Sheet.pdf（库内仅 pdf） | 往届官方 | 2022-23 |
+> | MASTER1 | 01 时限表（凝结层·本库自撰） | 凝结层 | 2026-27 |
+> | CAP-C1A | PCLL8010 LG1A FT | 本届讲义 | 2026-27 |
+> | CAP-C1B | PCLL8010 LG1B PT | 本届讲义 | 2026-27 |
+> | LG2V | LG2 Lecture Outline（本届大纲·内页自署 2025-2026，授课日期 2026） | 本届讲义 | 2026-27 |
+> | CAP-C2 | PCLL8010 LG2 PT | 本届讲义 | 2026-27 |
+> | CAP-C2S | PCLL8010 LGS02 PT Sample Student Video | 本届讲义 | 2026-27 |
+> | PP22CAP | 2022-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2021-22 |
+> | PP2407V | 2024-07 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2023-24 |
+> | REV24 | 2024-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2023-24 |
+> | TLG1 | LG1 LECTURE OUTLINE (PT) (2026-2027).md%20(2026-2027).md) | 本届官方 | 2026-27 |
+> | CO01 | CO01 Taking Instructions, Pre-Action Conduct & Drafting LBA.md | 凝结层 | 2026-27 |
+> | CO14 | CO14 Settlement, Sanctioned Offers and Discontinuance.md | 凝结层 | 2026-27 |
+> | CO17 | CO17 Costs, Assessment and Taxation.md | 凝结层 | 2026-27 |
+> | L5 | LG5 - Drafting SOC.md | 本届讲义 | 2026-27 |
+> | M1 | 01 Master Deadlines & Case Matrix.md | 凝结层 | 2026-27 |
+> | O80 | RHC O80.md | 库外法源 | 2026-27 |
+> | OLD-INTRO | 2025-2026 Civil Litigation LG Outline - Introductory Video Lecture 2.md | 往届官方 | 2025-26 |
+> | OLD-K22 | 8010_LECTURE_FT_05bd19ac.md/8010_LECTURE_FT_05bd19ac.md) | 往届官方 | 2021-22 |
+> | OLD-K25 | 1. Knowledge Paper (Aug 2025).pdf.pdf) | 往届官方 | 2024-25 |
+> | OLD-M24-01 | 7. Knowledge Exam Mark Sheet (Jan 2024).pdf.pdf) | 往届官方 | 2023-24 |
+> | OLD-M24-07 | 5. 2024 JULY - Review PPT.pdf | 往届官方 | 2023-24 |
+> | OLD-R25 | 14.1 Aug 2025 Answer Scoresheet_01.md | 往届官方 | 2024-25 |
+> | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
+> | TINT2 | 2025-2026 Civil Litigation LG Outline - Introductory Video Lecture 2.md | 本届官方 | 2026-27 |
 
 
+> | SG3DESK | SG03 Classroom & Desk（课前 SG01 LBA 讲评黄色块） | 本届官方 | 2026-27 |
+> | SG6Q1 | SG06 Question 1 Walter／Ann／Clement | 本届官方 | 2026-27 |
+> | SG9Q2 | SG09 Question 2 Interlocutory Injunctions | 本届官方 | 2026-27 |
+> | SG10Q4 | SG10 Question 4 ServerX Settlement Offers and Costs | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->
+
+## 考试用法
+
+本卡各节对应的考试工具。知识卷答题：先在 EX02-K 模板 确定题型和段落结构，再到下表所列 EX01-K 子题取规则和现成句子。
+
+| 本卡章节 | EX01-K 子题 |
+| --- | --- |
+| [0C. 管辖、时效与当事人适格](#0C.%20%E7%AE%A1%E8%BE%96%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC) | A1 诉权与法院 · A2 时效与保护性令状 · A3 潜在损害与迟知 · A4 人伤、死亡与未成年 |
+| [0H. 实务操作清单：文书、送达与时限倒排](#0H.%20%E5%AE%9E%E5%8A%A1%E6%93%8D%E4%BD%9C%E6%B8%85%E5%8D%95%EF%BC%9A%E6%96%87%E4%B9%A6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E6%97%B6%E9%99%90%E5%80%92%E6%8E%92) | A2 时效与保护性令状 |
+| [0E. Letter Before Action 起草](#0E.%20Letter%20Before%20Action%20%E8%B5%B7%E8%8D%89) | A5 诉前信与调解 |
+| [0F. PD 18.1 与诉前行为](#0F.%20PD%2018.1%20%E4%B8%8E%E8%AF%89%E5%89%8D%E8%A1%8C%E4%B8%BA) | A5 诉前信与调解 |
+| [0K. SG 实务应用与导师讲法](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E8%AE%B2%E6%B3%95) | A6 费用与诉讼资格 |
 
 ## 0B. 接案、Retainer 与 PG-FLAP 事实调查
 
-**此时案件处在什么状态？** 客户刚走进律所，案件还没有案号：上一刻他只是讲了一段遭遇，此刻你要决定接不接、能不能告、向谁告，以及先写信还是先发令状——这一步没做稳，后面所有文书都建立在错误的地基上。**本制度在干嘛？** 现实执业中，接案阶段回答三件事：能不能接（利益冲突检索、公司客户要董事会决议固定授权）、告不告得了（时效、管辖、当事人适格，见 0C）、怎么开局（PG-FLAP 五阶段的事实调查、查册取证与发出 LBA）。**和谁区分？** Retainer 是客户与律所之间的聘用委托关系，不等于「谁有权代表公司给指示」——后者靠董事会决议解决（本案 A17 决议授权 Po 委托律师并代表公司发指示）；本节的时效核查只是「查诉权还剩多久」，真正先发令状冻结时效的保护性令状（发出后有 12 个月送达有效期）在 0C 展开。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small> 本制度卡将立案前（Pre-Action）的一切繁杂规则，完全还原并锚定在民事诉讼的**五大第一性原则**中：
+**所处阶段**： 客户刚走进律所，案件还没有案号：上一刻他只是讲了一段遭遇，此刻你要决定接不接、能不能告、向谁告，以及先写信还是先发令状——这一步没做稳，后面所有文书都建立在错误的地基上。**本节内容**： 现实执业中，接案阶段回答三件事：能不能接（利益冲突检索、公司客户要董事会决议固定授权）、告不告得了（时效、管辖、当事人适格，见 0C）、怎么开局（PG-FLAP 五阶段的事实调查、查册取证与发出 LBA）。**易混淆的程序**： Retainer 是客户与律所之间的聘用委托关系，不等于「谁有权代表公司给指示」——后者靠董事会决议解决（本案 A17 决议授权 Po 委托律师并代表公司发指示）；本节的时效核查只是「查诉权还剩多久」，真正先发令状冻结时效的保护性令状（发出后有 12 个月送达有效期）在 0C 展开。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small> 下面五条只作分析线，用来串起立案前的规则：
 
-| 维度 | 阶段一制度映射与实务逻辑 |
+| 分析线 | 这一阶段怎么用 |
 | --- | --- |
-| **1. 第一性原理** | **告知 (Notice)** · **界定 (Define)** · **证明 (Prove)** · **效率与代价 (Cost & Efficiency)** |
-| **2. 办案流程控制** | **关键考量变量**（时效倒计时、被告资力、董事授权）$\longrightarrow$ **法定准入审查**（时效审查、当事人适格审查、法院管辖审查）$\longrightarrow$ **程序后果与反馈**（诉前行为影响 O.62 r.5 讼费裁量、和解正向激励）。 <small style="opacity: 0.55">〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small> |
-| **3. 竖向主干** | 会见接案 $\longrightarrow$ 事实与资力调查 $\longrightarrow$ 发送 LBA $\longrightarrow$ 保护性令状 $\longrightarrow$ 区域法院正式立案（全流程时间线） |
-| **4. 横向程序联动** | LBA 发送牵动数月后法庭依 O.62 r.5(1)(e)、r.5(2)(d) 的讼费裁量；保护性令状锁定诉权但暂不启动送达时钟；雇主转承责任与司机个人过失合并审理。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
-| **5. 目标倒推推导** | 终极追讨损失 $\longrightarrow$ 逆推必须查册车险与雇主资力（防空判）；调查未完 $\longrightarrow$ 逆推使用保护性令状（防时效灭失） |
+| **告知、界定、证明和代价** | **告知 (Notice)** · **界定 (Define)** · **证明 (Prove)** · **效率与代价 (Cost & Efficiency)** |
+| **状态、门槛和反馈** | **关键考量变量**（时效倒计时、被告资力、董事授权）$\longrightarrow$ **法定准入审查**（时效审查、当事人适格审查、法院管辖审查）$\longrightarrow$ **程序后果与反馈**（诉前行为影响 O.62 r.5 讼费裁量、和解正向激励）。 <small style="opacity: 0.55">〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small> |
+| **从接案到发令状的顺序** | 会见接案 $\longrightarrow$ 事实与资力调查 $\longrightarrow$ 发送 LBA $\longrightarrow$ 保护性令状 $\longrightarrow$ 区域法院正式立案（全流程时间线） |
+| **诉前决定牵动的后续程序** | LBA 发送牵动数月后法庭依 O.62 r.5(1)(e)、r.5(2)(d) 的讼费裁量；保护性令状锁定诉权但暂不启动送达时钟；雇主转承责任与司机个人过失合并审理。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
+| **从客户目标倒推** | 终极追讨损失 $\longrightarrow$ 逆推必须查册车险与雇主资力（防空判）；调查未完 $\longrightarrow$ 逆推使用保护性令状（防时效灭失） |
 
-### 1. 原则一：第一性原理（First Principles — 诉讼不可再拆的底层需求）
+### 接案先分清告知、界定、证明和代价
 
 > **接案场景的三问**：接案首先解决客户真正想达到什么、凭什么达到以及谁决定采取行动。法律标签不能替代事实调查；一封 LBA 也不能同时代替证据整理、诉状和和解协议——目标、事实、规则、决定与执行必须连续起来（操作化见 0A 各节）。
 
 - **告知（Notice）**：通过正式的索赔函（LBA）与令状背书（Indorsement of Claim），向对方充分披露侵权/违约事实与法律依据，满足程序知情权；
 - **界定（Define）**：准确界定适格原告（Greenhouse 油站拥有人）与责任主体（司机个人直接过失 + 雇主转承责任 *Vicarious Liability*）；
 - **证明（Prove）**：构建“最终经济损失承担证据链条”（油站权属 + 事故因果 + Supplies 发票与债务承担凭证 + 董事会授权决议案）；
-- **效率与代价（Cost & Efficiency）**：严格依 HK$571,300 标的额选择区域法院（*DCO s.32*；发票金额见），防范把 300 万以下的申索投入高院而触发 **DCO s.43(3)** 的移交（原讼法庭须移交区域法院，除非案情复杂宜在高院审理）及**可能**按地院标准评定讼费（⚠️ 「按地院标准核定讼费／Taxation on DC scale」这一机制本身在本届讲义与幻灯中无明文，与本卡 §二 1 表 CFI 行、§一 2 管辖闸门、§六 红线 3 同一「可能」口径；参见 [00 Classroom §4 Q1](../../01%20SG/SG01%20Drafting%20LBA/00%20Classroom%20&%20Desk.md) 末两说并列）；「核减 35%–40%」这一具体比例**库内无本届依据**，只见于往届（2025-26）Set 1 学生稿，该生稿同段并有「the court can have the cost to be taxed on a DC level」一语（[往届 Set 1 SG1 学生稿](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/Set%201/Civil%20Litigation_SG1.md) L24，学生答案・非官方，其语义为「高院评定标准比地院高 35–40%」，与本卡「跨级起诉即被核减 35%–40%」并非同一命题）→。 <small style="opacity: 0.55">〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕〔📄BATCH-A p.27 "Invoice No: SP 999666 … HK$289,500"〕〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔❓「错向高院起诉即按地院标准核定讼费」本届讲义与幻灯均无明文·待核〕〔OLD-SET1 L24 "The cost at HC is 35-40% more than DC" ·往届仅参考〕〔OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕〔❓「核减 35%–40%」这一比例无任何届别明文·待核〕</small>
+- **效率与代价（Cost & Efficiency）**：严格依 HK$571,300 标的额选择区域法院（*DCO s.32*；发票金额见），防范把 300 万以下的申索投入高院而触发 **DCO s.43(3)** 的移交（原讼法庭须移交区域法院，除非案情复杂宜在高院审理）及**可能**按地院标准评定讼费（⚠️ 「按地院标准核定讼费／Taxation on DC scale」这一机制本身在本届讲义与幻灯中无明文，与本卡 §二 1 表 CFI 行、§一 2 管辖核对、§六 要点 3 同一「可能」说法；参见 00 Classroom 4 Q1 末两说并列）；「核减 35%–40%」这一具体比例**库内无本届依据**，只见于往届（2025-26）Set 1 学生稿，该生稿同段并有「the court can have the cost to be taxed on a DC level」一语（往届 Set 1 SG1 学生稿 L24，学生答案・非官方，其语义为「高院评定标准比地院高 35–40%」，与本卡「跨级起诉即被核减 35%–40%」并非同一命题）→。 <small style="opacity: 0.55">〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕〔📄BATCH-A p.27 "Invoice No: SP 999666 … HK$289,500"〕〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔❓「错向高院起诉即按地院标准核定讼费」本届讲义与幻灯均无明文·待核〕〔OLD-SET1 L24 "The cost at HC is 35-40% more than DC" ·往届仅参考〕〔OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕〔❓「核减 35%–40%」这一比例无任何届别明文·待核〕</small>
 
 
 
@@ -209,22 +248,22 @@ flowchart TD
 
 客户与证人不是同一对象：证人未必主动求助、可能不愿参与；不要因其版本与客户不同就认定说谎。应适当测试矛盾并评估可靠性，而不是替客户重写证人记忆。 <small style="opacity: 0.55">〔LG2V L209 "There are numerous differences between interviewing a client and interviewing"〕</small>
 
-### 2. 原则二：办案流程控制（Procedural Control — 案件状态 · 准入门槛 · 程序反馈）
+### 接案时要盯的状态、门槛和反馈
 - **关键考量变量（Key Case Variables）**：
-  - 时效剩余时钟（Limitation clock）：2020-01-13 事故，6 年侵权时效倒计时；
-  - 被告资力与保险状态（Solvency / Insurance）：司机是否为 "Straw Man"，雇主是否有有效商用车险；
-  - 授权状态（Corporate Authority）：董事会书面决议案是否已签署——**案卷内该决议的功能是「THAT solicitors be instructed to act on behalf of the Company」与「THAT George Po be authorised to represent the Company to give instructions」**，即**授权 Po 委托律师并代表公司向律师发出指示**（案卷 A17 董事会书面决议，三名董事均于 13.04.2020 签署，同页；接案会谈记录为 A1）。它与 *RDC* O.5A r.2「董事不经律师而代表公司开始或继续进行诉讼」的三要件**不是同一件事**（见 §二 3「有限公司」行 ⚠️ 注）。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕〔📄BATCH-A p.1 "Attendance Note … asking for advice in relation to an accident which took place at Greenhouse’s petrol service station in Shatin"〕</small>
+ - 时效剩余时钟（Limitation clock）：2020-01-13 事故，6 年侵权时效倒计时；
+ - 被告资力与保险状态（Solvency / Insurance）：司机是否为 "Straw Man"，雇主是否有有效商用车险；
+ - 授权状态（Corporate Authority）：董事会书面决议案是否已签署——**案卷内该决议的功能是「THAT solicitors be instructed to act on behalf of the Company」与「THAT George Po be authorised to represent the Company to give instructions」**，即**授权 Po 委托律师并代表公司向律师发出指示**（案卷 A17 董事会书面决议，三名董事均于 13.04.2020 签署，同页；接案会谈记录为 A1）。它与 *RDC* O.5A r.2「董事不经律师而代表公司开始或继续进行诉讼」的三要件**不是同一件事**（见 §二 3「有限公司」行 ⚠️ 注）。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕〔📄BATCH-A p.1 "Attendance Note … asking for advice in relation to an accident which took place at Greenhouse’s petrol service station in Shatin"〕</small>
 - **准入门槛控制（Gatekeepers — 错一步即出局）**：
-  - **时效闸门**：时效届满前必须完成“发出令状（Issue Writ）”，否则诉权永久灭失；
-  - **适格闸门**：若错误以开票姊妹公司起诉，触发 *RDC O.18 r.19* 被告申请直接剔除诉状（本届 LG4 讲义所列事由：）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"〕〔LG4V L650 "abuse of the process of the Court"〕</small>
-  - **管辖闸门**：标的额未超 300 万不可滥入高院，否则依 *DCO s.43(3)* 原讼法庭须把案件移交区域法院（除非案情复杂），并可能仅按地院标准核定讼费（Taxation on DC scale，⚠️ 本届讲义无明文，惟往届（2025-26）学生稿有此说）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕〔❓机制本身无本届依据·待核〕</small>
+ - **时效核对**：时效届满前必须完成“发出令状（Issue Writ）”，否则诉权永久灭失；
+ - **当事人适格核对**：若错误以开票姊妹公司起诉，触发 *RDC O.18 r.19* 被告申请直接剔除诉状（本届 LG4 讲义所列事由：）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"〕〔LG4V L650 "abuse of the process of the Court"〕</small>
+ - **管辖核对**：标的额未超 300 万不可滥入高院，否则依 *DCO s.43(3)* 原讼法庭须把案件移交区域法院（除非案情复杂），并可能仅按地院标准核定讼费（Taxation on DC scale，⚠️ 本届讲义无明文，惟往届（2025-26）学生稿有此说）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕〔❓机制本身无本届依据·待核〕</small>
 - **程序反馈机制（Feedback Loops）**：
-  - **诉前行为负反馈**：发 LBA **一般并非强制**，唯一例外是人身伤害申索（依 PD 18.1；本届幻灯同义）；本案是财产损失，PD 18.1 不适用。但法庭裁量讼费「须考虑各方诉前及诉讼中的行为」（*O.62 r.5(1)(e)、r.5(2)(d)* RHC (Cap. 4A)），若认定某方诉前行为不合理，**可判令该方以弥偿基准（indemnity basis）支付对方讼费**；「未发 LBA 即剥夺利息」这一制裁在本届讲义／幻灯片中**无依据** →。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔📄LG1P Slide 30 "Letter Before Action = Must? … advisable to send letter before action"〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕〔❓「突袭起诉即剥夺利息」库内无依据·待核〕</small>
-  - **和解正反馈**：LBA 证据扎实并抄送保险公司，直接促成理赔员在立案前达成商业和解。
+ - **不发 LBA 的讼费风险**：发 LBA **一般并非强制**，唯一例外是人身伤害申索（依 PD 18.1；本届幻灯同义）；本案是财产损失，PD 18.1 不适用。但法庭裁量讼费「须考虑各方诉前及诉讼中的行为」（*O.62 r.5(1)(e)、r.5(2)(d)* RHC (Cap. 4A)），若认定某方诉前行为不合理，**可判令该方以弥偿基准（indemnity basis）支付对方讼费**；「未发 LBA 即剥夺利息」这一制裁在本届讲义／幻灯片中**无依据** →。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔📄LG1P Slide 30 "Letter Before Action = Must? … advisable to send letter before action"〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕〔❓「突袭起诉即剥夺利息」库内无依据·待核〕</small>
+ - **LBA 促成和解**：LBA 证据扎实并抄送保险公司，直接促成理赔员在立案前达成商业和解。
 
 **办案流程全周期检查表（2026-10-10 实质化展开：案件状态 → 触发事实 → 审查决策 → 申请行动 → 程序反馈 → 补救手段）**。分析目的：将讲义规则转化为实务可操作检查步骤；法定条件见 0A.8 与 §二／§五，本表记录信息输入、门槛核查及失败后的救济动作：
 
-| 状态变量 | 触发事实（输入信号） | 决策点 | 行动 | 反馈（失手代价） | 补救 |
+| 核对对象 | 触发事实（输入信号） | 决策点 | 行动 | 反馈（失手代价） | 补救 |
 | --- | --- | --- | --- | --- | --- |
 | **客户目标**（G） | 客户叙述的目的与律师假设不一致；案情推进后目标改变 | 先澄清还是先选诉因？ | 复述确认目标（0A.3）；事实补充后重新确认 | 目标不明就起草即答非所问，函件写成律师想要的样子 | 回到 0A.3 的目标问题重取指示。 <small style="opacity: 0.55">〔LG1V L345 "- NOTE: the nature of a problem may change over time."〕</small> |
 | **事实来源**（F） | 关键要件缺对应事实；客户版本与文件／证人冲突 | 区分亲历／转述／推测；缺证据与缺事实分列清单 | 漏斗追问＋查册（§一 6）；把缺口转成可执行下一步 | 事实未齐即下确定结论即意见失准（0B 行 4） | 0A.4 记录格式：问题→答复→依据→是否需核实→影响要件。 <small style="opacity: 0.55">〔LG2V L195 "You must not start giving the client your"〕</small> |
@@ -233,7 +272,7 @@ flowchart TD
 | **送达时钟**（W） | 令状已发但证据未齐 | 何时送达启动应诉时钟？ | 在 12 个月内完成查册谈判后送达 | 过期不送达／不延展即令状失效（0B 行 6） | 届满前申请延展（每次 ≤12 个月）。 <small style="opacity: 0.55">〔INTRO3 L134 "the writ can only be extended for no more than 12 months starting from the date of expiry"〕</small> |
 | **讼费暴露**（C） | 是否发 LBA、何时发、措辞如何 | 发函促和解还是直接起诉？ | 财产损失案照讲义建议发函并布局诉前行为记录 | 诉前行为不合理→弥偿基准讼费暴露（0B 行 10） | 和解意愿与合理期限写进函件；担心转移资产则改道保全与直接起诉（0B 行 12）。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
 
-**总表索引**：上述状态变量失手的完整后果链，集中见 [§0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 行 1–6、行 10–12。
+**总表索引**：上述核对对象出错的完整后果链，集中见 [0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 行 1–6、行 10–12。
 
 
 
@@ -257,39 +296,39 @@ flowchart TD
 
 **记录格式（实务推演）**：问题→客户答复→依据文件/亲历来源→是否还需核实→将影响的要件或救济。不要把“我可以申请什么”当作事实问题，也不要因为目前没有文件就写成该事件不存在。以上格式用于落实本届讲义的fact investigation，不是额外法律规则。 <small style="opacity: 0.55">〔LG1V L349 "Have to get some facts first to facilitate identification of"〕</small>
 
-### 3. 原则三：竖向主干（Vertical Spine — 时间轴与程序主线）
+### 从接案到发令状的顺序
 - 接案会见（Retainer / 决议案）$\longrightarrow$ 尽职调查（时效/资力/发票）$\longrightarrow$ 发出 LBA（给予**合理期限** 14–28 天；**无法定答复期**）$\longrightarrow$ 紧急保全（保护性令状争取 12 个月送达期）$\longrightarrow$ 正式向区域法院立案（Issue Writ）。 <small style="opacity: 0.55">〔LG1V L431 "Reasonable time limit: 14 – 28 days"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
 
-**逐步触发 → 行动 → 产出（2026-10-10 实质化展开；并入原 Supplement §2 顺向五步）**。以下是学习与办案准备的顺向模型；每一闸门的实际法律条件回到 0A.8／§二／§五 对应规则，不能仅凭箭头推定程序已完成：
+**逐步触发 → 行动 → 产出（2026-10-10 实质化展开；并入原 Supplement [2 法定时效与保全机制矩阵](#2.%20%E6%B3%95%E5%AE%9A%E6%97%B6%E6%95%88%E4%B8%8E%E4%BF%9D%E5%85%A8%E6%9C%BA%E5%88%B6%E7%9F%A9%E9%98%B5%EF%BC%88Limitation%20&%20Protective%20Writ%EF%BC%89) 按时间顺序的五步）**。以下是学习与办案准备的按时间顺序的步骤；每一步的实际法律条件回到 0A.8／§二／§五 对应规则，不能仅凭箭头推定程序已完成：
 
 1. 客户首次会见时，律师先说明关系、会见目的和费用，拟定提问重点。律师不预写客户的版本，记录实际指示并按案卷 A1、A11 区分会谈记录与委托条款。 <small style="opacity: 0.55">〔LG2V L167 "in advance, you should not make assumptions about the"〕</small>
-2. 客户先完整叙述，律师再用开放和封闭问题核对遗漏或矛盾。律师区分亲历、转述及推测，并编人物表、时间轴和事实摘要，见 §0B。 <small style="opacity: 0.55">〔LG2V L181 "as possible. You should not ask detailed questions at this"〕</small>
+2. 客户先完整叙述，律师再用开放和封闭问题核对遗漏或矛盾。律师区分亲历、转述及推测，并编人物表、时间轴和事实摘要，见 [0B 接案、Retainer 与 PG-FLA](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。 <small style="opacity: 0.55">〔LG2V L181 "as possible. You should not ask detailed questions at this"〕</small>
 3. 取得叙述和文件后，律师将事实按时间排列，逐项核对诉因及证据。现有材料只支持暂定意见时，说明尚缺的事实会怎样改变意见。 <small style="opacity: 0.55">〔LG2V L445 "Experienced lawyers can draw upon their knowledge of similar cases"〕</small>
-4. 律师比较诉前函、谈判和紧急保全。如果发信可能促使对手转移资产，应先向客户解释保全条件、费用及发函后果，见 §0J 行 3、12。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small>
+4. 律师比较诉前函、谈判和紧急保全。如果发信会促成资产转移，先核 CO13 的保全门槛及通知风险，再向客户解释保全条件、费用及发函后果，见 [0J 程序失误及其后果](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 第 3 行、12。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small>
 5. 客户选定方案后，律师确认下一步、负责人员及所需文件，并记录授权。准备 LBA 或和解指示时另核 limitation；时效迫近时，先核能否发出 protective writ。 
 
-### 4. 原则四：横向程序联动（Inter-Procedural Coordination — 诉前与诉中各阶段衔接）
+### 诉前决定会牵动的后续程序
 - **LBA ↔ 最终讼费归属**：LBA 的行文专业度直接影响数月甚至数年后法庭的讼费裁量——**裁量**依据是 *O.62 r.5(1)(e)、r.5(2)(d)*（考虑诉前行为，可判弥偿基准），**评定（taxation）基准**依据是 *O.62 r.28*（party and party／common fund／indemnity 三档，⚠️ 该三档条文文本在本库只见于**往届（2025-26）**讼费讲义）；ADR／和解条款在财产损失案中属**商业选择**而非 PD 18.1 的强制要求。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕〔LG17 L590 "costs to which this rule applies shall be taxed on the party and party basis" ·往届仅参考〕〔LG17 L593 "being a more generous basis than that provided for by paragraph (2)" ·往届仅参考〕〔LG17 L595 "all costs shall be allowed except insofar as they are of an unreasonable amount or have been unreasonably incurred" ·往届仅参考〕</small>
 - **保护性令状 ↔ 送达时钟独立起算**：发出令状仅冻结时效，**并不立即启动被告 14 天确认送达（AOS）的倒计时**；只有当原告正式送达令状时，才启动 *Order 10 / Order 12* 的应诉时钟（案卷内区域法院 Acknowledgment of Service 随附说明即以 14 天为 AOS 期，惟令状并非由原告完全掌控送达时点）。 <small style="opacity: 0.55">〔📄BATCH-A p.84 "the period of 14 days for acknowledging service"〕〔INTRO3 L116 "It does not mean that P is in complete control as to when service of the writ should occur within the 12 months"〕</small>
 - **共同被告连带责任与合并审理（*RDC O.15 r.4*）**：司机个人过失与雇主转承责任在同一诉讼中合并审理，避免分案判决事实冲突（合并要件；法庭仍可依 *O.15 r.5(1)* 裁量分案）。 <small style="opacity: 0.55">〔📄INTRO3P Slide 7〕〔📄INTRO3P Slide 7〕</small>
 
 **程序联动关系（2026-10-10，LG2 面谈 ↔ 下游诉讼文书，原 Supplement §5 四项）**。以下为跨程序的学习分析；先沿 0A.8／§二／§五 查清各工具的边界，再处理相互影响：
 
-- **面谈 → 诉状（LG2 × LG4-05）**：客户故事中的细节不全部成为 material facts；诉状缺要件应回到面谈补问——五层分析 Level 4 的落点是 SoC（SG03 即此转换的实战场，0C.1），不从模板倒填事实。 <small style="opacity: 0.55">〔LG5V L138 "help you plan a logical and effective draft Statement"〕</small>
-- **LBA → 保全（LG13）**：发信可能提醒对方采取行动（转移资产），诉前通信与临时保障互相牵动——「担心转移资产」是讲义明文的不宜发信情形；保全本体在 [CO13 临时救济卡](%5BCO13%5D%20Interim%20Relief%20and%20Risk%20Protection%20System.md)。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small>
+- **面谈 → 诉状（LG2 × LG4-05）**：客户故事中的细节不全部成为 material facts；诉状缺要件应回到面谈补问——五层分析 Level 4 的写入位置是 SoC（SG03 即此转换的实战场，0C.1），不从模板倒填事实。 <small style="opacity: 0.55">〔LG5V L138 "help you plan a logical and effective draft Statement"〕</small>
+- **LBA → 保全（LG13）**：发信可能提醒对方采取行动（转移资产），诉前通信与临时保障互相牵动——「担心转移资产」是讲义明文的不宜发信情形；保全本体在 CO13 临时救济卡。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small>
 - **事实调查 → 费用**：信息越零散，重复面谈和起草返工越多；用问题清单说明需要做的工作——Principal 4.01 要求解释工作量与所需时间，使费用与指示有清晰基础。 <small style="opacity: 0.55">〔LG2V L483 "competence) of how much work and how much time may be"〕</small>
 - **客户决定 → 后续陈述**：没有确定的事实和授权，不能在信件或法庭替客户作承诺——「choice is yours」的决定分界。 <small style="opacity: 0.55">〔LG2V L417 "Ultimately choice is yours, you have heard my"〕</small>
 
-### 5. 原则五：逆向推导（Reverse Engineering — 商业终极目的倒逼程序）
-- **客户终极目的：真金白银追回 HK$571,300** $\longrightarrow$ 逆推必须查册车牌 GT 3194 的第三者责任险与雇主资产（车辆登记、土地与破产查册），避免拿到无法执行的**空头判决（Empty Judgment）**。 <small style="opacity: 0.55">〔📄LG1P Slide 13 "Vehicle Registration Search"〕〔📄LG1P Slide 19 "Land Search"〕〔📄LG1P Slide 20 "Bankruptcy and Winding-Up Search"〕</small>
+### 从客户目标倒推必须先做的事
+- **客户终极目的：真金白银追回 HK$571,300** $\longrightarrow$ 逆推必须查册车牌 GT 3194 的第三者责任险与雇主资产（车辆登记、土地与破产查册），避免拿到无法执行的**空头判决（Empty Judgment）**。收回损失时，先确认真正承担损失的人，再查明被告的财产、保险及执行成本，然后决定向谁追偿。 <small style="opacity: 0.55">〔📄LG1P Slide 13 "Vehicle Registration Search"〕〔📄LG1P Slide 19 "Land Search"〕〔📄LG1P Slide 20 "Bankruptcy and Winding-Up Search"〕</small>
 - **客户诉前止损诉求：节约成本、快速拿钱** $\longrightarrow$ 逆推在 LBA 中把发票明细和司机过失证据固定死，迫使保险公司理赔员在诉前主动提出和解方案。 <small style="opacity: 0.55">〔LG1V L439 "Save costs – the other side might not dispute liability"〕</small>
 - **客户时效安全诉求：调查未完但时效临近** $\longrightarrow$ 逆推使用**保护性令状（Protective Writ）**先行锁定诉权，争取 12 个月调查缓冲期。⚠️ 但导修大纲把「gathering evidence」列为申请延展的 **bad reason**，且延展每次不超过 12 个月、须在届满前申请——保护性令状不能当作无限期拖延的工具。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔INTRO3 L132 "Bad reasons: (i) negotiations were going on; (ii) legal aid application is pending; (iii) gathering evidence"〕〔INTRO3 L134 "the writ can only be extended for no more than 12 months starting from the date of expiry"〕</small>
 
-**目标倒推检查表（2026-10-10 实质化展开；并入原 Supplement §6 三目标并补第四条）**。从客户目标倒推工具；工具名称不是结论——用 0A.8／§二 逐项检查准入、证据与后果，避免先选招式再拼事实：
+**目标倒推检查表（2026-10-10 实质化展开；并入原 Supplement [6 本届 LG1 核心补录](#6.%20%E6%9C%AC%E5%B1%8A%20LG1%20%E6%A0%B8%E5%BF%83%E8%A1%A5%E5%BD%95%EF%BC%9APG-FLAP%20%E4%BA%94%E9%98%B6%E6%AE%B5%20%C2%B7%20%E6%9F%A5%E5%86%8C%E6%89%8B%E6%AE%B5%20%C2%B7%20%E6%9C%AC%E6%A1%88%E6%B3%95%E5%BE%8B%E4%BA%89%E7%82%B9) 三目标并补第四条）**。从客户目标倒推工具；工具名称不是结论——用 0A.8／§二 逐项检查准入、证据与后果，避免先选招式再拼事实：
 
-| 客户目标 | 从终点向回数 | 最易断的环与对策 | 引注 |
+| 客户目标 | 从失败结果往回查 | 最易断的环与对策 | 引注 |
 | --- | --- | --- | --- |
-| **尽快拿到赔偿** | 拿到钱 → 对方有偿付能力（资力查册）→ 责任与金额可证（完整证据链条）→ 对方愿意谈（LBA 扎实）→ 客户已授权该口径 | 断环 1：未证金额或过强威胁削弱可信度；断环 2：胜诉后对方无资力即空头判决。对策：查册先行、函件客观 | <small style="opacity: 0.55">〔📄LG1P Slide 19 "Land Search"；LG1V L439 "Save costs – the other side might not dispute liability"〕</small> |
+| **尽快拿到赔偿** | 拿到钱 → 对方有偿付能力（资力查册）→ 责任与金额可证（完整证据链条）→ 对方愿意谈（LBA 扎实）→ 客户已授权该说法 | 断环 1：未证金额或过强威胁削弱可信度；断环 2：胜诉后对方无资力即空头判决。对策：查册先行、函件客观 | <small style="opacity: 0.55">〔📄LG1P Slide 19 "Land Search"；LG1V L439 "Save costs – the other side might not dispute liability"〕</small> |
 | **维持商业关系** | 关系存续 → 函件不激怒对方 → 采用能让收件人理解的行动建议（明确、可照办） | 断环：含糊措辞使对方不知道要做什么。对策：功能性段落＋明确期限与支付方式（0A.6） | <small style="opacity: 0.55">〔LG1V L471 "Presentation (30%) Contains appropriate opening and closing formalities (visual cues"〕</small> |
 | **立即起诉** | 判得回 → 打赢 → 立得上（管辖／时效／当事人三核验过闸）→ 资料与目标已核 | 断环：为赶进度猜事实、跳过三核验——时效、适格、管辖任一出错即翻车（0B 行 5、7、8）。对策：三核验不过就不发 | ；§二 三矩阵。 <small style="opacity: 0.55">〔LG2V L195 "You must not start giving the client your"〕</small> |
 | **守住时效再调查** | 令状有效 → 12 个月内送达 → 调查在送达期内完成 | 断环：把保护性令状当无限拖延——「gathering evidence」是延展 bad reason。对策：令状发出日即排调查日历（0B 行 6） | <small style="opacity: 0.55">〔INTRO3 L132 "Bad reasons: (i) negotiations were going on; (ii) legal aid application is pending; (iii) gathering evidence"〕</small> |
@@ -396,16 +435,16 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 
 ## 0C. 管辖、时效与当事人适格
 
-**此时案件处在什么状态？** 0B 完成了接案与初步事实调查，此刻在动笔写信或发令状之前，还有三道准入审查没过：向哪家法院告、诉权还剩多久、被告有没有告对——三关任一失守，轻则案件被移交或讼费不利，重则诉状被剔除、诉权永久灭失。**本制度在干嘛？** 本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 SCT／DC／CFI；时效矩阵按诉因类型给出 6 年／12 年／3 年及其起算点；当事人矩阵解决原告是否适格、被告是否齐全。**和谁区分？** 时效核验是查 Cap. 347 还剩多少时间，保护性令状则是时效迫近时抢先发出令状、用 O.6 r.8 的 12 个月有效期换取调查与谈判时间——一个是「查表」，一个是「抢时间」，不能混用。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔LG4V L626 "discloses no reasonable cause of action or defence"〕</small>
+**所处阶段**： 0B 完成了接案与初步事实调查，此刻在动笔写信或发令状之前，还有三道准入审查没过：向哪家法院告、诉权还剩多久、被告有没有告对——三关任一失守，轻则案件被移交或讼费不利，重则诉状被剔除、诉权永久灭失。**本节内容**： 本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 SCT／DC／CFI；时效矩阵按诉因类型给出 6 年／12 年／3 年及其起算点；当事人矩阵解决原告是否适格、被告是否齐全。**易混淆的程序**： 时效核验是查 Cap. 347 还剩多少时间，保护性令状则是时效迫近时抢先发出令状、用 O.6 r.8 的 12 个月有效期换取调查与谈判时间——一个是「查表」，一个是「抢时间」，不能混用。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔LG4V L626 "discloses no reasonable cause of action or defence"〕</small>
 
-> **总表索引（2026-10-10）**：本节三矩阵对应「不做／做错」的完整后果链，集中见 [§0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C)——时效与保护性令状↔行 5、6；告错原告↔行 7；错选法院↔行 8。
+> **总表索引（2026-10-10）**：本节三矩阵对应「不做／做错」的完整后果链，集中见 [0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C)——时效与保护性令状↔行 5、6；告错原告↔行 7；错选法院↔行 8。
 
 ### 1. 法院职能管辖权矩阵（Jurisdiction Matrix）
 
 | 法院层级 | 金钱申索法定门槛 | 法定依据 | 适用场景与实务要点 | 选错法院后果 |
 | --- | --- | --- | --- | --- |
 | **小额钱债审裁处 (SCT)** | $\le$ **HK$ 75,000** | *SCTO (Cap. 338)*。 <small style="opacity: 0.55">〔INTRO1 L137 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims"〕</small> | 标的额极小的简易金钱申索；**严禁律师出庭代理**。 | 无 |
-| **区域法院 (DC)** | **HK$ 75,001 至 HK$ 3,000,000** | *DCO (Cap. 336) s. 32*。 <small style="opacity: 0.55">〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕</small> | 标的额在 300 万以内的合同与侵权金钱申索（**净额，不计法定利息与讼费；但约定合同利息计入门槛**）（；约定利息是否计入以**往届**（2024-25 学年）2025 Aug 补考官方答案为准，见 §七）。 <small style="opacity: 0.55">〔INTRO1 L149 "does not include any interest or costs to be awarded by the Court"〕〔OLD-25K L50 "The contract interest will be taken into account" ·往届仅参考〕〔OLD-25K L52 "interest under the DCO/HCO will not be taken into account" ·往届仅参考〕</small> | 无 |
+| **区域法院 (DC)** | **HK$ 75,001 至 HK$ 3,000,000** | *DCO (Cap. 336) s. 32*。 <small style="opacity: 0.55">〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕</small> | 标的额在 300 万以内的合同与侵权金钱申索（**净额，不计法定利息与讼费；但约定合同利息计入门槛**）（；约定利息是否计入以**往届**（2024-25 学年）2025 Aug 补考官方答案为准，见 [七 往届真题与期末考点回溯](#%E4%B8%83%E3%80%81%20%E5%BE%80%E5%B1%8A%E7%9C%9F%E9%A2%98%E4%B8%8E%E6%9C%9F%E6%9C%AB%E8%80%83%E7%82%B9%E5%9B%9E%E6%BA%AF)）。 <small style="opacity: 0.55">〔INTRO1 L149 "does not include any interest or costs to be awarded by the Court"〕〔OLD-25K L50 "The contract interest will be taken into account" ·往届仅参考〕〔OLD-25K L52 "interest under the DCO/HCO will not be taken into account" ·往届仅参考〕</small> | 无 |
 | **高等法院原讼法庭 (CFI)** | $>$ **HK$ 3,000,000**（无上限） | *HCO (Cap. 4)*。 <small style="opacity: 0.55">〔INTRO1 L205 "Money claims: $3 million upwards"〕</small> | 超过 300 万港元的申索，或专属性质案件（如专利、海事海商、复杂信托）。错向高院起诉者另须注意 *Chow Koon Tung v Sze Kwok Yiu Larry*：即使有利地看原告的案情，最高赔额不超过 300 万即应移交。 <small style="opacity: 0.55">〔INTRO1 L239 "the Court should transfer the case to DC if, even on a favourable view of P's case"〕</small> | 标的额 $\le 300万$ 却投入高院：依 *DCO s.43(3)* 原讼法庭**须**把案件移交区域法院，除非案情复杂，且可能仅按**地院标准核定讼费（Taxation on DC scale）**——⚠️ 本届讲义与幻灯无此明文，仅有往届（2025-26）学生稿一说。至于「损失 35%–40% 律师费」的具体比例：库内无本届依据 → （另见 §一 1 末段）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕〔OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕〔❓该机制本届无明文·待核〕〔❓「核减 35%–40%」比例无据·待核〕</small> |
 
 
@@ -415,11 +454,69 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 - **高等法院原讼法庭（CFI）**：标的额超过 HK$3,000,000（High Court Ordinance Cap. 4 s.12）。无限金钱管辖权。若原告在 CFI 起诉原本可在区域法院审理的案件，除非有合理理由（例如法律问题复杂），否则即使胜诉可能受到不利的讼费扣减惩罚（Costs Sanctions under High Court / District Court scales）。
 
 
+<!-- BEGIN:answer-block A1 -->
+**答题块 A1｜诉权与法院**（本卡 1. 法院职能管辖权矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：商号、集团、董事、合伙人混在一起，客户想以自己名字追款。
+
+**给分句**
+- A1-1　[Company] should sue [contracting party] in its own name. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+- A1-2　The signature was given on behalf of the company and the loss was its own. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+- A1-3　I would obtain the signed agreement and business registration particulars before issue. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+- A1-4　No personal undertaking by [director] appears. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+- A1-5　For an ordinary contract or tort claim of HK$[amount] within the District Court’s monetary jurisdiction, I would sue there under s.32 of the District Court Ordinance and plead the jurisdictional basis under PD 27 para.4. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+
+**范文**
+
+**【公司以自己名义交易】**
+
+[真正签约方全名] should sue [应诉实体全名]. The contract identifies those parties. [姓名] signed for the company and gave no personal guarantee. I would not sue [姓名] personally on that signature alone.
+
+**【一般债项在区院权限内】**
+
+The contractual claim totals HK$[本金连可主张的约定利息]. It falls within the District Court’s monetary jurisdiction under s.32 DCO. I would plead that basis under PD 27 para.4.
+
+**【超过区院上限】**
+
+At HK$[本金连可主张的约定利息] the claim exceeds the District Court limit. I would issue in the Court of First Instance unless [真正签约方全名] instructs us to abandon the excess.
+
+**【算总额（本金、损失、已累积约定利息）】**
+
+The claim comprises the contract sum of HK$[本金连可主张的约定利息], damages of HK$[ ] and contractual interest already accrued of HK$[ ], totalling HK$[ ]. Contractual interest is part of the claim itself and counts towards the limit. Discretionary interest under s.48 HCO or s.49 DCO does not. If the total exceeds HK$3,000,000, issue in the Court of First Instance or abandon the excess to stay in the District Court. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "contracted interest HK$400,000 [2]"·往届仅参考〕〔OLD-R25 L26 "which exceeds District Court’s civil jurisdiction"·往届仅参考〕</small>
+
+**【对方只以商号经营】**
+
+The defendant should be named as [应诉实体全名] trading as [the business name]. A business name is not a legal person. The business registration and company search identify [应诉实体全名] as the proprietor. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L29 "D: Light Fitness Co Ltd t/a Light Speed Fitness [2]"·往届仅参考〕</small>
+
+
+<small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+
+
+> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L428–L450 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L494–L502 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+
+**往届考法**
+- 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
+- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
+- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
+- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
+
+**连带考点**：A2 时效与保护性令状（2024-01 Q1）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B9 送达不当的后果（2025-08 Q1）；D1 未认收与不拟抗辩（2025-08 Q1、尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；F10 证人不愿作证（2025-08 Q4）；G1 诉答关闭至 CMS（2025-08 Q1）；I2 正式要约与付款（2024-01 Q1）；I8 连续报价计算（2025-08 Q4）；L5 收款策略与竞合（子题内引用）；M6 被上诉人与终审法院（2025-08 Q4）；M8 宣判后未盖印（2023-07 Q3）
+<!-- END:compiled A1 -->
+
+**往届考法**
+- 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
+- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
+- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
+- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
+
+**连带考点**：A2 时效与保护性令状（2024-01 Q1）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B9 送达不当的后果（2025-08 Q1）；D1 未认收与不拟抗辩（2025-08 Q1、尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；F10 证人不愿作证（2025-08 Q4）；G1 诉答关闭至 CMS（2025-08 Q1）；I2 正式要约与付款（2024-01 Q1）；I8 连续报价计算（2025-08 Q4）；M6 被上诉人与终审法院（2025-08 Q4）；M8 宣判后未盖印（2023-07 Q3）
+<!-- END:answer-block A1 -->
+
 ### 2. 法定时效与保全机制矩阵（Limitation & Protective Writ）
 
 | 诉由类型 | 法定时效 | 起算点 | 法定依据 | 时效临近应对方案（保护性令状） |
 | --- | --- | --- | --- | --- |
-| **一般侵权（非人身伤害）** | **6 年** | 损害发生之日（Accident date） | *Cap. 347 s. 4(1)(a)*。 <small style="opacity: 0.55">〔INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"〕</small> | **发出保护性传讯令状（Issue a Protective Writ）**：<br/>1. 在法院登记处发出令状即可**法定中断时效**；<br/>2. 依据 *RDC O.6 r.8*，令状自发出起享有 **12 个月的有效送达期**；<br/>3. 无需立即送达，争取 12 个月时间深入取证、资产查册与和解谈判（令状有效期；凝结层横向总表同口径）。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔MASTER1 L110 "自发出日起 **12 个月** 内须送达"〕</small> |
+| **一般侵权（非人身伤害）** | **6 年** | 损害发生之日（Accident date） | *Cap. 347 s. 4(1)(a)*。 <small style="opacity: 0.55">〔INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"〕</small> | **发出保护性传讯令状（Issue a Protective Writ）**：<br/>1. 在法院登记处发出令状即可**法定中断时效**；<br/>2. 依据 *RDC O.6 r.8*，令状自发出起享有 **12 个月的有效送达期**；<br/>3. 无需立即送达，争取 12 个月时间深入取证、资产查册与和解谈判（令状有效期；凝结层对照总表同一标准）。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔MASTER1 L110 "自发出日起 **12 个月** 内须送达"〕</small> |
 | **简单合同违约** | **6 年** | 违约发生之日（Breach date） | *Cap. 347 s.4(1)*。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"〕</small> | 同上。 |
 | **盖印契约（Deed / Specialty）** | **12 年** | 违约或违约救济发生之日 | *Cap. 347 s. 4(3)*。 <small style="opacity: 0.55">〔INTRO2 L96 "Contract under seal: 12 years from the date of breach"〕</small> | 同上。 |
 | **人身伤害侵权 (Personal Injuries)** | **3 年** | 事故发生日或原告获知损害日 | *Cap. 347 s. 27*。 <small style="opacity: 0.55">〔INTRO2 L98 "Death and personal injuries: 3 years from being aware of the injury"〕</small> | 极严格；过期仅能依据 *s. 30* 申请法庭自由裁量豁免。 <small style="opacity: 0.55">〔INTRO2 L106 "the Court has the discretion to override any time limit if it thinks appropriate"〕</small> |
@@ -432,9 +529,134 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 - **保护性令状（Protective Writ；有效期见 O.6 r.8）**：若时效即将届满（如距离 3 年期限仅余数日），律师必须即时签发“保护性令状”（Protective Writ），即使此时尚未取得完整医疗报告或详尽损失证据。令状自签发日起 12 个月内有效（O.6 r.7(1)），为原告换取 12 个月的调查、收集证据与送达时间窗口。
 
 
+<!-- BEGIN:answer-block A2 -->
+**答题块 A2｜时效与保护性令状**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：客户仍在谈判，违约、发现损失、收到发票不是同一天。
+
+**给分句**
+- A2-1　Issue a protective writ against [correct defendant] by [date]. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+- A2-2　Under s.4 of the Limitation Ordinance, the six years for this simple contract claim run from [breach], even though the claimant learned of the loss on [later date]. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+- A2-3　Check whether [signed acknowledgment or part payment] relates to a qualifying debt under s.23. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+- A2-4　Correspondence alone does not stop time. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+- A2-5　Continue negotiations after issue and diary service separately. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+
+**范文**
+
+**【简单合同，无新确认】**
+
+Issue by [起算日加六年]. Performance was due on [履行最后日]. The breach on [违约起算日] started the six years under s.4 of the Limitation Ordinance. Negotiations did not stop time.
+
+**【有符合条件的债项确认】**
+
+The signed acknowledgment on [确认尚欠债项日期] identified the outstanding debt. For that debt I would treat time as running afresh under s.23 and diary [确认后六年].
+
+**【临界且未能确认】**
+
+Issue a protective writ now. I would not risk the claim on whether the correspondence amounts to a qualifying acknowledgment.
+
+<small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+
+
+> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L560–L570 "Client interview、conflict check、re"〕</small>
+
+**往届考法**
+- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
+
+**连带考点**：A1 诉权与法院（2024-01 Q1）；B1 令状有效期与续期（时效快到期，来不及准备）；I2 正式要约与付款（2024-01 Q1）；M1 聆案官上诉（子题内引用）
+<!-- END:compiled A2 -->
+
+**往届考法**
+- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
+
+**连带考点**：A1 诉权与法院（2024-01 Q1）；B1 令状有效期与续期（时效快到期，来不及准备）；I2 正式要约与付款（2024-01 Q1）
+<!-- END:answer-block A2 -->
+
+<!-- BEGIN:answer-block A3 -->
+**答题块 A3｜潜在损害与迟知**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：设计、审计或楼宇缺陷数年后才显现，合同已过期。
+
+**给分句**
+- A3-1　The negligence claim may survive the contract claim. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+- A3-2　Under ss.31–32 of the Limitation Ordinance compare [damage date plus six years] with [the earliest date of the requisite knowledge and right to sue plus three years]. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+- A3-3　Use the later date subject to the 15-year longstop from [relevant act or omission]. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+- A3-4　The warning on [date] matters because it linked substantial damage to [defendant]. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+- A3-5　Waiting for a definitive legal opinion does not postpone that knowledge. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+
+**范文**
+
+**【迟知有帮助】**
+
+The ordinary six years from [首次实际损害日期] expire on [损害加六年]. The earliest sufficient knowledge was on [最早足以识别损害及归因的报告日期], giving [具备知识及诉权后加三年] under s.31. Applying the later date subject to the s.32 longstop on [过失行为加十五年], the claim must be brought by [比较后适用的届满日].
+
+**【已有早期警告】**
+
+The report of [最早足以识别损害及归因的报告日期] already identified substantial damage and its likely cause. Waiting for a final opinion did not postpone time.
+
+**【长停期已过】**
+
+The alleged negligent act is outside the fifteen-year limit which expired on [过失行为加十五年]. Later discovery does not rescue this claim.
+
+<small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+
+
+> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+
+**连带考点**：M1 聆案官上诉（子题内引用）
+<!-- END:compiled A3 -->
+<!-- END:answer-block A3 -->
+
+<!-- BEGIN:answer-block A4 -->
+**答题块 A4｜人伤、死亡与未成年**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：受伤后才知病因，伤者年幼或已死亡，家属代办；伤者在诉因发生时未成年或为精神上无行为能力人，且该状态持续至今。
+
+**给分句**
+- A4-1　Check standing before issuing. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-2　For personal injury, s.27 ordinarily allows three years from accrual or the injured person’s later date of knowledge. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-3　For a fatal accident check the deceased’s position at death and each dependant’s knowledge under s.28. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-4　If [claimant] was under disability at accrual, apply s.22 before seeking discretionary relief under s.30. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-5　Explain the delay and show which records and witnesses remain available. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-6　A minor sues by a next friend and any compromise requires approval under O.80 r.10. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A4-7　Time does not start to run against a minor until majority, or against a mentally incapacitated person until that person is no longer mentally incapacitated, if ever (Limitation Ordinance s.22). <small style="opacity: 0.55">〔TINT2 L108 "For minors < 18 years old, time does not start to run"〕</small>
+
+**范文**
+
+**【人伤】**
+
+Under s.27 the relevant dates are [受伤日期] and [最早应知日]. The later starts the three years, giving [较迟者加三年].
+
+**【死亡】**
+
+Check whether the deceased could still sue at death. For the dependency claim under s.28, compare death on [死亡日] with this dependant’s knowledge on [受养人最早应知日] and use the later date.
+
+**【起算时未成年或无能力】**
+
+Apply s.22 first. The disability existed at accrual and ceased on [障碍消失日]. If the claim is still late, explain the delay and show what evidence remains available before seeking s.30 relief.
+
+<small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+
+
+> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+
+**往届考法**
+- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+
+**连带考点**：A5 诉前信与调解（2023-07 Q1）；A6 费用与诉讼资格（2022-01 Q1、2023-07 Q1）；M1 聆案官上诉（子题内引用）
+<!-- END:compiled A4 -->
+
+**往届考法**
+- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+
+**连带考点**：A5 诉前信与调解（2023-07 Q1）；A6 费用与诉讼资格（2022-01 Q1、2023-07 Q1）
+<!-- END:answer-block A4 -->
+
 ### 3. 当事人适格与代理权矩阵（Parties, Standing & Retainer）
 
-| 主体类别 | 适格与命名规则 | 法律依据 / 规则 | 审查重点与避坑指南 |
+| 主体类别 | 适格与命名规则 | 法律依据 / 规则 | 审查重点与常见错误 |
 | --- | --- | --- | --- |
 | **独资经营者 (Sole Proprietor)** | 须以个人名义起诉，格式为：`[个人姓名] trading as [商号名称]`。 <small style="opacity: 0.55">〔INTRO3 L174 "must sue in the sole proprietor's own name – the business has no separate legal entity"〕</small> | *Common Law* | 商号（Business name）不是法人，不能单独作为原告起诉（作被告时可按商业登记名称送达）。 <small style="opacity: 0.55">〔INTRO3 L176 "allows the sole proprietor to be sued in the name of the business only"〕</small> |
 | **合伙企业 (Partnerships)** | 可直接以合伙商号名义起诉或应诉 | *RDC Order 81* | 需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一送达合伙人）。 <small style="opacity: 0.55">〔INTRO3 L182 "easier to effect service on the defendant, as there is no need to serve each of the partners individually"〕</small> |
@@ -446,15 +668,63 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 
 #### 雇主替代责任（Vicarious Liability）核心判词要旨与保单跟进
 - **替代责任两步检验法（Lister v Hesley Hall [2002] 1 AC 215 / Wong Kwok Wah v The Incorporated Owners of Oxford Commercial Building [2015] HKEC 1485）**：
-  ① 雇佣关系（Relationship of employment）：被告人与侵权人之间是否存在雇佣关系或类似雇佣的关系。
-  ② 紧密关联测试（Close Connection Test）：侵权行为是否发生在受雇工作过程中（Course of employment），或者侵权行为是否与雇员受聘执行的职责有如此紧密的联系（Sufficiently closely connected），以致认定雇主承担连带责任是公正合理的。雇员以未经授权的方式执行被授权的工作（Unauthorised mode of authorised act），雇主仍须承担替代责任；仅当雇员完全脱离工作为个人私利行为（Frolic of his own）时，雇主方免除责任。
+ ① 雇佣关系（Relationship of employment）：被告人与侵权人之间是否存在雇佣关系或类似雇佣的关系。
+ ② 紧密关联测试（Close Connection Test）：侵权行为是否发生在受雇工作过程中（Course of employment），或者侵权行为是否与雇员受聘执行的职责有如此紧密的联系（Sufficiently closely connected），以致认定雇主承担连带责任是公正合理的。雇员以未经授权的方式执行被授权的工作（Unauthorised mode of authorised act），雇主仍须承担替代责任；仅当雇员完全脱离工作为个人私利行为（Frolic of his own）时，雇主方免除责任。
 - **第三者汽车保险法定义务（Cap. 272 s.10）**：根据《汽车保险（第三者风险）条例》，保险人须就涉及第三者人身伤亡的判决承担先行给付责任。因此诉前 LBA 必须立即抄送目标车辆的机动车登记人及保单承保人（Motor Insurers），确保未来取得判决后执行无障碍。
 
 
 
+<!-- BEGIN:answer-block A7 -->
+**答题块 A7｜未成年人和解**（本卡 3. 当事人适格与代理权矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：监护人已签文件，约定赔款加 costs to be taxed if not agreed。
+
+**给分句**
+- A7-1　Do not treat the parent’s signature as binding the child. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+- A7-2　Obtain the court’s approval under O.80 r.10. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+- A7-3　For a pre-action settlement proceed under r.11 by originating summons and seek directions for the money under r.12. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+
+**后果句**
+- A7-R1　Specify costs on the common fund basis, to be taxed if not agreed. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+- A7-R2　The bare words “taxed if not agreed” leave the basis unresolved and did not protect the minor in this example. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+
+**期限句**
+- A7-T1　Master 期限表「人伤 LBA」行（期限表；算日按 Master「算日方法」八步）：PD 18.1 ¶¶15–21：通常开案前至少 4 个月先发；1 个月实质答复 若按期 substantive reply，则再用 3 个月交换资料；若无则核何时可起诉；将近时效先发 writ <small style="opacity: 0.55">〔M1 L45 "人伤 LBA"〕</small>
+
+**范文**
+
+**【已起诉】**
+
+The agreement to pay HK$[拟付金额] cannot bind [未成年人姓名] without approval under O.80 r.10. Seek approval and directions for the money under r.12.
+
+**【诉前达成】**
+
+Issue a Form 10 originating summons under O.80 r.11 for approval of the proposed settlement for [未成年人姓名] and directions for its implementation.
+
+**【只写 taxed if not agreed】**
+
+The words “[拟定费用基准原文]” do not specify the protective basis. In this minor’s settlement I would seek taxation on the common fund basis if costs cannot be agreed.
+
+<small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
+
+
+> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L725 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+
+**往届考法**
+- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
+
+**连带考点**：B8 期限计算（期限计算）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5）；I2 正式要约与付款（2024-07 Q5）；L6 境外存款与集体清偿（未成年人及清盘）；Master「算日方法」
+<!-- END:compiled A7 -->
+
+**往届考法**
+- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
+
+**连带考点**：B8 期限计算（期限计算）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5）；I2 正式要约与付款（2024-07 Q5）；L6 境外存款与集体清偿（未成年人及清盘）；Master「算日方法」
+<!-- END:answer-block A7 -->
+
 ### 0C.1 本届规则与操作边界一览
 
-> 原 Supplement §3「本届规则与操作边界」共 17 行：其中 LBA 五问相关 5 行（诉前信一般规则 LG1V L407、诉前行为与讼费 LG1V L409、资产耗散风险 LG1V L415、回复期限 LG1V L431、信件授权 LG1V L473）与本卡 §五 1「LBA 十问」重复，按「留来源更足者」保留本卡既有十问表，不重复收列；其余 12 行并入下表。
+> 原 Supplement [3 当事人适格与代理权矩阵](#3.%20%E5%BD%93%E4%BA%8B%E4%BA%BA%E9%80%82%E6%A0%BC%E4%B8%8E%E4%BB%A3%E7%90%86%E6%9D%83%E7%9F%A9%E9%98%B5%EF%BC%88Parties,%20Standing%20&%20Retainer%EF%BC%89)「本届规则与操作边界」共 17 行：其中 LBA 五问相关 5 行（诉前信一般规则 LG1V L407、诉前行为与讼费 LG1V L409、资产耗散风险 LG1V L415、回复期限 LG1V L431、信件授权 LG1V L473）与本卡 §五 1「LBA 十问」重复，按「留来源更足者」保留本卡既有十问表，不重复收列；其余 12 行并入下表。
 
 | 规则节点 | 凝结后的规则或边界 | 明确出处 |
 | --- | --- | --- |
@@ -475,80 +745,53 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 
 ## 0D. 诉前调查与行动分流
 
-**此时案件处在什么状态？** 授权与三道准入审查已过（0B／0C），案件进入「把调查做完、把行动选对」的阶段：还差哪些证据、先发信还是先发令状、对方不理会怎么办。**本制度在干嘛？** 本节用两张图把诉前阶段的时序走完整：接案授权 → 资力与证据查册 → 发出 LBA 并等合理期限（14–28 天）→ 对方回应后分流为和解、保护性令状或正式发令状三条出路。**和谁区分？** 这里的「分流」是诉前行动决策，不是立案后的案件管理；对方逾期不回信本身没有程序后果，律师要不要推进诉讼，靠的是自己的时效与证据判断。 <small style="opacity: 0.55">〔LG1V L431 "Reasonable time limit: 14 – 28 days"〕〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕</small>
+**所处阶段**： 授权与三道准入审查已过（0B／0C），案件进入「把调查做完、把行动选对」的阶段：还差哪些证据、先发信还是先发令状、对方不理会怎么办。**本节内容**： 本节用两张图把诉前阶段的时序走完整：接案授权 → 资力与证据查册 → 发出 LBA 并等合理期限（14–28 天）→ 对方回应后分流为和解、保护性令状或正式发令状三条出路。**易混淆的程序**： 这里的「分流」是诉前行动决策，不是立案后的案件管理；对方逾期不回信本身没有程序后果，律师要不要推进诉讼，靠的是自己的时效与证据判断。 <small style="opacity: 0.55">〔LG1V L431 "Reasonable time limit: 14 – 28 days"〕〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕</small>
 
 ```mermaid
 flowchart LR
-    subgraph P1 ["【阶段一：接案审查与授权】"]
-        direction TB
-        A1["1. 会见客户 / 获取事实"] --> A2["2. 利益冲突检索 (Conflict Check)"]
-        A2 --> A3["3. 签署 Retainer 聘用协议"]
-        A3 --> A4["4. 核验董事会决议案：授权 Po 委托律师并发出指示"]
-    end
+ subgraph P1 ["【阶段一：接案审查与授权】"]
+ direction TB
+ A1["1. 会见客户 / 获取事实"] --> A2["2. 利益冲突检索 (Conflict Check)"]
+ A2 --> A3["3. 签署 Retainer 聘用协议"]
+ A3 --> A4["4. 核验董事会决议案：授权 Po 委托律师并发出指示"]
+ end
 
-    subgraph P2 ["【阶段二：诉前尽职调查与评估】"]
-        direction TB
-        B1["1. 核查诉讼时效 (Limitation 6年)"]
-        B2["2. 锁定区域法院 (DCO s.32 标的57万)"]
-        B3["3. 资力查册 (Worth Suing / 车险)"]
-        B4["4. 证据链条完整 (发票 / 警方报告)"]
-    end
+ subgraph P2 ["【阶段二：诉前尽职调查与评估】"]
+ direction TB
+ B1["1. 核查诉讼时效 (Limitation 6年)"]
+ B2["2. 锁定区域法院 (DCO s.32 标的57万)"]
+ B3["3. 资力查册 (Worth Suing / 车险)"]
+ B4["4. 证据链条完整 (发票 / 警方报告)"]
+ end
 
-    subgraph P3 ["【阶段三：发出 LBA 诉前互动】"]
-        direction TB
-        C1["1. 起草正式索赔函 (合理期限 14–28 天，无法定期限)"]
-        C2["2. 同步通知车险公司 (Cap 272 s.10)"]
-        C3{"对方在合理期限内回应？"}
-    end
+ subgraph P3 ["【阶段三：发出 LBA 诉前互动】"]
+ direction TB
+ C1["1. 起草正式索赔函 (合理期限 14–28 天，无法定期限)"]
+ C2["2. 同步通知车险公司 (Cap 272 s.10)"]
+ C3{"对方在合理期限内回应？"}
+ end
 
-    subgraph P4 ["【阶段四：诉讼分流与程序决断】"]
-        direction TB
-        D1["✅ 方案 A: 达成和解协议 (案件终结)"]
-        D2["⚠️ 方案 B: 发出保护性令状 (锁定时效获12个月缓冲)"]
-        D3["⚖️ 方案 C: 正式向区域法院立案 (Issue Writ)"]
-    end
+ subgraph P4 ["【阶段四：诉讼分流与程序决断】"]
+ direction TB
+ D1["✅ 方案 A: 达成和解协议 (案件终结)"]
+ D2["⚠️ 方案 B: 发出保护性令状 (锁定时效获12个月缓冲)"]
+ D3["⚖️ 方案 C: 正式向区域法院立案 (Issue Writ)"]
+ end
 
-    P1 ==> P2
-    P2 ==> P3
-    C1 --> C2 --> C3
-    C3 -->|"同意和解"| D1
-    C3 -->|"调查未完/时效紧迫"| D2
-    C3 -->|"拒付 / 逾期无应答"| D3
+ P1 ==> P2
+ P2 ==> P3
+ C1 --> C2 --> C3
+ C3 -->|"同意和解"| D1
+ C3 -->|"调查未完/时效紧迫"| D2
+ C3 -->|"拒付 / 逾期无应答"| D3
 
-    style P1 fill:#E3F2FD,stroke:#1565C0,stroke-width:2px
-    style P2 fill:#FFF3E0,stroke:#E65100,stroke-width:2px
-    style P3 fill:#F3E5F5,stroke:#7B1FA2,stroke-width:2px
-    style P4 fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
+ style P1 fill:#E3F2FD,stroke:#1565C0,stroke-width:2px
+ style P2 fill:#FFF3E0,stroke:#E65100,stroke-width:2px
+ style P3 fill:#F3E5F5,stroke:#7B1FA2,stroke-width:2px
+ style P4 fill:#E8F5E9,stroke:#2E7D32,stroke-width:2px
 ```
 
 **阶段一诉前程序推进图（Stage 1 Pre-Action Progression）**（Audit 2026-09-27 M5 指出的 Level B 缺口；本图节点与转移条件一律取自本卡已核实的事实：授权节点为董事会决议；查册节点；合理期限；对方沉默；保护性令状 12 个月；区域法院门槛；寄发方式（往届官方范本））。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕〔LG1V L355 "whether (and if so, what) additional information/documents and/or further searches/investigations are required"〕〔LG1V L431 "Reasonable time limit: 14 – 28 days"〕〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕〔SAMPLE L25-L26 "[ON FIRM LETTERHEAD] … BY REGISTERED POST" ·往届仅参考〕</small>
-
-```mermaid
-stateDiagram-v2
-    direction LR
-    S1 : 接案与授权
-    S2 : 事实调查与查册 PG-FLAP Stage 2
-    S3 : 时效告急而调查未完
-    S4 : LBA 已发出，合理期限 14 至 28 天
-    S5 : 对方回应，探索和解
-    S6 : 期限届满而对方沉默
-    S7 : 保护性令状，12 个月送达期
-    S8 : 区域法院发出令状并送达
-    S9 : 商业和解，案件终结
-
-    [*] --> S1 : 客户上门求助
-    S1 --> S2 : 利益冲突检索通过，已获董事会授权发出指示
-    S2 --> S4 : 客户批准索赔函草稿后寄出
-    S2 --> S3 : 六年期将届满而车主资力未查明
-    S3 --> S7 : 先发出令状以中断时效
-    S7 --> S2 : 送达期内继续查册取证
-    S4 --> S5 : 对方愿意协商或承认责任
-    S4 --> S6 : 合理期限届满而对方沉默
-    S6 --> S8 : 取得指示后以令状配合一般申索背书
-    S5 --> S9 : 赔偿金额获接受
-    S8 --> [*] : 送达令状后启动应诉时钟
-    S9 --> [*]
-```
 
 ---
 
@@ -556,13 +799,17 @@ stateDiagram-v2
 
 ## 0E. Letter Before Action 起草
 
-**此时案件处在什么状态？** 三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成一封可以挂号寄出的信。**本制度在干嘛？** LBA（诉前催告函）在执业中承担三重功能：以最低成本试探和解（对方可能照付或转交保险人处理）、把责任与损失固定成书面、并在讼费裁量上留下「我方诉前行为合理」的记录；香港民事程序原则上不强制发函，人身伤害申索按 PD 18.1 另走 Letter of Claim 时序。**和谁区分？** LBA 不是普通催款函——它须写明当事人、事实、诉因、金额、答复期限与诉讼警告，发出后本身就是未来呈堂的证据；它也不是法院文书，没有标准格式、无法定答复期，与发出令状后「存档并送达」的程序完全两回事。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔LG1V L427-L431 "Is there a specific time limit for responding to a letter before action … Reasonable time limit: 14 – 28 days"〕</small>
+**所处阶段**： 三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成一封可以挂号寄出的信。**本节内容**： LBA（诉前催告函）在执业中承担三重功能：以最低成本试探和解（对方可能照付或转交保险人处理）、把责任与损失固定成书面、并在讼费裁量上留下「我方诉前行为合理」的记录；香港民事程序原则上不强制发函，人身伤害申索按 PD 18.1 另走 Letter of Claim 时序。**易混淆的程序**： LBA 不是普通催款函——它须写明当事人、事实、诉因、金额、答复期限与诉讼警告，发出后本身就是未来呈堂的证据；它也不是法院文书，没有标准格式、无法定答复期，与发出令状后「存档并送达」的程序完全两回事。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔LG1V L427-L431 "Is there a specific time limit for responding to a letter before action … Reasonable time limit: 14 – 28 days"〕</small>
+
+导师对 SG01 letter before action 草稿的讲评见 0K.4。
+
+→ 文书层：[LBA起草]（待建，由文书卡负责人处理）
 
 ### 1. LBA 六段结构与评分要素（Appendix B & C）
 
-| 段落模块                       | 核心起草要件（Appendix B/C 评分要素）    | 实务规范与标准表达                                                        |
+| 段落模块 | 核心起草要件（Appendix B/C 评分要素） | 实务规范与标准表达 |
 | -------------------------- | ---------------------------- | ---------------------------------------------------------------- |
-| **1. Header & Re:** | 律所抬头、挂号邮递标注、档案参考号、完整案由主题栏 | 律所抬头照案卷：Black, Green & White／白健韋律師行／**24th Floor, APEC House, Central, Hong Kong**／Telephone (852) 2000 2000／Facsimile (852) 3000 3000（A11／A15／A43 抬头）。列明索赔人、两名拟定被告、案发时间（**13 January 2020 约 3:00 p.m.**）、地点（**Shatin Petrol Service Station, No.188 Shatin Road**，见与）与涉案车牌（GT 3194，车辆登记细节证明）。日期一律写 **`[Date]`**，不得写死日期（见 §六 红线 2）。 <small style="opacity: 0.55">〔📄BATCH-A p.20 "Black, Green & White 白健韋律師行 24th Floor, APEC House, Central, Hong Kong"〕〔📄BATCH-A p.20 "Telephone: (852) 2000 2000 Facsimile: (852) 3000 3000"〕〔LG1V L387 "a traffic accident occurred on 13 January 2020 at Greenhouse's Shatin Petrol Service Station"〕〔📄BATCH-A p.27 "Shatin Petrol Service Station, 188 Shatin Road, N.T."〕〔📄BATCH-A p.8 "GT 3194"〕〔📄BATCH-A p.8 "Inn Convenient Company Limited"〕</small> |
+| **1. Header & Re:** | 律所抬头、挂号邮递标注、档案参考号、完整案由主题栏 | 律所抬头照案卷：Black, Green & White／白健韋律師行／**24th Floor, APEC House, Central, Hong Kong**／Telephone (852) 2000 2000／Facsimile (852) 3000 3000（A11／A15／A43 抬头）。列明索赔人、两名拟定被告、案发时间（**13 January 2020 约 3:00 p.m.**）、地点（**Shatin Petrol Service Station, No.188 Shatin Road**，见与）与涉案车牌（GT 3194，车辆登记细节证明）。日期一律写 **`[Date]`**，不得写死日期（见 §六 要点 2）。 <small style="opacity: 0.55">〔📄BATCH-A p.20 "Black, Green & White 白健韋律師行 24th Floor, APEC House, Central, Hong Kong"〕〔📄BATCH-A p.20 "Telephone: (852) 2000 2000 Facsimile: (852) 3000 3000"〕〔LG1V L387 "a traffic accident occurred on 13 January 2020 at Greenhouse's Shatin Petrol Service Station"〕〔📄BATCH-A p.27 "Shatin Petrol Service Station, 188 Shatin Road, N.T."〕〔📄BATCH-A p.8 "GT 3194"〕〔📄BATCH-A p.8 "Inn Convenient Company Limited"〕</small> |
 | **2. Introduction** | 亮明代理身份（We act for...）与发信目的 | 确认受权代表 Greenhouse，确立原告适格地位（Locus Standi）；往届官方范本句：「We act for Greenhouse Effective Petroleum Co. Ltd. in relation to the Accident.」。 <small style="opacity: 0.55">〔SAMPLE L45 "We act for Greenhouse Effective Petroleum Co. Ltd. in relation to the Accident" ·往届仅参考〕</small> |
 | **3. Factual Background** | 客观、按时间顺序陈述侵权实质事实 | 主动语态（Active voice），叙述车主身份、受雇履职、车辆**以过高车速驶入油站后打滑并碰撞 6 号油泵与 6 号收银机**，二者**严重毁损、无法修复须予更换**（案卷用字 skidded / collided，损坏程度用语照往届范本 severely damaged beyond repair；**严禁情绪化用词**，不用「violently」，依《AGENTS.md》第 4 条「客观动词」要求）；**不得写案卷没有的事实**（例如「pump island 结构受损」「completely destroyed」）。 <small style="opacity: 0.55">〔📄BATCH-A p.39 "skidded in the Service Station and collided with a petrol dispenser"〕〔📄BATCH-A p.3 "collided into a pump and a cash register, causing severe damage"〕〔SAMPLE L51 "severely damaged beyond repair, requiring new replacements" ·往届仅参考〕</small> |
 | **4. Legal Basis** | 准确界定法律责任基础 | ① 司机个人过失（Primary tortious negligence）＋雇主转承责任（Vicarious liability）；② **独立责任基础**：车尾两胎纹深不符合 **Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap. 374A) reg. 22(1)(f)(ii)**，车主「permit to be driven」与司机「drive」均可据此负责并已认罪（往届范本；A24 出庭记录；控罪书 A36／A37）；③ 诉因与争点还须预留共同疏忽的应对（§一 6（3））。 <small style="opacity: 0.55">〔SAMPLE L49 "the tread patterns of the two rear tyres of the Vehicle also did not have sufficient depth as required under 22(1)(f)(ii)" ·往届仅参考〕〔📄BATCH-A p.41 "permitting to be driven and driving on the road a vehicle which did not comply with section 22(1)(f)(ii)"〕〔📄BATCH-A p.41 "pleaded guilty on behalf of Inn Convenient Co. Ltd., which was subsequently fined for HK$2,000"〕〔📄BATCH-A p.59 "Regulation 121 of the Road Traffic (Construction and Maintenance of Vehicles) Regulations"〕</small> |
@@ -574,14 +821,14 @@ stateDiagram-v2
 ---
 
 
-#### 核心参数与计算口径
+#### 核心参数与计算方法
 - **LBA 必备六大结构要件（Essential 6 Components under Appendix B & C）**：
-  ① 明确当事人身份与代理权（Identity & Retainer）；
-  ② 清晰事实背景陈述（Concise & Chronological Factual Matrix）；
-  ③ 法律基础与责任归属（Legal Basis & Breach / Vicarious Liability）；
-  ④ 损害明细与求偿金额（Particulars of Loss and Damage / Clear Quantified or General Claim）；
-  ⑤ 确定答复期限（Definite Deadline: 14–28 天，PI 按 PD 18.1 ¶19：一个月 constructive reply，按期回复后再有三个月交换材料）；
-  ⑥ 诉讼警告与利息/讼费后果预警（Clear Warning of Legal Proceedings, Costs & Statutory Interest under HCO s.48 / DCO s.49）。
+ ① 明确当事人身份与代理权（Identity & Retainer）；
+ ② 清晰事实背景陈述（Concise & Chronological Factual Matrix）；
+ ③ 法律基础与责任归属（Legal Basis & Breach / Vicarious Liability）；
+ ④ 损害明细与求偿金额（Particulars of Loss and Damage / Clear Quantified or General Claim）；
+ ⑤ 确定答复期限（Definite Deadline: 14–28 天，PI 按 PD 18.1 ¶19：一个月 constructive reply，按期回复后再有三个月交换材料）；
+ ⑥ 诉讼警告与利息/讼费后果预警（Clear Warning of Legal Proceedings, Costs & Statutory Interest under HCO s.48 / DCO s.49）。
 
 
 
@@ -614,6 +861,52 @@ LBA须说明代表谁、有关背景、诉因、损失及金额、符合客户�
 | 为什么 | 让对方通知保险人、调查并回答，缩争及避免可省的程序费用；诉前行为影响O62费用裁量。 | 不回LBA本身没有直接自动defaultjudgment；先起诉可能仍合理。 <small style="opacity: 0.55">〔CAP-C1B L1282 "They can alert their insurers"〕</small> |
 | 形式与WP | 没有通用固定LBA表格；若含谈判建议，依目的决定open／WP／WPsavecosts，不能把所有正式通知标WP。 | 客户授权、身份及目标决定是否向两名可能D各寄；课堂未替SG01直接给统一答案。 <small style="opacity: 0.55">〔CAP-C1B L1429 "is there a standard form for letter before action?"〕</small> |
 
+<!-- BEGIN:answer-block A5 -->
+**答题块 A5｜诉前信与调解**（本卡 0E.2 LBA 如何选择；考试时在 EX01-K 同号子题下抄写）
+
+**题面信号**：客户要求即日发信威胁、拒绝调解或担心走漏风声。
+
+**给分句**
+- A5-1　Send an open letter identifying [wrong], the loss of HK$[sum] and how it was calculated. <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+- A5-2　Require [remedy] by [date], invite a reasoned reply and propose mediation. <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+- A5-3　Send any genuine settlement proposal separately. <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+- A5-4　Under PD 18.1 allow the personal injury pre-action period unless limitation requires protective issue. <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+- A5-5　If notice would enable the transfer identified in [document], first seek urgent preservation and explain the departure to the court. <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+
+**期限句**
+- A5-T1　Master 期限表「人伤 LBA」行（期限表；算日按 Master「算日方法」八步）：PD 18.1 ¶¶15–21：通常开案前至少 4 个月先发；1 个月实质答复 若按期 substantive reply，则再用 3 个月交换资料；若无则核何时可起诉；将近时效先发 writ <small style="opacity: 0.55">〔M1 L45 "人伤 LBA"〕</small>
+
+**范文**
+
+**【普通追款】**
+
+Send an open letter demanding HK$[欠款或损失额] by [要求清偿日], identifying the obligation, breach and calculation. Invite a reasoned response and mediation. Keep any protected compromise separate.
+
+**【人伤】**
+
+Under PD 18.1 allow one month to [发信后一个月日期] for a constructive response and, if received, the next three months for exchange and negotiations. A bare acknowledgment is insufficient.
+
+**【时效或预警危险】**
+
+Limitation expires on [时效届满日]. Issue protectively before then. If advance warning would enable the threatened transfer, consider urgent preservation before writing.
+
+<small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+
+
+> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L801–L837 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L895–L949 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L895–L904 "PD 18.1：Letter of Claim、constructi"〕</small>
+
+**往届考法**
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A4 人伤、死亡与未成年（2023-07 Q1）；A6 费用与诉讼资格（2023-07 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；H6 Mareva 冻结（担心发诉前信会让对方转移资产）；H7 财产权、收款公司与银行（担心发诉前信会让对方转移资产）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+<!-- END:compiled A5 -->
+
+**往届考法**
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A4 人伤、死亡与未成年（2023-07 Q1）；A6 费用与诉讼资格（2023-07 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；H6 Mareva 冻结（担心发诉前信会让对方转移资产）；H7 财产权、收款公司与银行（担心发诉前信会让对方转移资产）；Master「算日方法」
+<!-- END:answer-block A5 -->
+
 ### 2. 双版本完整范本：致雇主版与致司机版
 
 #### **版本 A：致车主 / 雇主 Inn Convenient（主打 Vicarious Liability）**
@@ -622,7 +915,7 @@ LBA须说明代表谁、有关背景、诉因、损失及金额、符合客户�
 Black, Green & White
 白健韋律師行
 24th Floor, APEC House, Central, Hong Kong
-Telephone: (852) 2000 2000   Facsimile: (852) 3000 3000
+Telephone: (852) 2000 2000 Facsimile: (852) 3000 3000
 www.blackgreenwhite.com
 
 [ON FIRM LETTERHEAD]
@@ -633,9 +926,9 @@ Room 501, 5/F., Po Kwong Commercial Building,
 10 Hankow Road,
 Kowloon, Hong Kong
 
-your ref         our ref: AG/BK/GEPCL-01
-                 direct line: 2000 2002
-                 direct e-mail: bkin@blackgreenwhite.com
+your ref our ref: AG/BK/GEPCL-01
+ direct line: 2000 2002
+ direct e-mail: bkin@blackgreenwhite.com
 
 Date: [Date]
 
@@ -643,12 +936,12 @@ Dear Sirs,
 
 Re: Traffic Accident at Shatin Greenhouse Effective Petroleum Service Station at around 3:00 p.m. on 13 January 2020 (the “Accident”)
 
-Claimant                : Greenhouse Effective Petroleum Company Limited (“our Client”)
-Intended Defendants    : (1) Inn Convenient Company Limited
-                        (2) Mr. Michael Shu (driver)
+Claimant : Greenhouse Effective Petroleum Company Limited (“our Client”)
+Intended Defendants : (1) Inn Convenient Company Limited
+ (2) Mr. Michael Shu (driver)
 Date & Time of Accident : 13 January 2020 at approximately 3:00 p.m.
-Location of Accident    : Shatin Petrol Service Station, No. 188 Shatin Road, Shatin, N.T.
-Vehicle Involved        : Silver S Class Mercedes Benz, registration mark GT 3194 (the “Vehicle”)
+Location of Accident : Shatin Petrol Service Station, No. 188 Shatin Road, Shatin, N.T.
+Vehicle Involved : Silver S Class Mercedes Benz, registration mark GT 3194 (the “Vehicle”)
 
 1. Introduction
 We act for Greenhouse Effective Petroleum Company Limited in relation to the Accident, which occurred at our Client’s Shatin Petrol Service Station. We are instructed to write to you concerning our Client’s claim for damages for the property damage suffered in the Accident.
@@ -687,7 +980,7 @@ Solicitors for the Claimant
 ```
 
 > **模板溯源与已删内容（2026-09-28 复审，T6）**：抬头／电话图纹照 A11；收件人名称与地址照公司／车辆查册结果；事故描述照往届范本 Letter A与 A38 法律意见（⚠️ 原标 A39 有误，A39 只有封面一行）；胎纹责任基础照往届范本与 A24；发票号与四项明细照 A14；14 天付款期照往届范本；O.62 r.5(1)(e)、r.5(2)(d) 照 LG1 Outline。 <small style="opacity: 0.55">〔📄BATCH-A p.20 "Black, Green & White 白健韋律師行 24th Floor, APEC House, Central, Hong Kong"〕〔📄BATCH-A p.20 "Telephone: (852) 2000 2000 Facsimile: (852) 3000 3000"〕〔📄BATCH-A p.12 "Inn Convenient Company Limited 旅易有限公司"〕〔📄BATCH-A p.10 "Inn Convenient Company Ltd., whose address is Room 501, 5/F., Po Kwong"〕〔SAMPLE L51 "severely damaged beyond repair, requiring new replacements" ·往届仅参考〕〔📄BATCH-A p.64 "the driver might have been driving negligently when entering the Service Station at high speed"〕〔SAMPLE L49 "the tread patterns of the two rear tyres of the Vehicle also did not have sufficient depth as required under 22(1)(f)(ii)" ·往届仅参考〕〔📄BATCH-A p.41 "permitting to be driven and driving on the road a vehicle which did not comply with section 22(1)(f)(ii)"〕〔📄BATCH-A p.27 "Invoice No: SP 999666 … Total HK$571,300"〕〔SAMPLE L55 "compensate our client by paying HK$571,300 to us on behalf of our client within the next 14 days" ·往届仅参考〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small>
-> **本次删除的无据事实**：①「15/F, Gloucester Tower, The Landmark」及「Solicitors & Notaries」抬头（案卷为 24th Floor, APEC House）；②「Tel +852 2000 2002 / Fax +852 2000 2003」→ 改回案卷图纹（直线 2000 2002 保留为 direct line）；③「structural damage was caused to the pump island」；④「completely destroyed」→ 往届范本用字 severely damaged beyond repair；⑤「conduct necessary site repairs」；⑥发票编号「GEP-INV-2020-01」；⑦写死的「Date: 10 September 2026」与「on or before 24 September 2026」（与本卡 §六 红线 2 冲突：事故 2020-01-13，六年时效已于 2026 年 1 月届满）；⑧「BY REGISTERED POST & BY HAND」→ 照往届范本仅挂号邮递；⑨「Address ... Tsim Sha Tsui」这一案卷未载的分区；⑩三项附件清单（Encls 1–3）→ 改为「can be supplied upon request」；⑪援引 Practice Direction 18.1 的 ADR 段落 → 改为 O.62 r.5 与商业和解表述。 <small style="opacity: 0.55">〔SAMPLE L51 "severely damaged beyond repair, requiring new replacements" ·往届仅参考〕〔LG1V L387 "a traffic accident occurred on 13 January 2020 at Greenhouse's Shatin Petrol Service Station"〕〔SAMPLE L25-L26 "[ON FIRM LETTERHEAD] … BY REGISTERED POST" ·往届仅参考〕</small>
+> **本次删除的无据事实**：①「15/F, Gloucester Tower, The Landmark」及「Solicitors & Notaries」抬头（案卷为 24th Floor, APEC House）；②「Tel +852 2000 2002 / Fax +852 2000 2003」→ 改回案卷图纹（直线 2000 2002 保留为 direct line）；③「structural damage was caused to the pump island」；④「completely destroyed」→ 往届范本用字 severely damaged beyond repair；⑤「conduct necessary site repairs」；⑥发票编号「GEP-INV-2020-01」；⑦写死的「Date: 10 September 2026」与「on or before 24 September 2026」（与本卡 §六 要点 2 冲突：事故 2020-01-13，六年时效已于 2026 年 1 月届满）；⑧「BY REGISTERED POST & BY HAND」→ 照往届范本仅挂号邮递；⑨「Address ... Tsim Sha Tsui」这一案卷未载的分区；⑩三项附件清单（Encls 1–3）→ 改为「can be supplied upon request」；⑪援引 Practice Direction 18.1 的 ADR 段落 → 改为 O.62 r.5 与商业和解表述。 <small style="opacity: 0.55">〔SAMPLE L51 "severely damaged beyond repair, requiring new replacements" ·往届仅参考〕〔LG1V L387 "a traffic accident occurred on 13 January 2020 at Greenhouse's Shatin Petrol Service Station"〕〔SAMPLE L25-L26 "[ON FIRM LETTERHEAD] … BY REGISTERED POST" ·往届仅参考〕</small>
 
 ---
 
@@ -697,7 +990,7 @@ Solicitors for the Claimant
 Black, Green & White
 白健韋律師行
 24th Floor, APEC House, Central, Hong Kong
-Telephone: (852) 2000 2000   Facsimile: (852) 3000 3000
+Telephone: (852) 2000 2000 Facsimile: (852) 3000 3000
 www.blackgreenwhite.com
 
 [ON FIRM LETTERHEAD]
@@ -708,9 +1001,9 @@ Room 1234, Speedy Mansion,
 99 Hennessy Road,
 Wanchai, Hong Kong
 
-your ref         our ref: AG/BK/GEPCL-01
-                 direct line: 2000 2002
-                 direct e-mail: bkin@blackgreenwhite.com
+your ref our ref: AG/BK/GEPCL-01
+ direct line: 2000 2002
+ direct e-mail: bkin@blackgreenwhite.com
 
 Date: [Date]
 
@@ -718,12 +1011,12 @@ Dear Mr. Shu,
 
 Re: Traffic Accident at Shatin Greenhouse Effective Petroleum Service Station at around 3:00 p.m. on 13 January 2020 (the “Accident”)
 
-Claimant                : Greenhouse Effective Petroleum Company Limited (“our Client”)
-Intended Defendants    : (1) Mr. Michael Shu
-                        (2) Inn Convenient Company Limited (your employer and the registered owner of the Vehicle)
+Claimant : Greenhouse Effective Petroleum Company Limited (“our Client”)
+Intended Defendants : (1) Mr. Michael Shu
+ (2) Inn Convenient Company Limited (your employer and the registered owner of the Vehicle)
 Date & Time of Accident : 13 January 2020 at approximately 3:00 p.m.
-Location of Accident    : Shatin Petrol Service Station, No. 188 Shatin Road, Shatin, N.T.
-Vehicle Involved        : Silver S Class Mercedes Benz, registration mark GT 3194 (the “Vehicle”)
+Location of Accident : Shatin Petrol Service Station, No. 188 Shatin Road, Shatin, N.T.
+Vehicle Involved : Silver S Class Mercedes Benz, registration mark GT 3194 (the “Vehicle”)
 
 1. Introduction
 We act for Greenhouse Effective Petroleum Company Limited in relation to the Accident, which occurred at our Client’s Shatin Petrol Service Station. We are instructed to write to you concerning our Client’s claim for damages arising out of your driving of the Vehicle at and before the material time.
@@ -770,18 +1063,18 @@ Solicitors for the Claimant
 
 ## 0F. PD 18.1 与诉前行为
 
-**此时案件处在什么状态？** LBA 在起草或已寄出，此刻要回答两个诉前程序问题：法院会不会因为诉前步骤影响讼费，以及人身伤害案还要多做哪些动作。**本制度在干嘛？** PD 18.1 是人身伤害申索的诉前程序指引——按 Appendix A 寄 Letter of Claim、对方一个月内作实质答复（constructive reply）、其后三个月交换责任与金额材料；本案是财产损失，PD 18.1 不适用，诉前行为只通过 O.62 r.5 进入讼费裁量。**和谁区分？** 别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函是商业与讼费考量；也别把「对方不回复」当成有程序后果的事件，讲义明文 No specific implications。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small>
+**所处阶段**： LBA 在起草或已寄出，此刻要回答两个诉前程序问题：法院会不会因为诉前步骤影响讼费，以及人身伤害案还要多做哪些动作。**本节内容**： PD 18.1 是人身伤害申索的诉前程序指引——按 Appendix A 寄 Letter of Claim、对方一个月内作实质答复（constructive reply）、其后三个月交换责任与金额材料；本案是财产损失，PD 18.1 不适用，诉前行为只通过 O.62 r.5 进入讼费裁量。**易混淆的程序**： 别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函是商业与讼费考量；也别把「对方不回复」当成有程序后果的事件，讲义明文 No specific implications。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small>
 
 > ⚠️ **本节标题按「标题契约」保留原文（含「PD 18.1」与「制裁」二词），但内容已于 2026-09-28 依本届讲义更正**：PD 18.1 **只适用于人身伤害申索**，本案（财产损失）不适用；本届讲义对该环节的措词是**讼费裁量（discretion as to costs）**，而非独立的「诉前行为制裁」。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕</small>
 
 ### 1. PD 18.1 诉前核心指引要求
-1. **适用范围（本届讲义明文）**：发送 LBA「Generally "no"; Exception: Personal Injury claims (see Practice Direction 18.1)」——即**原则上并无强制发函义务**，PD 18.1 的诉前规定**针对人身伤害申索**（；本届幻灯 Slide 30 并在同页给出 O.62 r.5 依据）。同一限定另见本届 LG5 讲义（人身伤害申索须简列伤害、附医疗报告并另立特别损害赔偿陈述书）——⚠️ 原卡此处并列的「LG6」在本届 Moodle 夹内并无「PD 18.1」，该 LG6 大纲在往届夹，故本轮删去其「本届」资格（§0 `LG5V` 行）。**往届**真题题干亦明示「please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims」（2024 Jan Q5、2024 Jul Q5，见 §七）。**PD 18.1 条文全文未见于本库**，故本卡不复述其细则；如需引用条文须外部核实。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔📄LG1P Slide 30 "Letter Before Action = Must? … advisable to send letter before action"〕〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕〔📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕〔📄OLD-24L p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claim" ·往届仅参考〕</small>
+1. **适用范围（本届讲义明文）**：发送 LBA「Generally "no"; Exception: Personal Injury claims (see Practice Direction 18.1)」——即**原则上并无强制发函义务**，PD 18.1 的诉前规定**针对人身伤害申索**（；本届幻灯 Slide 30 并在同页给出 O.62 r.5 依据）。同一限定另见本届 LG5 讲义（人身伤害申索须简列伤害、附医疗报告并另立特别损害赔偿陈述书）——⚠️ 原卡此处并列的「LG6」在本届 Moodle 夹内并无「PD 18.1」，该 LG6 大纲在往届夹，故本轮删去其「本届」资格（§0 `LG5V` 行）。**往届**真题题干亦明示「please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims」（2024 Jan Q5、2024 Jul Q5，见 [七 往届真题与期末考点回溯](#%E4%B8%83%E3%80%81%20%E5%BE%80%E5%B1%8A%E7%9C%9F%E9%A2%98%E4%B8%8E%E6%9C%9F%E6%9C%AB%E8%80%83%E7%82%B9%E5%9B%9E%E6%BA%AF)）。**PD 18.1 条文全文未见于本库**，故本卡不复述其细则；如需引用条文须外部核实。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕〔📄LG1P Slide 30 "Letter Before Action = Must? … advisable to send letter before action"〕〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕〔📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕〔📄OLD-24L p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claim" ·往届仅参考〕</small>
 2. **答复期**：**没有法定答复期**；合理期限为 **14–28 天**。案卷实务采 14 天：往届范本「within the next 14 days」；本届案卷 A45 于函件发出后「More than 14 days have elapsed」而无回音即推进程序。 <small style="opacity: 0.55">〔LG1V L427-L431 "Is there a specific time limit for responding to a letter before action … Reasonable time limit: 14 – 28 days"〕〔SAMPLE L55 "compensate our client by paying HK$571,300 to us on behalf of our client within the next 14 days" ·往届仅参考〕〔📄BATCH-A p.75 "More than 14 days have elapsed and we have received no response from the"〕</small>
 3. **ADR／和解条款**：LBA **没有标准格式、也没有强制内容要求**（；本届幻灯），故写入和解／分期意愿是**商业与讼费考量**，不是履行 PD 18.1 的义务；财产损失案中**不得**在函件里援引 PD 18.1。 <small style="opacity: 0.55">〔LG1V L421 "Is there a standard form / are there specific requirements for the content of a letter before action"〕〔📄LG1P Slide 31 "A Letter Before Action NOT suitable when"〕</small>
 
 **LBA 十问（本届 LG1 Outline L403-445／本届幻灯 LG1P Slide 28-31 原文整理，Audit M5 补录）**
 
-| 讲义问题 | 讲义答案（原文要点） | 本案落点 |
+| 讲义问题 | 讲义答案（原文要点） | 本案适用 |
 | --- | --- | --- |
 | 起诉前是否必须发 LBA？ | Generally "no"; Exception: Personal Injury claims (see PD 18.1)；但仍应**建议客户发函** | 本案为财产损失，非强制，惟讲义仍要求「建议客户发函」；BK 即建议发出 demand letters（A39 p.65）。 <small style="opacity: 0.55">〔LG1V L411 "Advise client to send letter before action before commencing proceedings"〕〔📄BATCH-A p.65 "Draft demand letters to be issued on the letterhead of Black, Green & White"〕</small> |
 | 诉前行为的讼费依据？ | 法庭裁量讼费时须考虑各方诉前及诉讼中的行为：*O.62 r.5(1)(e)、r.5(2)(d)* RHC (Cap. 4A)；认为该方诉前行为不合理的，**可判令其以弥偿基准支付对方讼费** | 见本节 2。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small> |
@@ -802,34 +1095,77 @@ Solicitors for the Claimant
 
 ### 2. 违反诉前行为的法庭制裁权（Cost Sanctions）
 
-> **总表索引（2026-10-10）**：不发 LBA 与误引 PD 18.1 的后果链见 [§0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 行 9、10；「剥夺判决前利息／赔被告应诉费」两项无据制裁仍列 open 待核（见 §0J 行 10）。
+> **总表索引（2026-10-10）**：不发 LBA 与误引 PD 18.1 的后果链见 [0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 行 9、10；「剥夺判决前利息／赔被告应诉费」两项无据制裁仍列 open 待核（见 [0J 程序失误及其后果](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 第 10 行）。
 
 - **发 LBA 并非义务**（本节 1 已述），所以「未发 LBA 即构成违规」的表述不成立；真正的机制是**讼费裁量**：法庭裁量讼费时须考虑各方诉前行为，认为该方诉前行为不合理的，**可判令该方以弥偿基准（indemnity basis）支付对方讼费**（*O.62 r.5(1)(e)、r.5(2)(d)*；本届幻灯 Slide 30 同调；**往届**官方 SG1 Activity Plan 亦复述同一规则）。 <small style="opacity: 0.55">〔LG1V L409 "the Court in exercising its discretion as to costs shall take into account all the parties' conduct"〕〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕〔📄LG1P Slide 30 "Order 62 rules 5(1)(e) and 5(2)(d) RHC says that the Court"〕〔SG1AP L236 "the Court shall take into account all the parties' conduct before as well as during, the proceedings" ·往届仅参考〕</small>
 - 原告突袭立案时，除上述弥偿基准风险外，还会面对：① 自身律师费无法全额追回（见本节 3）；② 因未先行促致和解而多支出程序费用，该部分讼费可能不获判给。「自身律师费无法全额追回」见本节 3（**往届**官方 AP 同调）；② 因未先行促致和解而多支出程序费用，该部分讼费可能不获判给。**旧版本卡所列「剥夺原告判决前阶段的利息（Deprive of interest）」与「赔偿被告因突袭起诉而产生的应诉讼费」两项，本届讲义与幻灯片均无依据** → （若日后在判例或 PD 中找到依据再补）。 <small style="opacity: 0.55">〔SG1AP L240 "even if a party wins a case, it is usually impossible to recover all legal costs" ·往届仅参考〕〔❓「剥夺判决前利息」与「赔偿被告因突袭起诉之应诉讼费」两项制裁库内无出处·待核〕</small>
 
 ### 3. 客户财务预期管理（Taxation of Costs 规则）
 - **评定基准的法定依据是 *RDC*／*RHC* O.62 r.28**（旧版本卡误引为 r.3；r.3 是「讼费随诉讼结果」的一般裁量规则，见**往届**官方 AP）。O.62 r.28 的**三档**基准（LG17 L582-603，⚠️ **往届（2025-26）官方**——原标「本届官方」有误，本届 Moodle 夹未发放 LG17，见 §0 提示 2）： <small style="opacity: 0.55">〔SG1AP L244 "cost follows the event O.62, r. 3" ·往届仅参考〕</small>
-  - **(a) Party and party basis（对等基准）**——默认基准，法庭未另指定时即适用；只准许「为实现正义或为行使／维护该方权利所必要或适当」的讼费（**往届** LG17 逐字）。 <small style="opacity: 0.55">〔LG17 L590 "costs to which this rule applies shall be taxed on the party and party basis" ·往届仅参考〕〔LG17 L590 "necessary or proper for the attainment of justice or for enforcing or defending the rights of the party" ·往届仅参考〕</small>
-  - **(b) Common fund basis（共同基金基准）**——较对等基准宽松、但低于弥偿基准，（**往届** LG17：）通常用于案情有「special or unusual feature」者。 <small style="opacity: 0.55">〔LG17 L593 "being a more generous basis than that provided for by paragraph (2)" ·往届仅参考〕〔LG17 L601 "usually because the case has some “special or unusual feature”" ·往届仅参考〕</small>
-  - **(c) Indemnity basis（弥偿基准）**——除数额不合理或支出无正当理由外一律准许，疑点作有利于收受方的认定；适用原则见 *Chow Sau Hei v Ho Keung Yuen* [2013]、*Tang Kim Kwan Patrick v Lee Chi Ting Karen* [2014] 2 HKLRD 947（须有超出一般预期的特别或异常因素；两案判例引用均见于**往届** LG17 同一讲义）。**诉前行为不合理是法庭判弥偿基准的其中一类触发因素**（O.62 r.5(2)(d)）。 <small style="opacity: 0.55">〔LG17 L595 "all costs shall be allowed except insofar as they are of an unreasonable amount or have been unreasonably incurred" ·往届仅参考〕〔LG17 L603 "special or unusual feature of the case going beyond normal or expected outcomes" ·往届仅参考〕</small>
-- **可追回比例的口径差异 ⚠️（不裁决，仅并列）**： <small style="opacity: 0.55">〔D-COSTSREC〕</small>
-  - 本届导修影片 Intro 2：「Normal figure is **60-70%**」，并须依 *Solicitors' Guide to Professional Conduct* **§4.01(8)** 向客户说明胜败两面的讼费风险（；告知义务总纲；预估义务）。 <small style="opacity: 0.55">〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕〔INTRO2 L168 "It is the duty of a solicitor to explain to his client the potential liability of costs in commencing any action"〕〔INTRO2 L172 "When required, the solicitor is also under a duty to provide an estimate of costs"〕</small>
-  - 案卷内 BGW 致客户函：「the court will normally require the losing party to pay **60 to 80% of the costs** actually incurred by the successful party」（A11 委托条款函 p.21，另见 A15 p.29 同一表述）。 <small style="opacity: 0.55">〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕</small>
-  - 两者只是口径不同（一般说明 vs 该所信件），**不冲突**；旧版本卡所称「Indemnity 基准约 80%–90%、仅限欺诈」在本库检索**无任何依据** → 已删除该数字与「仅限欺诈」的要件（弥偿基准的门槛是「特别或异常因素」＋「诉前行为不合理」，见上）。
+ - **(a) Party and party basis（对等基准）**——默认基准，法庭未另指定时即适用；只准许「为实现正义或为行使／维护该方权利所必要或适当」的讼费（**往届** LG17 逐字）。 <small style="opacity: 0.55">〔LG17 L590 "costs to which this rule applies shall be taxed on the party and party basis" ·往届仅参考〕〔LG17 L590 "necessary or proper for the attainment of justice or for enforcing or defending the rights of the party" ·往届仅参考〕</small>
+ - **(b) Common fund basis（共同基金基准）**——较对等基准宽松、但低于弥偿基准，（**往届** LG17：）通常用于案情有「special or unusual feature」者。 <small style="opacity: 0.55">〔LG17 L593 "being a more generous basis than that provided for by paragraph (2)" ·往届仅参考〕〔LG17 L601 "usually because the case has some “special or unusual feature”" ·往届仅参考〕</small>
+ - **(c) Indemnity basis（弥偿基准）**——除数额不合理或支出无正当理由外一律准许，疑点作有利于收受方的认定；适用原则见 *Chow Sau Hei v Ho Keung Yuen* [2013]、*Tang Kim Kwan Patrick v Lee Chi Ting Karen* [2014] 2 HKLRD 947（须有超出一般预期的特别或异常因素；两案判例引用均见于**往届** LG17 同一讲义）。**诉前行为不合理是法庭判弥偿基准的其中一类触发因素**（O.62 r.5(2)(d)）。 <small style="opacity: 0.55">〔LG17 L595 "all costs shall be allowed except insofar as they are of an unreasonable amount or have been unreasonably incurred" ·往届仅参考〕〔LG17 L603 "special or unusual feature of the case going beyond normal or expected outcomes" ·往届仅参考〕</small>
+- **可追回比例的说法差异 ⚠️（不裁决，仅并列）**： <small style="opacity: 0.55">〔D-COSTSREC〕</small>
+ - 本届导修影片 Intro 2：「Normal figure is **60-70%**」，并须依 *Solicitors' Guide to Professional Conduct* **§4.01(8)** 向客户说明胜败两面的讼费风险（；告知义务总纲；预估义务）。 <small style="opacity: 0.55">〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕〔INTRO2 L168 "It is the duty of a solicitor to explain to his client the potential liability of costs in commencing any action"〕〔INTRO2 L172 "When required, the solicitor is also under a duty to provide an estimate of costs"〕</small>
+ - 案卷内 BGW 致客户函：「the court will normally require the losing party to pay **60 to 80% of the costs** actually incurred by the successful party」（A11 委托条款函 p.21，另见 A15 p.29 同一表述）。 <small style="opacity: 0.55">〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕</small>
+ - 两者只是说法不同（一般说明 vs 该所信件），**不冲突**；旧版本卡所称「Indemnity 基准约 80%–90%、仅限欺诈」在本库检索**无任何依据** → 已删除该数字与「仅限欺诈」的要件（弥偿基准的门槛是「特别或异常因素」＋「诉前行为不合理」，见上）。
 - **对客户的书面揭示义务**：须同时说明①胜诉亦不能全额追偿、②败诉须付对方讼费、③对方无支付能力时判决可能无法执行、④如有需要须提供讼费预估①②两项目的在案卷委托条款内有逐字对应：账单义务「irrespective of the outcome of the case or of any costs order(s) made against your opponent」、败诉须付对方讼费；④讼费预估另见。惟③「对方无支付能力时判决可能无法执行」一项，2026-10-10 并主时发现已有着落：本届 LG2 大纲全文引述 *Solicitors' Guide* **Principal 4.01**，其中含「胜诉亦可能拿不回全额、且对方可能无能力支付被判数额」的告知要求——该项不再是无出处（2026-09-29 登记的已查范围未含 LG2 大纲，原「库内无出处·待核」登记作废；公开撤回记录见文末 open 块与 2026-10-10 迁移记录）。 <small style="opacity: 0.55">〔📄BATCH-A p.21 "irrespective of the outcome of the case or of any costs order(s) made against your opponent"〕〔📄BATCH-A p.21 "the court will normally require the losing party to pay the legal costs"〕〔INTRO2 L172 "When required, the solicitor is also under a duty to provide an estimate of costs"〕〔LG2V L491 "and may not be capable of paying what he has been ordered to pay"〕</small>
 
 ---
 
 > **Exam / Drafting Formulation:** "The parties are expected to exchange sufficient information and consider settlement before proceedings are commenced."
 
-## 0G. 费用、执行风险与诉前红线
+<!-- BEGIN:answer-block A6 -->
+**答题块 A6｜费用与诉讼资格**（本卡 3. 客户财务预期管理；考试时在 EX01-K 同号子题下抄写）
 
-**此时案件处在什么状态？** 信件定稿、令状备发，风险从「程序走对没有」转到「钱」：客户要付多少、赢了能追回多少、哪些措辞会变成对方日后攻击的材料。**本制度在干嘛？** 本节把诉前阶段的七条操作红线列成一张表——告错原告、错过时效、选错法院、情绪化用词、误引 PD 18.1、授权瑕疵、讼费揭示不足——每条写明违背后果与正确操作；0G.1 另收教授的方法指引与考核口径。**和谁区分？** 讼费「裁量」（O.62 r.5：谁付、是否因诉前行为不合理而加重）与讼费「评定基准」（O.62 r.28 的 party and party／common fund／indemnity 三档，决定实际可追回比例；三档条文文本本库仅见往届 LG17 讲义，展开见 0F.3）是两套规则，别混为一谈。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small>
+**题面信号**：受伤者未成年、出钱者是父母、共同被告有个人和公司。
 
-> **总表索引（2026-10-10）**：本表 7 条红线与 [§0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 一一对应（红线 1↔行 7、红线 2↔行 5、红线 3↔行 8、红线 4/5↔行 9/10、红线 6↔行 1、红线 7↔行 3）；两表口径一致，0B 表另附「执业暴露／救济门槛」分栏与依据列。
+**给分句**
+- A6-1　The claimant is [child], suing by [adult] as next friend. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-2　Check the minor’s own eligibility for legal aid rather than treating the representative’s means as the child’s. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-3　Assess scope, means and merits separately. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-4　[Company] is not a natural person eligible for ordinary legal aid under s.2 of the Legal Aid Ordinance. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-5　[Individual] may apply personally. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-6　Obtain approval under O.80 r.10 for a settlement in the proceedings. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+
+**范文**
+
+**【未成年人】**
+
+[未成年人姓名] sues by [代表人姓名] as next friend. Assess [未成年人姓名] as the legal aid applicant. [代表人姓名] does not become the substantive claimant merely by acting in that capacity.
+
+**【公司及个人共同被告】**
+
+[公司名] is not a natural person and cannot obtain ordinary legal aid. [个人被告姓名] should apply separately, addressing scope, means and merits. A corporate co-defendant does not determine the individual application.
+
+<small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-| 序号 | 致命红线陷阱 | 违背后果 | 正确实务操作 |
+> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1143 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+
+**往届考法**
+- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
+
+**连带考点**：A4 人伤、死亡与未成年（2022-01 Q1、2023-07 Q1）；A5 诉前信与调解（2023-07 Q1）；F3 检视、真实性及使用（2024-01 Q4）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；L4 押记与出售（2024-01 Q4）
+<!-- END:compiled A6 -->
+
+**往届考法**
+- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
+- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
+- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
+
+**连带考点**：A4 人伤、死亡与未成年（2022-01 Q1、2023-07 Q1）；A5 诉前信与调解（2023-07 Q1）；F3 检视、真实性及使用（2024-01 Q4）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；L4 押记与出售（2024-01 Q4）
+<!-- END:answer-block A6 -->
+
+## 0G. 费用、执行风险与诉前不能出错之处
+**所处阶段**： 信件定稿、令状备发，风险从「程序走对没有」转到「钱」：客户要付多少、赢了能追回多少、哪些措辞会变成对方日后攻击的材料。**本节内容**： 本节把诉前阶段的七条不能出错之处列成一张表——告错原告、错过时效、选错法院、情绪化用词、误引 PD 18.1、授权瑕疵、讼费揭示不足——每条写明违背后果与正确操作；0G.1 另收教授的方法指引与考核说法。**易混淆的程序**： 讼费「裁量」（O.62 r.5：谁付、是否因诉前行为不合理而加重）与讼费「评定基准」（O.62 r.28 的 party and party／common fund／indemnity 三档，决定实际可追回比例；三档条文文本本库仅见往届 LG17 讲义，展开见 0F.3）是两套规则，别混为一谈。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small>
+
+> **总表索引（2026-10-10）**：本表 7 条不能出错之处与 [0J 后果总表](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C) 一一对应（要点 1↔行 7、要点 2↔行 5、要点 3↔行 8、要点 4/5↔行 9/10、要点 6↔行 1、要点 7↔行 3）；两表说法一致，0B 表另附「执业暴露／救济门槛」分栏与依据列。
+
+
+| 序号 | 最易出错之处 | 违背后果 | 正确实务操作 |
 | --- | --- | --- | --- |
 | **1** | **以开票的姊妹公司作为原告起诉** | 被告依据 *RDC O.18 r.19* 申请 Striking Out 剔除诉状（本届 LG4 讲义所列剔除事由：）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"〕〔LG4V L650 "abuse of the process of the Court"〕</small> | 严格以直接受损及经营油站的 **Greenhouse** 作为原告，附发票证明实际经济损失承担链。 |
 | **2** | **因调查未完毕导致时效超期** | 诉权永久丧失，构成重大律师执业疏忽（Professional Negligence） | 侵权申索时效 6 年，届满前**发出保护性令状（Protective Writ）**中断时效；令状自发出日起 12 个月内有效，此即送达缓冲期。 <small style="opacity: 0.55">〔INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"〕〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small> |
@@ -837,7 +1173,7 @@ Solicitors for the Claimant
 | **4** | **LBA 充斥主观攻击与情绪化用词**（如「violently」「dangerous」） | 违反法律文书起草规范（客观动词），损害律所专业形象，并在日后成为对方攻击函件诚意的材料 | 保持客观、专业、坚定（Firm but respectful），让事实与发票明细说话；定性词语只用于法律责任段落（negligent / in the course of employment）。 |
 | **5** | **在财产损失案的 LBA 里援引 PD 18.1，或反过来完全不提和解可能** | 援引 PD 18.1 属**法律错误**（该指引只适用于人身伤害申索，本届 LG1 讲义 L407 明写）；只催款不提和解则丧失诉前促和解、节省讼费的主动。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small> | 正确写法：表达愿考虑和解／分期提案，并以 **O.62 r.5(1)(e)、r.5(2)(d)**（法庭须考虑诉前行为）作为敦促回应的依据；答复期用「within the next 14 days」（**往届**官方范本（2025-26）即如此写），不要写死日历日。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕〔SAMPLE L55 "compensate our client by paying HK$571,300 to us on behalf of our client within the next 14 days" ·往届仅参考〕</small> |
 | **6** | **未核验公司授权即对外签署发函** | 授权瑕疵抗辩，甚至引发程序滥用争议（**往届**（2025-26）官方 SG1 Activity Plan：「If there is no proper authorisation, it could be regarded as abuse of process」）。 <small style="opacity: 0.55">〔SG1AP L182 "If there is no proper authorisation, it could be regarded as abuse of process" ·往届仅参考〕</small> | 接案时核验**董事会书面决议案（Board Resolution）**：本案 A17 决议解决的是**授权律师代表公司**（决议原文），另见 O.5A r.2「董事代表公司须经董事会授权并存档宣誓书」的适用边界（§二 3 ⚠️ 注）。 <small style="opacity: 0.55">〔📄BATCH-A p.33 "THAT solicitors be instructed to act on behalf of the Company"〕〔📄BATCH-A p.84 "the director has been authorized by the board of directors of the Company"〕</small> |
-| **7** | **未向客户揭示讼费不可全额追偿的风险** | 违反 *Solicitors' Guide to Professional Conduct* **§4.01(8)**（须就胜败两面说明潜在讼费责任；**往届**（2025-26）官方 AP 同一表述），并引发后续拒付律师费纠纷。 <small style="opacity: 0.55">〔INTRO2 L168 "It is the duty of a solicitor to explain to his client the potential liability of costs in commencing any action"〕〔SG1AP L238 "The solicitor has to explain the extent of liability for both winning and losing the contemplated action" ·往届仅参考〕</small> | 诉前书面告知：对等基准下通常仅能追回 **60–70%**／案卷致客户函作 **60 to 80%**——两口径并列，⚠️ 不裁决；败诉时另须支付对方讼费。 <small style="opacity: 0.55">〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕</small> |
+| **7** | **未向客户揭示讼费不可全额追偿的风险** | 违反 *Solicitors' Guide to Professional Conduct* **§4.01(8)**（须就胜败两面说明潜在讼费责任；**往届**（2025-26）官方 AP 同一表述），并引发后续拒付律师费纠纷。 <small style="opacity: 0.55">〔INTRO2 L168 "It is the duty of a solicitor to explain to his client the potential liability of costs in commencing any action"〕〔SG1AP L238 "The solicitor has to explain the extent of liability for both winning and losing the contemplated action" ·往届仅参考〕</small> | 诉前书面告知：对等基准下通常仅能追回 **60–70%**／案卷致客户函作 **60 to 80%**——两说法并列，⚠️ 不裁决；败诉时另须支付对方讼费。 <small style="opacity: 0.55">〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕</small> |
 
 ---
 
@@ -855,9 +1191,10 @@ LG1A反复强调sample用于尝试之后的自我比较，skills guide是可迁�
 > ⚠️ **考次实况（2026-09-28 复核 `02 Past Papers` 目录）**：库内往届试卷只有 **2022 Jan、2022 Aug、2023 Jan、2023 Jul、2024 Jan、2024 Jul、2025 Jan、2025 Aug** 八个考次，且试卷一律以「Question 1／2／3…」编号，**没有「Part A」**。旧版本卡所列「2024 MAY Part A Q1」「2023 DEC Part A Q2」两条出处**在库内不存在，已删除**（对应考点若需保留，只能挂到下面可核的考次或讲义）。
 
 - **2025 年 8 月补考（2024-25 学年・往届真题）Question 1(a)，8 分**——管辖门槛与**约定利息计入门槛**：题目为合同申索、**约定**年利率 10%，官方评分表拆分是 **HK$2,000,000 未付合同款（逾期 2 年，按约定年利率 10%）＋ HK$1,000,000 损失与损害赔偿 ＋ HK$400,000 约定利息 ＝ HK$3,400,000**，超过区域法院 HK$3,000,000 的民事界限（*DCO (Cap. 336) s.32*），故须向**原讼法庭**起诉（评分表原文）；官方评分标准并记明「**依 DCO／HCO 的法定利息不计入门槛**」，且「建议当事人放弃超出 300 万的部分（例如放弃约定利息）」亦给分（放弃超额之机制见）。与本案（HK$571,300，只主张法定利息，留在地院）形成对照。 <small style="opacity: 0.55">〔OLD-25K L48 "there is a contracted interest at the rate of 10% per year" ·往届仅参考〕〔OLD-25S L26 "HK$2,000,000 contract sum [1] + loss and damages HK$1,000,000 [1] + contracted interest HK$400,000" ·往届仅参考〕〔OLD-25S L26 "Commence the claim at the High Court" ·往届仅参考〕〔OLD-25K L52 "interest under the DCO/HCO will not be taken into account" ·往届仅参考〕〔INTRO1 L153 "P can abandon the part of his claim in excess of $3 million: DCO s.34(1)"〕</small>
-  出处：[2025 Aug Answer Scoresheet](../../02%20Past%20Papers/2025-08%20Aug/Answer%20Scoresheet.md)、[2025 Aug Knowledge Paper](../../02%20Past%20Papers/2025-08%20Aug/1.%20Knowledge%20Paper%20%28Aug%202025%29.md)；
-- **2024 年 1 月 Question 5（25 分，2023-24 学年・往届真题）**——题干第一行即「**For this question, please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims.**」，该题正是一宗**人身伤害**（行人受伤）疏忽申索；**2024 年 7 月 Question 5** 有同一措辞（「…in relation to personal injuries claim」）。这两处**往届**题干从反面印证 §五 的结论：**PD 18.1 是人身伤害申索的诉前指引**，考试涉及其他案型时会要求考生排除它。出处：[2024 JAN 试卷](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN.pdf)、[2024 JULY 试卷](../../02%20Past%20Papers/2024-07%20Jul/5.%202024%20JULY.pdf)。 <small style="opacity: 0.55">〔📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕〔📄OLD-24L p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claim" ·往届仅参考〕</small>
-- **可核的时效考点（供替换旧卡捏造的「时效届满前 2 周」一题）**：**往届 2024 年 1 月 Q1(a)** 考 *Limitation Ordinance* **s.23(3)**（书面承认债务产生新的诉因，2017 年 5 月的 email 承认为准）；**往届 2023 年 7 月 Q1(a)** 考 **s.22**（精神受无行为能力者（MIP）在其无行为能力期间时效不起算）。两处均**未**涉及「保护性令状」，故本卡 §二 2 的保护性令状应对方案仍以讲义与 *O.6 r.8* 为据，不得再挂在真题名下。出处：[2024 JAN Mark Sheet](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN%20-%20Mark%20Sheet.pdf)、[2023 JULY Mark Sheet](../../02%20Past%20Papers/2023-07%20Jul/3.%202023%20JULY%20-%20Mark%20Sheet.pdf)。 <small style="opacity: 0.55">〔📄OLD-24JM p.1 "Limitation Ordinance s.23(3): fresh accrual of cause of action upon acknowledgement" ·往届仅参考〕〔📄OLD-23JM p.1 "Time limit does not run until an MIP ceases to be so mentally incapacitated" ·往届仅参考〕</small>
+ 出处：2025 Aug Answer Scoresheet、2025 Aug Knowledge Paper；
+- **2024 年 1 月 Question 5（25 分，2023-24 学年・往届真题）**——题干第一行即「**For this question, please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims.**」，该题正是一宗**人身伤害**（行人受伤）疏忽申索；**2024 年 7 月 Question 5** 有同一措辞（「…in relation to personal injuries claim」）。这两处**往届**题干从反面印证 §五 的结论：**PD 18.1 是人身伤害申索的诉前指引**，考试涉及其他案型时会要求考生排除它。出处：2024 JAN 试卷、2024 JULY 试卷。 <small style="opacity: 0.55">〔📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕〔📄OLD-24L p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claim" ·往届仅参考〕</small>
+- **可核的时效考点（供替换旧卡捏造的「时效届满前 2 周」一题）**：**往届 2024 年 1 月 Q1(a)** 考 *Limitation Ordinance* **s.23(3)**（书面承认债务产生新的诉因，2017 年 5 月的 email 承认为准）；**往届 2023 年 7 月 Q1(a)** 考 **s.22**（精神受无行为能力者（MIP）在其无行为能力期间时效不起算）。两处均**未**涉及「保护性令状」，故本卡 §二 2 的保护性令状应对方案仍以讲义与 *O.6 r.8* 为据，不得再挂在真题名下。出处：2024 JAN Mark Sheet、2023 JULY Mark Sheet。 <small style="opacity: 0.55">〔📄OLD-24JM p.1 "Limitation Ordinance s.23(3): fresh accrual of cause of action upon acknowledgement" ·往届仅参考〕〔📄OLD-23JM p.1 "Time limit does not run until an MIP ceases to be so mentally incapacitated" ·往届仅参考〕</small>
+- **往届 2023 年 7 月正卷评分表（3. 2023 JULY - Mark Sheet）（2022-23 学年・往届参考）另有两处立案前给分点。** Question 1(b)：原告写作 Jenny Ngai, suing by her mother and next friend Anna Chan，被告为 Agostinho Lo，并分别给分 Notice to act as the next friend 与 Notice to act for the next friend。Question 3(a)：约定年利率 10% 的利息属 contractual，计入管辖；评分表写总利息约 750k，申索约 3.25m（2.5m + 0.75m），超过区域法院管辖，答案为 High Court。此说法与上文 2025 年 8 月「约定利息计入门槛」并列，均为往届评分表，不替代本届讲义。 <small style="opacity: 0.55">〔📄OLD-23JM p.1 "suing by her mother and next friend Anna Chan" ·往届仅参考〕〔📄OLD-23JM p.1 "D: Agostinho Lo" ·往届仅参考〕〔📄OLD-23JM p.1 "Notice to act as the next friend" ·往届仅参考〕〔📄OLD-23JM p.1 "This is contractual which will be taken into" ·往届仅参考〕〔📄OLD-23JM p.2 "the total claim is for around 3.25m" ·往届仅参考〕〔📄OLD-23JM p.2 "which exceeds District Court's jurisdiction" ·往届仅参考〕</small>
 - **期末第一问的稳定命题模式（自拟归纳，非官方）**：立案前环节反复只考四件事——① 标的额与法院层级（含约定利息计入门槛，见上 2025 Aug Q1(a)）；② 该申索是否仍在时效内、时效依据（*Cap. 347 s.4(1)(a)、s.4(3)、s.27*）；③ 谁是有诉因的原告（适格与命名）；④ 以何种原始程序文件启动（Writ ＋ General Endorsement of Claim／Statement of Claim）。LBA 本身在上述考次中未见独立命题，本卡的 LBA 内容一律以 §〇 溯源表中的 `LG1V`（讲义 L403–445「LBA 十问」）、`LG1P`（幻灯 Slide 28–31）与 `BATCH-A`（案卷）三源为据，逐条引注见 §五（）。
 
 ---
@@ -866,18 +1203,7 @@ LG1A反复强调sample用于尝试之后的自我比较，skills guide是可迁�
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
 
-**此时案件处在什么状态？** 0B–0G 的规则已齐，现在把它们排成一张从目标日期往回倒推的操作时间表，供实际办案与考试作答直接照用。**本制度在干嘛？** 本节把接案授权、立案门槛、诉前函件、等待答复、令状有效期五个步骤的应备文书与时限一次列齐：每一步先定起算点，再核适用规则与个案命令。**和谁区分？** 时效（limitation）管「还能不能起诉」，令状有效期（O.6 r.8：自发出起 12 个月）管「起诉后多久要送达」，两条时钟独立起算——发过 LBA 不会让任何一条暂停。先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。下图从目标日期倒排；确定日期后，再按下表顺序办理。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
-
-```mermaid
-flowchart TD
-    E["目标日期：核对法定期限与法院命令"]
-    E --> A5["期限接力<br/>发出令状与送达各用自己的时钟；核 O.6 r.8 的令状有效期并倒排实际送达"]
-    A5 --> A4["等待与转轨<br/>按函件期限追踪答复；和解、发出令状与送达分别留档"]
-    A4 --> A3["诉前函件<br/>按案型决定 open Letter Before Action 或另发 without prejudice offer；人身伤害另核 PD 18.1"]
-    A3 --> A2["立案门槛<br/>按诉因核 accrual 与 limitation，核正确当事人及金额管辖；临近届满先评估 protective writ"]
-    A2 --> A1["接案、授权与诉因<br/>Client interview、conflict check、retainer；把客户目标拆成权利、损失、证据和执行风险"]
-    A1 -.-> W[["时限或文书未核 → §0J"]]
-```
+**所处阶段**： 0B–0G 的规则已齐，现在把它们排成一张从目标日期往回倒推的操作时间表，供实际办案与考试作答直接照用。**本节内容**： 本节把接案授权、立案门槛、诉前函件、等待答复、令状有效期五个步骤的应备文书与时限一次列齐：每一步先定起算点，再核适用规则与个案命令。**易混淆的程序**： 时效（limitation）管「还能不能起诉」，令状有效期（O.6 r.8：自发出起 12 个月）管「起诉后多久要送达」，两条时钟独立起算——发过 LBA 不会让任何一条暂停。两条时钟分别登记，并各指定负责人。从最后可起诉日倒排授权、立案与送达，并记录任何延期理由及法院命令。先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。先从目标日期倒排；确定日期后，按下表顺序办理。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
 
 | 步骤 | 应备文书及操作 |
 | --- | --- |
@@ -888,30 +1214,30 @@ flowchart TD
 | 期限接力 | 发出令状与送达各用自己的时钟；核 O.6 r.8 的令状有效期并倒排实际送达 |
 
 - **文书包**：律师保存 attendance note、冲突检索、retainer、公司授权及 limitation 台账；发函前核对实际的索赔人、损失凭证和送达地址。普通 Letter Before Action 与 without prejudice offer 需要承担不同用途时，分开起草及发出。
-- **到期排期**：律师先登记 limitation 届满日，再安排发函和答复。如果答复期限跨过时效，律师先取得授权并及时发出 protective writ；随后按 O.6 r.8 另记送达有效期。PD 18.1 的 Letter of Claim 另按 §0F 的一个月及其后三个月安排。
+- **到期排期**：律师先登记 limitation 届满日，再安排发函和答复。如果答复期限跨过时效，律师先取得授权并及时发出 protective writ；随后按 O.6 r.8 另记送达有效期。PD 18.1 的 Letter of Claim 另按 [0F PD 18.1 与诉前行为](#0F.%20PD%2018.1%20%E4%B8%8E%E8%AF%89%E5%89%8D%E8%A1%8C%E4%B8%BA) 的一个月及其后三个月安排。
 
 > **Exam / Drafting Formulation:** "Please confirm your position on liability and provide your substantive response by [date]."
 
-## 0I. 攻防与执行前核对
+### 0I. 攻防与执行前核对
 
-**此时案件处在什么状态？** 文书与时限已排好（0H），发出信件或令状之前做最后一轮双向核对：我方有没有漏项、对方会从哪里打过来。**本制度在干嘛？** 本节从原告侧、被告侧各给一张简明核对单——原告侧核拟告对象、公司授权与请求内容；被告侧预判对方会争实体责任、损害承担人、时效与金额估算。**和谁区分？** 这是发文前的自查动作，不是 0J 那张「失误—后果—补救」总表：本节列「核对什么」，0J 列「错了会怎样」。
+**所处阶段**： 文书与时限已排好（0H），发出信件或令状之前做最后一轮双向核对：我方有没有漏项、对方会从哪里打过来。**本节内容**： 本节从原告侧、被告侧各给一张简明核对单——原告侧核拟告对象、公司授权与请求内容；被告侧预判对方会争实体责任、损害承担人、时效与金额估算。**易混淆的程序**： 这是发文前的自查动作，不是 0J 那张「失误—后果—补救」总表：本节列「核对什么」，0J 列「错了会怎样」。
 
-### 0I.1 申请人或原告的准备与核对
+#### 0I.1 申请人或原告的准备与核对
 
 发信前记清拟告谁、为何告他及要求什么；代表公司时先核委托人与给指示者的授权。
 
-### 0I.2 答辩人、被告与第三方的应对
+#### 0I.2 答辩人、被告与第三方的应对
 
 对方可争实体责任、损害承担人、时效及估算；若有保险或资力疑问，应分别核承保与执行资产。
 
-### 0I.3 签署、送达或执行前的最终核对
+#### 0I.3 签署、送达或执行前的最终核对
 
 信件应列明依据、损失及合理答复期限；需要威胁起诉时先取得客户指示。
 
 
 ## 0J. 程序失误及其后果
 
-**此时案件处在什么状态？** 前面各节讲的是「应该怎么做」，本节回答反面问题：哪一步不做或做错，现实里会发生什么、对方或法庭会怎样利用。**本制度在干嘛？** 这张总表把全卡十二个环节加五条诉前补充串成后果链：每行写明是自动生效的后果（如时效届满诉权灭失）、对方或法院可启动的不利结果（如剔除诉状、授权瑕疵抗辩），还是律师自身的执业风险，并给出补救门槛。**和谁区分？** 【自动后果】无需对方动作即发生；【制裁暴露】要靠对方或法院启动；【执业暴露】是律所自身的职业风险——三者机制不同，补救方式也不同。
+**所处阶段**： 前面各节讲的是「应该怎么做」，本节回答反面问题：哪一步不做或做错，现实里会发生什么、对方或法庭会怎样利用。**本节内容**： 这张总表把全卡十二个环节加五条诉前补充串成后果链：每行写明是自动生效的后果（如时效届满诉权灭失）、对方或法院可启动的不利结果（如剔除诉状、授权瑕疵抗辩），还是律师自身的执业风险，并给出补救门槛。**易混淆的程序**： 【自动后果】无需对方动作即发生；【制裁暴露】要靠对方或法院启动；【执业暴露】是律所自身的职业风险——三者机制不同，补救方式也不同。
 
 > 对应主规范 §18.6：把本卡各环节「不做／做错／逾期会怎样」集中在一张总表，正文各环节以「总表索引」回点（§一 2→行 1–4、§二→行 5–8、§四／§五→行 9–12、§六→全表、0A.3→行 2、0A.5→行 3）。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利结果；【执业暴露】指对律所／律师自身的执业风险；【救济门槛】指按什么补救。库内无明文者如实标注并进 open 块，不臆造。
 
@@ -921,21 +1247,21 @@ flowchart TD
 | 2 | 面谈预写剧本／诱导式提问：叙述被污染、意见建立在失真输入上 | 【执业暴露】讲义明令不要预设事实、不要被预先写好的 script 绑死；诱导式问题令客户自发版本失真，后续法律意见随之失准。【救济门槛】回到开放问题重取叙述（0A.3 漏斗；closed question 适合核对日期等事实，不一律禁止）。 <small style="opacity: 0.55">〔LG2V L167 "in advance, you should not make assumptions about the"；LG2V L289 "Open Questions - at the start of an interview or"；CAP-C2 L970 "And then finally using those closed questions as you're checking"〕</small> |
 | 3 | 不作费用与讼费风险揭示：客户对账单与胜败风险无预期 | 【执业暴露】Principal 4.01（LG2 大纲全文引述）：接案时须给讼费最佳信息、解释工作量与时间、尽可能给预估并以书面确认； contentious 事项还须告知四项——自付账单不论结果、败诉须付对方、胜诉未必足额且对方或无资力、对方法援时或追不回；法援资格未告知可致 negligence 申索。 <small style="opacity: 0.55">〔LG2V L479 "4.01 INFORM CLIENT ABOUT COSTS"；LG2V L487 "that in any event he will be personally responsible for paying his own solicitor's bill of costs"；LG2V L491 "and may not be capable of paying what he has been ordered to pay"；LG2V L495 "If a solicitor thinks that his client may be eligible for legal aid, he must inform the client of its availability"；INTRO2 L168 "It is the duty of a solicitor to explain to his client the potential liability of costs in commencing any action"〕</small> |
 | 4 | 事实与资力调查未完即起诉或给确定结论：意见失准或拿到空头判决 | 【执业暴露】掌握相关事实前不得开始给完整意见；【制裁暴露】对无资力被告胜诉即执行不能（空头判决）。【救济门槛】查册清单逐项做完（§一 6（2）八项手段：车辆登记／商业登记／公司／控罪书／私营代理／土地／破产清盘／CCTV 与供词）；意见区分「已知足判」与「取决于补充材料」（0A.5）。 <small style="opacity: 0.55">〔LG2V L195 "You must not start giving the client your"；📄LG1P Slide 19 "Land Search"；📄LG1P Slide 20 "Bankruptcy and Winding-Up Search"〕</small> |
-| 5 | 不核时效／时效届满未发令状：诉权永久灭失 | 【自动后果】Cap. 347：合同与一般侵权 6 年、盖印契约 12 年、人身伤害 3 年，逾期诉权灭失（人身伤害仅余 s.30 法庭裁量豁免）；对律师构成执业疏忽（§六 红线 2）。【救济门槛】届满前发保护性令状中断时效。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"；INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"；INTRO2 L106 "the Court has the discretion to override any time limit if it thinks appropriate"〕</small> |
+| 5 | 不核时效／时效届满未发令状：诉权永久灭失 | 【自动后果】Cap. 347：合同与一般侵权 6 年、盖印契约 12 年、人身伤害 3 年，逾期诉权灭失（人身伤害仅余 s.30 法庭裁量豁免）；对律师构成执业疏忽（§六 要点 2）。【救济门槛】届满前发保护性令状中断时效。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"；INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"；INTRO2 L106 "the Court has the discretion to override any time limit if it thinks appropriate"〕</small> |
 | 6 | 保护性令状发出后 12 个月内不送达／不延展：令状失效 | 【自动后果】令状自发出日起 12 个月有效；延展每次不超过 12 个月且须在届满前申请；「gathering evidence」被列为延展的 bad reason——保护性令状不能当无限拖延工具；被告亦可依 O.12 r.8A(1) 发送达通知促执行（原告并不完全掌控送达时点）。【救济门槛】届满前申请延展并备 good reason。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"；INTRO3 L132 "Bad reasons: (i) negotiations were going on; (ii) legal aid application is pending; (iii) gathering evidence"；INTRO3 L134 "the writ can only be extended for no more than 12 months starting from the date of expiry"；INTRO3 L116 "It does not mean that P is in complete control as to when service of the writ should occur within the 12 months"〕</small> |
-| 7 | 告错原告（开票的姊妹公司／商号）：诉状被剔除 | 【制裁暴露】O.18 r.19：无合理诉因或程序滥用可剔除，法院可依职权或依申请、于诉讼任何阶段作出。【救济门槛】以直接受损及承担经济损失的主体为原告（本案 Greenhouse 而非 Supplies），附发票证明实际损失承担链（§六 红线 1）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"；LG4V L650 "abuse of the process of the Court"；LG4V L656 "The Court may order a strike out on its own motion or an application of parties"〕</small> |
+| 7 | 告错原告（开票的姊妹公司／商号）：诉状被剔除 | 【制裁暴露】O.18 r.19：无合理诉因或程序滥用可剔除，法院可依职权或依申请、于诉讼任何阶段作出。【救济门槛】以直接受损及承担经济损失的主体为原告（本案 Greenhouse 而非 Supplies），附发票证明实际损失承担链（§六 要点 1）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"；LG4V L650 "abuse of the process of the Court"；LG4V L656 "The Court may order a strike out on its own motion or an application of parties"〕</small> |
 | 8 | 错选法院（≤300 万却入高院）：移交＋讼费层面不利 | 【自动后果】DCO s.43(3)：原讼法庭须把案件移交区域法院，除非案情复杂宜在 CFI（Chow Koon Tung：即使有利看原告，最高赔额不超 300 万即应移交）。【制裁暴露】「按地院标准核定讼费」——⚠️ 本届讲义幻灯无明文，仅往届学生稿一说，并列不裁决（open 块既有登记）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"；INTRO1 L239 "the Court should transfer the case to DC if, even on a favourable view of P's case"；OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕</small> |
-| 9 | 财产损失案 LBA 援引 PD 18.1：法律错误 | 【执业暴露】PD 18.1 只适用于人身伤害申索，财产损失案援引即法律错误并损专业形象（§六 红线 4/5）；往届人身伤害真题反而明确要求 ignore PD 18.1。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕</small> |
+| 9 | 财产损失案 LBA 援引 PD 18.1：法律错误 | 【执业暴露】PD 18.1 只适用于人身伤害申索，财产损失案援引即法律错误并损专业形象（§六 要点 4/5）；往届人身伤害真题反而明确要求 ignore PD 18.1。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕</small> |
 | 10 | 不发 LBA（财产损失案）：无程序制裁，但有讼费裁量暴露 | 【自动后果】发函非强制（唯一例外人身伤害 PD 18.1）；对方不回复「No specific implications」——不回复本身无程序效果（案卷 A45 逾 14 天无回音后即建议起诉）。【制裁暴露】讼费裁量考虑各方诉前行为，行为不合理者可被判以弥偿基准付对方讼费（O.62 r.5(1)(e)/(2)(d)）；旧卡另两项制裁（剥夺判决前利息／赔被告应诉费）库内无据，仍列 open 待核。【救济门槛】无需救济——但函件本身是争取和解与有利讼费事实的工具。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"；LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"；📄BATCH-A p.75 "More than 14 days have elapsed and we have received no response from the"〕</small> |
-| 11 | LBA 威胁起诉但无客户指示：越权步骤 | 【执业暴露】Skills Guide 口径：表明「不遵守即提起法律程序」以获指示为前提（"if so instructed"）。【救济门槛】先取指示再发函；或只提协商请求（0A.6 表行 3）。 <small style="opacity: 0.55">〔LG1V L473 "not comply (if so instructed) | Other points"〕</small> |
-| 12 | 发信惊动对方转移资产：赢了官司拿不到钱 | 【制裁暴露】「担心潜在被告转移资产」是讲义明文的不宜发 LBA 情形——此时宜先保全或直接起诉（Mareva 等保全本体在 [CO13 卡](%5BCO13%5D%20Interim%20Relief%20and%20Risk%20Protection%20System.md)）。【救济门槛】评估后改道：不经 LBA 直接立案＋临时救济。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small> |
+| 11 | LBA 威胁起诉但无客户指示：越权步骤 | 【执业暴露】Skills Guide 说法：表明「不遵守即提起法律程序」以获指示为前提（"if so instructed"）。【救济门槛】先取指示再发函；或只提协商请求（0A.6 表行 3）。 <small style="opacity: 0.55">〔LG1V L473 "not comply (if so instructed) | Other points"〕</small> |
+| 12 | 发信惊动对方转移资产：赢了官司拿不到钱 | 【制裁暴露】「担心潜在被告转移资产」是讲义明文的不宜发 LBA 情形——此时宜先保全或直接起诉（Mareva 等保全本体在 CO13 卡）。【救济门槛】评估后改道：不经 LBA 直接立案＋临时救济。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small> |
 | 诉前补充 1 | 只听索赔、不问隐忧 | 客户潜在责任或商业目的被漏掉。目标和风险双栏面谈；新事实回到PG-FLAP事实调查 |
 | 诉前补充 2 | 见车主／公司登记即断财力 | 无净资产、回款落空。查charge、所有权及回收成本，必要时调整目标 |
 | 诉前补充 3 | 只有一张发票却列所有经济损失 | 数额与因果受攻。拆明细、取得收据和交易资料；未知保留取证 |
 | 诉前补充 4 | 直接抄sample | 来源身份、事实及授权可能错位。当前AP先定位，sample只检方法；逐句核事实与规则 |
 | 诉前补充 5 | 机械14日或一律WP | 过短妨碍真实商谈；过宽标签损证据用途。按客户目标、风险和案型选期限及信件性质 |
 
-**使用口径**：每行均可在本卡相应小节展开——行 1–4 回 0A 与 §一 2，行 5、6 回 §二 2，行 7、8 回 §二 1／§二 3，行 9–12 回 §四／§五；§六 红线与本表各行一一对应（红线 1↔行 7、红线 2↔行 5、红线 3↔行 8、红线 4/5↔行 9/10、红线 6↔行 1、红线 7↔行 3）。
+**使用说法**：每行均可在本卡相应小节展开——行 1–4 回 0A 与 §一 2，行 5、6 回 §二 2，行 7、8 回 §二 1／§二 3，行 9–12 回 §四／§五；§六 不能出错之处与本表各行一一对应（要点 1↔行 7、要点 2↔行 5、要点 3↔行 8、要点 4/5↔行 9/10、要点 6↔行 1、要点 7↔行 3）。
 
 
 ### 0J.1 诉前调查与函件的补充后果
@@ -943,33 +1269,35 @@ flowchart TD
 相关后果见本节总表的「诉前补充」行。
 
 
-## 0K. SG 实务应用与导师口径
+## 0K. SG 实务应用与导师讲法
 
-**此时案件处在什么状态？** 前面的规则与操作层讲完，现在把知识落回本届三门 SG 的真实任务：任务是什么、评分看什么、导师在课堂上点过哪些红线。**本制度在干嘛？** SG01 的任务是起草 LBA（0E 的应用场）、SG02 是客户面谈取指示（SCIA，0B.1 的应用场）、SG03 是把面谈事实转成 Statement of Claim；本节把每门的争点、答题要件与导师口径对回前面章节。**和谁区分？** SG01 的案件是财产损失，PD 18.1 不适用，别把 0F 的人身伤害诉前时序搬进去；SG02 的评分口径是沟通技巧考核，不等于实体法的对错标准。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
+**所处阶段**： 前面的规则与操作层讲完，现在把知识落回本届三门 SG 的真实任务：任务是什么、评分看什么、导师在课堂上点过哪些不能出错之处。**本节内容**： SG01 的任务是起草 LBA（0E 的应用场）、SG02 是客户面谈取指示（SCIA，0B.1 的应用场）、SG03 是把面谈事实转成 Statement of Claim；本节把每门的争点、答题要件与导师讲法对回前面章节。**易混淆的程序**： SG01 的案件是财产损失，PD 18.1 不适用，别把 0F 的人身伤害诉前时序搬进去；SG02 的评分说法是沟通技巧考核，不等于实体法的对错标准。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
 
-### 0K.1 SG01：Drafting LBA（车祸/人身伤害诉前催告函与附录 BC 评分标准）
+### 0K.1 SG01：Drafting LBA（车祸致油站财产损失的诉前催告函与附录 BC 评分标准）
+
+> SG01 案件为财产损失（车辆撞毁油站设备），不涉人身伤害，PD 18.1 不适用，见上文 0K 导语。
 
 #### 1. 法律关系与核心争点拆解
 - **车祸事故三方当事人法律关系**：原告（受害行人/车主）、雇员司机（第一侵权人 Michael Shu）、车主/雇主（第二责任人 Inn Convenient Ltd）。
 - **核心实体争点**：
-  1. 司机直接过失侵权责任（Direct negligence in driving）；
-  2. 雇主替代责任（Vicarious liability）——事故发生时司机是否处于受雇工作过程中（In the course of employment）或属于职务之合理延伸；
-  3. 车辆第三者保险法定承保义务（Cap. 272 s.10）。
+ 1. 司机直接过失侵权责任（Direct negligence in driving）；
+ 2. 雇主替代责任（Vicarious liability）——事故发生时司机是否处于受雇工作过程中（In the course of employment）或属于职务之合理延伸；
+ 3. 车辆第三者保险法定承保义务（Cap. 272 s.10）。
 
-#### 2. 答题/起草要件映射与操作落点
+#### 2. 答题/起草要件映射与操作位置
 - **LBA 起草双版本分流**：
-  - **致车主/雇主版本（版本 A）**：核心主打替代责任，必须列明司机姓名、车牌号、受雇事实，并要求转交其第三者责任保险人（Motor Insurers）；
-  - **致司机版本（版本 B）**：核心主打个人直接过失驾驶责任，叙明违章超速、未留有效刹车距离等事实。
+ - **致车主/雇主版本（版本 A）**：核心主打替代责任，必须列明司机姓名、车牌号、受雇事实，并要求转交其第三者责任保险人（Motor Insurers）；
+ - **致司机版本（版本 B）**：核心主打个人直接过失驾驶责任，叙明违章超速、未留有效刹车距离等事实。
 - **附录 B & C 扣分雷区**：
-  1. 遗漏事实基础（仅写法律结论未写事故发生时间、地点及具体经过）；
-  2. 期限不合理或模糊（写“尽快”、“立即”而非明确的日历日期或不少于 14 clear days）；
-  3. 遗漏诉讼警告与法定利息（Cap. 4 s.48 / Cap. 336 s.49）与讼费追索后果。
+ 1. 遗漏事实基础（仅写法律结论未写事故发生时间、地点及具体经过）；
+ 2. 期限不合理或模糊（写“尽快”、“立即”而非明确的日历日期或不少于 14 clear days）；
+ 3. 遗漏诉讼警告与法定利息（Cap. 4 s.48 / Cap. 336 s.49）与讼费追索后果。
 
 > **Exam / Drafting Formulation:** "Please confirm your position on liability and forward this letter to your insurers."
 
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
+#### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
 - **客观平和，严禁辱骂与恐吓**：催告函是未来呈堂证据，用词必须专业、坚定、客观（Objective and firm tone）。
-- **事实边界严守**：不得随意编造未给出的事实细节；若案情存在事实空白（如无法确定雇佣合同具体条款），应在信中要求对方确认或在内部备忘录中列为待取指示事项。
+- **事实边界严守**：不得随意编造未给出的事实细节；若案情存在事实空白（如无法确定雇佣合同具体条款），应在信中要求对方确认或在内部备忘录中列为待取指示事项。SG03 课前对这份不计分草稿的六点讲评见 0K.4。
 
 ---
 
@@ -979,7 +1307,7 @@ flowchart TD
 - **SCIA 面谈客户角色**：初次到访客户，叙述涉及货物买卖争议、违约赔偿或商业合作纠纷。
 - **核心程序任务**：建立委托人关系（Retainer），理清事实全貌与证据线索，识别客户终极商业诉求（不仅是赔偿，包括商誉、继续合作、现金流），给出负责任的初步法律意见与下一步行动方案。
 
-#### 2. 答题/起草要件映射与操作落点
+#### 2. 答题/起草要件映射与操作位置
 - **WASP 阶段化四步模型实战映射**：
 #### WASP 四步的行动与时间
 
@@ -1004,11 +1332,11 @@ flowchart LR
 
 > **Exam / Drafting Formulation:** "Who authorised you to give instructions on behalf of the company?"
 
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
-- **八项评分指标与导师实战评价口径**：
+#### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
+- **八项评分指标与导师实战评价说法**：
 #### 八项评分指标与讲师对示范学生的评价
 
-| rubric项目 | 可观察最低口径及提升点 | 示范视频与导师反馈 |
+| rubric项目 | 可观察最低说法及提升点 | 示范视频与导师反馈 |
 | --- | --- | --- |
 | 1 Greeting | 友好介绍且识别客户处境；更好是自然过渡。 | 学生交名片与短聊天，但未自报；导师给约3。 <small style="opacity: 0.55">〔CAP-C2 L2581 "for me this is a three."〕</small> |
 | 2 Listening | 少打断、对回应有反应，让客户讲；适时非语言鼓励和眼神。 | 导师认为适当追问／复述及同情达约4，但过频“mhm”可使客户分心。 <small style="opacity: 0.55">〔CAP-C2 L2605 "I think good listening because she did ask appropriate follow up questions."〕</small> |
@@ -1021,12 +1349,12 @@ flowchart LR
 
 课堂明确：这八项评估主要是客户沟通，不要求在SCIA初次会面深入解答复杂管辖／合同实体问题；但时间和问题结构仍要为查清基本情况服务。视频中学生说“第一步就是发writ”不应提升为规则；字幕把“75% of 10,000”转成“77,500”亦明显不符算术。本卡不采视频数字作案件事实。 <small style="opacity: 0.55">〔CAP-C2 L2851 "not one of the requirements under the grading rubric."〕〔CAP-C2S L292 "around 77,500 were defective."〕</small>
 
-**来源状态**：主课字幕已回流讲师评分及纠错；单独视频全读用于核学生实际说法。图文不能证明未被收录的视线／动作；导师在课堂对录影的观察可按其“教师评价”记录。原课程面谈脚本如已另有本届客户材料，以那些材料为事实权威；本表只提供评分与技巧索引。SG02现有剧本应逐段检查“客户说完了吗／有没有开放结尾／未知事实是否留取指示”，而不是把ATF示范案例带到本届借款客户。
+**来源状态**：主课字幕已并入讲师评分及纠错；单独视频全读用于核学生实际说法。图文不能证明未被收录的视线／动作；导师在课堂对录影的观察可按其“教师评价”记录。原课程面谈脚本如已另有本届客户材料，以那些材料为事实权威；本表只提供评分与技巧索引。SG02现有剧本应逐段检查“客户说完了吗／有没有开放结尾／未知事实是否留取指示”，而不是把ATF示范案例带到本届借款客户。
 
-- **考场致命红线**：
-  1. 严禁霸道支配客户决定（No domineering attitude）；
-  2. 严禁在初次面谈中承诺虚假胜算（如声称“100% 胜诉”或“一定能拿到全额赔偿”）；
-  3. 严禁滥用客户听不懂的法律行话（Jargon-free communication）。
+- **考场最易出错之处**：
+ 1. 严禁霸道支配客户决定（No domineering attitude）；
+ 2. 严禁在初次面谈中承诺虚假胜算（如声称“100% 胜诉”或“一定能拿到全额赔偿”）；
+ 3. 严禁滥用客户听不懂的法律行话（Jargon-free communication）。
 
 ---
 
@@ -1035,87 +1363,74 @@ flowchart LR
 #### 1. 法律关系与核心争点拆解
 - **商业合同索赔实体结构**：双方当事人签约能力 → 合同订立（Offer, Acceptance, Consideration, Written/Oral Agreement） → 核心条款（Express terms / Implied terms） → 违约行为（Breach） → 因果关系与损失（Loss & Damage）。
 
-#### 2. 答题/起草要件映射与操作落点
+#### 2. 答题/起草要件映射与操作位置
 - **五层分析法向诉答转换（Level 4 Material Facts → SoC）**：
-  - 从面谈记录中剔除情绪性、传闻性证据描述，仅提取证明合同成立、履行与违约的实质事实（Material Facts under O.18 r.7）；
-  - 区分“待证事实”（Facts）与“证明手段”（Evidence）：诉状中仅陈述对方在何日未交付何批货物，不附发票或现场照片。
+ - 从面谈记录中剔除情绪性、传闻性证据描述，仅提取证明合同成立、履行与违约的实质事实（Material Facts under O.18 r.7）；
+ - 区分“待证事实”（Facts）与“证明手段”（Evidence）：诉状中仅陈述对方在何日未交付何批货物，不附发票或现场照片。
 
 > **Exam / Drafting Formulation:** "The Defendant agreed to [obligation] but failed to perform it by [date]."
 
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
-- **起草口径一致性**：LBA 中的主张金额与事实版本必须与后续签发的 Statement of Claim 保持前后逻辑自洽，避免产生自相矛盾的陈述导致信誉受损。
+#### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
+- **起草说法一致性**：LBA 中的主张金额与事实版本必须与后续签发的 Statement of Claim 保持前后逻辑自洽，避免产生自相矛盾的陈述导致信誉受损。
 
-## 1. 第一性原理
+### 0K.4 SG03 课前：对 SG01 letter before action 的六点讲评
 
-从这里到下面第 6 节是全卡的快速对照区：把前面各章的要点压成自查表，答题或办案前各过一遍。本表先问四个比较问题——本阶段控制什么风险、对方怎样暴露错误、相近程序如何区分、结果如何接成下一步。
+SG03 正课前约 15 分钟，导师讲评各组不计分的 SG01 letter before action。下列内容取自该课黄色补充块；块首写明整理并非逐字引语，学生发言不作为导师讲法。
 
-| 问题 | 比较方法 |
-| --- | --- |
-| 本阶段先控制什么风险？ | 发信前记清拟告谁、为何告他及要求什么；代表公司时先核委托人与给指示者的授权。 |
-| 对方怎样暴露错误？ | 对方可争实体责任、损害承担人、时效及估算；若有保险或资力疑问，应分别核承保与执行资产。 |
-| 两条相近程序如何区分？ | 诉讼时效约束何时起诉，令状有效期约束起诉后何时送达；分别登记并指定负责人。 |
-| 如何把结果变成下一步？ | 发出令状与送达各用自己的时钟；核 O.6 r.8 的令状有效期并倒排实际送达 |
+1. 以挂号邮件寄出，并留存寄送与签收证明。课堂上有学生提出依《公司条例》派专人送达办事处；录音把条文转写成 "session 827"，条文编号含义存疑、以原文为准。导师认可专人送达最安全，同时指出须衡量 filing clerk 的时间成本，挂号邮递并无不妥。 <small style="opacity: 0.55">〔SG3DESK L35 "留存寄送与签收证明"；SG3DESK L35 "条文编号含义存疑、以原文为准"；SG3DESK L35 "挂号邮递并无不妥"〕</small>
+2. 事实要具体到对方能够识别：油泵与收银机写明第 6 号；defective tyres 只指两条后胎。 <small style="opacity: 0.55">〔SG3DESK L37 "defective tyres 仅为两条后胎"〕</small>
+3. 损害程度要写到足以支撑金额：severe damage、beyond repair、须整体更换。录音把金额转写成 "$170,300" 与 "$171,000"，两处均存疑，数字以案卷为准。 <small style="opacity: 0.55">〔SG3DESK L39 "数字以案卷为准"〕</small>
+4. 责任并无真正争议时，措辞可以更直接：省略愿意友好协商的段落，改为要求付款；期限用 14 或 28 天，不宜写 31 天；写明将按客户指示展开法律程序，并追讨该笔款项的利息与讼费。 <small style="opacity: 0.55">〔SG3DESK L41 "you could be more assertive and just go straight for demanding compensation"〕</small>
+5. 已经界定的术语，尤其用双引号界定的术语，后文保持同一大小写与同一引号样式。导师说明 supervising partner 会看这些细节。 <small style="opacity: 0.55">〔SG3DESK L43 "同一大小写与同一引号样式"〕</small>
+6. 以律所名义正式签署；结尾请对方联络 supervising partner 付款或进一步商讨，并写上联络方式。 <small style="opacity: 0.55">〔SG3DESK L45 "以律所名义正式签署"〕</small>
 
-## 2. 顺向推进
+### 0K.5 SG06 Question 1：在澳门起诉与讼费风险
 
-下表按办理顺序列出每一步谁做什么、交接什么产物；执行时逐行留档，跳步前先确认上一步的交接物已在手。
+本题的送达、认收期限与第三方通知演算留在后续程序主题。与立案前决定有关的是导师两点。
 
-| 步骤 | 参与者完成的工作 | 交接物 |
-| --- | --- | --- |
-| 确认目标 | 律师确认客户要取得的结果及当前程序状态。 | 行动范围 |
-| 核法律入口 | Client interview、conflict check、retainer；把客户目标拆成权利、损失、证据和执行风险 | 事实与权源清单 |
-| 选程序 | 按诉因核 accrual 与 limitation，核正确当事人及金额管辖；临近届满先评估 protective writ | 程序与期限记录 |
-| 准备材料 | 按案型决定 open Letter Before Action 或另发 without prejudice offer；人身伤害另核 PD 18.1 | 文书与支持证据 |
-| 检查对方立场 | 对方可争实体责任、损害承担人、时效及估算；若有保险或资力疑问，应分别核承保与执行资产。 | 异议和回应 |
-| 完成下一步骤 | 按函件期限追踪答复；和解、发出令状与送达分别留档 | 送达记录、法院命令或已完成的步骤 |
-| 管理余项 | 发出令状与送达各用自己的时钟；核 O.6 r.8 的令状有效期并倒排实际送达 | 更新后的时间表 |
-| 确认执行与补救 | 信件应列明依据、损失及合理答复期限；需要威胁起诉时先取得客户指示。 | 交接及待办记录 |
+合同在澳门洽谈订立时，在澳门起诉是一条可行路径；香港律师须转聘澳门律师，并应向客户说明费用与风险。导师说明其处理涉台、涉内地案件时同样先转聘当地律师。 <small style="opacity: 0.55">〔SG6Q1 L27 "香港律师须转聘澳门律师"；SG6Q1 L27 "并应向客户说明费用与风险"〕</small>
 
-## 3. 本届规则与操作边界
+无论走哪条路径，都要让客户明白抗辩与第三方程序的讼费后果、和解减损的可能性，以及败诉时须付对方讼费的风险。 <small style="opacity: 0.55">〔SG6Q1 L28 "和解减损的可能性"；SG6Q1 L28 "败诉时须付对方讼费的风险"〕</small>
 
-下表区分本卡主制度与相邻规则的操作边界，防止把名字相近的工具混用。
+学生在录音中问过香港诉讼可否因澳门程序而暂停。该问是学生发言，黄色块未将其记为导师规则，本卡不记入导师讲法。
 
-| 客户所求 / 核心规则节点 | 与本卡主制度的区别及操作边界 |
-| --- | --- |
-| 期限管理 | 诉讼时效约束何时起诉，令状有效期约束起诉后何时送达；分别登记并指定负责人。 |
-| 保全与沟通 | 若发信会促成资产转移，先核 CO13 的保全门槛及通知风险。 |
+### 0K.6 SG09 Question 2：竞业限制还剩多久，值不值得只等开庭
 
-## 4. 办案流程控制与关键节点核查（Procedural Control & Case Verification）
+竞业限制只剩九个月，诉讼未必来得及在限制期内审结。导师指出，为保住剩余期限内的权利，可申请 O.29 下的 prohibitory interlocutory injunction，禁止对方在限制期内设立竞争公司或招揽业务。 <small style="opacity: 0.55">〔SG9Q2 L20 "禁止对方在限制期内设立竞争公司或招揽业务"〕</small>
 
-下表是发文与立案前的节点核查表：每个节点核对什么、发现缺口后做什么。
+禁令的法律测试、undertaking as to damages，以及与资产冻结的比较，留在临时救济主题。本卡只记下诉前这一层权衡：限制期可能先于判决届满时，要把立即申请禁令与最终起诉放在同一次客户意见里。
 
-| 核对项 | 当事人如何核对 | 发现缺口后的行动 |
-| --- | --- | --- |
-| 接案、授权与诉因 | Client interview、conflict check、retainer；把客户目标拆成权利、损失、证据和执行风险 | 发信前记清拟告谁、为何告他及要求什么；代表公司时先核委托人与给指示者的授权。 |
-| 诉前函件 | 按案型决定 open Letter Before Action 或另发 without prejudice offer；人身伤害另核 PD 18.1 | 对方可争实体责任、损害承担人、时效及估算；若有保险或资力疑问，应分别核承保与执行资产。 |
-| 期限接力 | 发出令状与送达各用自己的时钟；核 O.6 r.8 的令状有效期并倒排实际送达 | 信件应列明依据、损失及合理答复期限；需要威胁起诉时先取得客户指示。 |
+### 0K.7 SG10 Question 4：客户现金流与对方能否履行判决
 
-## 5. 横向程序联动与机制衔接（Inter-Procedural Coordination & Interface）
+真题里各方常有现金流问题。导师指出，诉讼成本与对方偿付能力是现实的诉讼价值评估，值得起诉的前提是对方有能力履行判决。 <small style="opacity: 0.55">〔SG10Q4 L22 "诉讼成本与对方偿付能力是现实的诉讼价值评估"；SG10Q4 L22 "值得起诉的前提是对方有能力履行判决"〕</small>
 
-下表列出本阶段与相邻程序的衔接点：期限管理、保全与沟通各在哪里相接。
+本题其余的 sanctioned offer、讼费评定与 Tomlin order 留在和解及讼费主题。本卡只吸收起诉前的筛选：客户或对方的现金状况会改变现在起不起诉。
 
-| 接口 | 两个程序如何衔接 |
-| --- | --- |
-| 期限管理 | 诉讼时效约束何时起诉，令状有效期约束起诉后何时送达；分别登记并指定负责人。 |
-| 保全与沟通 | 若发信会促成资产转移，先核 CO13 的保全门槛及通知风险。 |
 
-## 6. 目标倒推与实务应对策略（Goal-Driven Strategy & Strategic Remedies）
+### 往届知识卷讲评补读（2026-12-11）
 
-下表从客户的两个典型目标——收回损失、保住即将届满的申索——倒推所需的材料与行动，供对齐客户目的时使用。
+以下各条出自往届知识卷讲评录像字幕（自动转写，引文照录原字），属往届评分说法，只作参照，不替代本届讲义与本届考试安排。
 
-| 客户目标 | 从目标倒推所需材料与行动 |
-| --- | --- |
-| 回收损失 | 确认真正承担损失的人，查明被告的财产、保险及执行成本，再决定应向谁追偿。 |
-| 保护即将届满的申索 | 从最后可起诉日倒排授权、立案与送达，并记录任何延期理由及法院命令。 |
-
-###### 0A. 从客户叙述到可采取行动的案情
-
-见 [现行章节](#0B.%20%E6%8E%A5%E6%A1%88%E3%80%81Retainer%20%E4%B8%8E%20PG-FLAP%20%E4%BA%8B%E5%AE%9E%E8%B0%83%E6%9F%A5)。
+- **原告是公司时，只看公司的时效。** 往届讲评：2024-01 卷原告应为有限公司，个人董事的个人情况与时效无关；被告电邮承认违约时，须说明为何构成承认，时效自承认日重新起算。 <small style="opacity: 0.55">〔REV24 L76 "personal condition would not have been"·往届仅参考〕〔REV24 L139 "time runs again from the date of acknowledgment"·往届仅参考〕</small>
+- **法律援助只给自然人。** 往届讲评：公司不合资格；个人须同时通过经济审查与案情审查。附表 2 排除的是放债人追讨贷款的申索，只是抗辩的一方不在排除之列，答「放债人申索一律排除」属概念错误。 <small style="opacity: 0.55">〔REV24 L685 "legal aid is only available to natural persons"·往届仅参考〕〔REV24 L718 "if you are not recovering or you're just defending"·往届仅参考〕</small>
+- **未成年人的法律援助与当事人名称。** 往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名方式；未成年人是独立申请人，成年人只以代表身份行事时，其经济资源不计入。题目只问可能的法律费用时，不必列出全部诉前考虑。 <small style="opacity: 0.55">〔PP22CAP L271 "how to name a partnership"·往届仅参考〕〔PP22CAP L289 "a minor is actually a separate applicant"·往届仅参考〕〔PP22CAP L328 "We are just concentrating on the likely legal expenses."·往届仅参考〕</small>
+- **海外居民也可申请。** 往届讲评：导师答问时指出，居于海外的当事人曾就香港案件成功申请法律援助；是否须亲身来港由法律援助署决定。 <small style="opacity: 0.55">〔PP2407V L1105 "foreign residents have applied have successfully applied for legal aid"·往届仅参考〕</small>
 
 <!-- === AUDIT_ZONE_START (DO NOT SEND BELOW THIS LINE TO GPT) === -->
 > [!abstract]- 审计留痕：材料矩阵、待核事项与历史修订记录
 > 
+
+> **2026-12-13 用语清理。** 框架词节名（第一性原理、控制闸门、顺向推进、反馈机制、横向联动、建模闸门表）与压缩标签（暗礁、红线、铁律、死穴、打法、武器、弹药、兜底、黄金、死线等）改为白话描述，同名锚点全库同步；无出处的速查行标「待核」。见 `_workspace/backup-2026-12-13-plain-language/`，改前备份同目录。
+>
+> **2026-12-11 收尾。** 0K.1 标题「车祸/人身伤害」改为「车祸致油站财产损失」（全库无链入该锚点）；L1116 坏锚点改指 Master §2.1；新增往届知识卷讲评补读 4 条；自造词 2 处改写。见 `_workspace/backup-2026-12-11-condensation-finish/CHANGELOG.md`，改前备份同目录。
+>
+> **2026-12-09 审计修正（独立只读审计后由编排者修正，审计报告见 _workspace/backup-2026-12-09-civil-condensation-rebuild/audits/）。** F-1 往届评分表标签「知识卷评分表」→「正卷评分表（3. 2023 JULY - Mark Sheet）」；F-3 0B 顺向第 4 步指针「§0J 行 12」→「§0J 行 3、12」；F-4 0K.1 标题下加注「人身伤害」为旧称、SG01 为财产损失案。
+> 
+> 
 > **2026-11-15 修订（可读性重构：接通逻辑断头路＋还原制度真实功能＋清除伪黑话）。** ①14 个主节＋小节新增三问式导语（承上启下／制度真身／易混切割），原导语合并保留；②清除「解剖学／金标准/控制环/控制链/转换接口」等黑话并修复悬空指针与旧编号断头路（速读层新增旧编号对照行）；③file 类动词错译修正 3 处（提交→存档宣誓书）；④改后自锚断链 0，全库入站锚已集中同步；⑤引注守恒 411→426，旧引注逐条比对 0 缺失，新增 15 处均为同章节既有引注复用。遗留：正文历史 §一–§六/0A.x 旧编号引用未逐一改写（速读层已置对照路标，断链为零）。改名 7 条：`0H. 申请与操作工程：文书、送达和期限 → 0H. 实务操作清单：文书、送达与时限倒排`；`0B.6 从客户目标开始的五步控制环 → 0B.6 从客户目标出发的五步循环（PG-FLAP 课堂应用）`；`1. LBA 结构解剖学（Appendix B & C 评分要素） → 1. LBA 六段结构与评分要素（Appendix B & C）`；`2. 双版本金标准实战模板 → 2. 双版本完整范本：致雇主版与致司机版`；`0E.1 WASP的行动与时间 → WASP 四步的行动与时间`；`0E.2 八项评分与讲师真正的示范评价 → 八项评分指标与讲师对示范学生的评价`；`0K.3 …（面谈事实向诉答实质事实转换接口） → …（面谈事实如何转成诉状的实质事实）`。门禁：cite_check error 0／warn 61（与基线持平）；check_one non-ok 1（审计区内指向 Master 的既有坏锚，按纪律未动）。备份：`_workspace/backup-2026-11-15-co-readable-batch/`。
+>
+> **2026-12-09 重构（骨架熔合与课堂、往届回流）。** 旧句「完全还原并锚定在民事诉讼的五大第一性原则中」—新句「下面五条只作分析线，用来串起立案前的规则」—依据：五原则降为分析线，不再作节名。旧标题「原则一」至「原则五」—新标题「接案先分清告知、界定、证明和代价」「接案时要盯的状态、门槛和反馈」「从接案到发令状的顺序」「诉前决定会牵动的后续程序」「从客户目标倒推必须先做的事」—依据：同上；各表与原引注保留。旧节「## 1. 第一性原理」至「## 6. 目标倒推」整段删除—新落点：0H 承接「两条时钟分别登记，并各指定负责人」与「从最后可起诉日倒排授权、立案与送达，并记录任何延期理由及法院命令」；0B 顺向第 4 步承接「先核 CO13 的保全门槛及通知风险」；0B.5 承接「先确认真正承担损失的人，再查明被告的财产、保险及执行成本」；其余各行与 0H、0I、0J 重复，删除清单见工作日志。0E 增加文书层锚点「→ 文书层：[LBA起草]（待建，由文书卡负责人处理）」，不展开信件写法。新增 0K.4 至 0K.7，分别承接 SG03 黄色块六点、SG06 Question 1 第 6–7 点、SG09 Question 2 第 1 点、SG10 Question 4 第 5 点。往届真题补 2023 年 7 月评分表 Question 1(b) 的 next friend 称谓与 Question 3(a) 的约定利息管辖。frontmatter 的 enriched 与 status 改为 2026-12-09。cite-legend 与 open 块边界未移动。令状有效期两条条文号的既有并记，以及讼费追回比例的两套口径，本次均不选边。
+
 >
 > **本轮修订**：按现行节号统一正文及跳转标签，归并高阶模型表，补全程序行动句，并将原引注移至段末、列表项末或相应单元格末。
 > 
@@ -1123,9 +1438,9 @@ flowchart LR
 > 
 > ### 原导航层来源与版本留痕
 > 
-> > **定位：** PCLL8010 Civil Litigation · 阶段一制度凝结卡（立案前与接案）  
-> > **服务环节：** [SG01 Drafting LBA](../../01%20SG/SG01%20Drafting%20LBA/00%20Classroom%20&%20Desk.md)（2026-10-10 修正：原链接文件名 `00 Classroom.md` 已按 SG-NAV 正名为 `00 Classroom & Desk.md`） · 期末知识卷第一题（Question 1）常考的立案前环节（往届试卷**无「Part A」分段**，见 §七 复核注） · 诉讼启动前置条件  
-> > **上游宏观索引：** [00 Master Overview §3.1](../00%20Master/00%20Master%20Overview%20&%20Flowcharts.md#2.1%20%E8%AF%89%E5%89%8D%E3%80%81%E9%80%81%E8%BE%BE%E3%80%81%E8%AF%89%E7%AD%94%E4%B8%8E%E5%AE%A1%E5%89%8D%E6%8B%A6%E6%88%AA) · [01 时限表](../00%20Master/01%20Master%20Deadlines%20&%20Case%20Matrix.md) · [02 流程图（阶段一）](../00%20Master/00%20Master%20Overview%20&%20Flowcharts.md#2.%20%E5%85%A8%E6%B5%81%E7%A8%8B%E7%8A%B6%E6%80%81%E6%9C%BA)
+> > **定位：** PCLL8010 Civil Litigation · 阶段一制度凝结卡（立案前与接案） 
+> > **服务环节：** SG01 Drafting LBA（2026-10-10 修正：原链接文件名 `00 Classroom.md` 已按 SG-NAV 正名为 `00 Classroom & Desk.md`） · 期末知识卷第一题（Question 1）常考的立案前环节（往届试卷**无「Part A」分段**，见 §七 复核注） · 诉讼启动前置条件 
+> > **上游宏观索引：** 00 Master Overview §3.1 · 01 时限表 · 02 流程图（阶段一）
 > 
 > 
 > ---
@@ -1136,29 +1451,29 @@ flowchart LR
 > 
 > | 溯源码 | 材料性质 | 底层文件位置（直接可点） | 核心贡献内容 |
 > |---|---|---|---|
-> | `LG1V` | **本届讲义·LG1 大纲（474 行）** | [md](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1%20LECTURE%20OUTLINE%20%28PT%29%20%282026-2027%29.md) · [docx](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1%20LECTURE%20OUTLINE%20%28PT%29%20%282026-2027%29.docx) | L18「CIVIL LITIGATION 2026-2027」、L26 讲座时间 4 September 2026；L293-401 两类法律问题与 PG-FLAP 五阶段＋Exercise 1；**L403-445 LBA 十问**（L407 PD 18.1 仅限人身伤害、L409 O.62 r.5(1)(e)/(2)(d)、L431 合理期限 14–28 天）；L467-474 **Appendix 2 Skills Guide**（Presentation 30%／Contents 40%／Overall 30%）；L177 不得参阅往届范本与材料 |
-> | `LG4V` | **本届讲义·LG4 Pleadings 大纲（699 行）** | [md](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG4%20-%20Pleadings.md) | L16「CIVIL LITIGATION 2026-2027」；PART I Striking Out：L624 剔除事由提问、**L626「discloses no reasonable cause of action or defence」(O.18 r.19(1)(a))**、L632 scandalous/frivolous/vexatious、L646 prejudice/embarrass/delay、**L650「abuse of the process of the Court」(O.18 r.19(1)(d))**、L654「drastic」「sparingly」「plain and obvious」、L656 法庭可依职权或依申请剔除、L658 可于诉讼任何阶段申请 |
-> | `LG5V` | **本届讲义·LG5 Drafting SOC（本届 Moodle 夹）** | [md](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG5%20-%20Drafting%20SOC.md) | L458：人身伤害申索须简列伤害、附医疗报告并另立特别损害赔偿陈述书，「(see O.18 r.12(1A) and (1C) and PD 18.1)」——本卡 §五 1 用作「PD 18.1 只适用于人身伤害」的第二处本届印证。全库检索后确认：**本届 Moodle 夹内仅此一处出现「PD 18.1」**；LG6 大纲只在往届夹（`04 Base Lectures/[LG06] …/LG6 Lecture Outline.md`），不能算本届印证〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕 |
-> | `LG1P` | **本届讲义·LG1B 幻灯片（Ophelia Chan，32 页）** | [pdf](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1B%20Lecture%20Powerpoints.pdf) · [pptx](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG1B%20Lecture%20Powerpoints.pptx) | Slide 3 PG-FLAP；Slide 10 初始事实；Slide 11-26 五阶段落地；**Slide 13-23 查册手段清单（含官方网址与 MO s.35A(1)(h)）**；Slide 28 Skills Guide 内容；Slide 29 目的；**Slide 30-31 LBA 是否强制**；库内 md 伴生件转换失败（converter unavailable），故一律以 `📄 Slide N` 引用 |
-> | `LG1B` | **往届官方·同稿幻灯片 md（行号级可检）** | [LG1B Lecture Ppt.md](../../04%20Base%20Lectures/%5BLG01%5D%20Taking%20Instructions%20on%20a%20New%20Case%20&%20Drafting%20LBA/LG1B%20Lecture%20Ppt.md) | 与本届 `LG1P` 同为 32 页、Slide 编号一致，惟本件在往届 `[LG01]` 夹内（同夹 `LG1 Outline.md` 自署 2025-2026）；本卡只在需要逐行摘录时引它，并一律带「·往届仅参考」 |
-> | `BATCH-A` | **本届官方案卷·Negligence Bundle A（145 页 PDF）** | [本届 Moodle 镜像](../../99%20Moodle%20Mirror/Case%20Files/Negligence%20Case%20File/Negligence_Batch_A.pdf) · [往届 SG01 00 Official 副本](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/Negligence%20Batch%20A.pdf) | 三副本 md5 相同，库内**无 md 伴生件**，故一律以 `📄 p.页` 引用。A1 p.1-5 接案会谈记录；A11 p.20 律所抬头（24th Floor, APEC House；Tel 2000 2000／Fax 3000 3000）；A14 p.27 Invoice No. **SP 999666**（3 February 2020，四项合计 HK$571,300）；A17 p.33 董事会书面决议；A24 p.41 裁判法院出庭记录（认罪与罚款）；A33 p.55 员工供词（地面气泡）；A36／A37 p.59／p.61 Form 105 控罪书（Cap. 374A reg. 22(1)(f)(ii)、reg. 121，司机地址 Room 1234, Speedy Mansion）；A38 p.63-64 法律意见；A39 p.65 索赔函草稿；A40 p.67 会谈记录；A43 p.71；A45 p.75「More than 14 days have elapsed」 |
-> | `SAMPLE` | **往届官方·LBA 范本（2025-26，非本届材料）** | [md](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/SG1%20%28Sample%20LBA%29.md) · [pdf](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/SG1%20%28Sample%20LBA%29.pdf) | 两封信（致 Inn Convenient／致 Michael Shu）逐字范本：`[Date]` 占位、[ON FIRM LETTERHEAD]、BY REGISTERED POST、14 天付款要求、Cap. 374A reg. 22(1)(f)(ii) 胎纹责任基础 |
-> | `SG1AP` | **往届官方·SG1 活动计划（2025-26）** | [SG1 Activity Plan](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/00%20Official/SG1%20Activity%20Plan.md) | Appendix B 学生起草指南、Appendix C LBA 起草 Skills Guide、Appendix A 诉讼生命周期；L182「no proper authorisation → abuse of process」；L184-198 O.5A r.2 文本；L236 O.62 r.5；L238 讼费告知义务；L244 O.62 r.3 |
-> | `INTRO1` | **本届官方·导修影片大纲 1（正文自署 2025-2026）** | [Introductory Video Lecture 1](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%201%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2025%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%201.md) | L137 SCT 上限 $75,000；L147／L149 DCO s.32 $3 million（净额、不计利息与讼费）；L153／L161 s.34 放弃超额；L205 高院金钱申索 $3 million upwards；L227-243 DCO s.41／s.42／**s.43(3)**（原讼法庭须移交区域法院，除非案情复杂）／s.44 与 *Chow Koon Tung v Sze Kwok Yiu Larry* |
-> | `INTRO2` | **本届官方·导修影片大纲 2（正文自署 2025-2026）** | [Introductory Video Lecture 2](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%202%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%202.md) | L92-100 Limitation Ordinance (Cap. 347)：合同 6 年 s.4(1)、盖印契约 12 年 s.4(3)、人身伤害 3 年 s.27、其他侵权 6 年 s.4(1)；L168 Solicitors' Guide §4.01(8) 讼费告知义务；L170 可追回「Normal figure is 60-70%」；L172 讼费预估；L174 域外原告须提供讼费担保 |
-> | `INTRO3` | **本届官方·导修影片大纲 3（正文自署 2025-2026）** | [Introductory Video Lecture 3](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%203%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20LG%20Outline%20-%20Introductory%20Video%20Lecture%203.md) | L114 令状自发出日起 12 个月内有效；L116-120 被告可依 O.12 r.8A(1) 送达通知促请执行；L122／L126-132 延展的两步检验与「好理由」清单（**「gathering evidence」被列为 bad reason**）；L134 每次延展不超过 12 个月且须在届满前申请 |
-> | `INTRO3P` | **本届正式沿用旧年份PPT** | [Intro3 PPTX原件](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Introductory%20Video%20Recordings/Introductory%20Video%20Lecture%203%20-%20Lecture%20Outline%20and%20Powerpoints/2025-2026%20Civil%20Litigation%20PPT%20-%20Introductory%20Video%20Lecture%203.pptx) | 2026-10-23核Slide7：joinder的O15r4条件、r4(3)jointlynotseverally及r5分案裁量。旧MD目标不存在，原行号引用撤回，现按真实Slide7定位。 |
-> | `LG17` | **往届官方·讼费实体讲义（2025-26；本届 Moodle 未发放 LG17）** | [LG17 - Costs (Substantive)](../../04%20Base%20Lectures/%5BLG17%5D%20Costs%20%28Substantive%29/LG17%20-%20Costs%20%28Substantive%29.md) | L16 自署「CIVIL LITIGATION 2025-2026」；L582-595 **O.62 r.28** 三项评定基准原文（party and party／common fund／indemnity）；L599-603 三档说明＋*Chow Sau Hei*、*Tang Kim Kwan Patrick* |
-> | `OLD-SET1` | **往届学生稿（2025-26，非官方）** | [Civil Litigation_SG1.md](../../05%20Base%20Prior-year%20SG/%5BSG01%5D%20Introduction%20to%20Civil%20Litigation%20&%20Drafting%20LBA/Set%201/Civil%20Litigation_SG1.md) | L24「The cost at HC is 35-40% more than DC」——与「跨级起诉被核减 35%–40%」并非同一命题，见 §一 1 末段 |
-> | `OLD-25S` | **往届官方·2024-25 学年 2025 Aug 补考评分表** | [Answer Scoresheet](../../02%20Past%20Papers/2025-08%20Aug/Answer%20Scoresheet.md) | L26 2025 Aug Q1：HK$2,000,000 合同款＋HK$1,000,000 损失＋HK$400,000 约定利息＝HK$3,400,000＞地院 $3 million 界限（*DCO s.32*），并记明放弃超额部分亦给分 |
-> | `OLD-25K` | **往届官方·2025 Aug 补考知识卷** | [1. Knowledge Paper (Aug 2025)](../../02%20Past%20Papers/2025-08%20Aug/1.%20Knowledge%20Paper%20%28Aug%202025%29.md) | L63-73 Q1(b) 送达推定日与默认判决时程（与 `[LG03]` 卡 D-AUGQ1 同源） |
-> | `OLD-24J` | **往届官方·2024 Jan 知识卷（库内仅 pdf）** | [4. 2024 JAN.pdf](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN.pdf) | p.7 Q5 题干：「please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims」 |
-> | `OLD-24JM` | **往届官方·2024 Jan 评卷表（库内仅 pdf）** | [4. 2024 JAN - Mark Sheet.pdf](../../02%20Past%20Papers/2024-01%20Jan/4.%202024%20JAN%20-%20Mark%20Sheet.pdf) | p.1 Q1(a)：*Limitation Ordinance* s.23(3) 承认债务产生新诉因（2017 年 5 月 email） |
-> | `OLD-24L` | **往届官方·2024 Jul 补考卷（库内仅 pdf）** | [5. 2024 JULY.pdf](../../02%20Past%20Papers/2024-07%20Jul/5.%202024%20JULY.pdf) | p.7 Q5 题干：同一「ignore Practice Direction 18.1 … personal injuries claim」措辞 |
-> | `OLD-23JM` | **往届官方·2023 Jul 评分标准（库内仅 pdf）** | [3. 2023 JULY - Mark Sheet.pdf](../../02%20Past%20Papers/2023-07%20Jul/3.%202023%20JULY%20-%20Mark%20Sheet.pdf) | p.1 Q1(a)：*Limitation Ordinance* s.22——精神无行为能力者（MIP）期间时效不起算 |
-> | `MASTER1` | **凝结层·本库自撰** | [01 时限表](../_meta/Master%20Archive%202026-11-14/01%20Deadlines%20and%20Time%20Limits.md) | 阶段一各项期限的横向总表（本卡数字与该行文互校） |
-> | `LG2V` | **本届讲义·LG2 Client Interviewing 大纲（573 行；2026-10-10 随 [LG01-02] 并主新增）** | [md](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG2%20Lecture%20Outline.md) | 封面授课日期 2026、内页自署「CIVIL LITIGATION 2025-2026」（并列记录，见 open 块并入条）；L160-203 面谈结构与各阶段、L209-217 客户与证人面谈之别、L289-297 漏斗提问、L385-450 意见与决定、L477-495 全文引述 Solicitors' Guide Principal 4.01（讼费告知）、L507 起 SCIA 评分准则；原 Supplement 的 `CL2` 码并入本码，行号未动 |
-> | `CAP-C2` | **本届字幕·LG2 PT（Panopto 本地导出；2026-10-10 随并主新增）** | [md](../../99%20Moodle%20Mirror/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG2%20-%20Client%20Interviewing/Panopto%20Captions%20%28local%20export%29/8010_LG02_PT.md) | L970-976 结尾用封闭问题核对的课堂口径；L400 SCIA 考核重 soft skills 的定位；原 Supplement 同码沿用 |
+> | `LG1V` | **本届讲义·LG1 大纲（474 行）** | md · docx | L18「CIVIL LITIGATION 2026-2027」、L26 讲座时间 4 September 2026；L293-401 两类法律问题与 PG-FLAP 五阶段＋Exercise 1；**L403-445 LBA 十问**（L407 PD 18.1 仅限人身伤害、L409 O.62 r.5(1)(e)/(2)(d)、L431 合理期限 14–28 天）；L467-474 **Appendix 2 Skills Guide**（Presentation 30%／Contents 40%／Overall 30%）；L177 不得参阅往届范本与材料 |
+> | `LG4V` | **本届讲义·LG4 Pleadings 大纲（699 行）** | md | L16「CIVIL LITIGATION 2026-2027」；PART I Striking Out：L624 剔除事由提问、**L626「discloses no reasonable cause of action or defence」(O.18 r.19(1)(a))**、L632 scandalous/frivolous/vexatious、L646 prejudice/embarrass/delay、**L650「abuse of the process of the Court」(O.18 r.19(1)(d))**、L654「drastic」「sparingly」「plain and obvious」、L656 法庭可依职权或依申请剔除、L658 可于诉讼任何阶段申请 |
+> | `LG5V` | **本届讲义·LG5 Drafting SOC（本届 Moodle 夹）** | md | L458：人身伤害申索须简列伤害、附医疗报告并另立特别损害赔偿陈述书，「(see O.18 r.12(1A) and (1C) and PD 18.1)」——本卡 §五 1 用作「PD 18.1 只适用于人身伤害」的第二处本届印证。全库检索后确认：**本届 Moodle 夹内仅此一处出现「PD 18.1」**；LG6 大纲只在往届夹（`04 Base Lectures/[LG06] …/LG6 Lecture Outline.md`），不能算本届印证〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕 |
+> | `LG1P` | **本届讲义·LG1B 幻灯片（Ophelia Chan，32 页）** | pdf · pptx | Slide 3 PG-FLAP；Slide 10 初始事实；Slide 11-26 五阶段落地；**Slide 13-23 查册手段清单（含官方网址与 MO s.35A(1)(h)）**；Slide 28 Skills Guide 内容；Slide 29 目的；**Slide 30-31 LBA 是否强制**；库内 md 伴生件转换失败（converter unavailable），故一律以 `📄 Slide N` 引用 |
+> | `LG1B` | **往届官方·同稿幻灯片 md（行号级可检）** | LG1B Lecture Ppt.md | 与本届 `LG1P` 同为 32 页、Slide 编号一致，惟本件在往届 `[LG01]` 夹内（同夹 `LG1 Outline.md` 自署 2025-2026）；本卡只在需要逐行摘录时引它，并一律带「·往届仅参考」 |
+> | `BATCH-A` | **本届官方案卷·Negligence Bundle A（145 页 PDF）** | 本届 Moodle 镜像 · 往届 SG01 00 Official 副本 | 三副本 md5 相同，库内**无 md 伴生件**，故一律以 `📄 p.页` 引用。A1 p.1-5 接案会谈记录；A11 p.20 律所抬头（24th Floor, APEC House；Tel 2000 2000／Fax 3000 3000）；A14 p.27 Invoice No. **SP 999666**（3 February 2020，四项合计 HK$571,300）；A17 p.33 董事会书面决议；A24 p.41 裁判法院出庭记录（认罪与罚款）；A33 p.55 员工供词（地面气泡）；A36／A37 p.59／p.61 Form 105 控罪书（Cap. 374A reg. 22(1)(f)(ii)、reg. 121，司机地址 Room 1234, Speedy Mansion）；A38 p.63-64 法律意见；A39 p.65 索赔函草稿；A40 p.67 会谈记录；A43 p.71；A45 p.75「More than 14 days have elapsed」 |
+> | `SAMPLE` | **往届官方·LBA 范本（2025-26，非本届材料）** | md · pdf | 两封信（致 Inn Convenient／致 Michael Shu）逐字范本：`[Date]` 占位、[ON FIRM LETTERHEAD]、BY REGISTERED POST、14 天付款要求、Cap. 374A reg. 22(1)(f)(ii) 胎纹责任基础 |
+> | `SG1AP` | **往届官方·SG1 活动计划（2025-26）** | SG1 Activity Plan | Appendix B 学生起草指南、Appendix C LBA 起草 Skills Guide、Appendix A 诉讼生命周期；L182「no proper authorisation → abuse of process」；L184-198 O.5A r.2 文本；L236 O.62 r.5；L238 讼费告知义务；L244 O.62 r.3 |
+> | `INTRO1` | **本届官方·导修影片大纲 1（正文自署 2025-2026）** | Introductory Video Lecture 1 | L137 SCT 上限 $75,000；L147／L149 DCO s.32 $3 million（净额、不计利息与讼费）；L153／L161 s.34 放弃超额；L205 高院金钱申索 $3 million upwards；L227-243 DCO s.41／s.42／**s.43(3)**（原讼法庭须移交区域法院，除非案情复杂）／s.44 与 *Chow Koon Tung v Sze Kwok Yiu Larry* |
+> | `INTRO2` | **本届官方·导修影片大纲 2（正文自署 2025-2026）** | Introductory Video Lecture 2 | L92-100 Limitation Ordinance (Cap. 347)：合同 6 年 s.4(1)、盖印契约 12 年 s.4(3)、人身伤害 3 年 s.27、其他侵权 6 年 s.4(1)；L168 Solicitors' Guide §4.01(8) 讼费告知义务；L170 可追回「Normal figure is 60-70%」；L172 讼费预估；L174 域外原告须提供讼费担保 |
+> | `INTRO3` | **本届官方·导修影片大纲 3（正文自署 2025-2026）** | Introductory Video Lecture 3 | L114 令状自发出日起 12 个月内有效；L116-120 被告可依 O.12 r.8A(1) 送达通知促请执行；L122／L126-132 延展的两步检验与「好理由」清单（**「gathering evidence」被列为 bad reason**）；L134 每次延展不超过 12 个月且须在届满前申请 |
+> | `INTRO3P` | **本届正式沿用旧年份PPT** | Intro3 PPTX原件 | 2026-10-23核Slide7：joinder的O15r4条件、r4(3)jointlynotseverally及r5分案裁量。旧MD目标不存在，原行号引用撤回，现按真实Slide7定位。 |
+> | `LG17` | **往届官方·讼费实体讲义（2025-26；本届 Moodle 未发放 LG17）** | LG17 - Costs (Substantive) | L16 自署「CIVIL LITIGATION 2025-2026」；L582-595 **O.62 r.28** 三项评定基准原文（party and party／common fund／indemnity）；L599-603 三档说明＋*Chow Sau Hei*、*Tang Kim Kwan Patrick* |
+> | `OLD-SET1` | **往届学生稿（2025-26，非官方）** | Civil Litigation_SG1.md | L24「The cost at HC is 35-40% more than DC」——与「跨级起诉被核减 35%–40%」并非同一命题，见 §一 1 末段 |
+> | `OLD-25S` | **往届官方·2024-25 学年 2025 Aug 补考评分表** | Answer Scoresheet | L26 2025 Aug Q1：HK$2,000,000 合同款＋HK$1,000,000 损失＋HK$400,000 约定利息＝HK$3,400,000＞地院 $3 million 界限（*DCO s.32*），并记明放弃超额部分亦给分 |
+> | `OLD-25K` | **往届官方·2025 Aug 补考知识卷** | 1. Knowledge Paper (Aug 2025) | L63-73 Q1(b) 送达推定日与默认判决时程（与 `[LG03]` 卡 D-AUGQ1 同源） |
+> | `OLD-24J` | **往届官方·2024 Jan 知识卷（库内仅 pdf）** | 4. 2024 JAN.pdf | p.7 Q5 题干：「please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims」 |
+> | `OLD-24JM` | **往届官方·2024 Jan 评卷表（库内仅 pdf）** | 4. 2024 JAN - Mark Sheet.pdf | p.1 Q1(a)：*Limitation Ordinance* s.23(3) 承认债务产生新诉因（2017 年 5 月 email） |
+> | `OLD-24L` | **往届官方·2024 Jul 补考卷（库内仅 pdf）** | 5. 2024 JULY.pdf | p.7 Q5 题干：同一「ignore Practice Direction 18.1 … personal injuries claim」措辞 |
+> | `OLD-23JM` | **往届官方·2023 Jul 评分标准（库内仅 pdf）** | 3. 2023 JULY - Mark Sheet.pdf | p.1 Q1(a)：*Limitation Ordinance* s.22——精神无行为能力者（MIP）期间时效不起算 |
+> | `MASTER1` | **凝结层·本库自撰** | 01 时限表 | 阶段一各项期限的横向总表（本卡数字与该行文互校） |
+> | `LG2V` | **本届讲义·LG2 Client Interviewing 大纲（573 行；2026-10-10 随 [LG01-02] 并主新增）** | md | 封面授课日期 2026、内页自署「CIVIL LITIGATION 2025-2026」（并列记录，见 open 块并入条）；L160-203 面谈结构与各阶段、L209-217 客户与证人面谈之别、L289-297 漏斗提问、L385-450 意见与决定、L477-495 全文引述 Solicitors' Guide Principal 4.01（讼费告知）、L507 起 SCIA 评分准则；原 Supplement 的 `CL2` 码并入本码，行号未动 |
+> | `CAP-C2` | **本届字幕·LG2 PT（Panopto 本地导出；2026-10-10 随并主新增）** | md | L970-976 结尾用封闭问题核对的课堂口径；L400 SCIA 考核重 soft skills 的定位；原 Supplement 同码沿用 |
 > 
 > > ⚠️ **学年边界提示（2026-09-29 引注改造时复核）**：
 > > 1. `LG1B`／`SAMPLE`／`SG1AP`／`LG17`／`OLD-SET1`／`OLD-25*`／`OLD-24*`／`OLD-23JM` 为**往届材料**，本卡引用其出处一律带「·往届仅参考」，行文亦须点明届别。本届 LG1 Outline L177 明确学生**在 doing assignments / preparing for SG activities 时不得参阅往届范本与材料**，故引用它们仅作**赛后复盘与格式比对**用途，不得用于本届作业。
@@ -1167,7 +1482,7 @@ flowchart LR
 > 
 > ---
 > 
-> > **2026-10-23本轮更新**：新增／校准落点 §0D／0E；当前材料链见[全科当前进度](../_meta/Current%20Progress%20and%20Material%20Uptake.md)。下方带日期的旧快照保留为历史。
+> > **2026-10-23本轮更新**：新增／校准落点 §0D／0E；当前材料链见全科当前进度。下方带日期的旧快照保留为历史。
 > > **2026-10-10 并主与 §18 整卡重构**：原 `[LG01-02] Client Instructions and Pre-Action Preparation - Topic Supplement.md`（接案取指示与诉前准备体系稿，涵盖 LG1/LG2）已按「一个母题一张卡」（主规范 §18.3）全量并入本卡——新增**速读定位层**、**🗺️ 本卡地图**、**0A 接案面谈深节**（原 Supplement 0A.1–0A.7 全量＋0A.8 规则边界）、**0B 环节×不做后果×依据总表**、**0C SG 应用锚点与材料矩阵**；五原则四节实质化展开（§一 2/3/4/5）。原卡 §0–§七 正文与全部日志零删减；迁移逐项记录与本轮明示修正清单见文末「2026-10-10 并入重构与迁移记录」。
 > 
 > ### 材料矩阵（纳入／参考／未读一览，自原§0C.2迁移）
@@ -1240,7 +1555,7 @@ flowchart LR
 > - 「35%–40% 核减」在本卡原出现**两处**（§一 1 原则一末段、§二 1 表 CFI 行「选错法院后果」），均已降为待核条目（见 §一 1、§二 1 与文末 open 块）：另见下方「与审查结论不同之处」第 2 点；§六 红线 7 原写的「30%–40% 不可追偿差额」系由旧版「60%–70%」单项数字反推，现与 §五 3 同步改为两口径并列；
 > - 补 **DCO s.43(3)**（原讼法庭须移交区域法院，除非案情复杂）于 §一 1、§一 2 管辖闸门、§二 1 表、§六 红线 3，出处 `INTRO1` L233–235〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕；
 > - 客户可追回比例并列两口径并标 ⚠️ 不裁决：〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕与案卷致客户函〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕。
-> - **2026-09-28 主会话补（与 SG01 Classroom 对齐）**：§一 1 末段原把「按地院标准评定讼费」写成确定后果（同卡其余三处均作「**可能**」），现统一为「可能」并降为待核条目——「错向高院起诉即按地院标准核减讼费」这一机制在本届讲义、幻灯与 AP 中均无明文（该待核条目见 §一 1、§六 红线 3 与文末 open 块），本届可核实的只有 DCO s.32 的 300 万上限〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕与 s.43(3) 的移交规则〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕；同时就近链回 [00 Classroom §4 Q1](../../01%20SG/SG01%20Drafting%20LBA/00%20Classroom%20&%20Desk.md) 的「35%–40% 两说并列」。改后 `check_one.py` 实跑：**26 links / 0 non-ok**（本轮该卡唯一改动，其余 t8f 交回项经核对本卡已无残留）。
+> - **2026-09-28 主会话补（与 SG01 Classroom 对齐）**：§一 1 末段原把「按地院标准评定讼费」写成确定后果（同卡其余三处均作「**可能**」），现统一为「可能」并降为待核条目——「错向高院起诉即按地院标准核减讼费」这一机制在本届讲义、幻灯与 AP 中均无明文（该待核条目见 §一 1、§六 红线 3 与文末 open 块），本届可核实的只有 DCO s.32 的 300 万上限〔INTRO1 L147 "Money claims: up to $3 million: DC Ordinance (Cap.336)"〕与 s.43(3) 的移交规则〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"〕；同时就近链回 00 Classroom §4 Q1 的「35%–40% 两说并列」。改后 `check_one.py` 实跑：**26 links / 0 non-ok**（本轮该卡唯一改动，其余 t8f 交回项经核对本卡已无残留）。
 > 
 > **M7（中）董事会决议挂错规则 — 已修**
 > - §一 2「授权状态」、§三 流程图节点 A4、§二 3「有限公司」行、§六 红线 6 全部订正：A17 董事会书面决议的功能是**授权 Po 委托律师并代表公司向律师发出指示**（决议原文〔📄BATCH-A p.33 "THAT George Po be authorised to represent the Company to give instructions"〕），不是 O.5A r.2 的「董事不经律师自行诉讼」要件；O.5A r.2 本身保留在公司代理那一格，但标注规则号在本届讲义／幻灯片中检索为 0 命中，其文本见于**往届**（2025-26）官方 SG1 Activity Plan L184-198 与本届案卷内区域法院 Acknowledgment of Service（Form No. 14）随附 Notes for Guidance 第 6 项〔📄BATCH-A p.84 "the director has been authorized by the board of directors of the Company"〕，引用前须核对 RDC 现行文本。
@@ -1255,18 +1570,18 @@ flowchart LR
 > 2. **M6 的「35–40% 全库检索无依据」需修正为「无本届依据、有往届学生稿出处」**：该数字见于**往届**（2025-26）Set 1 学生稿〔OLD-SET1 L24 "The cost at HC is 35-40% more than DC" ·往届仅参考〕，语义是**高院评定标准比地院高 35–40%**，与本卡原写的「跨级起诉被核减 35%–40% 律师费」并非同一命题。处理方式：保留该出处并标「往届（2025-26）学生答案・非官方」，本卡正文的比例数字降为待核条目（见 §一 1 与文末 open 块）。
 > 3. **S2 的「附件清单堆叠」之外另发现两处未列入审查的细节**（已一并改正并在此登记）：收件人地址多出案卷未载的「Tsim Sha Tsui」；「BY REGISTERED POST & BY HAND」与范本「BY REGISTERED POST」不一致。
 > 4. **§0 溯源表的一格表述需主审留意**：`BATCH-A` 行原写「A24 裁判官法院控罪（Cap. 374A 纹深）」，实际 A24 是 2020-04-20 的**出庭 Attendance Note**，控罪书本体是 **A36／A37（Form 105 Notice of Prosecution）**。按指示 §0 保持原样，本卡正文一律引 A24＋A36／A37。
->    **→ 2026-09-28 主会话已就地订正 §0 该行**：改为「A24＝2020-04-20 裁判法院出庭记录（Attendance Note），控罪书本体为 A36／A37 Form 105 Notice of Prosecution（Cap. 374A 胎纹，reg. 121）」。该行是 §0 表格内的文字，非标题，不触犯标题契约；本卡正文口径（一律引 A24＋A36／A37）不变。
+> **→ 2026-09-28 主会话已就地订正 §0 该行**：改为「A24＝2020-04-20 裁判法院出庭记录（Attendance Note），控罪书本体为 A36／A37 Form 105 Notice of Prosecution（Cap. 374A 胎纹，reg. 121）」。该行是 §0 表格内的文字，非标题，不触犯标题契约；本卡正文口径（一律引 A24＋A36／A37）不变。
 > 5. **2025 Aug 是补考卷**（考卷标题「SUPPLEMENTARY EXAMINATION」，Scoresheet 标题「2024-2025 … KNOWLEDGE SUPPLEMENTARY EXAM」），§七 已按此标注，未沿用旧卡的「AUG 正考」隐含口径。
 > 
 > 
 > **2026-09-29 引注改造（P3，依《PCLL Provenance Manual 2026-09-29》§2.2／§3.3）**
 > - 全文 2026-09-28 引入的 `[S-…]` 方括号标签全部废止，改为行内引注（出处码＋行号或页码＋原文摘录，全角方括号）；文首新增 `cohort: "2026-27"` frontmatter 与引用图例块（21 码：本届 9／往届 11／凝结层 1），§〇 溯源表逐行补「材料性质／直接可点路径／核心贡献内容」。门禁 `cite_check.py` 实跑 **270 引注／0 error／0 warn**；pdf／pptx 引注（73 条 distinct）不在 `cite_check` 的内容校验范围内，另以 `pdfcheck.py` 逐字比对文字层，全部命中。
 > - 改造过程中就地订正的实质问题（不只在记录里描述）：
->   - ①**A38 vs A39**：过失与转承责任的法律意见在案卷 **A38 p.63–64**，A39 p.65 只是「指示以律所抬头起草索赔函」的一页；正文原挂 A39 处已改。
->   - ②**`LG17` 属往届**：正文 L16 自署 2025-2026，且本届 Moodle 夹查无 LG17 任何文件；§五 3 三档评定基准原标「本届讲义」，现按往届引用。
->   - ③**PD 18.1 的本届印证只有一处**：本届 Moodle 夹内「PD 18.1」仅见于 `LG5V` L458（人身伤害陈述书环节〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕）；原卡并列的 LG6 大纲在往届夹，已删其「本届」资格并加 ⚠️（§〇 `LG5V` 行、§五 1）。
->   - ④**「跨级起诉即按地院标准核定讼费」本届无明文**：只有往届（2025-26）Set 1 学生稿一句「the court can have the cost to be taxed on a DC level」，且其「35-40% more」的语义方向与本卡原命题不同；正文统一为「可能」并登记待核。
->   - ⑤**三项无据断言降为待核**：§五 2 的「剥夺判决前利息／赔偿被告因突袭起诉之讼费」、§五 3 揭示义务第③项「对方无支付能力时判决可能无法执行」，在本库讲义、幻灯与案卷均查无原文。
+> - ①**A38 vs A39**：过失与转承责任的法律意见在案卷 **A38 p.63–64**，A39 p.65 只是「指示以律所抬头起草索赔函」的一页；正文原挂 A39 处已改。
+> - ②**`LG17` 属往届**：正文 L16 自署 2025-2026，且本届 Moodle 夹查无 LG17 任何文件；§五 3 三档评定基准原标「本届讲义」，现按往届引用。
+> - ③**PD 18.1 的本届印证只有一处**：本届 Moodle 夹内「PD 18.1」仅见于 `LG5V` L458（人身伤害陈述书环节〔LG5V L458 "(see O.18 r.12(1A) and (1C) and PD 18.1)"〕）；原卡并列的 LG6 大纲在往届夹，已删其「本届」资格并加 ⚠️（§〇 `LG5V` 行、§五 1）。
+> - ④**「跨级起诉即按地院标准核定讼费」本届无明文**：只有往届（2025-26）Set 1 学生稿一句「the court can have the cost to be taxed on a DC level」，且其「35-40% more」的语义方向与本卡原命题不同；正文统一为「可能」并登记待核。
+> - ⑤**三项无据断言降为待核**：§五 2 的「剥夺判决前利息／赔偿被告因突袭起诉之讼费」、§五 3 揭示义务第③项「对方无支付能力时判决可能无法执行」，在本库讲义、幻灯与案卷均查无原文。
 > - 旧式 `[待核实]` 方括号标记（5 处）改为描述式文字；真正的冲突与待核条目集中登记于本文件末尾的 open 块（**1 条冲突 ＋ 5 条待核实**，覆盖正文 10 处 ❓ 未核实引注：L74、L94×2、L104、L106、L168×2、L462、L473、L483），此前散落在 §〇 提示 2／3 的登记已并入。
 > 
 > **需用户确认**
@@ -1296,9 +1611,9 @@ flowchart LR
 > ### ⚠️ 未裁决冲突
 > 
 > - **D-COSTSREC**「胜诉通常能追回多少比例的讼费：60–70% 还是 60 to 80%」
->   - 一说（本届导修影片 Intro 2）：**60-70%**〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕
->   - 另一说（本届案卷 A11／A15 BGW 致客户函）：**60 to 80%**〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕
->   - 现状：**未裁决**；用户 2026-09-29「有冲突用本年讲义」的口径**对本条不适用**——两说同出本届材料（导修影片与案卷信件），不存在「本年 vs 往年」之争。两说也可能是不同层面（一般说明 vs 该所对本案的估计），强行合并会造出一个库内不存在的区间。本卡 §五 3 与 §六 红线 7 均按两口径并列书写。
+> - 一说（本届导修影片 Intro 2）：**60-70%**〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕
+> - 另一说（本届案卷 A11／A15 BGW 致客户函）：**60 to 80%**〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕
+> - 现状：**未裁决**；用户 2026-09-29「有冲突用本年讲义」的口径**对本条不适用**——两说同出本届材料（导修影片与案卷信件），不存在「本年 vs 往年」之争。两说也可能是不同层面（一般说明 vs 该所对本案的估计），强行合并会造出一个库内不存在的区间。本卡 §五 3 与 §六 红线 7 均按两口径并列书写。
 > 
 > ### ❓ 待核实
 > 
@@ -1337,7 +1652,7 @@ flowchart LR
 > 
 > > **2026-10-06引注边界恢复**：只在既有来源表和既有未决内容外补回机器标记，表格、旧结论及冲突正文保留。
 > 
-> > **2026-10-06 链接修复留痕**：按本机Obsidian内部链接解析修正编码、跨库或定位问题；本次仅调整链接与技术标注，原有正文行序保留。逐处记录见课程总库 `output/reviews/Obsidian Link Repair - 2026-10-06.md`。 [完整修复记录](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Freviews%2FObsidian%20Link%20Repair%20-%202026-10-06.md)
+> > **2026-10-06 链接修复留痕**：按本机Obsidian内部链接解析修正编码、跨库或定位问题；本次仅调整链接与技术标注，原有正文行序保留。逐处记录见课程总库 `output/reviews/Obsidian Link Repair - 2026-10-06.md`。 完整修复记录
 > 
 > ## 2026-10-10 并入重构与迁移记录（[LG01-02] Supplement 并主 · §18 整卡重构）
 > 
@@ -1409,3 +1724,19 @@ flowchart LR
 > ```
 > 
 > **材料矩阵更新**：CAP-C1A整份FT替代字幕与CAP-C1B整份PT字幕已读并在本节落实；Intro1–3仅本地大纲／PPT，不冒称其影片字幕已取得；LG2独立面谈字幕另作CO01范围。SG01／02既有答案若未改正式正文，Word不因本卡研究表直接重制。Moodle当前会话所见其他视频待用户选择的后续摄入环节核。
+
+> [!note]- 旧节号跳转记录（2026-12-13 移出正文；原链入已改指现行章节）
+>
+> - 0A. 从客户叙述到可采取行动的案情 → 0B. 接案、Retainer 与 PG-FLAP 事实调查
+
+> [!note]- 2026-12-13 结构与用语整理（修订记录）
+>
+> - 正文残留的框架词与压缩标签（闸门、暗礁、断点、回数、熔入、回流、主述、落点、接口、红线等）按语境改写；「口径」按语境改为「讲法」「做法」「写法」「说法」或「同一标准」。
+> - 各节导语中的「此时案件处在什么状态？／本制度在干嘛？／和谁区分？」改为「所处阶段／本节内容／易混淆的程序」。
+> - 旧节号跳转标题（######）移出正文，链入改指现行章节，对照见上方「旧节号跳转记录」（如有）。
+> - 正文「§0C」式内部编号改为写出节名的链接；指向主规范或其他文件的编号保留原样。
+> - 标题改名、行号变动后，全库锚点与引注行号已同步；改前版本见 `_workspace/backup-2026-12-13-institutions/`。
+> - 复查后修改（2026-12-13）：本卡地图后新增「考试用法」节（本卡章节 → EX01-K 子题；起草相关卡另列 EX01-D／EX02-D 文书节）；「核心参数」等原标「待核」的规则行补上 RHC 原文或本届讲义出处，库内无出处者改标「待外部核实」。
+> - CO01–CO13：本卡地图加「查阅顺序」；0I 降为 0H 下的子节（锚点不变）。
+> - 图示调整（2026-12-13）：删除 0H 时限倒排单线图、0D 与流程图重合的状态图；本卡地图改为按考试问题分流的判断图。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
+> - 答题块（2026-12-13）：本卡新增 7 个答题块（A1–A6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。

@@ -4,425 +4,514 @@ description: "香港民事诉讼 O.41 誓章/affirmation 的形式要件、监�
 cohort: "2026-27"
 type: derived
 created: "2026-10-23"
-material_snapshot: "2026-11-13"
-enrichment_snapshot: "2026-11-13"
-enriched: "2026-11-13"
-status: "已按单一主干重构；采用 PCLL 英文考试与起草术语"
+material_snapshot: "2026-12-09"
+enrichment_snapshot: "2026-12-09"
+enriched: "2026-12-09"
+status: "2026-12-09 回流 SG07–09 导师口径与往届誓章讲评；写法留文书层锚点"
 preservation: "原位融合；保留全部原有溯源标签与修订留痕"
 涵盖LG:
-  - "PCLL8010 LG16"
+ - "PCLL8010 LG16"
 关联LG:
-  - "PCLL8010 LG3"
-  - "PCLL8010 LG6"
-  - "PCLL8010 LG7"
-  - "PCLL8010 LG9"
-  - "PCLL8010 LG13"
+ - "PCLL8010 LG3"
+ - "PCLL8010 LG6"
+ - "PCLL8010 LG7"
+ - "PCLL8010 LG9"
+ - "PCLL8010 LG13"
 LG课表安排:
-  - "PCLL8010 LG16：2026-11-03 19:00–21:00；出处 工作表10!C13:C18"
-  - "PCLL8010 LG3：2026-09-09 19:00–21:00；出处 工作表2!C13:C18"
-  - "PCLL8010 LG6：2026-09-17 19:00–21:00；出处 工作表3!D13:D18"
-  - "PCLL8010 LG7：2026-09-22 19:00–21:00；出处 工作表4!C13:C19"
-  - "PCLL8010 LG9：2026-09-30 19:00–21:00；出处 工作表5!D13:D19"
-  - "PCLL8010 LG13A／B：2026-10-24 12:00–14:00；出处 工作表8!G13:G21"
+ - "PCLL8010 LG16：2026-11-03 19:00–21:00；出处 工作表10!C13:C18"
+ - "PCLL8010 LG3：2026-09-09 19:00–21:00；出处 工作表2!C13:C18"
+ - "PCLL8010 LG6：2026-09-17 19:00–21:00；出处 工作表3!D13:D18"
+ - "PCLL8010 LG7：2026-09-22 19:00–21:00；出处 工作表4!C13:C19"
+ - "PCLL8010 LG9：2026-09-30 19:00–21:00；出处 工作表5!D13:D19"
+ - "PCLL8010 LG13A／B：2026-10-24 12:00–14:00；出处 工作表8!G13:G21"
 覆盖SG:
-  - "PCLL8010 SG07"
-  - "PCLL8010 SG08"
+ - "PCLL8010 SG07"
+ - "PCLL8010 SG08"
+ - "PCLL8010 SG09"
 SG课表安排:
-  - "PCLL8010 SG07：2026-11-05 19:00–21:00；出处 工作表10!E12:E26"
-  - "PCLL8010 SG08：2026-11-12 19:00–21:00；出处 工作表11!E12:E26"
+ - "PCLL8010 SG07：2026-11-05 19:00–21:00；出处 工作表10!E12:E26"
+ - "PCLL8010 SG08：2026-11-12 19:00–21:00；出处 工作表11!E12:E26"
+ - "PCLL8010 SG09：2026-11-19 19:00–21:00；本卡只吸收课前对 SG07 誓章的讲评；出处见 SG09 课堂页所引工作表12"
 课表来源: "PCLL PT Yr1 (General)/2026-27 1st Sem PT YR1 PCLL Timetable (24.08.2026).xlsx"
 课表版本: "24.08.2026"
 课表核对日期: "2026-10-23"
 字幕校核日期: "2026-11-13"
 字幕校核范围: "2026-11-09 SG08 及 2026-11-03 PT LG16 实录字幕（867条）回流；SG08 官方范文到货比对"
-本轮更新: "2026-11-13：按 CO13 架构重构，全要素双图配置，SG07/SG08 案情及范文标准三段式归位"
-SG07本届关联: "替代送达誓章见 §0K.1"
-SG08本届关联: "Mareva 禁制令支持誓章见 §0K.2"
+本轮更新: "2026-12-09：回流 SG07 十项错误、SG08 格式与四段口径、SG09 不利事实后的正面收束，以及往届起草卷誓章讲评；写法留文书层锚点"
+SG07本届关联: "替代送达誓章见 §9"
+SG08本届关联: "Mareva 禁制令支持誓章见 §9"
 ---
-# 誓章、非宗教宣誓与证物系统（Affidavits, Affirmations and Exhibits）
+
+# CO16 — Affidavits, Affirmations and Exhibits（誓章、非宗教确认书与证物）
+
+> **当前状态（2026-12-09）**：LG16 已于 2026-11-03（PT 19:00–21:00）及 11-04（FT 9:00–11:00）授课（讲师 Sam Liu）。本卡以本届讲义（docx，按段号引）、本届 PPT（PDF 24 页）、四份样本（誓章基本结构、O.11 誓章结构、Jules Ostin 誓章、Mo Kwai Yung 确认书）、PT 字幕及 RHC O.41、O.38、PD 10.1、PD 11.1 为主要论述；库内讲义所引的两宗判例已核读判词。2026-12-09 起另写入 SG07–SG09 黄色块（课堂录音整理，非逐字）及往届讲评的评分说法。讲师提醒：起草确认书“不难也不易”，考试可能要你起草。〔CAP16 L24 "it's not it's not difficult to draft an affirmation"〕
+
+誓章是中间申请的书面证据。先选定对须证明的事实有第一手知识的宣誓人，再按要件写事实、来源和证物；单方面申请还要把不利事实写明，并以仍能成立的理由收束。开头、分段和 jurat 的成稿写法不在本卡展开。
 
 ## 速读定位层
 
-### 适用范围
+### 本卡管什么、不管什么
 
-法院先分辨证据用在正审还是中间申请，再核证人的知识来源、证物及签署。若对手未到庭，申请人还须披露法院判断救济所需的重大不利材料。
+| 范围 | 内容 | 承担卡 |
+|---|---|---|
+| **本卡** | 誓章与确认书的性质、宣誓人选择、形式、内容（知识、传闻与相信）、证物、单方面申请的全面坦白披露、送达与盘问、往届起草卷的誓章评分说法 | — |
+| 不管 | 各项中间申请要证明的要件（如 O.13 撤销缺席判决、O.11 境外送达、Mareva） | CO04-05-10、CO06-09、CO08 |
+| 不管 | 审讯证人陈述书 | CO11 |
+| 不管 | 律师因誓章失当被命个人承担讼费 | CO17 §6 |
 
-### 术语
+### 关键术语
 
-| 术语 | 定义与章节 |
-| --- | --- |
-| Affidavit | 当事人依法宣誓作出的书面证据。 [§0B](#0B.%20%E8%AA%93%E7%AB%A0%E4%B8%8E%E9%9D%9E%E5%AE%97%E6%95%99%E5%AE%A3%E8%AA%93%E7%9A%84%E6%80%A7%E8%B4%A8%E3%80%81%E9%80%89%E6%8B%A9%E4%B8%8E%E6%9D%83%E6%BA%90%EF%BC%88Cap.%2011%20/%20Cap.%208%20/%20O.41%EF%BC%89) |
-| Affirmation | 依法替代宣誓且效力相同的确认。 [§0B](#0B.%20%E8%AA%93%E7%AB%A0%E4%B8%8E%E9%9D%9E%E5%AE%97%E6%95%99%E5%AE%A3%E8%AA%93%E7%9A%84%E6%80%A7%E8%B4%A8%E3%80%81%E9%80%89%E6%8B%A9%E4%B8%8E%E6%9D%83%E6%BA%90%EF%BC%88Cap.%2011%20/%20Cap.%208%20/%20O.41%EF%BC%89) |
-| Deponent | 亲自签署及宣誓或确认的证人。 [§0B](#0B.%20%E8%AA%93%E7%AB%A0%E4%B8%8E%E9%9D%9E%E5%AE%97%E6%95%99%E5%AE%A3%E8%AA%93%E7%9A%84%E6%80%A7%E8%B4%A8%E3%80%81%E9%80%89%E6%8B%A9%E4%B8%8E%E6%9D%83%E6%BA%90%EF%BC%88Cap.%2011%20/%20Cap.%208%20/%20O.41%EF%BC%89) |
-| Jurat | 监誓人记录签署、日期、地点及其身份的结语。 [§0C](#0C.%20%E8%AA%93%E7%AB%A0%E8%B5%B7%E8%8D%89%E5%BD%A2%E5%BC%8F%E7%BB%93%E6%9E%84%EF%BC%9A%E6%8A%AC%E5%A4%B4%E3%80%81%E5%AE%A3%E8%AA%93%E4%BA%BA%E8%BA%AB%E4%BB%BD%E3%80%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E7%A7%B0%E5%8F%99%E8%BF%B0%E4%B8%8E%20Jurat%20%E5%AE%A3%E8%AA%93%E7%BB%93%E8%AF%AD) |
-| Information or belief | 在中间程序可转述，但须写 sources and grounds。 [§0D](#0D.%20%E4%BA%8B%E5%AE%9E%E7%9F%A5%E8%AF%86%20vs%20%E4%BC%A0%E9%97%BB%E8%AF%81%E6%8D%AE%EF%BC%9A%E6%AD%A3%E5%AE%A1%E8%AA%93%E7%AB%A0%20vs%20%E4%B8%AD%E9%97%B4%E7%94%B3%E8%AF%B7%20O.41%20r.5%282%29%20%E6%B6%88%E6%81%AF%E4%B8%8E%E7%A1%AE%E4%BF%A1%E6%9D%A5%E6%BA%90) |
-| Exhibit | 由证物证书识别并由正文援引的材料。 [§0E](#0E.%20%E8%AF%81%E7%89%A9%EF%BC%88Exhibits%EF%BC%89%E7%BC%96%E5%88%B6%E3%80%81%E7%BC%96%E5%8F%B7%E3%80%81%E6%A0%B8%E8%AF%81%E8%AF%81%E6%98%8E%E4%B9%A6%E4%B8%8E%20PD%2010.1%20%E8%A7%84%E5%88%99) |
-| Commissioner for Oaths | 有权监誓的人；代表该方的律师及规则指明的人员不能监誓。 [§0F](#0F.%20%E8%AA%93%E7%AB%A0%E4%BF%AE%E6%94%B9%E3%80%81%E7%91%95%E7%96%B5%E8%A1%A5%E6%AD%A3%E4%B8%8E%E6%B3%95%E5%BA%AD%E6%8E%A5%E7%BA%B3%E8%A3%81%E9%87%8F%EF%BC%88O.41%20r.7%20/%20r.9%EF%BC%89) |
+| 术语（英文原词） | 一句话定义 | 出处 |
+|---|---|---|
+| 誓章（affidavit） | 宣誓人在律师或监誓员前宣誓属实、存档于法院的正式书面证据；宣誓人有宗教信仰时用 | 〔📄CL16 第46段〕〔📄CL16 第50段〕 |
+| 确认书（affirmation） | 没有宗教信仰者用；除用词外效力基本相同 | 〔📄CL16 第50段〕 |
+| 宣誓人（deponent） | 作出并签署誓章的自然人 | 〔CAP16 L321 "A company cannot make an affirmation."〕 |
+| 监誓结语（jurat） | 文末记录宣誓地点、日期，由监誓律师或监誓员签署 | 〔📄CL16 第77段〕 |
+| 证物（exhibit） | 誓章提到并“出示”的文件，附监誓人签署的证物证明书 | 〔R41 L86 "certificate of the person before whom the affidavit is sworn"〕 |
+| 全面坦白披露（full and frank disclosure） | 单方面申请时须把所有重要事项（包括不利者）明确告知法院 | 〔📄CL16 第62段〕 |
 
-### 环节定位
+### 每个环节解决什么问题
 
-| 环节 | 实际操作 |
-| --- | --- |
-| 界定要件 | 列出要证明的事实、申请门槛、所需文件与聆讯日。 |
-| 识别证人 | 分配直接证人和经信息及确信作证的宣誓人。 |
-| 起草与组卷 | 写明来源，编 exhibits，核对原件及已入卷副本。 |
-| 签署及送达 | 独立监誓，完成 jurat 与证物证书，记录存档与送达。 |
-| 聆讯及补救 | 按指示交换 opposition / reply，备盘问及补正申请。 |
+| 环节 | 解决的问题 | 本卡章节 |
+|---|---|---|
+| 性质与用途 | 什么时候用誓章、和证人陈述书有何不同 | [1 誓章是什么、什么时候用](#1.%20%E8%AA%93%E7%AB%A0%E6%98%AF%E4%BB%80%E4%B9%88%E3%80%81%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E7%94%A8) |
+| 律师的准备 | 由谁作、要证明什么 | [2 律师的准备](#2.%20%E5%BE%8B%E5%B8%88%E7%9A%84%E5%87%86%E5%A4%87%EF%BC%9A%E9%80%89%E5%AE%A3%E8%AA%93%E4%BA%BA%E3%80%81%E5%88%97%E8%A6%81%E4%BB%B6) |
+| 形式 | 怎样写才合规、谁来监誓 | [3 形式](#3.%20%E5%BD%A2%E5%BC%8F) |
+| 内容 | 能写什么、传闻怎样写 | [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1) |
+| 证物 | 文件怎样带进誓章 | [5 证物](#5.%20%E8%AF%81%E7%89%A9) |
+| 单方面申请 | 要额外披露什么 | [6 单方面申请](#6.%20%E5%8D%95%E6%96%B9%E9%9D%A2%E7%94%B3%E8%AF%B7%EF%BC%9A%E5%85%A8%E9%9D%A2%E5%9D%A6%E7%99%BD%E6%8A%AB%E9%9C%B2) |
+| 送达与聆讯 | 何时送达、能否盘问 | [7 存档、送达与盘问](#7.%20%E5%AD%98%E6%A1%A3%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E7%9B%98%E9%97%AE) |
+| 往届讲评 | 起草卷怎样给分、形式上的常见错误 | §12 |
 
-## 🗺️ 本卡地图
+> [!NOTE]
+> 讲义的方法：先问“这个申请要证明什么”，把要件列为誓章正文的小标题，再按要件找事实和文件；事实不够就回去取得进一步指示。形式错误（例如确认书却写“make oath”）考试会扣分。〔📄CL16 第111段〕〔📄CL16 第114段〕〔CAP16 L104 "I can assure you that that marks will be deducted"〕
+
+## 本卡地图
 
 ```mermaid
 flowchart TD
-    A["为民事申请准备 affidavit 或 affirmation"] --> B{"这项事实由谁知道？法院在哪个阶段使用？"}
-    B --> C["本人亲知：写明见闻及时间 → §0B–§0D"]
-    B --> D["中间申请转述：写 sources and grounds → §0D"]
-    B --> E["书证：用 exhibit certificate 识别 → §0E"]
-    B --> F["签署：核 jurat、监誓人资格及送达 → §0F–§0H"]
-    B -.-> W[["权限、时限或证据不足 → §0J"]]
+ A["要提出中间申请<br>需要书面证据"] --> B["第1节 选 affidavit 或 affirmation"]
+ B --> C["第2节 选宣誓人<br>列出须证明的要件"]
+ C --> D["第3节 形式<br>标题、背书、开头、段落、jurat"]
+ D --> E["第4节 内容<br>个人知识；传闻须写来源与相信"]
+ E --> F["第5节 证物<br>produced and shown；证明书"]
+ F -->|单方面申请| G["第6节 全面坦白披露<br>PD 11.1"]
+ F --> H["第7节 存档、送达、盘问"]
+ G --> H
+ D -.->|监誓人不合资格、改动未草签| L["第8节 后果链总表"]
 ```
 
-法院先分辨证据用在正审还是中间申请，再核证人的知识来源、证物及签署。若对手未到庭，申请人还须披露法院判断救济所需的重大不利材料。
+图中节点前的编号就是本卡章节号；实线是主流程，虚线是旁支。mermaid 节点不能点击，点跳用下表。
 
-| 任务 | 直达 |
+| 图中节点 | 章节 |
+|---|---|
+| 性质与用途 | [1](#1.%20%E8%AA%93%E7%AB%A0%E6%98%AF%E4%BB%80%E4%B9%88%E3%80%81%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E7%94%A8) |
+| 宣誓人与要件 | [2](#2.%20%E5%BE%8B%E5%B8%88%E7%9A%84%E5%87%86%E5%A4%87%EF%BC%9A%E9%80%89%E5%AE%A3%E8%AA%93%E4%BA%BA%E3%80%81%E5%88%97%E8%A6%81%E4%BB%B6) |
+| 形式 | [3.1](#3.1%20%E6%95%B4%E4%BD%93%E7%BB%93%E6%9E%84) · [3.2](#3.2%20%E9%A6%96%E9%A1%B5%EF%BC%9A%E8%83%8C%E4%B9%A6%E4%B8%8E%E6%A0%87%E9%A2%98) · [3.3](#3.3%20%E5%BC%80%E5%A4%B4%E3%80%81%E6%AD%A3%E6%96%87%E4%B8%8E%20jurat) · [3.4](#3.4%20%E7%9B%91%E8%AA%93%E3%80%81%E4%BF%AE%E6%94%B9%E4%B8%8E%E5%BD%A2%E5%BC%8F%E7%91%95%E7%96%B5) |
+| 内容 | [4](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1) |
+| 证物 | [5](#5.%20%E8%AF%81%E7%89%A9) |
+| 单方面申请 | [6](#6.%20%E5%8D%95%E6%96%B9%E9%9D%A2%E7%94%B3%E8%AF%B7%EF%BC%9A%E5%85%A8%E9%9D%A2%E5%9D%A6%E7%99%BD%E6%8A%AB%E9%9C%B2) |
+| 送达与盘问 | [7](#7.%20%E5%AD%98%E6%A1%A3%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E7%9B%98%E9%97%AE) |
+| 出错的后果 | [8](#8.%20%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) |
+| 往届讲评 | [12](#^co16-s12) |
+
+## 考试用法
+
+本卡各节对应的考试工具。知识卷答题：先在 EX02-K 模板 确定题型和段落结构，再到下表所列 EX01-K 子题取规则和现成句子。
+起草卷对应文书：EX01-D 二 规则 / EX02-D 模板。
+
+| 本卡章节 | EX01-K 子题 |
 | --- | --- |
-| 誓章与非宗教宣誓的性质、选择与权源（Cap. 11 / Cap. 8 / O.41） | [§0B](#0B.%20%E8%AA%93%E7%AB%A0%E4%B8%8E%E9%9D%9E%E5%AE%97%E6%95%99%E5%AE%A3%E8%AA%93%E7%9A%84%E6%80%A7%E8%B4%A8%E3%80%81%E9%80%89%E6%8B%A9%E4%B8%8E%E6%9D%83%E6%BA%90%EF%BC%88Cap.%2011%20/%20Cap.%208%20/%20O.41%EF%BC%89) |
-| 誓章起草形式结构：抬头、宣誓人身份、第一人称叙述与 Jurat 宣誓结语 | [§0C](#0C.%20%E8%AA%93%E7%AB%A0%E8%B5%B7%E8%8D%89%E5%BD%A2%E5%BC%8F%E7%BB%93%E6%9E%84%EF%BC%9A%E6%8A%AC%E5%A4%B4%E3%80%81%E5%AE%A3%E8%AA%93%E4%BA%BA%E8%BA%AB%E4%BB%BD%E3%80%81%E7%AC%AC%E4%B8%80%E4%BA%BA%E7%A7%B0%E5%8F%99%E8%BF%B0%E4%B8%8E%20Jurat%20%E5%AE%A3%E8%AA%93%E7%BB%93%E8%AF%AD) |
-| 事实知识 vs 传闻证据：正审誓章 vs 中间申请 O.41 r.5(2) 消息与确信来源 | [§0D](#0D.%20%E4%BA%8B%E5%AE%9E%E7%9F%A5%E8%AF%86%20vs%20%E4%BC%A0%E9%97%BB%E8%AF%81%E6%8D%AE%EF%BC%9A%E6%AD%A3%E5%AE%A1%E8%AA%93%E7%AB%A0%20vs%20%E4%B8%AD%E9%97%B4%E7%94%B3%E8%AF%B7%20O.41%20r.5%282%29%20%E6%B6%88%E6%81%AF%E4%B8%8E%E7%A1%AE%E4%BF%A1%E6%9D%A5%E6%BA%90) |
-| 证物（Exhibits）编制、编号、核证证明书与 PD 10.1 规则 | [§0E](#0E.%20%E8%AF%81%E7%89%A9%EF%BC%88Exhibits%EF%BC%89%E7%BC%96%E5%88%B6%E3%80%81%E7%BC%96%E5%8F%B7%E3%80%81%E6%A0%B8%E8%AF%81%E8%AF%81%E6%98%8E%E4%B9%A6%E4%B8%8E%20PD%2010.1%20%E8%A7%84%E5%88%99) |
-| 誓章修改、瑕疵补正与法庭接纳裁量（O.41 r.7 / r.9） | [§0F](#0F.%20%E8%AA%93%E7%AB%A0%E4%BF%AE%E6%94%B9%E3%80%81%E7%91%95%E7%96%B5%E8%A1%A5%E6%AD%A3%E4%B8%8E%E6%B3%95%E5%BA%AD%E6%8E%A5%E7%BA%B3%E8%A3%81%E9%87%8F%EF%BC%88O.41%20r.7%20/%20r.9%EF%BC%89) |
-| 域外宣誓与公证规程（O.41 r.12） | [§0G](#0G.%20%E5%9F%9F%E5%A4%96%E5%AE%A3%E8%AA%93%E4%B8%8E%E5%85%AC%E8%AF%81%E8%A7%84%E7%A8%8B%EF%BC%88O.41%20r.12%EF%BC%89) |
-| 誓章在正审及中间聆讯的呈堂、盘问与时序倒排 | [§0H](#0H.%20%E8%AA%93%E7%AB%A0%E5%9C%A8%E6%AD%A3%E5%AE%A1%E5%8F%8A%E4%B8%AD%E9%97%B4%E8%81%86%E8%AE%AF%E7%9A%84%E5%91%88%E5%A0%82%E3%80%81%E7%9B%98%E9%97%AE%E4%B8%8E%E6%97%B6%E5%BA%8F%E5%80%92%E6%8E%92) |
-| 单方申请之充分坦诚披露与伪誓刑事责任（Cap. 200 / PD 11.1） | [§0I](#0I.%20%E5%8D%95%E6%96%B9%E7%94%B3%E8%AF%B7%E4%B9%8B%E5%85%85%E5%88%86%E5%9D%A6%E8%AF%9A%E6%8A%AB%E9%9C%B2%E4%B8%8E%E4%BC%AA%E8%AA%93%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%EF%BC%88Cap.%20200%20/%20PD%2011.1%EF%BC%89) |
-| 程序失误及其后果总表 | [§0J](#0J.%20%E7%A8%8B%E5%BA%8F%E5%A4%B1%E8%AF%AF%E5%8F%8A%E5%85%B6%E5%90%8E%E6%9E%9C%E6%80%BB%E8%A1%A8) |
-| SG 实务应用与导师口径 | [§0K](#0K.%20SG%20%E5%AE%9E%E5%8A%A1%E5%BA%94%E7%94%A8%E4%B8%8E%E5%AF%BC%E5%B8%88%E5%8F%A3%E5%BE%84) |
+| — | — |
+
+## 1. 誓章是什么、什么时候用
+
+**定义。** 誓章是正式书面陈述，载宣誓人就特定争点的证据，在律师或监誓员前宣誓或确认属实，并存档于法院。〔📄CL16 第46段〕〔📄CL16 第47段〕〔📄CL16 第48段〕〔📄CL16 第49段〕
+
+**Affidavit 还是 affirmation。** 宣誓人有宗教信仰（通常是基督教）用 affidavit，没有就用 affirmation（Cap. 11 s.7），除用词外效力基本相同。差别在形式：affidavit 写“make oath and say”、jurat 写“Sworn”；affirmation 写“solemnly and sincerely affirm”、jurat 写“Affirmed”。考试是开卷，讲师建议带一份 affidavit 和一份 affirmation 样本照抄开头结尾，不要死记。法定声明另有用途，不能代替法院要求的誓章。〔📄CL16 第50段〕〔📄PPT16 p.4〕〔CAP16 L108 "I would recommend you to bring a copy of the affidavit and a copy of the affirmation"〕
+
+**和证人陈述书的分别。** 证人陈述书用于审讯；誓章是中间申请的主要证据方式，因为中间申请没有口头证供。誓章**不限于事实**：可以载消息及相信（须说明来源或理由），中间申请用途下甚至可载专家证据。经法院许可也可在审讯中宣读（O.38 r.2），但不常见；常用于证明妥为送达（O.10 r.1(3)(b)）。〔📄CL16 第51段〕〔📄CL16 第53段〕〔📄CL16 第54段〕〔📄CL16 第55段〕〔CAP16 L45 "Because remember interlocutory applications. There is no oral evidence to be heard."〕〔CAP16 L60 "you can include expert evidence in affirmations"〕
+
+令状案件审讯通常由证人口头作证，法院可指示证人陈述书作为主问证供；中间申请以誓章举证，受 [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1) 的来源规则约束（O.38 rr.1、2、2A）。
+
+**故意说谎是刑事罪行。** 依法宣誓的证人在司法程序中故意作出重要且明知虚假或不信为真的陈述，属伪证（[Cap. 200 s.31](https://www.info.gov.hk/gia/general/202007/08/P2020070800565p.htm)，循公诉定罪可处监禁七年及罚款）；s.36 另处理不经宣誓而故意作出的重大虚假法定声明，两条不能互换。律师不得协助客户提交明知不实的证据。〔CAP16 L68 "So if you intentionally lie in the affidavit or affirmation that is a criminal offense."〕
+
+## 2. 律师的准备：选宣誓人、列要件
+
+**律师的五项工作**（讲义）：选合适的宣誓人；知道该申请在法律上要证明什么；调查相关事实；尽量有说服力地呈现；为客户最佳利益（提出所有可用的事实与法律）而不误导法院。〔📄CL16 第57段〕〔📄CL16 第58段〕〔📄CL16 第59段〕〔📄CL16 第60段〕〔📄CL16 第61段〕〔📄PPT16 p.6〕
+
+**选宣誓人。** 通常是对可能有争议的事实有**直接个人知识**的人——通常是客户，偶尔是律师。传闻可以用，但非传闻更有说服力。须是自然人：公司或合伙不能作誓章，由董事、秘书或合伙人代表作，写明职位并获授权。送达誓章由实际送达的人作。〔📄CL16 第57段〕〔CAP16 L321 "A company cannot make an affirmation."〕（往届讲义同句，仅参考）〔OLD16 L99 "Identify the appropriate deponent"·往届仅参考〕受雇人员须写明职位及雇主（O.41 r.1(4)）。〔R41 L23 "the position he holds and the name of his firm or employer"〕
+
+**SG07 的人选。** 导师逐项审改送达草稿时指出，实际执行送达查册的是 process server Andrew Chan，trainee 不是这份送达确认书的合适宣誓人。该段是课堂录音整理，非逐字引语。〔SG7E1 L21 "实际执行送达查册的是 process server Andrew Chan"〕
+
+**往届讲评按待证事项选人。** 往届起草卷把宣誓人定为对待证事项有最多第一手资料的人。2023-01 替代送达看被告下落；字幕对宣誓人姓名转写不一，存疑；换人会把母亲告知本人、再告知他人写成多重传闻，导师说可由他人先起稿、本人康复后再宣誓。字幕另有 “WhatsApp marks” 字样，属自动转写，不作为给分规则。〔CAP23 L55 "most first hand knowledge about the whereabouts"·往届仅参考〕〔CAP23 L85 "difficulties in relation to hearsay"·往届仅参考〕〔CAP23 L91 "The mother told Aaron Shek, who told Billy"·往届仅参考〕〔CAP23 L97 "someone else could prepare his affidavit"·往届仅参考〕〔CAP23 L49 "I would have WhatsApp marks"·往届仅参考〕往届 2023-07 评分表以掌握送达尝试的 paralegal 为宣誓人并给 2 分，右上角背书单独给分。〔📄MS23 p.1·往届仅参考〕往届 2024-01 撤销缺席判决看判决如何作出及抗辩，选有第一手资料的董事；实体测试见相应制度卡。〔📄PPT24 Slide 3·往届仅参考〕往届 2026-01 讲评仍写对可能有争议的事实有直接个人知识的人。〔REV26 L224 "direct personal knowledge of the relevant facts"·往届仅参考〕
+
+**不要替客户签。** 客户说“我出城，你替我签”——不要。讲师：“你最大的敌人从来不是对方，而是自己的客户”；客户事后会说“我从没这样指示”，由他亲自签署的确认书，他就不能否认。〔CAP16 L150 "Your biggest enemy is never the other party is always your own client."〕
+
+**从要件倒推**（讲义，5 层案件分析模型第 4–5 层）：研读相关的 RHC Order、PD 及判例，找出法院会用的测试；把要件列为正文小标题；按要件向客户及文件取得事实和证据；把事实对应到要件；不够就取得进一步指示。〔📄CL16 第112段〕〔📄CL16 第113段〕〔📄CL16 第114段〕〔📄CL16 第115段〕〔📄CL16 第116段〕〔📄CL16 第117段〕〔📄PPT16 p.14〕（往届讲义同句，仅参考）〔OLD16 L219 "obtain further instructions"·往届仅参考〕
+
+> **Exam / Drafting Formulation:** "I am the person who attended the address on [date]."
+
+## 3. 形式
+
+### 3.1 整体结构
+
+| 步骤（样本六步） | 内容 | 出处 |
+|---|---|---|
+| ① 形式部分 | 诉讼标题、标题、首页背书 | 〔📄SB16 p.1〕 |
+| ② 介绍宣誓人及目的 | 开头用语；身份与能力；目的；真实及知识来源声明 | 〔📄CL16 第66段〕〔📄CL16 第72段〕 |
+| ③ 介绍当事人 | 当事人及诉讼 | 〔📄CL16 第73段〕 |
+| ④ 按要件列事实、证据、推论 | 通常一段一点；按时序或按争点；善用小标题 | 〔📄CL16 第74段〕〔📄CL16 第125段〕 |
+| ⑤ 结尾段 | 请求所求的济助 | 〔📄CL16 第75段〕 |
+| ⑥ 形式部分 | jurat；存档背书 | 〔📄CL16 第76段〕 |
+
+〔📄PPT16 p.8〕（往届讲义同句，仅参考）〔OLD16 L133 "one point per paragraph"·往届仅参考〕
+
+### 3.2 首页：背书与标题
+
+- **右上角**：“[代表方]; [宣誓人]; [第几份]; [宣誓日期]”，例“P: O Chan: 1st; 24.9.2024”（PD 10.1 para 1）。样本：“D2:MKY:1st:12.04.2021”；“Plaintiff: J Ostin: 1st: 17.06.2021”。〔📄CL16 第88段〕〔📄CL16 第89段〕〔📄MKY16 p.1〕〔📄JO16 p.1〕（往届讲义同句，仅参考）〔OLD16 L159 "Include (in the top right hand corner)"·往届仅参考〕
+- **首页顶部**：写明“For filing”“For hearing before The Hon. Mr/Madam Justice／Registrar／Master [name]”或“For an ex parte application”（PD 10.1 para 14）。样本：“For hearing before Master Chan at 10:00 a.m. on 23 April 2021”；“For ex parte application”。〔📄CL16 第104段〕〔📄CL16 第107段〕〔📄MKY16 p.1〕
+- **SG07／SG08 的批注。** 导师指出每份誓章首页右上角及背页都要按 PD 10.1 写明存档一方、宣誓人、第几份和宣誓日期。SG08 口头补充左上角可写 for filing、for ex parte application，或本课未练习的 for hearing before the judge；右上角是份数、姓名和日期。黄色块非逐字。Pink sheet 把 SG07 右上角写成 1st: P: H. Wan。作业只交四节与考试须交完整誓章的差别见 [9 课堂案例、SG 与实战应用](#9.%20%E8%AF%BE%E5%A0%82%E6%A1%88%E4%BE%8B%E3%80%81SG%20%E4%B8%8E%E5%AE%9E%E6%88%98%E5%BA%94%E7%94%A8)。〔SG7E1 L17 "每份誓章首页右上角及背页须按"〕〔SG8AFF L49 "for ex parte application"〕〔SG8AFF L49 "for hearing before the judge"〕〔SG7BS L18 "1st: P: H. Wan"〕
+- **标题**：正确的诉讼标题（O.41 r.1(1)）；第二份起写“Second Affirmation of …”。讲师：务必核对案件编号——常见实习律师草稿编号错误。〔📄CL16 第86段〕〔CAP16 L427 "double check the case number, please"〕
+- **还没发令状时**（如境外送达许可申请）：以 HCMP 编号，标题写“IN THE MATTER OF ORDER 11 RULE 1 OF THE RULES OF THE HIGH COURT and IN THE MATTER OF AN INTENDED ACTION BETWEEN [A] Intended Plaintiff and [B] Intended Defendant”，并附上令状草稿作证物。〔📄JO16 p.1〕〔CAP16 L716 "for service out of jurisdiction here is a marked by intended plaintiff and intended defendant"〕
+
+### 3.3 开头、正文与 jurat
+
+**开头。** Affidavit：“I, [name], [occupation] of [address] make oath and say as follows:”；Affirmation：“I, [name], [occupation] of [address] solemnly and sincerely affirm as follows:”。〔📄CL16 第67段〕〔📄CL16 第68段〕
+
+**确认书须有 affirm。** SG07 导师要求开头含 do solemnly and sincerely affirm；缺该词，或全文在 affidavit 与 affirmation 之间混称，都不是前后一致的确认书措辞。本届送达确认书样本用同一句式。〔SG7E1 L19 "do solemnly and sincerely affirm"〕〔SG7AS L32 "do solemnly and sincerely affirm as follows"〕
+
+**Jurat 与标题一致。** 本届 Mo Kwai Yung 样本标题作 affirmation，jurat 印 Sworn。2026-11-24 学生 Ma Shang 在课程论坛指出。2026-11-25 的回复摘要写 in the jurat，并感谢指出。邮件档案把发件人 Liu Shan 标成 student、official 为 false；此人即讲师 Sam Liu（shanliu2@hku.hk），档案未改标，且只存摘要、未抄全文。形式混用在本届课堂上会扣分，见 open。〔MAIL25 L32 "in the jurat. Thanks"〕〔CAP16 L104 "I can assure you that that marks will be deducted"〕
+
+**往届模板的一句混用。** 往届 Set 2 域外送达模板把确认书写成 do solemnly, sincerely and truly affirm and say。同套执行模板另有 solemnly and sincerely affirm as follows。本届讲义与 SG07 采用后一种确认书句式。〔TPLSO L40 "do solemnly, sincerely and truly affirm and say"·往届仅参考〕〔TPLEN L43 "solemnly and sincerely affirm as follows"·往届仅参考〕
+
+**第一段要交代**（O.41 r.1(4)）：地址及职业——一般写住址，以专业或业务身份作时写工作地址；与诉讼的关系（原告，或受雇于原告）；以专业身份作时写职位、公司或雇主名称、获正式授权；宣誓目的（例：“in support of the Plaintiff's application for summary judgment under RHC Order 14”）。〔📄CL16 第69段〕〔📄CL16 第93段〕〔📄CL16 第94段〕〔📄CL16 第95段〕〔📄CL16 第96段〕
+
+**知识来源声明**（讲义例句）：“Unless otherwise stated, the facts deposed to in this affidavit are within my personal knowledge, and they are true. Where they are outside my personal knowledge, they are true to the best of my knowledge, information and belief, and are derived from the sources stated in each case.”〔📄CL16 第72段〕
+
+**正文形式。** 第一人称（r.1(4)）；段落及页码连续编号，每段处理一个独立要点（r.1(5)、(6)）；日期及数字用数字（r.1(7)）。讲师：“我从不写一整页长的段落。”〔📄CL16 第91段〕〔📄CL16 第97段〕〔📄CL16 第98段〕〔R41 L29 "Dates, sums and other numbers must be expressed"〕〔CAP16 L594 "I never write a paragraph, which is whole page long."〕
+
+**Jurat。** Affidavit：“Sworn at [address] this [ ] day of [month] [year]. Before me [Commissioner for Oaths／independent solicitor]”；Affirmation：“Affirmed at …”。宣誓人签署；监誓律师或监誓员填写及签署（Cap. 11；O.41 r.1(8)）。客户全份只签一次。〔📄CL16 第77段〕〔📄CL16 第78段〕〔📄CL16 第100段〕〔📄CL16 第101段〕〔R41 L31 "the jurat must be completed and signed"〕〔CAP16 L410 "Then the client only needs to sign once in the whole affidavit."〕宣誓人失明或不识字时，监誓人须证明已在其面前宣读、其看似理解并在监誓人面前签署或作记号（r.1(8)）。〔R41 L33 "it shall contain a statement to that effect"〕需要传译时，清楚记录翻译方式。
+
+**Jurat 不应单独一页。** 讲义：jurat 须与部分正文同页（HK Civil Procedure 2026 Commentary 41/1/9），但近期判例似乎显示此注释未必仍有效，属未定领域；讲师课上只说“这是对的，也是良好做法”。本卡按良好做法写，说法未定（见 open）。〔📄CL16 第102段〕〔📄PPT16 p.12〕〔CAP16 L398 "it is a good practice not to do so, not to put the jurat in a separate page."〕
+
+**存档。** 在登记处存档，背书代表哪一方及存档、宣誓日期（r.9）；样本背页写“Affirmed this 12th day of April 2021／Filed this 12th day of April 2021”及律师行资料。〔📄CL16 第103段〕〔📄MKY16 p.9〕
+
+> **Exam / Drafting Formulation:** "I, [name], of [address], do solemnly and sincerely affirm as follows."
+
+→ 文书层：誓章与确认书的开头、分段与 jurat 写法（见 D02）
+
+### 3.4 监誓、修改与形式瑕疵
+
+**谁不能监誓（O.41 r.8）。** 不得在为该方提供意见的律师行成员（该律师的代理人、合伙人或文员）前宣誓——要找另一律所的律师或监誓员。在不合资格的人前签署的誓章不符合规则，须找独立、有权监誓的人重新宣誓。〔📄CL16 第109段〕〔📄PPT16 p.12〕〔R41 L67 "before any agent, partner or clerk"〕〔RDC41 L67 "before any agent, partner or clerk of that solicitor"〕
+
+**互助安排一说存疑。** SG07 导师说不得在代表当事人的律师面前宣誓。黄色块整理称实务上律所之间常有互助安排，但录音转写为 don't have friendly arrangements，与互助语境矛盾，疑为误转或口误，存疑，不采为通则。〔SG7E1 L20 "don't have friendly arrangements"〕〔SG7E1 L20 "疑为误转或口误，存疑"〕
+
+**监誓律师要做什么**（讲师）：核对身份证件，只核身份与姓名，不必核内容；发现姓名等错误，请带客户来的律师修改草稿；在 jurat 及**每张证物页**签署；律师监誓时，签名下须清楚写明其姓名及律师行（PD 10.1 §15）。〔PD10 L30 "律师监誓时，其姓名及律师行名须在签名下清晰标明"〕〔CAP16 L469 "You need to check the ID."〕〔CAP16 L446 "the solicitor also need to sign on every exhibit page of the exhibits"〕
+
+**修改（r.7）。** 正文或 jurat 有插入、擦除或其他改动，须由监誓人草签；擦除处须在页边写回新字句或数字并签署或草签；否则须经法院许可才可存档或使用；在登记处宣誓的，法院印章可代替（r.7(2)）。宣誓后要更新实质内容，应重新宣誓或作补充誓章。〔R41 L62 "unless the person before whom the affidavit was sworn has initialled"〕
+
+**形式瑕疵与使用原件（rr.4、9–10）。** r.4：法院可准许使用有形式瑕疵的誓章；r.9：存档与背书；r.10：可在正式存档前使用原件，但当事人不承诺自行存档时，用后即交法庭书记转交存档。三条解决不同问题，r.4 不能补救欠缺的实质证据或不合资格的监誓。〔R41 L49 "notwithstanding any irregularity in the form thereof"〕〔R41 L77 "notwithstanding that it has not been filed"〕
+
+**域外宣誓（r.12）。** 宣誓人身处香港以外时，按签署地及主持者分流：r.12(1) 适用的地区由当地有权主持宣誓的人员或法院授权的监誓员；其他地区依 r.12(2)，由当地公证人、所列领事人员或具官方印鉴的法官、裁判官办理；文书表面符合时，印鉴、签名及权限按 r.12(3) 得表面证明，对方仍可就身份或签署提出具体反证。〔R41 L92 "before a notary public"〕
+
+> **Exam / Drafting Formulation:** "The Applicant seeks leave under Order 41, rule 4 to rely on the affidavit despite the irregularity in form."
+
+## 4. 内容：知识、传闻与相信
+
+**原则：只写能证明的事实。** 誓章只应载宣誓人能凭本身知识，或凭所述来源证明的事实（O.41 r.5；条文本身保留 O.14、O.86、O.38 r.3 等例外）。〔📄CL16 第99段〕
+
+**中间申请可以有传闻，但要写来源与相信。** 中间申请及简易判决申请的誓章可以载宣誓人个人知识以外的资料（传闻），但须：载有对该资料的相信陈述；清楚指明来源（人、文件）（r.5(2)）。讲义例句：“I have been advised by the Defendant's solicitors and believe that it will be difficult for the Defendant to enforce a costs award against the Plaintiff in Sweden.”〔📄CL16 第118段〕〔📄CL16 第119段〕〔📄CL16 第120段〕〔📄CL16 第121段〕〔R41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔RDC41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔CAP16 L578 "You need to identify the source of the hearsay"〕（往届讲义同句，仅参考）〔OLD16 L225 "clearly identify the source"·往届仅参考〕
+
+**怎样写来源。** 先问宣誓人是亲眼所见、亲耳所闻，还是从别人或记录得知；依赖同事通话、查册或电邮时，写清是谁、何时、以什么方式提供，以及为何相信。样本：“I have been advised by the Intended Plaintiff's solicitors and believe that …”；“Mr. Wittaker, who was in charge of the Intended Plaintiff's warehouse, has advised me (and I believe) that …”。宣誓人是外行人，法律意见要注明来自律师。〔📄JO16 p.2〕〔📄JO16 p.6〕〔CAP16 L675 "This is advised by Mr. Wu who is this solicitor."〕来源可识别只表示法院能追溯，可采与权重仍要看信息链是否可靠。审讯中的民事传闻另受 [Cap. 8 Part IV](https://www.elegislation.gov.hk/hk/cap8) 及 O.38 规管，不能把 r.5(1) 读成所有民事传闻一律不可采。
+
+**说服，但不争辩。** 可以有意见、推理和推论，但要说明相信的理由；尽量用宣誓人自己的话；不应作法律论据或法律陈词（交给骨架陈词）；结构清楚、善用小标题；附上支持己方的文件。〔📄CL16 第122段〕〔📄CL16 第123段〕〔📄CL16 第124段〕〔📄CL16 第125段〕〔📄CL16 第126段〕〔📄CL16 第127段〕〔📄PPT16 p.16〕（往届讲义同句，仅参考）〔OLD16 L405 "Avoids making legal submissions"·往届仅参考〕
+
+**SG07：只写事实与证据。** 导师说确认书和誓章只载事实与证据，法律陈词与法律结论不写入。介绍宣誓人及目的后，通常保留一段 blanket paragraph，写 unless otherwise stated, the facts deposed to 属于个人知识或来自已注明的来源。套用旧稿只改名字、不校对，是该课指出的 trainee 常见问题。〔SG7E1 L24 "just of facts and evidence"〕〔SG7E1 L25 "unless otherwise stated, the facts deposed to"〕〔SG7E1 L26 "套用旧稿不校对是"〕
+
+**往届常见错误里的法律陈词。** 往届 2024–25 SG8 常见错误表把 “I have established a good arguable case” 这类表述列为法律陈词，并记下缺批注、对已出示文件再写 produced and shown、一段多点。〔CE24 L122 "I have established a good arguable case"·往届仅参考〕〔CE24 L20 "Missing / incorrect endorsements"·往届仅参考〕〔CE24 L44 "already-exhibited document is referred"·往届仅参考〕
+
+**剔除（r.6）。** 法院可剔除可耻、无关或压迫性的内容。把攻击性形容词改成可证明的事实；有争议的必要指控注明来源；对方申请剔除时要指出段号与不当之处。〔R41 L58 "scandalous, irrelevant or otherwise oppressive"〕
+
+> **Exam / Drafting Formulation:** "I am informed by [name] and believe that [fact], because [grounds]."
+
+## 5. 证物
+
+**要“出示”，不是只附上。** 誓章提到的文件须作证物，用语：“There is now produced and shown to me marked [宣誓人缩写-编号] a copy of [文件描述]”，例“JJ-1”。描述要写明是副本，否则表示是正本；一般只出示副本。照片、USB、DVD 都可以作证物。〔📄CL16 第130段〕〔📄CL16 第131段〕〔📄CL16 第132段〕〔📄PPT16 p.13〕〔CAP16 L523 "You can even exhibit a USB"〕（往届讲义同句，仅参考）〔OLD16 L247 "There is now produced and shown to me"·往届仅参考〕
+
+**编号。** 非首份誓章时，接续上一份的最后编号；同一编号永不重复（第一份 1–3，第二份由 4 开始）。〔📄CL16 第140段〕〔CAP16 L536 "So there are never same exhibit number."〕〔PD10 L22 "同一deponent在同案后续证物连续编号，不从1重新开始"〕（往届讲义同句，仅参考）〔OLD16 L265 "beginning with the number following the last exhibit"·往届仅参考〕
+
+| 规则 | 内容 | 出处 |
+|---|---|---|
+| 往来书信合一 | 合成一个证物，附索引（PD 10.1 para 5(a)）；婚姻法实务常不遵守，但考试要遵守 | 〔📄CL16 第133段〕〔CAP16 L553 "all the correspondence should be bundled in one exhibit"〕〔PD10 L17 "letters集中成bundle，按时间由早到晚"〕（往届讲义同句，仅参考）〔OLD16 L251 "Correspondence should be bundled together"·往届仅参考〕 |
+| 法庭文件不作证物 | 诉状、誓章、命令“自证”（PD 10.1 para 4(c)） | 〔📄CL16 第134段〕 |
+| 不要重复出示 | 已作他人誓章证物的，引用其编号及誓章日期 | 〔📄CL16 第135段〕〔📄CL16 第136段〕〔PD10 L23 "已经展于另一deponent誓章的文件不重复展出"〕（往届讲义同句，仅参考）〔OLD16 L255 "they SHOULD NOT RE-EXHIBIT it"·往届仅参考〕 |
+| 正本 | 副本通常接受，但对方或法院要求时须出示正本 | 〔📄CL16 第137段〕（往届讲义同句，仅参考）〔OLD16 L259 "originals of exhibited documents must be produced"·往届仅参考〕 |
+| WP 通讯 | 不应作证物，整个程序都不应出示；对方的特权文件亦然 | 〔CAP16 L856 "it should never be produced in the whole proceedings"〕 |
+
+**证物证明书（O.41 r.11）。** 每个证物有封面页，标题与誓章相同，例：“This is Exhibit “MKY-1” referred to in the Affirmation of Mo Kwai Yung affirmed herein on the 12th day of April 2021.”，下列文件清单，由监誓律师签署“Before me”。〔📄MKY16 p.10〕〔CAP16 L576 "the exhibit has to be signed by the solicitor administering the affidavit"〕r.11(2) 规定是**监誓人**的证明书；本届讲义却写“由宣誓人的证明书识别”（见 open）。只有宣誓人签名不能代替；监誓人的签署证明证物身份，不证明文件内容真实。〔📄CL16 第139段〕〔R41 L86 "certificate of the person before whom the affidavit is sworn"〕〔RDC41 L86 "certificate of the person before whom the affidavit is sworn"〕
+
+**往届学生稿沿用同一固定结构。** 往届 Set 2 执行模板把已在另一宣誓人处出示的文件改成援引，后续证物从上一份最后编号续起，并写明单方面正文不应包含陈词。模板正文不抄入本卡。〔TPLEN L202 "exhibited to the Affirmation of"·往届仅参考〕〔TPLEN L203 "beginning from the last exhibit"·往届仅参考〕〔TPLEN L205 "Should NOT contain submissions"·往届仅参考〕SG07 导师同时要求：做了查册就要以证物附上。〔SG7E1 L22 "查册须以证物附上"〕
+
+> **Exam / Drafting Formulation:** "There is now produced and shown to me marked [reference] a copy of [document]."
+
+## 6. 单方面申请：全面坦白披露
+
+**责任的内容。** 单方面申请须全面坦白披露你或客户所知的所有重要事项，包括对客户不利的事项，以及申请人对这些不利事项可能的回应。测试是相关性，不是只有对你有利才相关；誓章正好让你回应不利事项。〔📄CL16 第62段〕〔📄CL16 第143段〕〔📄PPT16 p.7〕（往届讲义同句，仅参考）〔OLD16 L109 "including those matters which are adverse"·往届仅参考〕讲师补充：inter partes 中间申请没有同等的坦白披露责任（讲师说法）。〔CAP16 L213 "But remember, there's no such duty for in the party applications."〕
+
+**PD 11.1 paras 19–26：誓章须简要载明**（单方面禁制令）：
+
+1. 针对被告申索的事实；
+2. 中间济助的事实；
+3. 单方面申请的理由（包括有否通知被告，或不通知的理由）；
+4. 被告已提出或可能提出的答辩（对申索及对禁制令）；
+5. 其他可能令法院不批出、或不单方面批出的事实；
+6. 确切的济助。
+
+〔📄CL16 第144段〕〔📄CL16 第145段〕〔📄CL16 第149段〕〔📄CL16 第150段〕〔📄CL16 第151段〕〔📄PPT16 p.17〕〔P111 L125 "any facts known to the applicant which might lead the Court"〕（往届讲义同句，仅参考）〔OLD16 L283 "Any answer asserted by Defendant"·往届仅参考〕〔OLD16 L287 "The precise relief sought"·往届仅参考〕
+
+> [!example] 判例：*K.B. Chau & Co v China Finance Trust and Investment Corp* [1996] 1 HKC 420（CA）
+> **事实**：律师经大律师介绍，接受素不相识者 Quon 的指示，代表一家几无资产的英属处女群岛公司，在星期六单方面取得冻结被告 US$10m 资产的 Mareva 禁制令。Quon 的确认书称自己是上市公司附属公司的董事总经理、原告是财务稳健的商人银行、能提供损害赔偿承诺——全部不实。被告介入后，原告不作解释即终止诉讼。原审认定确认书严重误导、刻意营造原告财力雄厚的印象，命律师行个人弥偿被告讼费。
+> **裁判**：上诉驳回；律师行个人弥偿被告解除禁制令的讼费（按律师与自己客户基础评税）及查讯讼费。
+> **理由**：律师是法院人员，职责不限于客户利益。单方面申请，尤其 Mareva、Anton Piller 这类极端济助，法官时间极短、没有对方陈词，**必须依赖申请人律师的诚信与判断**；律师对法院负有凌驾性责任，须确保不对缺席一方造成不公。律师辩称责任全在客户，不成立：选择济助主要是律师的决定；律师刻意不核查原告财务状况，以大律师介绍为“可信联系”是天真且不负责任——Quon 是从街上直接走进来的。法院不是说每宗禁制令申请都须核查客户，但本案情况极不寻常。
+> **支撑的原理**：单方面誓章出了问题，责任会落到律师身上（与 CO17 §6 浪费讼费令衔接）。〔CV16-KBC L14 "必须依赖申请人律师的诚信与判断"〕〔CV16-KBC L15 "Quon 是从街上直接走进来的"〕〔📄CL16 第63段〕
+
+> [!example] 判例：*A1 and A2 v R1, R2 and R3* [2021] HKCFI 650（CFI，Coleman J；本届讲义新增）
+> **事实**：开曼基金的两名有限合伙人指称基金管理层欺诈、挪用逾 US$100m，以“ex parte on notice”方式、以紧急及保密为由，向三家香港银行申请 Norwich Pharmacal 披露命令；但他们 5 天前已把全部申请草稿寄给银行。支持誓章逾 170 段，证物近 2,500 页；誓章设有独立的“全面坦白披露”一节，但提到对方律师一封 23 页的回应信时，只说“法院如欲了解可阅读该信”并给出页码。
+> **裁判**：批出命令（经修改），另发理由书提醒执业者。
+> **理由**：只有在极度紧急或须保密的最例外情况才可单方面；本案提前通知银行，说明既不紧急也已放弃保密，正确做法是先单方面申请禁言令，再 inter partes 申请披露。**把文件放进证物册某处、在誓章中一笔带过，不等于全面坦白披露**；材料越多越需要清楚指引；单方面申请要求明确把法院注意力引到这些事项，全面而坦白，**不因申请紧急而免除或冲淡**。较好的做法是在誓章正文（及／或骨架陈词）概述对方对每项指控的立场，以及申请人的回应。
+> **支撑的原理**：坦白披露看的是法院有没有被明确告知，而不是文件有没有交上去。〔CV16-A1 L15 "把文件放进证物册某处、在誓章中一笔带过，不等于全面坦白披露"〕〔CV16-A1 L15 "不因申请紧急而免除或冲淡"〕
+
+**样本做法。** Jules Ostin 誓章：披露被告来信的论点并回应；承认原告尚未支付被告 $1,000,000 发票。〔📄SBO11 p.1〕〔📄JO16 p.6〕
+
+**考试写法 vs 实务写法**（讲师）：实务上不需要单独一段写“full and frank disclosure”（不会把最弱点集中摆出来）；但按评分指引，没有作坦白披露会在整体部分失分，所以考试建议另设“Full and Frank Disclosure”小标题集中披露——实务上请勿如此。须披露的例子：被申请人财务困难、款项已被处分、第三方能否提供担保。〔CAP16 L823 "separate section for full disclosure with a heading"〕〔CAP16 L827 "So in practice, please do not do this"〕〔CAP16 L232 "is there any way for a third party to give a guarantee"〕*A1 v R1* 的申请人也设了独立一节，问题出在只指向证物而没有概述——设小标题时仍要逐项写出内容。
+
+**后果。** 重大遗漏可令法院撤销命令，再决定是否重批及处理讼费；律师发现遗漏要尽快更正。〔CAP16 L247 "as long as the court satisfied there is no full and frank disclosure on this basis alone"〕
+
+**披露之后以正面收束。** SG09 课前讲评 SG07 功课：全面坦白披露不要以不利事实收尾，披露后应说明仍有理由相信建议方式有效。黄色块非逐字；命令用语、缩写和 14–20 天的履行期限属命令起草，不在本卡展开。SG07 pink sheet 把 19 July 2026 已送达但未读的 WhatsApp，以及其后停止回复，列为须披露的事实，并在结尾写明建议方式 likely to bring the Writ。录音整理中的 form practical disclosure 是否即此义务，黄色块已标存疑。〔SG9DSK L22 "不要以不利事实收尾"〕〔SG9DSK L22 "仍有理由相信建议方式有效"〕〔SG7BS L21 "19 July 2026 WhatsApp message delivered but not read"〕〔SG7BS L22 "likely to bring the Writ"〕〔SG7E2 L20 "未读的亦须披露"〕〔SG7E2 L20 "是否即全面坦白披露义务存疑"〕
+
+**往届的正面处理与不得隐瞒。** 往届 2022-01 讲评要求先概括对方电邮中的相反主张，再说明该主张即使构成抵销，原告一侧的数额仍更大。〔📄PPT22 Slide 14·往届仅参考〕往届 2024–25 常见错误表指出，披露了财务困难却 failing to deal with it in a positive way。〔CE24 L112 "failing to deal with it in a positive way"·往届仅参考〕往届 2025-08 知识卷要求不得因尴尬而省略 material 的 WeChat 记录；漏报重要事实可导致命令被撤销而不问实体。该卷笔记里一处船公司案名拼写混乱，本卡不记该案名。〔KP25 L207 "full and frank disclosure of all material facts"·往届仅参考〕〔KP25 L211 "WeChat messages are highly material"·往届仅参考〕〔KP25 L217 "duty of full and frank disclosure"·往届仅参考〕
+
+## 7. 存档、送达与盘问
+
+**文件包。** 传票、支持誓章、证物、命令草稿、骨架陈词、送达记录；单方面申请另备通知说明、不利事实、承诺及获令后的送达安排。先完成正文及证物核对，再安排独立监誓。
+
+**送达期限（O.32 r.3；旧卡标题另列 PD 5.3）。** 传票通常须在聆讯前至少 2 个整天（clear days）送达；依 O.3 计算，短期内不计周六、周日及公众假期，两端日期不算。没有假期的周五聆讯，通常要在周二完成送达；“周二 10:00”只是课堂倒排例子。证据的存档与送达另看规则、PD 及法院指示，O.14、O.29 等有专门期限。时间不足要申请缩短或改期，对方同意不等于法院已改期限。
+
+**盘问（O.38 r.2(3)）。** 法院可应任何一方申请命宣誓人出席盘问〔R38 L25 "order the attendance for cross-exami"〕；要求盘问的一方应说明争议事实、其重要性，以及为何单靠书面不足。受命而不出席，誓章未经许可不得使用。
+
+```mermaid
+flowchart TD
+ A0["聆讯日<br>核传票类别、法院指示及时间"] --> A1["双方送达<br>O.32 r.3 一般 2 clear days；O.14、O.29 另核"]
+ A1 --> A2["存档并签署<br>jurat、证物证明书、存档背书"]
+ A2 --> A3["复核证据与命令草稿<br>来源与相信、证物、通知经过"]
+ A3 --> A4["锁定直接证人<br>有实质冲突时备反对、答复与盘问"]
+ A4 -.-> W[["逾期或选错程序 → 第8节"]]
+```
+
+> **Exam / Drafting Formulation:** "The Applicant relies on the affidavit of [name], filed and served on [date]."
+
+## 8. 后果链总表
+
+| 环节 | 漏做或做错 | 后果 | 补救 | 依据 |
+|---|---|---|---|---|
+| 形式 | 确认书写成“make oath”等形式混用；案件编号错 | 显得不专业；考试扣分 | 照样本开头结尾；核对编号 | [1 誓章是什么、什么时候用](#1.%20%E8%AA%93%E7%AB%A0%E6%98%AF%E4%BB%80%E4%B9%88%E3%80%81%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E7%94%A8)、[3.2 首页](#3.2%20%E9%A6%96%E9%A1%B5%EF%BC%9A%E8%83%8C%E4%B9%A6%E4%B8%8E%E6%A0%87%E9%A2%98) |
+| 宣誓人 | 由律师替客户签；由没有直接知识的人作 | 客户事后否认；证据薄弱 | 由有直接知识的人亲自签 | [2 律师的准备](#2.%20%E5%BE%8B%E5%B8%88%E7%9A%84%E5%87%86%E5%A4%87%EF%BC%9A%E9%80%89%E5%AE%A3%E8%AA%93%E4%BA%BA%E3%80%81%E5%88%97%E8%A6%81%E4%BB%B6) |
+| 监誓 | 由本所人员监誓 | 不符合 r.8 | 找独立律师重新宣誓 | [3.4 监誓、修改与形式瑕疵](#3.4%20%E7%9B%91%E8%AA%93%E3%80%81%E4%BF%AE%E6%94%B9%E4%B8%8E%E5%BD%A2%E5%BC%8F%E7%91%95%E7%96%B5) |
+| 修改 | 签署后直接改正文、改动未草签 | 须许可才可存档或使用 | 按 r.7 草签；实质新事实另作补充誓章 | [3.4 监誓、修改与形式瑕疵](#3.4%20%E7%9B%91%E8%AA%93%E3%80%81%E4%BF%AE%E6%94%B9%E4%B8%8E%E5%BD%A2%E5%BC%8F%E7%91%95%E7%96%B5) |
+| 传闻 | 没写来源与相信 | 法院可不接纳或降低权重 | 找直接证人，或补充誓章补足来源 | [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1) |
+| 证物 | 只有宣誓人签证物证明书；书信拆成多个证物；重复出示；出示 WP 通讯 | 不符合 r.11、PD 10.1；WP 外泄 | 监誓人签证明书；书信合一；引原编号；不出示 WP | [5 证物](#5.%20%E8%AF%81%E7%89%A9) |
+| 单方面 | 遗漏重大不利事项；或只把文件埋在证物里 | 命令可被撤销；律师可能个人承担讼费 | 在正文明确披露并回应 | [6 单方面申请](#6.%20%E5%8D%95%E6%96%B9%E9%9D%A2%E7%94%B3%E8%AF%B7%EF%BC%9A%E5%85%A8%E9%9D%A2%E5%9D%A6%E7%99%BD%E6%8A%AB%E9%9C%B2) |
+| 送达 | 未给足通知期 | 押后、讼费 | 申请缩短或改期 | [7 存档、送达与盘问](#7.%20%E5%AD%98%E6%A1%A3%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E7%9B%98%E9%97%AE) |
+| 盘问 | 受命盘问的宣誓人缺席 | 誓章未经许可不能用 | 安排出席 | [7 存档、送达与盘问](#7.%20%E5%AD%98%E6%A1%A3%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E7%9B%98%E9%97%AE) |
+
+## 9. 课堂案例、SG 与实战应用
+
+**本届课堂案例**（讲义 Class Activities）：
+
+| 案例 | 背景 | 要回答的问题 |
+|---|---|---|
+| Case Study 1：Mo Kwai Yung 确认书（2021-04-12，区院，Negligence Case File Batch B） | 第二被告（旅行社）申请撤销 2020-07-03 中间缺席判决及 2020-10-16 终局缺席判决；理由涉及注册办事处搬迁 | 是哪种缺席判决、撤销的测试及来源；各要件对应哪些段落和证据；为何由董事而非律师作；找出传闻段落及相信陈述；书证怎样引起法院注意；标出标题、PD 10.1 背书、开头、知识声明、关系及授权、目的、jurat、证物证明书；整体结构 |
+| Case Study 2：ATF Ltd 境外送达（Contract Case File Batch A） | 香港高端时装网店 ATF 要对新加坡 Runway Fashion 发令状并在境外送达 | 依 O.11 r.1 哪项理据；另须证明什么；各要件的证据及缺漏；谁作宣誓人；未发令状时标题怎样写；整体结构 |
+
+出处：〔📄CL16 第155段〕〔📄CL16 第161段〕〔📄CL16 第176段〕〔📄CL16 第178段〕〔📄CL16 第184段〕〔📄CL16 第189段〕〔📄PPT16 p.19〕〔📄PPT16 p.22〕
+
+**Case Study 2 的样本结构**（讲师答案要点）：宣誓人＝原告董事 Jules Ostin；目的段附令状草稿（JO-1）；(a) 理据——O.11 r.1(d)(i) 合约在港订立（2021-01-08 在港口头订约，附被告确认信），O.11 r.1(e) 在港违约（货不对办、不合用途，附送货单）；(b) 良好诉因——凭样本买卖、被告知道用途，并披露及回应被告来信的论点；(c) 被告所在地——书信地址及公司查册；(d) 香港是合适审讯地——合约在港订立及违反、原告证人和瑕疵货品都在港、与新加坡除被告外没有真正联系；结尾请求准许境外送达。〔📄SBO11 p.1〕〔📄SBO11 p.2〕〔📄JO16 p.7〕
+
+**起草自查表**（讲义附件 Affidavit Drafting Guide）：呈现——文法、简洁精确、组织（引言、标题段落、逻辑顺序）、结论合逻辑、无内部矛盾、完全符合 Cap. 11、O.41、PD 10.1；内容——选对宣誓人、说明目的、准确列出所有相关事实、排除无关、说明传闻来源及相信理由、恰当引用及出示所有文件、避免法律陈词、单方面申请符合坦白披露；整体——理解誓章的性质及目的，准确、连贯、合逻辑地呈现证据。〔📄CL16 第191段〕〔📄CL16 第202段〕〔📄CL16 第211段〕〔📄CL16 第214段〕
+
+**SG07（DCCJ 1644/2026）：替代送达支持誓章（Andrew 与 Henry）。** SG07 对应练习见下方。 ^co16-sg07-affirmation
+
+Henry 以独资经营者身份在区院起诉；申请替代送达时，要证明普通送达方法不切实可行，并说明拟用方式为何合理可能令 Daniel 知悉。Andrew 可就两次亲访、现场、查询及测试信息作证；若以五楼住户的说法证明天台无人居住，须按 O.41 r.5(2) 指出是谁、何时告知、为何相信。Henry 就交易、Daniel 给出的地址和账户、实际回复及相关文件作证，并援引 Andrew 已存档的确认书；把客户过往通信与送达员的测试分开，写明哪些记录显示已读、仅显示已送达或没有退件。按 PD 10.1 编证物及证明书；已入卷的文件用原编号。原任务书分三项：审改 Tommy 的旧稿、准备替代送达申请的 Basic Structure、起草 Henry 的支持誓章及命令草稿。〔AP7 L34 "Draft an affidavit and an order in support of an application for substituted service."〕
+
+> **Exam / Drafting Formulation:** "I refer to the affirmation of Andrew Chan and rely on my own dealings with the Defendant to identify the proposed channels."
+
+**两份誓章的分工与说服标准。** 导师说 Andrew 的送达确认书证明传统送达方式已失败；支持誓章可概括并请法庭参阅该确认书，两组要件仍须在支持誓章内自足写明。成败在于建议方式 is likely to bring proceedings 到该被告的注意。一宗未汇报电子送达判决的案名转写不清，本卡不记案名。Pink sheet 的宣誓人是独资经营者 Henry Wan trading as Wan Luxe，左上为单方面申请。〔SG7E2 L19 "两份誓章的分工"〕〔SG7E2 L17 "is likely to bring proceedings"〕〔SG7E2 L21 "具体案名转写不清"〕〔SG7BS L18 "Henry Wan trading as Wan Luxe"〕
+
+**SG07 导师逐项指出的十项问题**（黄色块，非逐字；录音姓名与案卷不一致时以案卷为准）。规则已写入上列各节，此处只作检索：
+
+| 项 | 指出的问题 | 对应位置 |
+|---|---|---|
+| 1 | 首页右上角及背页缺 PD 10.1 批注 | [3.2 首页](#3.2%20%E9%A6%96%E9%A1%B5%EF%BC%9A%E8%83%8C%E4%B9%A6%E4%B8%8E%E6%A0%87%E9%A2%98)〔SG7E1 L17 "每份誓章首页右上角及背页须按"〕 |
+| 2 | 独资经营者写成公司 | [9 课堂案例、SG 与实战应用](#9.%20%E8%AF%BE%E5%A0%82%E6%A1%88%E4%BE%8B%E3%80%81SG%20%E4%B8%8E%E5%AE%9E%E6%88%98%E5%BA%94%E7%94%A8) 案情；以案卷商号为准〔SG7E1 L18 "商号 Wan Lux Photography——不是公司"〕 |
+| 3 | 确认书缺 affirm，且与 affidavit 混称 | [3.3 开头、正文与 jurat](#3.3%20%E5%BC%80%E5%A4%B4%E3%80%81%E6%AD%A3%E6%96%87%E4%B8%8E%20jurat)〔SG7E1 L19 "do solemnly and sincerely affirm"〕 |
+| 4 | 在代表当事人的律师面前监誓；互助安排转写存疑 | [3.4 监誓、修改与形式瑕疵](#3.4%20%E7%9B%91%E8%AA%93%E3%80%81%E4%BF%AE%E6%94%B9%E4%B8%8E%E5%BD%A2%E5%BC%8F%E7%91%95%E7%96%B5)〔SG7E1 L20 "don't have friendly arrangements"〕 |
+| 5 | 宣誓人应是实际送达查册的人 | [2 律师的准备](#2.%20%E5%BE%8B%E5%B8%88%E7%9A%84%E5%87%86%E5%A4%87%EF%BC%9A%E9%80%89%E5%AE%A3%E8%AA%93%E4%BA%BA%E3%80%81%E5%88%97%E8%A6%81%E4%BB%B6)〔SG7E1 L21 "实际执行送达查册的是 process server Andrew Chan"〕 |
+| 6 | 送达日期、地址及查册未作证物 | [5 证物](#5.%20%E8%AF%81%E7%89%A9)〔SG7E1 L22 "查册须以证物附上"〕 |
+| 7 | 无日期、无签署栏 | 成稿见文书层〔SG7E1 L23 "法律文件必须有日期"〕 |
+| 8 | 写入法律论证 | [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1)〔SG7E1 L24 "just of facts and evidence"〕 |
+| 9 | 总括段应保留知识与相信声明 | [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1)〔SG7E1 L25 "unless otherwise stated, the facts deposed to"〕 |
+| 10 | 套用旧稿不校对 | [4 内容](#4.%20%E5%86%85%E5%AE%B9%EF%BC%9A%E7%9F%A5%E8%AF%86%E3%80%81%E4%BC%A0%E9%97%BB%E4%B8%8E%E7%9B%B8%E4%BF%A1)〔SG7E1 L26 "套用旧稿不校对是"〕 |
+
+→ 文书层：送达确认书与替代送达誓章（见 D03、D04）
+
+**SG08 Exercise 2：Rachel Lee 的 Mareva 支持誓章。** Glorious Fine Wines 的 General Manager Rachel Lee 作支持誓章。审计列出三笔可疑付款：HK$56,000、HK$560,500、HK$1,510,500，共 HK$2,127,000；要区分对 Pang 的挪用主张、对 Chanton (HK) 的收款证据及两者各自的资产。Chanton (HK) 的银行是 Bank of East Asia；Pang 的工资户口在 Hong Kong SAR Bank。查册显示股本 HK$1、Pang 是董事及股东，这不证明银行余额，也不单独证明真实的资产消散风险。〔AP8 L168 "the General Manager of Glorious Fine Wines Ltd"〕〔AP8 L306 "Bank: Bank of East Asia"〕〔AP8 L213 "Hong Kong SAR Bank"〕〔AP8 L465 "2,127,000"〕〔AP8 L421 "Its shareholder and director is George Pang"〕
+
+本届只要求首页及四节正文：(1) good arguable case；(2) 管辖区内的资产；(3) 真实的资产消散风险；(4) 其他要求（含全面坦白披露）及结论／济助——把样本六步分配到这四节。Rachel 要区分亲历与 Cherry、So 及审计师提供的资料；电邮、发票和付款证据分开出示，未取得的正本及资料用方括号。公司审计初估约 HK$20m 亏损；Rachel 同意的 HK$300,000 是预付讼费，不是经核实的加强承诺；律师要核损害赔偿承诺的权限及兑现能力。第四节写出便利平衡、拟冻结上限及例外、通知情况，以及要通知或送达的两名被告和两家银行。原题不要求证物封面页或背页。官方范文的两个得分点：便利平衡要独立成段；结尾要点名须送达命令的第三方银行。〔AP8 L82 "You are required to draft only 4 sections"〕〔AP8 L190 "on account of costs"〕〔AP8 L467 "trading at a substantial loss"〕
+
+> **Exam / Drafting Formulation:** "I believe the proposed order is necessary because [facts showing the risk of dissipation]."
+
+**誓章与诉答的篇幅。** 导师比较：誓章比 pleading 长得多，因为双方会据此盘问宣誓人；相同点是一段一要点。以替代送达为例，一节标题要能使人相信送达不可行，下一节才写建议方式，标准是可能送达被告。SG8 pink sheet 把第四项印成 Balance of conveniens，转录注记原文如此；本卡叙述仍用 balance of convenience。Mareva 的实体要件不在本卡。〔SG8AFF L47 "誓章比 pleading 长得多"〕〔SG8AFF L47 "相同点是一段一要点"〕〔SG8AFF L48 "impracticability of service of the writ"〕〔SG8AFF L48 "可能送达被告"〕〔SG8BS L21 "Balance of conveniens（按：原文如此"〕
+
+**“只起草四段”与书面作业并列。** 本届作业书面要求见上段所引 Activity Plan：首页加四节，不交证物封面和背页。导师口头把考试中的“只起草四段”称为须整份起草，否则誓章不完整。飞书转写质量差，黄色块已标明非逐字。两说并列，口头例子不写成推翻书面作业的规则，见 open。〔SG8AFF L49 "you need to draft everything"〕〔AP8 L82 "You are required to draft only 4 sections"〕
+
+**通知方式的两说。** 书面 Exercise 1 要求解释 ex parte on notice 的 Mareva。口头整理称，事先通知会使被告 immediately dispose of the assets。转写断续、质量差，两说并列，不合并成一条规则。〔SG8E1 L25 "ex parte on notice Mareva"〕〔SG8E1 L19 "immediately dispose of the assets"〕
+
+→ 文书层：Mareva 支持誓章（见 D06）
+
+## 10. 本届课表定位
+
+LG16 于 2026-11-03（PT 19:00–21:00，原课表工作表10!C13:C18）及 11-04（FT 9:00–11:00）授课。关联讲：LG3（09-09）、LG6（09-17）、LG7（09-22）、LG9（09-30）、LG13（10-24）。SG07（11-05）、SG08（11-12）。讲师说之后有两次小组起草练习（SOC 及确认书），不评分但会给个别回馈。〔CAP16 L19 "We say a no grade assignment is not graded"〕
+
+## 11. 材料矩阵与核读范围
+
+| 材料 | 身份 | 本卡用法 | 已读范围 |
+|---|---|---|---|
+| CL16 本届讲义 docx（214 段） | 本届讲义（日期 2026-11；页眉仍印 2025-2026，P43 残留“Large Group 8: Discovery”） | 各节规则主述，按段号引 | 全文 |
+| PPT16（文件名“Lecture Powerpoint.”，实为 PDF 24 页） | 本届讲义 | 结构与清单 | 全文 |
+| SB16、SBO11、JO16、MKY16 样本 PDF | 本届讲义 | 形式与结构样本 | 全文 |
+| CAP16 PT 字幕（`LG16 PT 2026-11-03.md`） | 本届讲义（ASR 未人工校对） | 讲师实务提醒、考试写法 | 2026-11-09 整份；2026-11-28 全文定向复核 |
+| R41、RDC41、R38、PD10、P111 | 库外法源 | 条文 | 按本卡所引条文核读 |
+| CV16-* 判例核读笔记 | 库外法源（判词再刊核读） | 判例框 | 见 核读总表 |
+| OLD16 往届讲义 md | 往届官方 | 只作参考 | 定向 |
+| AP7、AP8、SG08 Sample Basic Structure | 本届官方 | SG07、SG08 | 定向 |
+| SG07–SG09 黄色块、pink sheet、往届讲评与 Set 2 模板 | 见 §12 与 cite-legend | 程序与评分口径写入 §2–§6、§9、§12；成稿不抄 | 2026-12-09 定向 |
+
+## 12. 往届讲评与评分说法 ^co16-s12
+
+以下均为往届材料，只吸收方法与评分说法。与本届规则并列时，本届讲义、SG 黄色块和现行规则仍是操作依据。实体要件留在相应制度卡。
+
+**2022-01 起草卷（学年 2021–22）：境外送达许可的支持誓章。** 往届讲评要求誓章简述申索性质、援引合同中的管辖权条款并出示公司查册，把往来书信合成一个证物并点出指定电邮，披露对方的相反金钱主张后再作回应；外行宣誓人对法律点写明获律师告知。〔📄PPT22 Slide 12·往届仅参考〕〔📄PPT22 Slide 13·往届仅参考〕〔📄PPT22 Slide 14·往届仅参考〕〔📄PPT22 Slide 16·往届仅参考〕
+
+→ 文书层：域外送达许可誓章（见 D05）
+
+**2023-01 讲评与 2023-07 评分表（学年 2022–23）：替代送达。** 往届给分点是：宣誓人对下落或送达尝试有第一手资料；背书含单方面申请及右上角份数；正文写明通常方式不可行、传闻通话的来源、查册与到访记录作证物，并写明相信拟议方式会使令状到达被告的注意；将离境一类不利事实须披露并说明如何补救。姓名转写见 §2，存疑。〔📄PPT23 Slide 2·往届仅参考〕〔📄PPT23 Slide 4·往届仅参考〕〔📄PPT23 Slide 6·往届仅参考〕〔📄PPT23 Slide 8·往届仅参考〕〔📄MS23 p.1·往届仅参考〕〔📄MS23 p.2·往届仅参考〕
+
+**2024-01 讲评（学年 2023–24）：撤销缺席判决的支持誓章。** 往届讲评选对判决原因和抗辩有第一手资料的董事；对话按传闻处理并出示事件报告；注册办事处变更与迟延另证。撤销测试不在本卡。〔📄PPT24 Slide 3·往届仅参考〕〔📄PPT24 Slide 7·往届仅参考〕〔📄PPT24 Slide 9·往届仅参考〕
+
+→ 文书层：撤销缺席判决誓章（见 D07）
+
+**2025-08 知识卷：不得因尴尬隐瞒。** 往届评分点要求提及 material 事实及 full and frank disclosure，漏报可导致拒绝禁令。规则见 §6。〔KP25 L217 "duty of full and frank disclosure"·往届仅参考〕
+
+**2026-01 讲评（学年 2025–26）：两份执行确认书的形式分。** 往届讲评把第三债务人令确认书的标题和背书、以及押记令确认书的正文，按与本届 LG16 同一套形式给分：右上角含该宣誓人的第几份；誓章用 make oath and say as follows；确认书用 solemnly and sincerely affirm as follows；总括段写 within my personal knowledge；出示用 There is now produced and shown to me；法庭文件 should not be exhibited。第三债务人令与押记令的实体要件，以及何种出席记录会触及法律专业特权，见执行制度卡。〔REV26 L230 "number of affidavit in relation to the deponent"·往届仅参考〕〔REV26 L248 "make oath and say as follows"·往届仅参考〕〔REV26 L250 "solemnly and sincerely affirm as follows"·往届仅参考〕〔REV26 L264 "within my personal knowledge, and they are true"·往届仅参考〕〔REV26 L316 "There is now produced and shown to me"·往届仅参考〕〔REV26 L318 "should not be exhibited"·往届仅参考〕
+
+→ 文书层：第三债务人令确认书（见 D08）
+
+→ 文书层：押记令确认书（见 D09）
+
+## 修订记录
+
+- **2026-10-23**：初建预装配卡片，依据规则文本与往届起草指南确立框架，纠正 O.41 r.5 概括过宽及证物证书主体历史错误。
+- **2026-10-29 / 11-02**：融入本届 SG07 替代送达案情（DCCJ 1644/2026），建立 Andrew 与 Henry 的双层证据分工模型。
+- **2026-11-09**：吸收 LG16 PT 3 Nov 2026 实录字幕（867条），补强传闻来源切分及第三方保证等课堂实务口径。
+- **2026-11-13**：全卡依 CO13 架构重构。吸收 SG08 官方 Sample Basic Structure 范文精粹；配置标准双图（地图决策树 + 呈堂送达时序图）；规范化三段式 §0K；确立物理审计截断与折叠。全部 33 项原有有效引注 100% 零损耗保留。
+- **2026-11-28**：以 CO18 为标准整体重写。本届讲义 docx（214 段）、PPT（PDF 24 页）及四份样本首次逐段吸收（旧卡只引往届讲义）；字幕全文定向复核；库内讲义所引 2 宗判例（KB Chau、A1 v R1）核读并写入事实与理由；本卡地图标章节号并加点跳表；旧六级锚点存根只保留有入链的 3 个及 0H.1；保留块锚点 ^co16-sg07-affirmation；技术尾部按 修订记录 → cite-legend → open 排列。旧稿见 `_workspace/backup-2026-11-28-civil-sync/`。
+- **2026-12-11 收尾**：文书层锚点 7 处改为 D02–D09 链接；图例「证物装配」改为「证物编排」。见 `_workspace/backup-2026-12-11-condensation-finish/CHANGELOG.md`，改前备份同目录。
+- **2026-12-09 重构**：本卡无“第一性原理／顺向推进”一类旧骨架，各节标题与入链锚点（§2 先选证人、§6 Ex parte 额外责任、§7 0H.1、§9 `^co16-sg07-affirmation`）保留。既有〔〕引注未删除。关键对照：
+ - 旧句：宣誓人通常是对可能有争议的事实有直接个人知识的人；送达誓章由实际送达的人作。新句：同句保留，并写入 SG07 以实际查册送达的 Andrew Chan 作送达确认书宣誓人，以及往届讲评按待证事项的第一手知识选人（下落、送达尝试、判决原因与抗辩）。依据：SG7E1 L21；CAP23；MS23 p.1；PPT24 Slide 3；REV26 L224。
+ - 旧句：右上角与首页顶部按实务指示 10.1 背书。新句：同句保留，并写入背页亦须批注，以及 SG08 左上三种用途与右上份数、姓名、日期。依据：SG7E1 L17；SG8AFF L49；SG7BS L18。〔—〕
+ - 旧句：确认书开头 solemnly and sincerely affirm，jurat 写 Affirmed。新句：同句保留，并登记 MKY 样本 jurat 印 Sworn、论坛摘要更正，以及往届模板 affirm and say 的混用。依据：SG7E1 L19；SG7AS L32；MAIL25 L32；TPLSO L40；TPLEN L43。
+ - 旧句：第 41 号命令第 8 条不得由为本方提供意见的律师行成员监誓。新句：同句保留；互助安排与录音 don't have friendly arrangements 矛盾，标存疑。依据：SG7E1 L20。〔—〕
+ - 旧句：不应作法律论据或法律陈词。新句：同句保留，并写入 SG07 只载事实与证据、blanket paragraph，以及往届 “I have established a good arguable case” 常见错误。依据：SG7E1 L24–L26；CE24 L122、L20、L44。
+ - 旧句：单方面申请须披露不利事项，考试可设独立小标题。新句：同句保留，并写入披露后以正面理由收束、未读讯息须披露（form practical disclosure 存疑），以及往届正面处理与不得隐瞒 WeChat。依据：SG9DSK L22；SG7BS L21–L22；SG7E2 L20；PPT22 Slide 14；CE24 L112；KP25 L207、L211、L217。
+ - 旧句：SG08 只要求首页及四节正文。新句：同句保留，并并列导师口头“须整份起草”；飞书转写质量差，不把口头例子写成推翻书面 Activity Plan 的规则。书面 ex parte on notice 与口头不通知两说并列。依据：SG8AFF L47–L49；SG8E1 L19、L25；AP8 原引保留。
+ - 新增 §12，承接 2022-01、2023-01、2023-07、2024-01、2025-08、2026-01 的誓章评分口径。成稿写法改为文书层锚点，不抄 Rachel Lee 学习稿与 pink sheet 正文。
+
 
 <!-- BEGIN:cite-legend -->
 > [!info]- 引注图例
 > 
 > | 码 | 文件 | 层级 | 学年 | 核心定位与规则范围 |
 > | --- | --- | --- | --- | --- |
-> | OLD16 | [LG16 Drafting Afidavits Lecture Outline.md](../../04%20Base%20Lectures/%5BLG16%5D%20Drafting%20Affidavits/LG16%20Drafting%20Afidavits%20Lecture%20Outline.md) | 往届官方 | 2025-26 | 誓章起草实务指南、从测试倒推段落、证物编号及瑕疵补正 |
-> | R41 | [RHC O41.md](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20Rules%20Verification%20-%202026-10-23%2FRHC%20O41.md) | 库外法源 | 2026-27 | 高院规则第 41 目：誓章形式、传闻例外、Jurat、证物证书及执行禁令 |
-> | RDC41 | [RDC O41.md](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20SG07%20Authorities%20-%202026-11-02%2FRDC%20O41.md) | 库外法源 | 2026-27 | 区院规则第 41 目：区域法院誓章法定规程（与高院基本对齐） |
-> | R38 | [RHC O38.md](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20Rules%20Verification%20-%202026-10-23%2FRHC%20O38.md) | 库外法源 | 2026-27 | 高院规则第 38 目：证据呈堂、正审证人陈述书与誓章盘问传唤权 |
-> | PD10 | [PD10.1 - Readable Text](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20SG07%20Authorities%20-%202026-11-02%2FPD10.1%20-%20Readable%20Text.md) | 库外法源 | 2026-27 | 司法机构实务指示 10.1：誓章装订、背书区格式、证物分页与装配 |
-> | AP7 | [本届SG7 Activity Plan](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Small%20Group%20Activity%20Plans/1.%20SG7%20Activity%20Plan.md) | 本届官方 | 2026-27 | SG07 替代送达支持誓章起草、事实分流与执行规程 |
-> | CAP16 | [LG16 PT 2026-11-03 实录字幕](../../04%20Base%20Lectures/00%20This%20Year%20Moodle%202026-27/Lecture%20Outlines,%20Powerpoints%20&%20Materials/LG16%EF%BC%9A%20Drafting%20Affidavits/Panopto%20Captions%20%28local%20export%29/LG16%20PT%202026-11-03.md) | 本届讲义 | 2026-27 | 867 条 PT 实录字幕，传闻来源标注、证物整编与单方披露口径 |
-> | P111 | [PD 11.1 Ex Parte Injunctions](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20SG08%20-%202026-11-09%2FPD11.1%20-%20Judiciary%20Text.md) | 库外法源 | 2026-27 | 实务指示 11.1：单方申请最高诚信披露与不利事实解释 |
-> | AP8 | [SG08 本届原任务书的可读伴生](obsidian://open?vault=3b1e77255f6c6e29&file=output%2Fresearch%2FCivil%20Litigation%20SG08%20-%202026-11-09%2FSG08%20Activity%20Plan%20-%20Readable%20Companion.md) | 本届官方 | 2026-27 | Exercise 2、案情及交件边界 |
+> | OLD16 | LG16 Drafting Afidavits Lecture Outline.md | 往届官方 | 2025-26 | 誓章起草实务指南、从测试倒推段落、证物编号及瑕疵补正 |
+> | R41 | RHC O41.md | 库外法源 | 2026-27 | 高院规则第 41 目：誓章形式、传闻例外、Jurat、证物证书及执行禁令 |
+> | RDC41 | RDC O41.md | 库外法源 | 2026-27 | 区院规则第 41 目：区域法院誓章法定规程（与高院基本对齐） |
+> | R38 | RHC O38.md | 库外法源 | 2026-27 | 高院规则第 38 目：证据呈堂、正审证人陈述书与誓章盘问传唤权 |
+> | PD10 | PD10.1 - Readable Text | 库外法源 | 2026-27 | 司法机构实务指示 10.1：誓章装订、背书区格式、证物分页与装配 |
+> | AP7 | 本届SG7 Activity Plan | 本届官方 | 2026-27 | SG07 替代送达支持誓章起草、事实分流与执行规程 |
+> | CAP16 | LG16 PT 2026-11-03 实录字幕 | 本届讲义 | 2026-27 | 867 条 PT 实录字幕，传闻来源标注、证物整编与单方披露口径 |
+> | P111 | PD 11.1 Ex Parte Injunctions | 库外法源 | 2026-27 | 实务指示 11.1：单方申请最高诚信披露与不利事实解释 |
+> | AP8 | SG08 本届原任务书的可读伴生 | 本届官方 | 2026-27 | Exercise 2、案情及交件边界 |
+> | CL16 | LG16 Drafting Afidavits Lecture Outline.docx | 本届讲义 | 2026-27 | 本届讲义 docx（214 段）；docx 无页码，按段落顺序编号引“第N段”（文字抽取计数） |
+> | PPT16 | Lecture Powerpoint. | 本届讲义 | 2026-27 | 本届 PPT（文件实为 PDF，24 页）；按页引 |
+> | SB16 | LG16 Basic Structure of an Affidavit.pdf | 本届讲义 | 2026-27 | 样本：誓章基本结构六步（1 页） |
+> | SBO11 | LG16 Basic Structure of O11 Affidavit (Jules Ostin).pdf | 本届讲义 | 2026-27 | 样本：O.11 誓章结构（2 页） |
+> | JO16 | LG16 Affidavit of Jules Ostin (O 11).pdf | 本届讲义 | 2026-27 | 样本：Jules Ostin 境外送达誓章（7 页） |
+> | MKY16 | LG16 Affidavit of Mo Kwai Yung (O 13).pdf | 本届讲义 | 2026-27 | 样本：Mo Kwai Yung 撤销缺席判决确认书（10 页） |
+> | CV16-KBC | 01 K B Chau & Co v China Finance Trust and Investment Corp.md（判词核读笔记） | 库外法源 | 2026-27 | 判例框事实、裁判、理由 |
+> | CV16-A1 | 02 A1 v R1 (2021 HKCFI 650).md（判词核读笔记） | 库外法源 | 2026-27 | 判例框事实、裁判、理由 |
+> | SG7E1 | SG07 Ex1 黄色块 | 本届讲义 | 2026-27 | 十项誓章错误的课堂整理，非逐字 |
+> | SG7E2 | SG07 Ex2 黄色块 | 本届讲义 | 2026-27 | 两份誓章分工、likely 标准、未读讯息存疑 |
+> | SG7BS | SG7 Pink Sheet Basic Structure | 本届官方 | 2026-27 | 替代送达六步样本的程序点 |
+> | SG7AS | SG7 Pink Sheet Affirmation of Service | 本届官方 | 2026-27 | 送达确认书样本的开头句式 |
+> | SG8AFF | SG08 Rachel Lee 黄色块 | 本届讲义 | 2026-27 | 誓章与诉答、标题分节、四段口径；飞书转写质量差 |
+> | SG8E1 | SG08 Ex1 黄色块 | 本届讲义 | 2026-27 | 书面 ex parte on notice 与口头不通知并列 |
+> | SG8BS | SG8 Pink Sheet Basic Structure | 本届官方 | 2026-27 | Mareva 六步；conveniens 为原文拼写 |
+> | SG9DSK | SG09 Classroom Desk | 本届讲义 | 2026-27 | SG07 功课讲评：不利事实后正面收束 |
+> | MAIL25 | 2026-11-25 sample Affidavit 论坛摘要 | 本届讲义 | 2026-27 | jurat 用词回复的摘要；档案误标学生 |
+> | CE24 | SG8 List of Common Errors | 往届官方 | 2024-25 | 2024–25 Mareva 誓章常见错误 |
+> | REV26 | Review of Exam Paper Jan 2026 | 往届官方 | 2025-26 | 2026-01 执行确认书的形式评分点 |
+> | KP25 | Knowledge Paper Aug 2025 | 往届官方 | 2024-25 | 2025-08 知识卷：不得省略 material 事实 |
+> | CAP23 | Jan 2023 drafting review captions | 往届官方 | 2022-23 | 2023-01 讲评字幕：宣誓人与传闻 |
+> | PPT22 | Drafting Exam Review Jan 2022 | 往届官方 | 2021-22 | 2022-01 境外送达誓章讲评 |
+> | PPT23 | Drafting Exam Review Jan 2023 | 往届官方 | 2022-23 | 2023-01 替代送达讲评幻灯 |
+> | PPT24 | Drafting Exam Review Jan 2024 | 往届官方 | 2023-24 | 2024-01 撤销缺席判决誓章讲评 |
+> | MS23 | Drafting Exam Mark Sheet July 2023 | 往届官方 | 2022-23 | 2023-07 替代送达评分表 |
+> | TPLSO | Set 2 AFF service out | 往届学生稿 | 2024-25 | 域外送达模板的混用开头 |
+> | TPLEN | Set 2 AFF enforcement | 往届学生稿 | 2024-25 | 执行模板的确认书开头与证物编排 |
 <!-- END:cite-legend -->
 
-## 0B. 誓章与非宗教宣誓的性质、选择与权源（Cap. 11 / Cap. 8 / O.41）
-
-### 0B.1 誓章（Affidavit）与非宗教确认书（Affirmation）之法定地位
-
-宣誓人可以按适用方式作 affidavit；符合 [Cap. 11 s.7（affirmation in lieu of oath）](https://www.elegislation.gov.hk/hk/cap11) 时，可用 affirmation 代替，效力相同。律师先问宣誓人的选择，再准备相应开头和 jurat：affidavit 写 Sworn，affirmation 写 Affirmed。法定声明（statutory declaration）另有用途，不能因形式相似就代替法院要求的 affidavit 或 affirmation。
-
-### 0B.2 宣誓人（Deponent）的选择原则与证据路径分流
-
-律师把每项事实交给真正掌握资料的人。送达人证明自己到访、拨号或发送信息；交易一方证明谈判、付款与账户使用。受雇人员须按 O.41 r.1(4) 写明其职位和雇主；如以公司名义承担承诺或代表公司采取程序行动，另核实际授权。关键事实缺口应向知道的人取证；deponent 说相信，不能替代消息来源或证据。
-
-O.38 rr.1、2、2A（证据方式）区分 trial 与 interlocutory hearing。令状案件正审通常由证人口头作证；法院可指示 witness statement stand as evidence-in-chief，证人仍须按指示到庭。中间申请通常以 affidavit 或 affirmation 举证，并受 §0D 的来源规则约束。（往届讲义对照）。 <small style="opacity: 0.55">〔OLD16 L99 "Identify the appropriate deponent"·往届仅参考〕〔OLD16 L219 "obtain further instructions"·往届仅参考〕〔R41 L23 "the position he holds and the name of his firm or employer"〕</small>
-
-> **Exam / Drafting Formulation:** "I am the person who attended the address on [date]."
-
-## 0C. 誓章起草形式结构：抬头、宣誓人身份、第一人称叙述与 Jurat 宣誓结语
-
-### 0C.1 形式结构与排版规范（PD 10.1 / RHC O.41 r.1）
-
-起草人先核法院、案号、当事人法定名称与诉讼地位，再以第一人称写明宣誓人姓名、住址及身份；适用时写职务和雇主。首页右上按 PD 10.1 写明提交一方、宣誓人简称、第几份及宣誓日期，并按 O.41 r.9 核 filing endorsement。正文逐段编号，每段尽量处理一件事；日期、金额和其他数字按 O.41 r.1(7) 用数字。正文写事实及其来源，法律论证交给 skeleton argument。（往届讲义对照）。 <small style="opacity: 0.55">〔OLD16 L159 "Include (in the top right hand corner)"·往届仅参考〕〔OLD16 L133 "one point per paragraph"·往届仅参考〕〔R41 L29 "Dates, sums and other numbers must be expressed"〕</small>
-
-### 0C.2 宣誓结语（Jurat）的签署规则
-
-监誓人在实际完成宣誓或确认后填写及签署 jurat，列明日期、地点及其身份，核签署页与正文相连。若宣誓人失明或不识字，监誓人按 O.41 r.1(8) 证明已在其面前宣读、其看似理解并在监誓人面前签署或作记号；法院可在有其他证据证明已阅读或理解时准予使用。若需要传译，应清楚记录翻译方式及所作的相应确认。 <small style="opacity: 0.55">〔R41 L31 "the jurat must be completed and signed"〕〔R41 L33 "it shall contain a statement to that effect"〕</small>
-
-> **Exam / Drafting Formulation:** "I, [name], of [address], do solemnly and sincerely affirm as follows."
-
-## 0D. 事实知识 vs 传闻证据：正审誓章 vs 中间申请 O.41 r.5(2) 消息与确信来源
-
-### 0D.1 Information or belief：sources and grounds（O.41 r.5）
-
-O.41 r.5（誓章内容）原则上要求宣誓人证明其 own knowledge 所知事实，条文本身保留 O.14、O.86、O.38 r.3 等例外。中间程序的誓章可以载入 information or belief；宣誓人须写明 sources and grounds。法院可分别审查可采性与权重：来源可识别只说明法院能追溯，仍要看信息链与当时记录是否可靠。（往届讲义对照）。 <small style="opacity: 0.55">〔R41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔RDC41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔OLD16 L225 "clearly identify the source"·往届仅参考〕〔CAP16 L578 "You need to identify the source of the hearsay"〕〔OLD16 L405 "Avoids making legal submissions"·往届仅参考〕</small>
-
-### 0D.2 课堂口径：证据来源与阶段之严格切分
-
-当事人先问证人是亲眼所见、亲耳所闻，还是从别人或记录获知。若依赖同事通话、查册或电邮，写清是谁、何时、通过什么方式提供信息，以及宣誓人为何相信。若陈述仅为证明曾收到通知，应说明该用途；若要以转述证明内容为真，须交代对应来源。正审的民事 hearsay 另受 [Evidence Ordinance（Cap. 8）Part IV](https://www.elegislation.gov.hk/hk/cap8) 和 O.38 的通知、反对与权重规则约束，不能把 O.41 r.5(1) 改写成所有民事 hearsay 一律不可采。
-
-> **Exam / Drafting Formulation:** "I am informed by [name] and believe that [fact], because [grounds]."
-
-## 0E. 证物（Exhibits）编制、编号、核证证明书与 PD 10.1 规则
-
-### 0E.1 证物识别与连续编号（PD 10.1）
-
-当事人依 O.41 r.11（证物识别）在正文指出哪份文件支持哪项陈述，并把文件列为 exhibit。证物按同一宣誓人的连续序号编排，后续誓章从上一个编号接续。关联往来信件按时间编成一组并设索引；已入卷的同一文件准确援引原编号，避免复展。只重叠一页而其余文件不同的，说明差异并保留必要上下文。（往届讲义对照）。 <small style="opacity: 0.55">〔OLD16 L247 "There is now produced and shown to me"·往届仅参考〕〔OLD16 L265 "beginning with the number following the last exhibit"·往届仅参考〕〔OLD16 L255 "they SHOULD NOT RE-EXHIBIT it"·往届仅参考〕〔OLD16 L251 "Correspondence should be bundled together"·往届仅参考〕〔CAP16 L553 "all the correspondence should be bundled in one exhibit"〕</small>
-
-### 0E.2 证物证明书（Exhibit Certificate）签署主体铁律
-
-O.41 r.11(2) 要求由监誓人出具 exhibit certificate，以与誓章一致的抬头识别证物。只有宣誓人签名不能代替证物证明书；规则不普遍要求额外律所圆印。监誓人的签署证明证物身份，不证明文件的内容真实。律师应保留可供核对的原件，并用清晰页码、编号及证书连接正文。（往届讲义对照）。 <small style="opacity: 0.55">〔R41 L86 "certificate of the person before whom the affidavit is sworn"〕〔RDC41 L86 "certificate of the person before whom the affidavit is sworn"〕〔OLD16 L259 "originals of exhibited documents must be produced"·往届仅参考〕</small>
-
-> **Exam / Drafting Formulation:** "There is now produced and shown to me marked [reference] a copy of [document]."
-
-## 0F. 誓章修改、瑕疵补正与法庭接纳裁量（O.41 r.7 / r.9）
-
-### 0F.1 修改与插入文字之草签规则（O.41 r.7）
-
-O.41 r.7（修改）规定：正文或 jurat 有插入、擦除或其他改动，监誓人须草签。擦除处还须将新字句或数字写在页边并签署或草签；未按规定处理须经法院许可方可存档或使用。在 Registry 宣誓时，法院印章可按 r.7(2) 代替该条要求的签署或草签。已经宣誓后的实质更新应以重新宣誓或补充誓章说明。 <small style="opacity: 0.55">〔R41 L62 "unless the person before whom the affidavit was sworn has initialled"〕</small>
-
-### 0F.2 形式瑕疵、存档与使用原件（O.41 rr.4、9–10）
-
-O.41 r.4（形式瑕疵）允许法院准许存档或使用有 irregularity in form 的誓章；r.9 处理存档和 endorsement。r.10（使用原件）另容许按该条在正式存档前使用原件：当事人不承诺自行存档时，使用后立即交给法庭书记转交存档。三条解决不同问题，不能用 r.4 代替欠缺的实质证据或不合资格的监誓。 <small style="opacity: 0.55">〔R41 L49 "notwithstanding any irregularity in the form thereof"〕〔R41 L77 "notwithstanding that it has not been filed"〕</small>
-
-### 0F.3 哪些人不能主持监誓（O.41 r.8）
-
-O.41 r.8（监誓人的独立性）禁止由使用该誓章一方的事务律师，或该律师的 agent、partner 或 clerk 监誓。在这种人员前签署的誓章不符合规则；应找独立、有权监誓的人重新宣誓，再按期限或法院指示提交。法院是否押后、准补证或另作 costs order，须按仍缺什么证据及对他方的影响处理。 <small style="opacity: 0.55">〔R41 L67 "before any agent, partner or clerk"〕〔RDC41 L67 "before any agent, partner or clerk of that solicitor"〕</small>
-
-> **Exam / Drafting Formulation:** "The Applicant seeks leave under Order 41, rule 4 to rely on the affidavit despite the irregularity in form."
-
-## 0G. 域外宣誓与公证规程（O.41 r.12）
-
-当宣誓人身处香港司法管辖区以外（如中国内地或海外国家）时，誓章的签署必须遵循 RHC O.41 r.12 的域外公证规程：
-- O.41 r.12（域外誓章）按签署地及主持者分流。对适用 r.12(1) 的地区，核当地有权主持宣誓的人员或法院授权的 commissioner；其他地区依 r.12(2)，可由当地 notary public、该条所列领事人员，或具规定官方印鉴的法官或裁判官办理。 <small style="opacity: 0.55">〔R41 L92 "before a notary public"〕</small>
-- 文书表面符合 r.12(1) 或 (2) 时，印鉴、签名及监誓权限按 r.12(3) 得 prima facie 证明。对方仍可就实际身份或签署提出具体反证。
-
-> **Exam / Drafting Formulation:** "The affidavit was sworn before a notary public in [jurisdiction] on [date]."
-
-## 0H. 誓章在正审及中间聆讯的呈堂、盘问与时序倒排
-
-
-```mermaid
-flowchart TD
-    A0["聆讯或 return date<br/>核传票类别、法院 directions 及实际时间"]
-    A0 --> A1["双方送达<br/>O.32 r.3 一般留 2 clear days；O.14、O.29 另核期限"]
-    A1 --> A2["存档并签署<br/>完成 jurat、exhibit certificate 及 filing endorsement"]
-    A2 --> A3["复核证据与拟令<br/>标 sources and grounds、需要的 exhibits 及通知经过"]
-    A3 --> A4["锁定直接证人<br/>遇实质冲突时备 opposition、reply 与 cross-examination"]
-    A4 -.-> W[["逾期或选错程序 → §0J"]]
-```
-
-| 环节 | 实际操作 |
-| --- | --- |
-| 界定要件 | 列出要证明的事实、申请门槛、所需文件与聆讯日。 |
-| 识别证人 | 分配直接证人和经信息及确信作证的宣誓人。 |
-| 起草与组卷 | 写明来源，编 exhibits，核对原件及已入卷副本。 |
-| 签署及送达 | 独立监誓，完成 jurat 与证物证书，记录存档与送达。 |
-| 聆讯及补救 | 按指示交换 opposition / reply，备盘问及补正申请。 |
-
-> **Exam / Drafting Formulation:** "The Applicant relies on the affidavit of [name], filed and served on [date]."
-
-### 0H.1 文书包与聆讯前排期
-
-
-申请人将 summons、支持 affidavit 或 affirmation、exhibits、draft order、skeleton argument 和送达记录组成文书包。律师按聆讯日期核存档、双方送达和 opposition／reply 交换顺序。没有通知对方的申请应另备通知说明、不利事实、undertakings 和获令后的送达安排。律师先完成正文及证物核对，再安排独立监誓。
-
-### 0H.2 传票送达与 2 clear days（O.32 r.3）
-
-申请人以聆讯日期及法院方向倒算。O.32 r.3（传票送达）通常要求至少 2 clear days；计算依 O.3，短期内不计相应的周六、周日及公众假期，两端日期不算。无假期的周五聆讯，通常在周二完成送达；周二 10:00 是课堂倒排示例，不是所有传票的统一法定时点。证据的提交与送达须另核适用规则、PD 和方向；O.14、O.29 等有专门期限。时间不足时，申请人应请求 abridgment 或重排，不把对手同意当作法院已改期限。
-
-### 0H.3 誓章盘问传唤权（Cross-examination on Affidavit under O.38 r.2(3)）
-
-法院依 O.38 r.2(3) 可在中间申请命宣誓人出席 cross-examination。要求盘问的一方应说明争议的事实、其对裁定的重要性和单靠书面材料为何不足。宣誓人受命却不出席时，誓章未经 leave 不得使用；法院仍可按当事人所求及现有证据决定延期或处理申请。
-
-## 0I. 单方申请之充分坦诚披露与伪誓刑事责任（Cap. 200 / PD 11.1）
-
-### 0I.1 申请人或原告的准备与核对
-
-申请人先列法定要件，并把每项事实交给最清楚的证人证明。拟单方申请时，另列不利事实、可能抗辩、通知经过和 undertaking。
-
-### 0I.2 答辩人、被告与第三方的应对
-
-答辩人可逐项争执 sources、grounds、证物识别或材料权重；如有重大事实冲突，可说明为何须命宣誓人到庭盘问。
-
-### 0I.3 签署、送达或执行前的最终核对
-
-核抬头、编号、jurat、签署日期、监誓人身份及 exhibit certificate。对照实际法庭命令及记录核送达，并为需使用的文件保留原件。
-
-
-### 0I.4 单方申请之全盘坦白披露（Full and Frank Disclosure）
-
-在 without notice 申请中，申请人须向法院作 full and frank disclosure：列明重大不利材料、合理可预见的对方答辩及法源，并说明通知经过、所求命令的范围和 undertaking as to damages。律师主动核其合理可查的资料；发现遗漏后尽快更正。重大遗漏可使法院撤销命令、另定是否重批及处理 costs。（往届讲义对照）。 <small style="opacity: 0.55">〔OLD16 L109 "including those matters which are adverse"·往届仅参考〕〔P111 L125 "any facts known to the applicant which might lead the Court"〕〔OLD16 L283 "Any answer asserted by Defendant"·往届仅参考〕〔OLD16 L287 "The precise relief sought"·往届仅参考〕〔CAP16 L232 "is there any way for a third party to give a guarantee"〕</small>
-
-### 0I.5 剔除可耻与压迫性内容（O.41 r.6）
-
-法院可依 O.41 r.6（剔除不当内容）删除 scandalous、irrelevant 或 oppressive 的部分。起草人应把攻击性形容词改成可证明的事实；有争议的必要指控须注明来源。答辩人申请剔除时应指出段号与不当之处。 <small style="opacity: 0.55">〔R41 L58 "scandalous, irrelevant or otherwise oppressive"〕</small>
-
-### 0I.6 Perjury、虚假法定声明与律师责任
-
-[Cap. 200 s.31（perjury）](https://www.info.gov.hk/gia/general/202007/08/P2020070800565p.htm) 针对依法宣誓的证人在司法程序中故意作出重要且明知虚假或不信为真的陈述，循公诉定罪可处监禁七年及罚款。s.36 另处理不经宣誓而故意作出的重大虚假法定声明等；两条不能互换。律师不得协助客户提交明知不实的证据，发现错误应依法纠正。
-
-## 0J. 程序失误及其后果总表
-
-| # | 失误 | 后果及下一步 |
-| --- | --- | --- |
-| 1 | 中间申请转述未写 sources and grounds | 法院可不接纳该部分或降低权重；找直接证人或以补充誓章补足来源。 |
-| 2 | 由 O.41 r.8 禁止的人监誓 | 原件不符合要求，另找独立合资格人员重新宣誓，并按法院指示提交。 |
-| 3 | 仅宣誓人签 exhibit certificate | 由监誓人识别并签署证书；补正前不能用签名代替证物规则。 |
-| 4 | without notice 时遗漏重大材料 | 申请人及时披露并求方向；法院可撤销、决定是否重批并处理费用。 |
-| 5 | Jurat 与正文脱节或遗漏签署 | 在宣誓前一并组卷；形式问题按 r.4 求 leave，必要时重新宣誓。 |
-| 6 | 同一往来拆成许多证物或重复入卷 | 按日期合编并索引；准确指向已入卷文件，保留不重复的完整上下文。 |
-| 7 | 未给足适用通知期限 | 及时求 abridgment 或改期，法院可按所造成的浪费处理费用。 |
-| 8 | 受命盘问的宣誓人缺席 | 依 O.38 r.2(3)，未经 leave 不能用该誓章。 |
-| 9 | 签署后直接改正文 | 按 O.41 r.7 处理草签，实质新事实另作补充誓章。 |
-
-## 0K. SG 实务应用与导师口径
-
-### 0K.1 SG07（DCCJ1644/2026）：替代送达支持誓章起草（Andrew vs Henry）
-
-SG07 对应练习见下方。 ^co16-sg07-affirmation
-
-#### 1. 法律关系与核心争点拆解
-Henry 以独资经营者身份提出区院诉讼。申请替代送达时，他要证明普通方法已 impracticable，并说明拟用方式何以合理可能通知 Daniel。Andrew 的送达及查找记录支持第一个门槛；Henry 经手的交易及通信支持第二个门槛。
-
-#### 2. 答题/起草要件映射与操作落点
-
-Andrew 可就两次亲访、现场、查询及测试消息作证。若以五楼住户的说法证明无人住在天台，须按 O.41 r.5(2) 指出是何人、何时告知及为何相信。Henry 就交易、Daniel 给出的地址和账户、实际回复及相关文件作证，并援引 Andrew 已存档的 affirmation。将客户过往通信与送达员测试分开，明确哪些记录显示已读、仅显示送达或没有退件。按 PD 10.1 对应 exhibit 及证书；已入卷的相同文件用原编号。
-
-> **Exam / Drafting Formulation:** "I refer to the affirmation of Andrew Chan and rely on my own dealings with the Defendant to identify the proposed channels."
-
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
-- SG07 原任务书区分三项：审改 Tommy 的旧稿、准备替代送达申请的 Basic Structure、起草 Henry 支持誓章及 draft order。Henry 应引用 Andrew 已存档的亲历记录，同时以自己掌握的交易通信证明三个渠道与 Daniel 的联系；不把已读、已送达与未退件混写。 
-
-### 0K.2 SG08 Exercise 2：Rachel Lee 的 Mareva 支持誓章
-
-#### 1. 法律关系与核心争点拆解
-Glorious 的 General Manager Rachel Lee 拟以 affidavit 或 affirmation 支持冻结命令。审计列出三笔可疑付款：HK$56,000、HK$560,500、HK$1,510,500，共 HK$2,127,000；须区分对 Pang 的资金挪用主张、对 Chanton (HK) 的收款证据和两者各自的资产。Chanton (HK) 的银行为 Bank of East Asia；Pang 的工资账户在 Hong Kong SAR Bank。查册所示股本 HK$1 和 Pang 的董事及股东身份，不证明银行余额或单独证明 real risk of dissipation。 <small style="opacity: 0.55">〔AP8 L168 "the General Manager of Glorious Fine Wines Ltd"〕〔AP8 L306 "Bank: Bank of East Asia"〕〔AP8 L213 "Hong Kong SAR Bank"〕〔AP8 L465 "2,127,000"〕〔AP8 L421 "Its shareholder and director is George Pang"〕</small>
-
-#### 2. 答题/起草要件映射与操作落点
-
-本届要求一份文书、首页及四节正文：(1) good arguable case；(2) assets within the jurisdiction；(3) real risk of dissipation；(4) other requirements（含适用的 full and frank disclosure）及 conclusion／relief。把 Sample Basic Structure 的六步分配到这四节。Rachel 区分亲历与 Cherry、So 和审计师的材料；电邮、发票和付款证据分开认证，未取得的原件及资料用方括号。公司审计初估约 HK$20m 亏损，Rachel 同意的 HK$300,000 是预付 costs，不是经核实的 fortification。律师须核 undertaking as to damages 的权限与可兑现财力。第四节写出 balance of convenience、拟冻结上限及例外、通知情况及须通知或送达的两名被告和两家银行。原题不要求 exhibit cover sheets 或 backsheet。 <small style="opacity: 0.55">〔AP8 L82 "You are required to draft only 4 sections"〕〔AP8 L190 "on account of costs"〕〔AP8 L467 "trading at a substantial loss"〕〔CAP16 L232 "is there any way for a third party to give a guarantee"〕</small>
-
-> **Exam / Drafting Formulation:** "I believe the proposed order is necessary because [facts showing the risk of dissipation]."
-
-#### 3. 导师课堂口径与考场红线（Tutor's Takeaways）
-- **官方范文比对关键提示**：官方公布的 Sample Draft 强调两处重要得分点：① **Balance of convenience 必须作为独立门槛段落明确陈述**；② 结尾段**必须明确点名需送达命令的第三方银行**；缺少此两项将导致关键分值折损。
-
-## 1. 第一性原理
-
-| 问题 | 比较方法 |
-| --- | --- |
-| 谁承担程序选择的风险？ | 申请人先列法定要件，并把每项事实交给最清楚的证人证明。拟单方申请时，另列不利事实、可能抗辩、通知经过和 undertaking。 |
-| 哪项争议必须单独处理？ | 答辩人可逐项争执 sources、grounds、证物识别或材料权重；如有重大事实冲突，可说明为何须命宣誓人到庭盘问。 |
-| 法院怎样控制错误后果？ | 核抬头、编号、jurat、签署日期、监誓人身份及 exhibit certificate。对照实际法庭命令及记录核送达，并为需使用的文件保留原件。 |
-| 如何证明请求已经能够执行？ | 按指示交换 opposition / reply，备盘问及补正申请。 |
-
-## 2. 顺向推进
-
-| 步骤 | 参与者完成的工作 | 交接物 |
-| --- | --- | --- |
-| 确认目标 | 律师确定客户要取得的结果、期限及可用证据。 | 指示与程序记录 |
-| 界定要件 | 列出要证明的事实、申请门槛、所需文件与聆讯日。 | 事实与授权台账 |
-| 识别证人 | 分配直接证人和经信息及确信作证的宣誓人。 | 程序与文书清单 |
-| 起草与组卷 | 写明来源，编 exhibits，核对原件及已入卷副本。 | 草稿及源文件 |
-| 签署及送达 | 独立监誓，完成 jurat 与证物证书，记录存档与送达。 | 送达或提交凭证 |
-| 聆讯及补救 | 按指示交换 opposition / reply，备盘问及补正申请。 | 法庭指示或结果 |
-| 处理争议 | 当事人按法院方向回应不利证据或程序异议。 | 异议与回应记录 |
-| 完成交接 | 律师将实质结果及未履行项目转交下一阶段。 | 执行和补救记录 |
-
-## 3. 本届规则与操作边界
-
-| 客户所求 / 核心规则节点 | 与本卡主制度的区别及操作边界 |
-| --- | --- |
-| 以书面材料证明正审争点 | 律师先核 O.38 的证人证据方式及 Cap. 8 的 hearsay 规则；将支持中间申请的 O.41 r.5(2) 写法照搬到正审，不能替代对应方向。 |
-| 文件只用来证明曾发出通知 | 宣誓人说明文件证明发送或收到，而不是用其内容证明陈述为真。需要证明内容为真时另查来源、grounds 或直接证人。 |
-| 急需使用尚未存档的誓章原件 | 先查 O.41 r.10 的原件使用和事后存档；如问题是形式瑕疵，另按 r.4 求 leave；监誓人不合资格应重新签署。 |
-
-## 4. 办案流程控制与关键节点核查（Procedural Control & Case Verification）
-
-| 核对项 | 当事人如何核对 | 发现缺口后的行动 |
-| --- | --- | --- |
-| 界定要件 | 列出要证明的事实、申请门槛、所需文件与聆讯日。 | 申请人先列法定要件，并把每项事实交给最清楚的证人证明。拟单方申请时，另列不利事实、可能抗辩、通知经过和 undertaking。 |
-| 起草与组卷 | 写明来源，编 exhibits，核对原件及已入卷副本。 | 答辩人可逐项争执 sources、grounds、证物识别或材料权重；如有重大事实冲突，可说明为何须命宣誓人到庭盘问。 |
-| 聆讯及补救 | 按指示交换 opposition / reply，备盘问及补正申请。 | 核抬头、编号、jurat、签署日期、监誓人身份及 exhibit certificate。对照实际法庭命令及记录核送达，并为需使用的文件保留原件。 |
-
-## 5. 横向程序联动与机制衔接（Inter-Procedural Coordination & Interface）
-
-| 接口 | 两个程序如何衔接 |
-| --- | --- |
-| 送达与送达证明 | 发令前的 supporting affirmation 与获令后证明实际送达的 affirmation 各证明不同事实。 |
-| 证据与救济 | 先以每项测试倒推证据；用 draft order 限定禁止行为及程序。 |
-
-## 6. 目标倒推与实务应对策略（Goal-Driven Strategy & Strategic Remedies）
-
-| 客户目标 | 从目标倒推所需材料与行动 |
-| --- | --- |
-| 让法庭能用一份转述材料 | 说明原始陈述者、取得方式和相信依据；有直接证人时优先取证。 |
-| 在短时间内申请救济 | 从 hearing date 倒排、核免通知理由、备重大不利材料及可执行命令。 |
-
-###### 0D.1 传闻证据法定例外之两项绝对先决条件（O.41 r.5(2)）
-
-见 [现行章节](#0D.1%20Information%20or%20belief%EF%BC%9Asources%20and%20grounds%EF%BC%88O.41%20r.5%EF%BC%89)。
-
-###### 0F.2 形式瑕疵与法庭接纳裁量权（O.41 r.9 / r.4）
-
-见 [现行章节](#0F.2%20%E5%BD%A2%E5%BC%8F%E7%91%95%E7%96%B5%E3%80%81%E5%AD%98%E6%A1%A3%E4%B8%8E%E4%BD%BF%E7%94%A8%E5%8E%9F%E4%BB%B6%EF%BC%88O.41%20rr.4%E3%80%819%E2%80%9310%EF%BC%89)。
-
-###### 0F.3 利益冲突监誓之绝对禁止（O.41 r.8 铁律）
-
-见 [现行章节](#0F.3%20%E5%93%AA%E4%BA%9B%E4%BA%BA%E4%B8%8D%E8%83%BD%E4%B8%BB%E6%8C%81%E7%9B%91%E8%AA%93%EF%BC%88O.41%20r.8%EF%BC%89)。
-
-###### 0H.2 送达时效与两整天规则（2 Clear Days Rule under PD 5.3）
-
-见 [现行章节](#0H.2%20%E4%BC%A0%E7%A5%A8%E9%80%81%E8%BE%BE%E4%B8%8E%202%20clear%20days%EF%BC%88O.32%20r.3%EF%BC%89)。
-
-###### 0K.2 SG08（Assignment 3）：Glorious Fine Wines v Pang 资产冻结令支持誓章起草
-
-见 [现行章节](#0K.2%20SG08%20Exercise%202%EF%BC%9ARachel%20Lee%20%E7%9A%84%20Mareva%20%E6%94%AF%E6%8C%81%E8%AA%93%E7%AB%A0)。
-
-###### 0I.2 剔除可耻与压迫性内容（O.41 r.6）
-
-见 [现行章节](#0I.5%20%E5%89%94%E9%99%A4%E5%8F%AF%E8%80%BB%E4%B8%8E%E5%8E%8B%E8%BF%AB%E6%80%A7%E5%86%85%E5%AE%B9%EF%BC%88O.41%20r.6%EF%BC%89)。
-
-###### 0I.1 单方申请之全盘坦白披露（Full and Frank Disclosure）
-
-见 [现行章节](#0I.4%20%E5%8D%95%E6%96%B9%E7%94%B3%E8%AF%B7%E4%B9%8B%E5%85%A8%E7%9B%98%E5%9D%A6%E7%99%BD%E6%8A%AB%E9%9C%B2%EF%BC%88Full%20and%20Frank%20Disclosure%EF%BC%89)。
-
-###### 0I. 单方申请之最高诚信披露与伪誓刑事责任（Cap. 200 / PD 11.1）
-
-见 [现行章节](#0I.%20%E5%8D%95%E6%96%B9%E7%94%B3%E8%AF%B7%E4%B9%8B%E5%85%85%E5%88%86%E5%9D%A6%E8%AF%9A%E6%8A%AB%E9%9C%B2%E4%B8%8E%E4%BC%AA%E8%AA%93%E5%88%91%E4%BA%8B%E8%B4%A3%E4%BB%BB%EF%BC%88Cap.%20200%20/%20PD%2011.1%EF%BC%89)。
-
-###### 2026-11-02 SG07：三层证据与文书执行
-
-见 [现行章节](#^co16-sg07-affirmation)。
-
-###### 1. 先选证人及证据路径
-
-见 [现行章节](#0B.2%20%E5%AE%A3%E8%AA%93%E4%BA%BA%EF%BC%88Deponent%EF%BC%89%E7%9A%84%E9%80%89%E6%8B%A9%E5%8E%9F%E5%88%99%E4%B8%8E%E8%AF%81%E6%8D%AE%E8%B7%AF%E5%BE%84%E5%88%86%E6%B5%81)。
-
-###### 5. Ex parte专用的额外责任
-
-见 [现行章节](#0I.4%20%E5%8D%95%E6%96%B9%E7%94%B3%E8%AF%B7%E4%B9%8B%E5%85%A8%E7%9B%98%E5%9D%A6%E7%99%BD%E6%8A%AB%E9%9C%B2%EF%BC%88Full%20and%20Frank%20Disclosure%EF%BC%89)。
-
-###### 0H.1 誓章呈堂送达、传票推进与交叉盘问倒排时序图
-
-见 [现行章节](#0H.1%20%E6%96%87%E4%B9%A6%E5%8C%85%E4%B8%8E%E8%81%86%E8%AE%AF%E5%89%8D%E6%8E%92%E6%9C%9F)。
-
-<!-- === AUDIT_ZONE_START (DO NOT SEND BELOW THIS LINE TO GPT) === -->
-> [!abstract]- 审计留痕：材料矩阵、待核事项与历史修订记录
+<!-- BEGIN:open -->
+- [x] 证物证书签署主体核验：依据 RHC O.41 r.11(2) 定本，确认为 Commissioner for Oaths 亲笔签署，早期旧辅导资料中「deponent 自签」之表述已被正文正式勘误澄清。
+- [x] SG08 范文比对结论：已逐页比对官方公布的 1 页基础骨架范文，六步法门槛及结尾点名第三方银行要求已全面吸收并同步至 §0K.2。
+- [ ] **O-16-1｜证物证明书由谁签：讲义与规则冲突**：本届讲义（CL16 第139段）仍写“证物须由宣誓人的证明书识别（O.41 r.11）”；规则 r.11(2) 是监誓人的证明书，讲师字幕亦说证物页由主持宣誓的律师签署。本卡按规则写。
+- [ ] **O-16-2｜jurat 不得单独一页**：讲义（第102段）引 HK Civil Procedure 2026 Commentary 41/1/9，并说近期判例似乎显示此注释未必仍有效、属未定领域，但没有点名判例；讲师课上只说“这是良好做法”。库内无出处，按用户决定不另行检索。
+- [ ] **O-16-3｜inter partes 申请有无坦白披露责任**：讲师说 inter partes 中间申请没有同等的全面坦白披露责任（字幕 L213–215），讲义未处理；仍须不误导法院（讲义第61段）。
+- [ ] **O-16-4｜讲义版本**：页眉仍印“CIVIL LITIGATION 2025-2026”，P43 残留“Large Group 8: Discovery”，但日期为 2026-11-03／04；与往届 md 比对，214 段中 32 段新增或改写（含 A1 v R1、开头与 jurat 样式、知识声明例句、案例问题）。
+- [x] **O-16-5｜盘点更正**：第一步盘点表记 LG16“无本届字幕”有误——`LG16 PT 2026-11-03.md` 一直在库并已于 11-09 回流。
+- [ ] **O-16-6｜O.41 r.8 互助安排转写矛盾**：SG07 黄色块写实务上律所之间常有互助安排，同段录音转写为 don't have friendly arrangements，块内已标疑为误转或口误。本卡不把互助写成通则。〔SG7E1 L20 "don't have friendly arrangements"〕
+- [ ] **O-16-7｜“只起草四段”**：书面 Activity Plan 要求首页加四节，不交证物封面和背页；SG08 口头整理称考试里只写四段会导致誓章不完整。飞书转写质量差，黄色块非逐字。两说并列，口头例子不推翻书面作业。〔SG8AFF L49 "you need to draft everything"〕〔AP8 L82 "You are required to draft only 4 sections"〕
+- [ ] **O-16-8｜MKY 样本 jurat**：标题为 affirmation，jurat 印 Sworn。2026-11-25 论坛摘要写 jurat 应为 Affirmed。档案把 Liu Shan 标成 student、official 为 false；此人即讲师 Sam Liu。档案未抄全文。〔MAIL25 L32 "in the jurat. Thanks"〕
+- [ ] **O-16-9｜SG08 通知方式**：书面 Exercise 1 写 ex parte on notice；口头整理称通知会导致立即处置资产，因而典型不通知。转写断续，不合并。〔SG8E1 L25 "ex parte on notice Mareva"〕〔SG8E1 L19 "immediately dispose of the assets"〕
+<!-- END:open -->
 > 
-> **本轮修订**：依据同一体例重整导航、正文、后果表与 SG 应用；同一规则以已核法源为准，原有出处标签保留。
+
+> **2026-12-09 审计修正（独立只读审计后由编排者修正，审计报告见 _workspace/backup-2026-12-09-civil-condensation-rebuild/audits/）。** SG8BS L23→L21（Balance of conveniens 位于 Step 4 行）。
 > 
-> ### 1. 底层材料矩阵与核验状态
-> 
-> | 材料代码 | 对应文件与卷册 | 取得与校核日期 | 现行状态与处理结论 |
-> |---|---|---|---|
-> | OLD16 | `04 Base Lectures/[LG16] Drafting Affidavits/LG16 Drafting Afidavits Lecture Outline.md` | 2026-10-23 | 往届完整讲义与起草指南；段落倒推、证物编号及瑕疵补正规程已全要素吸纳并标明往届出处。 |
-> | RHC O41 | 司法机构公开定本再刊 `RHC O41.md` | 2026-10-23 | 确认 r.1 形式规范、r.5(2) 传闻例外、r.7 修改草签、r.8 利益冲突禁令、r.9 瑕疵裁量、r.11 证物证书及 r.12 域外公证。 |
-> | RDC O41 | 司法机构公开定本再刊 `RDC O41.md` | 2026-11-02 | 确认区域法院规则 O.41 与高等法院规则在传闻例外、证物证书及执行禁令上高度一致。 |
-> | PD 10.1 | 司法机构实务指示 `PD10.1 - Readable Text.md` | 2026-11-02 | 确认誓章右上角背书区格式（PD 10.1）、证物编号前缀规则与书信整编标准。 |
-> | AP7 | `04 Base Lectures/00 This Year Moodle 2026-27/.../1. SG7 Activity Plan.md` | 2026-10-29 | 本届 SG07 题面；DCCJ 1644/2026 替代送达案情与 Andrew/Henry 双证人证据链。 |
-> | CAP16 | `Panopto Captions (local export)/LG16 PT 2026-11-03.md` | 2026-11-09 | 867 条本届实录字幕整份消化，传闻来源切分、书信合编与单方披露口径回流至各深节。 |
-> | SG08 Sample | `Sample Drafts/3. SG8 Sample Basic Structure.pdf` | 2026-11-13 | 本届官方范文对照件；核定 Rachel Lee 誓章六步架构、Balance of convenience 独立要件与第三方银行列明要求。 |
-> 
-> ### 2. 开放性核查项（Open Items）
-> 
-> <!-- BEGIN:open -->
-> - [x] 证物证书签署主体核验：依据 RHC O.41 r.11(2) 定本，确认为 Commissioner for Oaths 亲笔签署，早期旧辅导资料中「deponent 自签」之表述已被正文正式勘误澄清。
-> - [x] SG08 范文比对结论：已逐页比对官方公布的 1 页基础骨架范文，六步法门槛及结尾点名第三方银行要求已全面吸收并同步至 §0K.2。
-> <!-- END:open -->
-> 
-> ### 3. 历史修订留痕（Revision Log）
-> 
-> - **2026-10-23**：初建预装配卡片，依据规则文本与往届起草指南确立框架，纠正 O.41 r.5 概括过宽及证物证书主体历史错误。
-> - **2026-10-29 / 11-02**：融入本届 SG07 替代送达案情（DCCJ 1644/2026），建立 Andrew 与 Henry 的双层证据分工模型。
-> - **2026-11-09**：吸收 LG16 PT 3 Nov 2026 实录字幕（867条），补强传闻来源切分及第三方保证等课堂实务口径。
-> - **2026-11-13**：全卡依 CO13 架构重构。吸收 SG08 官方 Sample Basic Structure 范文精粹；配置标准双图（地图决策树 + 呈堂送达时序图）；规范化三段式 §0K；确立物理审计截断与折叠。全部 33 项原有有效引注 100% 零损耗保留。
-> 
+
+> [!note]- 旧节号跳转记录（2026-12-13 移出正文；原链入已改指现行章节）
+>
+> - 1. 先选证人及证据路径 → 3. 形式
+> - 5. Ex parte专用的额外责任 → 7. 存档、送达与盘问
+> - 0H.1 誓章呈堂送达、传票推进与交叉盘问倒排时序图 → 8. 后果链总表
+> - 2026-11-02 SG07：三层证据与文书执行 → 10. 本届课表定位
+
+> [!note]- 2026-12-13 结构与用语整理（修订记录）
+>
+> - 正文残留的框架词与压缩标签（闸门、暗礁、断点、回数、熔入、回流、主述、落点、接口、红线等）按语境改写；「口径」按语境改为「讲法」「做法」「写法」「说法」或「同一标准」。
+> - 各节导语中的「此时案件处在什么状态？／本制度在干嘛？／和谁区分？」改为「所处阶段／本节内容／易混淆的程序」。
+> - 旧节号跳转标题（######）移出正文，链入改指现行章节，对照见上方「旧节号跳转记录」（如有）。
+> - 正文「§0C」式内部编号改为写出节名的链接；指向主规范或其他文件的编号保留原样。
+> - 标题改名、行号变动后，全库锚点与引注行号已同步；改前版本见 `_workspace/backup-2026-12-13-institutions/`。
+> - 复查后修改（2026-12-13）：本卡地图后新增「考试用法」节（本卡章节 → EX01-K 子题；起草相关卡另列 EX01-D／EX02-D 文书节）；「核心参数」等原标「待核」的规则行补上 RHC 原文或本届讲义出处，库内无出处者改标「待外部核实」。
+> - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。

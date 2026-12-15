@@ -25,6 +25,13 @@ export default defineConfig({
 			],
 			head: [
 				{
+					tag: 'script',
+					attrs: {
+						src: '/pcll-litigation-cards/scripts/download-pdf.js',
+						defer: true,
+					},
+				},
+				{
 					tag: 'link',
 					attrs: {
 						rel: 'preconnect',
@@ -603,6 +610,34 @@ export default defineConfig({
 						{ label: 'CO17 · 讼费、评定与核费', slug: 'institutions/co17-costs-taxation' },
 						{ label: 'CO18 · 判决执行与资产追回', slug: 'institutions/co18-judgment-enforcement' },
 						{ label: 'CO19 · 民事上诉、许可与暂缓执行', slug: 'institutions/co19-civil-appeals' },
+					],
+				},
+				{
+					label: '📄 文书起草层 (Documents 01–11)',
+					items: [
+						{ label: 'D01 · Statement of Claim 申索陈述书', slug: 'documents/01-statement-of-claim' },
+						{ label: 'D02 · Affidavit/Affirmation 通用标准', slug: 'documents/02-affidavit-common-standard' },
+						{ label: 'D03 · Affirmation of Service 送达誓章', slug: 'documents/03-affirmation-of-service' },
+						{ label: 'D04 · 替代送达申请誓章', slug: 'documents/04-affidavit-substituted-service' },
+						{ label: 'D05 · 域外送达许可誓章（O.11）', slug: 'documents/05-affidavit-service-out-jurisdiction' },
+						{ label: 'D06 · Mareva 禁制令支持誓章', slug: 'documents/06-affidavit-mareva-injunction' },
+						{ label: 'D07 · 撤销缺席判决誓章', slug: 'documents/07-affidavit-set-aside-default' },
+						{ label: 'D08 · 第三债务人命令誓章', slug: 'documents/08-affirmation-garnishee-order' },
+						{ label: 'D09 · 押记令誓章', slug: 'documents/09-affirmation-charging-order' },
+						{ label: 'D10 · 疏忽案申索陈述书', slug: 'documents/10-statement-of-claim-negligence' },
+						{ label: 'D11 · Knowledge 卷作答标准', slug: 'documents/11-knowledge-paper-answers' },
+					],
+				},
+				{
+					label: '🎯 考试答题引擎 (Exam)',
+					items: [
+						{ label: 'EX · 考试引擎层总览', slug: 'exam' },
+						{ label: 'EX01-D · Drafting 规则', slug: 'exam/ex01-d-drafting-rules' },
+						{ label: 'EX01-K · Knowledge 规则', slug: 'exam/ex01-k-knowledge-rules' },
+						{ label: 'EX02-D · Drafting 模板', slug: 'exam/ex02-d-drafting-templates' },
+						{ label: 'EX02-K · Knowledge 模板', slug: 'exam/ex02-k-knowledge-templates' },
+						{ label: 'EX-D · Drafting 往届实作', slug: 'exam/drafting-worked-papers' },
+						{ label: 'EX-K · Knowledge 往届实作', slug: 'exam/knowledge-worked-papers' },
 					],
 				},
 			],
