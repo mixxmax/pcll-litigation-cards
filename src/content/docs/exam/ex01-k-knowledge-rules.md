@@ -13,7 +13,166 @@ EX02-K 模板
 
 **说明**：按程序主题分节（A 至 M），共 102 个子题。每个子题下的内容由脚本从对应制度卡的「答题块」汇编而来（标有「勿在此处修改」），包括题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法和连带考点；修改时只改制度卡中的答题块，再运行 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py`。本文件手写的部分是目录、按客户目标查程序（逆向索引）、常见组合、各主题规则总览、各子题的情形区分和文末附录。一问多点时，先按 EX02-K「第一步　拆点」把小问拆成问点，再用本文件的「常见组合」表和各答题块的「连带考点」找齐所需子题。
 
-**目录**：[常见组合](#常见组合一问多点时按此查) · [按客户目标查程序](#按客户目标查程序逆向索引) · [A　接案、时效与诉前](#a接案时效与诉前) · [B　令状、送达与管辖](#b令状送达与管辖) · [C　诉答、追加与修订](#c诉答追加与修订) · [D　审前取判与临付](#d审前取判与临付) · [E　中间申请及命令](#e中间申请及命令) · [F　披露与证据](#f披露与证据) · [G　案管、违令与审讯](#g案管违令与审讯) · [H　禁令与财产保全](#h禁令与财产保全) · [I　和解、付款与撤诉](#i和解付款与撤诉) · [J　讼费与评税](#j讼费与评税) · [L　执行及回收](#l执行及回收) · [M　上诉及暂缓](#m上诉及暂缓) · [附　往届与本届口径冲突、易错](#附往届与本届口径冲突易错选路知识卷)
+**目录**：[题面关键词索引](#题面关键词索引) · [常见组合](#常见组合一问多点时按此查) · [按客户目标查程序](#按客户目标查程序逆向索引) · [A　接案、时效与诉前](#a接案时效与诉前) · [B　令状、送达与管辖](#b令状送达与管辖) · [C　诉答、追加与修订](#c诉答追加与修订) · [D　审前取判与临付](#d审前取判与临付) · [E　中间申请及命令](#e中间申请及命令) · [F　披露与证据](#f披露与证据) · [G　案管、违令与审讯](#g案管违令与审讯) · [H　禁令与财产保全](#h禁令与财产保全) · [I　和解、付款与撤诉](#i和解付款与撤诉) · [J　讼费与评税](#j讼费与评税) · [L　执行及回收](#l执行及回收) · [M　上诉及暂缓](#m上诉及暂缓) · [附　往届与本届口径冲突、易错](#附往届与本届口径冲突易错选路知识卷)
+
+## 题面关键词索引
+
+读题后，先用题目中的事实词在下表找到子题编号，再翻到该子题。一个小问出现几组关键词，就分别找几个子题。
+
+**接案与诉前**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 商号、集团、董事、合伙人，谁是原告或被告 | [A1](#a1-诉权与法院) |
+| 时效、违约日与发现损失日不同 | [A2](#a2-时效与保护性令状) · [A3](#a3-潜在损害与迟知) |
+| 人身伤害、死亡、未成年人、精神上无行为能力人 | [A4](#a4-人伤死亡与未成年) · [B3](#b3-对公司合伙海外公司与无行为能力人送达) · [A7](#a7-未成年人和解) |
+| 诉前信、LBA、调解 | [A5](#a5-诉前信与调解) |
+| 法援、无力负担讼费、讼费预估 | [A6](#a6-费用与诉讼资格) |
+| 未成年人或无行为能力人和解 | [A7](#a7-未成年人和解) |
+
+**送达与认收**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 令状快满一年、续期 | [B1](#b1-令状有效期与续期) |
+| 挂号信、投入信箱、实际收件日 | [B2](#b2-对个人送达的方式) · [B4](#b4-推定送达日与反证) |
+| 有限公司、注册办事处、合伙商号、海外公司 | [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
+| 找不到被告、仍用电话或电邮联络 | [B5](#b5-替代送达) |
+| 被告在境外、内地公司、追加外地当事人 | [B6](#b6-境外送达) |
+| 管辖权异议、仲裁条款、认收是否等于服从管辖 | [B7](#b7-认收送达与管辖权异议) |
+| within、after、before、clear days、公众假期、八月 | [B8](#b8-期限计算) |
+| 被告称未收到令状、送达瑕疵 | [B9](#b9-送达不当的后果) · [D3](#d3-撤销缺席判决) |
+
+**诉答**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| SoC、Defence、Reply 的期限，诉答关闭 | [C1](#c1-诉答期限与关闭) |
+| 是否须交 Reply | [C2](#c2-逐段回应与-reply) |
+| 抵销、反申索 | [C3](#c3-抵销与反申索) |
+| 制造商、分包商、检验机构、共同侵权人 | [C4](#c4-第三方与分担) · [C9](#c9-直接被告与第三方) |
+| 第三方通知、第三方是否出庭 | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| 详情不足、欺诈未详述 | [C5](#c5-详情与剔除) |
+| 修改诉状、时效届满后修改、加当事人 | [C6](#c6-修改与过时效) |
+| 剔除诉状、滥用程序 | [C7](#c7-剔除与滥用) |
+| 当事人名称或地址写错、认收误勾 | [C8](#c8-改令状与改认收) |
+
+**审前取判**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 不认收、交回不拟抗辩的认收书 | [D1](#d1-未认收与不拟抗辩) |
+| 逾期不交 Defence | [D2](#d2-未交-defence) |
+| 撤销缺席判决、真实抗辩 | [D3](#d3-撤销缺席判决) |
+| Form 16、16A、16C，承认欠款、分期 | [D4](#d4-正式承认与分期) · [D9](#d9-认责失权与重新报价) |
+| 在函件或诉状中承认事实 | [D5](#d5-承认事实直接入判) |
+| 简易判决、O.14、没有真实抗辩 | [D6](#d6-简易判决入口) · [D7](#d7-抵御-o14) |
+| 中期付款、急需现金 | [D8](#d8-中期付款) |
+| 有条件许可、付款入庭作为条件 | [D10](#d10-诉状本身残缺与有条件许可) |
+
+**中间申请**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 传票、聆讯日、clear days | [E1](#e1-普通传票与排期) |
+| 讼费担保、原告在海外或是空壳公司 | [E2](#e2-讼费担保) |
+| 同意令、Tomlin 命令、和解条款 | [E3](#e3-命令和解及执行措辞) |
+
+**披露与证据**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 几份文件应否披露、列在哪一栏 | [F0](#f0-先认文件类型披露题入口) |
+| 文件已销毁或遗失、补充清单 | [F1](#f1-自动披露与遗失) |
+| 律师信、法律意见、without prejudice、内部调查 | [F2](#f2-保密与法律特权) |
+| 想把披露文件外传或用于别的程序 | [F3](#f3-检视真实性及使用) |
+| 对方漏列文件、特定披露 | [F4](#f4-特定披露) |
+| 银行或第三方持有资料、诉前披露 | [F5](#f5-第三方资料) |
+| 质问、interrogatories | [F6](#f6-质问与不遵从) |
+| 新证人、传闻证据 | [F7](#f7-新证人与传闻) |
+| 专家、单一共同专家、第二意见 | [F8](#f8-专家与第二意见) |
+| 对方整份清单不可靠 | [F9](#f9-清单不全与宣誓核实) |
+| 证人不愿作证、下落不明、subpoena | [F10](#f10-证人不愿作证) |
+| 文件被指伪造、真实性 | [F11](#f11-争议文件真伪) |
+| 证人在境外或长期不在港 | [F12](#f12-证人在境外) |
+
+**案件管理与审讯**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 排期问卷、CMS | [G1](#g1-诉答关闭至-cms) |
+| 调解 | [G2](#g2-调解与早期和解) |
+| 延期、里程碑日期 | [G3](#g3-普通延期与里程碑) |
+| unless order、逾期即剔除、宽免制裁 | [G4](#g4-unless-order-与宽免) |
+| CMC、律师未出庭 | [G5](#g5-cmc-与缺席) |
+| PTR、审讯文件册 | [G6](#g6-ptr-与审讯文件) |
+| 正审、一方缺席 | [G7](#g7-正审与缺席) |
+| 审讯超时、证人重复 | [G8](#g8-把审讯控制在估时内) |
+| 列出认收后至审讯的全部步骤 | [G9](#g9-认收之后到审讯的全部步骤) |
+
+**临时救济**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 停止侵权、维持现状 | [H1](#h1-禁止性临时禁令) |
+| 强制令、拆除、恢复原状 | [H2](#h2-强制令与实质终局) |
+| 情况紧急、单方申请、通知 | [H3](#h3-通知法院与聆讯) |
+| 申请人隐瞒或漏报重要事实 | [H4](#h4-充分披露与撤令) |
+| 赔偿承诺、财力、强化担保 | [H5](#h5-赔偿承诺与强化) |
+| 转移资产、清空账户、Mareva | [H6](#h6-mareva-冻结) |
+| 追踪被骗款项、所有权禁制令 | [H7](#h7-财产权收款公司与银行) |
+| 银行未获通知、冻结后取款 | [H8](#h8-令后转账与藐视) |
+| 证据可能被毁、搜查令 | [H9](#h9-search-order-与保全) |
+| 解除或变更冻结令、生活费、复讯指示的期限 | [H10](#h10-冻结解除及判后追收) |
+| 资产在海外、全球冻结 | [H11](#h11-境外冻结与资产披露) |
+
+**和解**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| without prejudice、Calderbank | [I1](#i1-和解通信) · [I6](#i6-calderbank-与正式制度) |
+| 正式要约、付款入法院、Form 23 | [I2](#i2-正式要约与付款) |
+| 逾期接受要约或付款 | [I3](#i3-接受撤回及提款) |
+| 判决与付款比较、利息 | [I4](#i4-被告付款与判决) · [I8](#i8-连续报价计算) |
+| 原告的要约 | [I5](#i5-原告要约与平局) |
+| 撤诉、撤去一名被告 | [I7](#i7-撤诉与重诉) |
+
+**讼费**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 各有胜负、真正胜方 | [J1](#j1-谁是真正胜方) |
+| costs in the cause 等讼费命令用语 | [J2](#j2-中间费用词义) |
+| indemnity、即时评定、取回中间申请讼费 | [J3](#j3-讼费基础及即时评定) · [J7](#j7-费用获判评定与支付) |
+| 评税、讼费单 | [J4](#j4-正式评税与复核) |
+| O.62A 评税要约 | [J5](#j5-评税要约与净额) |
+| 非当事人讼费、律师浪费讼费 | [J6](#j6-非当事人与律师责任) |
+
+**执行**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 不知道债务人有什么财产、问询 | [L1](#l1-判后资产与问询) |
+| 店内货物、车辆、机器 | [L2](#l2-扣押动产) |
+| 银行存款、第三人欠债务人的钱 | [L3](#l3-银行扣债) |
+| 物业、股份、按揭、联权共有、婚姻居所 | [L4](#l4-押记与出售) |
+| 合伙经营的铺位或合伙财产 | [L4](#l4-押记与出售) · [L2](#l2-扣押动产) |
+| 多种执行手段、资产不足 | [L5](#l5-收款策略与竞合) |
+| 外国分行存款、清盘 | [L6](#l6-境外存款与集体清偿) |
+
+**上诉**
+
+| 题面关键词 | 子题 |
+| --- | --- |
+| 聆案官（Master）的决定 | [M1](#m1-聆案官上诉) |
+| 原讼法庭法官或区域法院的决定 | [M2](#m2-cfi-法官与区院上诉) |
+| 许可门槛、事实认定 | [M3](#m3-许可事实与裁量) |
+| 上诉时发现新证据或新论点 | [M4](#m4-新证据与新论点) |
+| 暂缓执行、逾期上诉 | [M5](#m5-stay-与逾期) |
+| 终审法院、被上诉人另争理由 | [M6](#m6-被上诉人与终审法院) |
+| 上诉讼费担保 | [M7](#m7-上诉讼费担保) |
+| 宣判后命令尚未盖印 | [M8](#m8-宣判后未盖印) |
+| 获准许可后至上诉聆讯的步骤 | [M9](#m9-许可之后的上诉程序) |
 
 ## 按客户目标查程序（逆向索引）
 
@@ -23,7 +182,7 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 尽快追回欠款、先给对方压力 | 先发诉前信并给合理期限；对方仍不付，按金额选法院发令状；有承认或无可争辩的抗辩时走缺席判决、承认或简易判决 <small style="opacity: 0.55">〔CO01 L57 "**LBA 起草与发出**"〕〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [A5](#a5-诉前信与调解) · [A1](#a1-诉权与法院) · [D1](#d1-未认收与不拟抗辩) · [D4](#d4-正式承认与分期) · [D6](#d6-简易判决入口) |
+| 尽快追回欠款、先给对方压力 | 先发诉前信并给合理期限；对方仍不付，按金额选法院发令状；有承认或无可争辩的抗辩时走缺席判决、承认或简易判决 <small style="opacity: 0.55">〔CO01 L57 "**LBA 起草与发出**"〕〔CO06 L1592 "原告尽快取得可执行判决"〕</small> | [A5](#a5-诉前信与调解) · [A1](#a1-诉权与法院) · [D1](#d1-未认收与不拟抗辩) · [D4](#d4-正式承认与分期) · [D6](#d6-简易判决入口) |
 | 时效快到期，来不及准备 | 先发保护性令状停止时效；令状 12 个月内送达，送达时钟独立起算 <small style="opacity: 0.55">〔CO01 L311 "**保护性令状 ↔ 送达时钟独立起算**"〕</small> | [A2](#a2-时效与保护性令状) · [B1](#b1-令状有效期与续期) |
 | 担心发诉前信会让对方转移资产 | 不先发信，直接考虑单方 Mareva 或专有禁制令 <small style="opacity: 0.55">〔CO01 L319 "**LBA → 保全（LG13）**"〕</small> | [H6](#h6-mareva-冻结) · [H7](#h7-财产权收款公司与银行) · [A5](#a5-诉前信与调解) |
 | 起诉前就要拿到对方或第三方的文件 | 依 HCO s.41／s.42 申请诉前披露；第三方参与了不法行为的，考虑 Norwich Pharmacal <small style="opacity: 0.55">〔CO08 L61 "**诉前／第三方披露**"〕</small> | [F5](#f5-第三方资料) |
@@ -32,7 +191,7 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 找不到被告，令状送不出去 | 先查册、多次到访并记录；仍不可行，依 O.65 r.4 申请替代送达；令状将过期的申请续期 <small style="opacity: 0.55">〔CO06 L1594 "原告发现拟依赖的送达有瑕疵"〕</small> | [B2](#b2-对个人送达的方式) · [B5](#b5-替代送达) · [B1](#b1-令状有效期与续期) |
+| 找不到被告，令状送不出去 | 先查册、多次到访并记录；仍不可行，依 O.65 r.4 申请替代送达；令状将过期的申请续期 <small style="opacity: 0.55">〔CO06 L1597 "原告发现拟依赖的送达有瑕疵"〕</small> | [B2](#b2-对个人送达的方式) · [B5](#b5-替代送达) · [B1](#b1-令状有效期与续期) |
 | 被告在境外 | 依 O.11 申请许可在境外送达，按目的地选执行途径 <small style="opacity: 0.55">〔O11 L16 "service of a writ out of the jurisdiction is permissible with the leave of the Court"〕</small> | [B6](#b6-境外送达) |
 | 作为被告，不想在香港应讼 | 认收时表明只就管辖权抗辩，在抗辩书期限内依 O.12 r.8 申请撤销送达或搁置 <small style="opacity: 0.55">〔O12 L77 "wishes to dispute the jurisdiction of the court"〕</small> | [B7](#b7-认收送达与管辖权异议) |
 
@@ -40,20 +199,21 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 被告不应讼，想尽快入判 | 核实送达有效、期限已过，按 O.13 或 O.19 申请缺席判决 <small style="opacity: 0.55">〔CO06 L1593 "原告在 Defence 逾期后入判"〕</small> | [D1](#d1-未认收与不拟抗辩) · [D2](#d2-未交-defence) |
-| 被告的抗辩明显站不住 | 依 O.14 申请简易判决；被告须以誓章显示有可争辩的抗辩 <small style="opacity: 0.55">〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [D6](#d6-简易判决入口) · [D7](#d7-抵御-o14) |
-| 审讯前先拿到部分款项 | 依 O.29 r.11 申请中期付款 <small style="opacity: 0.55">〔CO06 L1595 "原告先取得部分款项"〕〔CO13 L1478 "在最终赔偿前取得可用资金"〕</small> | [D8](#d8-中期付款) |
-| 作为被告，承认欠款但想分期 | 在抗辩期限内以 Form 16／16C 承认并提出分期 <small style="opacity: 0.55">〔CO06 L1591 "被告承认欠款并请求分期"〕</small> | [D4](#d4-正式承认与分期) |
-| 作为被告，想撤销已入的缺席判决 | 先核送达：不规则的作为权利撤销；规则取得的，须解释未应诉并显示有理据的抗辩 <small style="opacity: 0.55">〔CO06 L1592 "被告撤销已入缺席判决"〕</small> | [D3](#d3-撤销缺席判决) · [B9](#b9-送达不当的后果) |
-| 作为被告，想保住审讯机会、反对简易判决 | 按排期提交反对誓章，以同期文件和具体争议显示真诚抗辩；条件过高时提出无力缴付的证据 <small style="opacity: 0.55">〔CO06 L1590 "被告保住实体审讯机会"〕〔CO06 L1596 "被告反对过高的 conditional leave 条件"〕</small> | [D7](#d7-抵御-o14) · [D10](#d10-诉状本身残缺与有条件许可) |
+| 被告不应讼，想尽快入判 | 核实送达有效、期限已过，按 O.13 或 O.19 申请缺席判决 <small style="opacity: 0.55">〔CO06 L1596 "原告在 Defence 逾期后入判"〕</small> | [D1](#d1-未认收与不拟抗辩) · [D2](#d2-未交-defence) |
+| 被告的抗辩明显站不住 | 依 O.14 申请简易判决；被告须以誓章显示有可争辩的抗辩 <small style="opacity: 0.55">〔CO06 L1592 "原告尽快取得可执行判决"〕</small> | [D6](#d6-简易判决入口) · [D7](#d7-抵御-o14) |
+| 审讯前先拿到部分款项 | 依 O.29 r.11 申请中期付款 <small style="opacity: 0.55">〔CO06 L1598 "原告先取得部分款项"〕〔CO13 L1478 "在最终赔偿前取得可用资金"〕</small> | [D8](#d8-中期付款) |
+| 作为被告，承认欠款但想分期 | 在抗辩期限内以 Form 16／16C 承认并提出分期 <small style="opacity: 0.55">〔CO06 L1594 "被告承认欠款并请求分期"〕</small> | [D4](#d4-正式承认与分期) |
+| 作为被告，想撤销已入的缺席判决 | 先核送达：不规则的作为权利撤销；规则取得的，须解释未应诉并显示有理据的抗辩 <small style="opacity: 0.55">〔CO06 L1595 "被告撤销已入缺席判决"〕</small> | [D3](#d3-撤销缺席判决) · [B9](#b9-送达不当的后果) |
+| 作为被告，想保住审讯机会、反对简易判决 | 按排期提交反对誓章，以同期文件和具体争议显示真诚抗辩；条件过高时提出无力缴付的证据 <small style="opacity: 0.55">〔CO06 L1593 "被告保住实体审讯机会"〕〔CO06 L1599 "被告反对过高的 conditional leave 条件"〕</small> | [D7](#d7-抵御-o14) · [D10](#d10-诉状本身残缺与有条件许可) |
 
 ### 诉答阶段
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 被告要抵减原告的获判金额 | 以 set-off 抗辩（O.18 r.17） <small style="opacity: 0.55">〔CO04 L1640 "抵减P获判金额"〕</small> | [C3](#c3-抵销与反申索) |
-| 被告要原告付回款项 | 在抗辩书中加入反申索（O.15 r.2） <small style="opacity: 0.55">〔CO04 L1641 "收回未付price"〕</small> | [C3](#c3-抵销与反申索) |
-| 被告要第三人承担责任 | 发第三方通知（O.16 r.1），抗辩书送达后须许可 <small style="opacity: 0.55">〔CO04 L1642 "向supplier追偿"〕</small> | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| 被告要抵减原告的获判金额 | 以 set-off 抗辩（O.18 r.17） <small style="opacity: 0.55">〔CO04 L1643 "抵减P获判金额"〕</small> | [C3](#c3-抵销与反申索) |
+| 被告要原告付回款项 | 在抗辩书中加入反申索（O.15 r.2） <small style="opacity: 0.55">〔CO04 L1644 "收回未付price"〕</small> | [C3](#c3-抵销与反申索) |
+| 被告要第三人承担责任 | 发第三方通知（O.16 r.1），抗辩书送达后须许可 <small style="opacity: 0.55">〔CO04 L1645 "向supplier追偿"〕</small> | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| 原告想直接向被告提出的第三方追偿 | 申请追加该第三方为被告（O.15），而非依赖被告的第三方通知 | [C9](#c9-直接被告与第三方) · [C4](#c4-第三方与分担) |
 | 己方诉状要改 | 按 O.20 修改；涉及时效届满的新诉因另核条件 <small style="opacity: 0.55">〔O20 L17 "the plaintiff may, without the leave of the Court , amend the writ once"〕</small> | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
 | 对方诉状含糊或不成立 | 先要求详情；仍不成立的申请剔除（O.18 r.19） <small style="opacity: 0.55">〔O18 L240 "it discloses no reasonable cause of action or defence"〕</small> | [C5](#c5-详情与剔除) · [C7](#c7-剔除与滥用) |
 
@@ -75,7 +235,7 @@ EX02-K 模板
 | 己方来不及在期限内完成某步骤 | 先协商书面延期（适用 O.3 r.5(3) 的）；里程碑日期须向法院申请 <small style="opacity: 0.55">〔CO11 L57 "**发现会迟延，先核延期路径。**"〕</small> | [G3](#g3-普通延期与里程碑) |
 | 对方一再拖延不遵从指示 | 申请 unless order；对方违反后制裁自动生效 <small style="opacity: 0.55">〔CO11 L58 "**违令后先核实际制裁。**"〕</small> | [G4](#g4-unless-order-与宽免) |
 | 己方违反了 unless order | 在 14 日内以传票及誓章申请宽免 <small style="opacity: 0.55">〔TLG11 L683 "be made within 14 days of the failure"〕</small> | [G4](#g4-unless-order-与宽免) |
-| 原告不推动案件 | 被告可自行申请案件管理指示 <small style="opacity: 0.55">〔CO11 L362 "**原告不推动，被告可申请。**"〕</small> | [G1](#g1-诉答关闭至-cms) |
+| 原告不推动案件 | 被告可自行申请案件管理指示 <small style="opacity: 0.55">〔CO11 L368 "**原告不推动，被告可申请。**"〕</small> | [G1](#g1-诉答关闭至-cms) |
 
 ### 临时救济
 
@@ -83,21 +243,22 @@ EX02-K 模板
 | --- | --- | --- |
 | 防止对方转移资产 | 单方申请 Mareva 冻结令；可追踪特定款项的另求专有禁制令；命令送达持有资产的银行 <small style="opacity: 0.55">〔CO13 L1474 "判后仍有资产可供执行"〕</small> | [H6](#h6-mareva-冻结) · [H7](#h7-财产权收款公司与银行) · [H8](#h8-令后转账与藐视) |
 | 防止对方销毁证据 | 申请 preservation、delivery up 或 search order <small style="opacity: 0.55">〔CO13 L1475 "关键证据在审讯前仍可取得"〕</small> | [H9](#h9-search-order-与保全) |
+| 客户无力继续负担讼费（个人或公司） | 个人可申请法援（核资格、经济审查与案情）；公司不能申请法援，须另行安排代表 | [A6](#a6-费用与诉讼资格) |
 | 客户不想在誓章里提不利或难为情的事实 | 不可以：单方申请须全面坦白披露，隐瞒重要事实可致撤令 <small style="opacity: 0.55">〔CO13 L579 "**核心义务。**"〕</small> | [H4](#h4-充分披露与撤令) |
 | 作为被告，被冻结后想在银行接获通知前动用款项 | 不可以：命令一经宣告即生效，协助违令者可构成藐视 <small style="opacity: 0.55">〔CO13 L762 "**命令何时生效：**"〕</small> | [H8](#h8-令后转账与藐视) |
 | 要求对方停止某行为 | 申请禁止性临时禁令；要求对方作出某行为的另核强制令门槛 <small style="opacity: 0.55">〔TLG13 L113 "The duration of an ex parte injunction is normally"〕</small> | [H1](#h1-禁止性临时禁令) · [H2](#h2-强制令与实质终局) |
 | 作为被告，被冻结后要恢复必要开支 | 申请变更或撤销命令、放宽生活及营业费用例外，或要求加强担保 <small style="opacity: 0.55">〔CO13 L1477 "被告恢复必要支出或免受过宽限制"〕</small> | [H10](#h10-冻结解除及判后追收) · [H4](#h4-充分披露与撤令) · [H5](#h5-赔偿承诺与强化) |
-| 作为被告，担心赢了也收不回讼费 | 申请讼费担保（O.23 r.1、Cap. 622 s.905） <small style="opacity: 0.55">〔CO07 L846 "讼费担保 O.23 / s.905"〕〔CO13 L1479 "保留可追回的讼费"〕</small> | [E2](#e2-讼费担保) |
-| 作为原告，对方要求巨额讼费担保 | 以资金困难由被告行为造成、命令会扼杀真实申索等理由反对 <small style="opacity: 0.55">〔CO07 L847 "阻击讼费担保抗辩"〕</small> | [E2](#e2-讼费担保) |
+| 作为被告，担心赢了也收不回讼费 | 申请讼费担保（O.23 r.1、Cap. 622 s.905） <small style="opacity: 0.55">〔CO07 L857 "讼费担保 O.23 / s.905"〕〔CO13 L1479 "保留可追回的讼费"〕</small> | [E2](#e2-讼费担保) |
+| 作为原告，对方要求巨额讼费担保 | 以资金困难由被告行为造成、命令会扼杀真实申索等理由反对 <small style="opacity: 0.55">〔CO07 L858 "阻击讼费担保抗辩"〕</small> | [E2](#e2-讼费担保) |
 
 ### 和解
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 <small style="opacity: 0.55">〔CO14 L960 "**不愿和解时用 sanctioned payment。**"〕</small> | [I2](#i2-正式要约与付款) · [I5](#i5-原告要约与平局) · [I8](#i8-连续报价计算) |
-| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 <small style="opacity: 0.55">〔CO14 L963 "**drop hands 只能用 Calderbank 信。**"〕</small> | [I6](#i6-calderbank-与正式制度) · [I7](#i7-撤诉与重诉) |
-| 和解分期付款，要保密且违约即可执行 | 以 Tomlin Order 结案，不用一般终止通知 <small style="opacity: 0.55">〔CO07 L849 "汤姆林命令（Tomlin Order）"〕</small> | [E3](#e3-命令和解及执行措辞) · [I1](#i1-和解通信) |
-| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 <small style="opacity: 0.55">〔CO14 L959 "**接受付款后要取款。**"〕</small> | [I3](#i3-接受撤回及提款) |
+| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 <small style="opacity: 0.55">〔CO14 L935 "**不愿和解时用 sanctioned payment。**"〕</small> | [I2](#i2-正式要约与付款) · [I5](#i5-原告要约与平局) · [I8](#i8-连续报价计算) |
+| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 <small style="opacity: 0.55">〔CO14 L938 "**drop hands 只能用 Calderbank 信。**"〕</small> | [I6](#i6-calderbank-与正式制度) · [I7](#i7-撤诉与重诉) |
+| 和解分期付款，要保密且违约即可执行 | 以 Tomlin Order 结案，不用一般终止通知 <small style="opacity: 0.55">〔CO07 L860 "汤姆林命令（Tomlin Order）"〕</small> | [E3](#e3-命令和解及执行措辞) · [I1](#i1-和解通信) |
+| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 <small style="opacity: 0.55">〔CO14 L934 "**接受付款后要取款。**"〕</small> | [I3](#i3-接受撤回及提款) |
 
 ### 讼费
 
@@ -111,10 +272,11 @@ EX02-K 模板
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
 | 不知道债务人有什么财产 | 先依 O.48／O.49B 问询 <small style="opacity: 0.55">〔O48 L16 "the judgment debtor"〕</small> | [L1](#l1-判后资产与问询) |
-| 债务人有银行存款 | garnishee 命令（透支、联名户口不可） <small style="opacity: 0.55">〔CO18 L310 "债务人在香港的储蓄或往来户口"〕</small> | [L3](#l3-银行扣债) |
-| 债务人有物业或股份 | charging order，再申请出售 <small style="opacity: 0.55">〔CO18 L313 "债务人的物业、证券、法院存款"〕</small> | [L4](#l4-押记与出售) |
-| 债务人有货物或车辆 | fi fa 扣押 <small style="opacity: 0.55">〔CO18 L309 "债务人办公室、仓库内的货物"〕〔CO18 L314 "车辆等动产"〕</small> | [L2](#l2-扣押动产) |
-| 想执行公司董事或债务人配偶的财产 | 不可以执行他人名下的财产，判决只针对债务人本人；但债务人与配偶联权共有的物业，可就债务人的权益申请押记令（先查净值、是否已签出售协议、配偶是否已申请附属济助） <small style="opacity: 0.55">〔CO18 L315 "公司董事或股东个人的财产"〕〔CO18 L316 "债务人配偶的财产"〕</small> | [L5](#l5-收款策略与竞合) · [L4](#l4-押记与出售) |
+| 债务人有银行存款 | garnishee 命令（透支、联名户口不可） <small style="opacity: 0.55">〔CO18 L317 "债务人在香港的储蓄或往来户口"〕</small> | [L3](#l3-银行扣债) |
+| 债务人有物业或股份 | charging order，再申请出售 <small style="opacity: 0.55">〔CO18 L320 "债务人的物业、证券、法院存款"〕</small> | [L4](#l4-押记与出售) |
+| 债务人有货物或车辆 | fi fa 扣押 <small style="opacity: 0.55">〔CO18 L316 "债务人办公室、仓库内的货物"〕〔CO18 L321 "车辆等动产"〕</small> | [L2](#l2-扣押动产) |
+| 执行合伙经营的铺位或合伙财产 | 先查铺位是买下还是租用、业权在谁名下；店内属债务人的货物可用 fi fa | [L4](#l4-押记与出售) · [L2](#l2-扣押动产) |
+| 想执行公司董事或债务人配偶的财产 | 不可以执行他人名下的财产，判决只针对债务人本人；但债务人与配偶联权共有的物业，可就债务人的权益申请押记令（先查净值、是否已签出售协议、配偶是否已申请附属济助） <small style="opacity: 0.55">〔CO18 L322 "公司董事或股东个人的财产"〕〔CO18 L323 "债务人配偶的财产"〕</small> | [L5](#l5-收款策略与竞合) · [L4](#l4-押记与出售) |
 
 ### 上诉
 
@@ -138,6 +300,8 @@ EX02-K 模板
 | 制度＋补充资料：能否执行联权共有、已按揭的物业 | L4（题型 4 第 5 段） | [L4](#l4-押记与出售) | 2024-01 Q4(d) |
 | 制度＋文件：Mareva 申请须披露什么、命令送达谁 | H4 → H6 → H8 | [H4](#h4-充分披露与撤令) · [H6](#h6-mareva-冻结) · [H8](#h8-令后转账与藐视) | 2025-08 Q3 |
 | 制度＋期限：上诉许可与上诉通知的各个时钟 | M1／M2 → M9 → B8 | [M1](#m1-聆案官上诉) · [M9](#m9-许可之后的上诉程序) · [B8](#b8-期限计算) | 2025-08 Q4 |
+| 境外送达＋认收＋抗辩期限＋第三方通知 | B6 → B7 → C1 → C4 → C10；Master 算日方法 | [B6](#b6-境外送达) · [B7](#b7-认收送达与管辖权异议) · [C1](#c1-诉答期限与关闭) · [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) | 2025-01 Q1(c) |
+| 制度＋补充资料：执行合伙经营的铺位及店内货物 | L4 → L2（题型 4 第 5 段） | [L4](#l4-押记与出售) · [L2](#l2-扣押动产) | 2024-01 Q4(e) |
 
 ## A　接案、时效与诉前
 
@@ -160,7 +324,7 @@ EX02-K 模板
 - **事实调查 → 费用**：信息越零散，重复面谈和起草返工越多；用问题清单说明需要做的工作——Principal 4.01 要求解释工作量与所需时间，使费用与指示有清晰基础。<small style="opacity: 0.55">〔CO01 L318 "**事实调查 → 费用**"〕</small>
 - **客户决定 → 后续陈述**：没有确定的事实和授权，不能在信件或法庭替客户作承诺——「choice is yours」的决定分界。<small style="opacity: 0.55">〔CO01 L321 "**客户决定 → 后续陈述**"〕</small>
 
-#### A1 诉权与法院
+### A1 诉权与法院
 
 **情形区分**：公司以自己名义交易；一般债项在区院权限内；超过区院上限。下面范文按这些情形分段。
 
@@ -175,6 +339,11 @@ EX02-K 模板
 - A1-3　I would obtain the signed agreement and business registration particulars before issue. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 - A1-4　No personal undertaking by [director] appears. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 - A1-5　For an ordinary contract or tort claim of HK$[amount] within the District Court’s monetary jurisdiction, I would sue there under s.32 of the District Court Ordinance and plead the jurisdictional basis under PD 27 para.4. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
+
+**常见错误**
+- 单一董事没有当然个人责任。
+- 先找个人保证、独立侵权或实际订约，再列他为被告。
+- 低额案贸然上高院会招致移送和讼费风险。<small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L466–L474 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
 **范文**
 
@@ -202,27 +371,12 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 
 
-> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L428–L450 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L494–L502 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L466–L474 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
-**往届考法**
-- 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A2 时效与保护性令状（2024-01 Q1）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B9 送达不当的后果（2025-08 Q1）；D1 未认收与不拟抗辩（2025-08 Q1、尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；F10 证人不愿作证（2025-08 Q4）；G1 诉答关闭至 CMS（2025-08 Q1）；I2 正式要约与付款（2024-01 Q1）；I8 连续报价计算（2025-08 Q4）；L5 收款策略与竞合（子题内引用）；M6 被上诉人与终审法院（2025-08 Q4）；M8 宣判后未盖印（2023-07 Q3）
+**连带考点**：A2 · A5 · B9 · D1 · D4 · D6 · F10 · G1 · I2 · I8 · L5 · M6 · M8
 <!-- END:compiled A1 -->
 
-**往届考法**
-- 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A2 时效与保护性令状（2024-01 Q1）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B9 送达不当的后果（2025-08 Q1）；D1 未认收与不拟抗辩（2025-08 Q1、尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；F10 证人不愿作证（2025-08 Q4）；G1 诉答关闭至 CMS（2025-08 Q1）；I2 正式要约与付款（2024-01 Q1）；I8 连续报价计算（2025-08 Q4）；M6 被上诉人与终审法院（2025-08 Q4）；M8 宣判后未盖印（2023-07 Q3）
-<!-- END:compiled A1 -->
-
-#### A2 时效与保护性令状
+### A2 时效与保护性令状
 
 **情形区分**：简单合同，无新确认；有符合条件的债项确认；临界且未能确认。下面范文按这些情形分段。
 
@@ -237,6 +391,11 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 - A2-3　Check whether [signed acknowledgment or part payment] relates to a qualifying debt under s.23. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
 - A2-4　Correspondence alone does not stop time. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
 - A2-5　Continue negotiations after issue and diary service separately. <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
+
+**常见错误**
+- 不要把催款信当作中止时效。
+- 若期限将届，先发 protective writ，记录独立的送达期限。
+- 抗辩方应明示时效及起算事实。<small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L571–L581 "Client interview、conflict check、re"〕</small>
 
 **范文**
 
@@ -255,21 +414,12 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
 
 
-> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L560–L570 "Client interview、conflict check、re"〕</small>
+> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L571–L581 "Client interview、conflict check、re"〕</small>
 
-**往届考法**
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2024-01 Q1）；B1 令状有效期与续期（时效快到期，来不及准备）；I2 正式要约与付款（2024-01 Q1）；M1 聆案官上诉（子题内引用）
+**连带考点**：A1 · A3 · B1 · I2 · M1
 <!-- END:compiled A2 -->
 
-**往届考法**
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2024-01 Q1）；B1 令状有效期与续期（时效快到期，来不及准备）；I2 正式要约与付款（2024-01 Q1）
-<!-- END:compiled A2 -->
-
-#### A3 潜在损害与迟知
+### A3 潜在损害与迟知
 
 **情形区分**：迟知有帮助；已有早期警告；长停期已过。下面范文按这些情形分段。
 
@@ -284,6 +434,10 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 - A3-3　Use the later date subject to the 15-year longstop from [relevant act or omission]. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
 - A3-4　The warning on [date] matters because it linked substantial damage to [defendant]. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
 - A3-5　Waiting for a definitive legal opinion does not postpone that knowledge. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
+
+**常见错误**
+- 区分知道损害重要、可归因及责任人身份与取得完整专家意见。
+- 被告可用早年警告证明合理查询早应发现。<small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
 **范文**
 
@@ -302,13 +456,12 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
-**连带考点**：M1 聆案官上诉（子题内引用）
-<!-- END:compiled A3 -->
+**连带考点**：A2 · M1
 <!-- END:compiled A3 -->
 
-#### A4 人伤、死亡与未成年
+### A4 人伤、死亡与未成年
 
 **情形区分**：人伤；死亡；起算时未成年或无能力。下面范文按这些情形分段。
 
@@ -325,6 +478,11 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 - A4-5　Explain the delay and show which records and witnesses remain available. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A4-6　A minor sues by a next friend and any compromise requires approval under O.80 r.10. <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A4-7　Time does not start to run against a minor until majority, or against a mentally incapacitated person until that person is no longer mentally incapacitated, if ever (Limitation Ordinance s.22). <small style="opacity: 0.55">〔TINT2 L108 "For minors < 18 years old, time does not start to run"〕</small>
+
+**常见错误**
+- 诉因发生时已有 disability 才走相应延后规则。
+- 逾期说明证据保存及双方损害，申请 s.30。
+- 未成年人由 next friend 起诉，和解须法院批准。<small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
 **范文**
 
@@ -343,23 +501,12 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L525–L559 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L526–L560 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
-**往届考法**
-- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A5 诉前信与调解（2023-07 Q1）；A6 费用与诉讼资格（2022-01 Q1、2023-07 Q1）；M1 聆案官上诉（子题内引用）
+**连带考点**：A5 · A6 · A7 · B3 · M1
 <!-- END:compiled A4 -->
 
-**往届考法**
-- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A5 诉前信与调解（2023-07 Q1）；A6 费用与诉讼资格（2022-01 Q1、2023-07 Q1）
-<!-- END:compiled A4 -->
-
-#### A5 诉前信与调解
+### A5 诉前信与调解
 
 **情形区分**：普通追款；人伤；时效或预警危险。下面范文按这些情形分段。
 
@@ -378,6 +525,11 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 **期限句**
 - A5-T1　Master 期限表「人伤 LBA」行（期限表；算日按 Master「算日方法」八步）：PD 18.1 ¶¶15–21：通常开案前至少 4 个月先发；1 个月实质答复 若按期 substantive reply，则再用 3 个月交换资料；若无则核何时可起诉；将近时效先发 writ <small style="opacity: 0.55">〔M1 L45 "人伤 LBA"〕</small>
 
+**常见错误**
+- 即将届满先保时效。
+- 若通知会导致移资，先评估不通知申请。
+- 和解条件另发 WP 函，保留可用于证明诉前行为的公开信。<small style="opacity: 0.55">〔CO01 L819–L855 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L903–L957 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L903–L912 "PD 18.1：Letter of Claim、constructi"〕</small>
+
 **范文**
 
 **【普通追款】**
@@ -395,21 +547,12 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
 
 
-> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L801–L837 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L895–L949 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L895–L904 "PD 18.1：Letter of Claim、constructi"〕</small>
+> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L819–L855 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L903–L957 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L903–L912 "PD 18.1：Letter of Claim、constructi"〕</small>
 
-**往届考法**
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A4 人伤、死亡与未成年（2023-07 Q1）；A6 费用与诉讼资格（2023-07 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；H6 Mareva 冻结（担心发诉前信会让对方转移资产）；H7 财产权、收款公司与银行（担心发诉前信会让对方转移资产）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A1 · A4 · A6 · B8 · D1 · D4 · D6 · H6 · H7 · M1 · Master「算日方法」
 <!-- END:compiled A5 -->
 
-**往届考法**
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A4 人伤、死亡与未成年（2023-07 Q1）；A6 费用与诉讼资格（2023-07 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；H6 Mareva 冻结（担心发诉前信会让对方转移资产）；H7 财产权、收款公司与银行（担心发诉前信会让对方转移资产）；Master「算日方法」
-<!-- END:compiled A5 -->
-
-#### A6 费用与诉讼资格
+### A6 费用与诉讼资格
 
 **情形区分**：未成年人；公司及个人共同被告。下面范文按这些情形分段。
 
@@ -425,6 +568,12 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 - A6-4　[Company] is not a natural person eligible for ordinary legal aid under s.2 of the Legal Aid Ordinance. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A6-5　[Individual] may apply personally. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A6-6　Obtain approval under O.80 r.10 for a settlement in the proceedings. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
+- A6-7　Defending a claim by a licensed moneylender for recovery of a loan is not excluded under Schedule 2 of the Legal Aid Ordinance (Cap. 91), so an individual defendant may apply under the ordinary scheme if he satisfies the means test. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.3·往届仅参考〕</small>
+
+**常见错误**
+- 未成年人自己申请，纯属代表的成年人不因此成为原告。
+- 和解先取得批准。
+- 问费用时另交代自付开支和败诉费用，不展开无关诉前事项。<small style="opacity: 0.55">〔CO01 L1159 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
 
 **范文**
 
@@ -439,32 +588,19 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1143 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1159 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
 
-**往届考法**
-- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A4 人伤、死亡与未成年（2022-01 Q1、2023-07 Q1）；A5 诉前信与调解（2023-07 Q1）；F3 检视、真实性及使用（2024-01 Q4）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；L4 押记与出售（2024-01 Q4）
+**连带考点**：A4 · A5 · F3 · F6 · F10 · L4
 <!-- END:compiled A6 -->
 
-**往届考法**
-- 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
-- 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A4 人伤、死亡与未成年（2022-01 Q1、2023-07 Q1）；A5 诉前信与调解（2023-07 Q1）；F3 检视、真实性及使用（2024-01 Q4）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；L4 押记与出售（2024-01 Q4）
-<!-- END:compiled A6 -->
-
-#### A7 未成年人和解
+### A7 未成年人和解
 
 **情形区分**：已起诉；诉前达成；只写 taxed if not agreed。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled A7 (来源：[CO01] Taking Instructions, Pre-Action Conduct & Drafting LBA.md 答题块，勿在此处修改) -->
 **制度卡**：CO01 · 3. 当事人适格与代理权矩阵（Parties, Stan（答题块原文，深查看该节）
 
-**题面信号**：监护人已签文件，约定赔款加 costs to be taxed if not agreed。
+**题面信号**：未成年人或无行为能力人的申索达成和解，监护人已签署文件。
 
 **给分句**
 - A7-1　Do not treat the parent’s signature as binding the child. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
@@ -477,6 +613,11 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 
 **期限句**
 - A7-T1　Master 期限表「人伤 LBA」行（期限表；算日按 Master「算日方法」八步）：PD 18.1 ¶¶15–21：通常开案前至少 4 个月先发；1 个月实质答复 若按期 substantive reply，则再用 3 个月交换资料；若无则核何时可起诉；将近时效先发 writ <small style="opacity: 0.55">〔M1 L45 "人伤 LBA"〕</small>
+
+**常见错误**
+- 往届 Janet 讲评不接受只约定“不一致才评税”，因未写基准。
+- 要求 common fund basis。
+- 批准和怎样保管赔款是两项独立请求。<small style="opacity: 0.55">〔CO17 L724 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
 **范文**
 
@@ -495,18 +636,9 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
 
 
-> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L725 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L724 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
-**往届考法**
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5）；I2 正式要约与付款（2024-07 Q5）；L6 境外存款与集体清偿（未成年人及清盘）；Master「算日方法」
-<!-- END:compiled A7 -->
-
-**往届考法**
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5）；I2 正式要约与付款（2024-07 Q5）；L6 境外存款与集体清偿（未成年人及清盘）；Master「算日方法」
+**连带考点**：A4 · B3 · B8 · F11 · G4 · I2 · L6 · Master「算日方法」
 <!-- END:compiled A7 -->
 
 ## B　令状、送达与管辖
@@ -517,7 +649,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 **常见题型**：期限与日期计算（题型 2）、送达是否有效（题型 4）、怎样送达或怎样挑战管辖（题型 3）。
 
-#### B1 令状有效期与续期
+### B1 令状有效期与续期
 
 <!-- BEGIN:compiled B1 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 两个课堂日数计算例与SG06（答题块原文，深查看该节）
@@ -547,13 +679,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L264 "remains valid for service through"〕〔WAK L268 "Apply before [2] under O.6 r.8"〕</small>
 
-**连带考点**：A2 时效与保护性令状（时效快到期，来不及准备）；B2 对个人送达的方式（找不到被告，令状送不出去）；B5 替代送达（找不到被告，令状送不出去）；B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：A2 · B2 · B5 · B8 · Master「算日方法」
 <!-- END:compiled B1 -->
 
-**连带考点**：A2 时效与保护性令状（时效快到期，来不及准备）；B2 对个人送达的方式（找不到被告，令状送不出去）；B5 替代送达（找不到被告，令状送不出去）；B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled B1 -->
-
-#### B2 对个人送达的方式
+### B2 对个人送达的方式
 
 <!-- BEGIN:compiled B2 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 两个课堂讲法须替换为条文原文的点（无行为能力人、AOS （答题块原文，深查看该节）
@@ -578,21 +707,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L291 "was served personally on [3]"〕〔WAK L484 "Affixing a copy to the front door does not establish insertion through the letter box."〕</small>
 
-**往届考法**
-- 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B5 替代送达（2024-07 Q2、找不到被告，令状送不出去）；B6 境外送达（2024-07 Q2）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2022-08 Q1）；D3 撤销缺席判决（2022-08 Q1）；Master「算日方法」
+**连带考点**：B1 · B4 · B5 · B6 · B8 · D1 · D3 · Master「算日方法」
 <!-- END:compiled B2 -->
 
-**往届考法**
-- 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B5 替代送达（2024-07 Q2、找不到被告，令状送不出去）；B6 境外送达（2024-07 Q2）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2022-08 Q1）；D3 撤销缺席判决（2022-08 Q1）；Master「算日方法」
-<!-- END:compiled B2 -->
-
-#### B3 对公司、合伙、海外公司与无行为能力人送达
+### B3 对公司、合伙、海外公司与无行为能力人送达
 
 <!-- BEGIN:compiled B3 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 0E. 特殊主体与 substituted servic（答题块原文，深查看该节）
@@ -616,13 +734,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L318 "Leaving the writ for [1] at its registered office"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；B9 送达不当的后果（自然人邮寄和公司注册处）；Master「算日方法」
+**连带考点**：A4 · A7 · B8 · B9 · Master「算日方法」
 <!-- END:compiled B3 -->
 
-**连带考点**：B8 期限计算（期限计算）；B9 送达不当的后果（自然人邮寄和公司注册处）；Master「算日方法」
-<!-- END:compiled B3 -->
-
-#### B4 推定送达日与反证
+### B4 推定送达日与反证
 
 <!-- BEGIN:compiled B4 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 两个课堂日数计算例与SG06（答题块原文，深查看该节）
@@ -630,12 +745,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **题面信号**：题目问送达日；挂号信寄出日与实际收件日不同；邮件被退回；被告寄发时不在香港。
 
 **给分句**
-- B4-1　Apply ex parte under O.65 r.4 by summons supported by an affidavit and draft order. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-2　Visits at [different dates and times] and [inquiries] show why ordinary service is impracticable. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-3　D’s replies identifying [transaction] connect D to [account]. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-4　Seek an order specifying the documents, address, exact steps and deemed date. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-5　Preserve proof of each step. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-6　If D is known to be abroad, first establish the jurisdictional basis for service out. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B4-1　Where a writ is sent by registered post or inserted through the letter box, the date of service is, unless the contrary is shown, deemed to be the seventh day after posting or insertion, ignoring O.3 r.2(5) (O.10 r.1(3)). <small style="opacity: 0.55">〔R10 L25 "be deemed to be the seventh day"〕</small>
 
 **期限句**
 - B4-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -650,21 +760,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L295 "The writ was sent by registered post or inserted through the letter box at [2] on [3]."〕〔WAK L299 "The receipt shows that [1] received this writ on [5]."〕</small>
 
-**往届考法**
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
+**连带考点**：B2 · B5 · B8 · C9 · D1 · D3 · J7 · Master「算日方法」
 <!-- END:compiled B4 -->
 
-**往届考法**
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
-<!-- END:compiled B4 -->
-
-#### B5 替代送达
+### B5 替代送达
 
 <!-- BEGIN:compiled B5 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 0E. 特殊主体与 substituted servic（答题块原文，深查看该节）
@@ -672,13 +771,13 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **题面信号**：多次上门不遇；被告仍用同一电话、WhatsApp 或电邮回复。
 
 **给分句**
-- B5-1　Seek leave to serve [D] out. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-2　There is a good arguable case within O.11 r.1(1)[limb] because [connecting fact]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-3　The contemporaneous [record] raises a serious issue to be tried on [cause]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-4　Hong Kong is clearly the appropriate forum given [witnesses, performance and applicable law], despite [foreign connection]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-5　File supporting evidence of D’s whereabouts and disclose the competing case. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-6　Obtain directions for service, translation and acknowledgment. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-7　Substituted service under O.65 r.4 is confined to service within the jurisdiction; it cannot replace leave to serve the writ out of the jurisdiction under O.11. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M25-01 p.1·往届仅参考〕</small>
+- B5-1　Apply ex parte under O.65 r.4 by summons supported by an affidavit and draft order. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-2　Visits at [different dates and times] and [inquiries] show why ordinary service is impracticable. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-3　D’s replies identifying [transaction] connect D to [account]. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-4　Seek an order specifying the documents, address, exact steps and deemed date. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-5　Preserve proof of each step. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-6　If D is known to be abroad, first establish the jurisdictional basis for service out. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-7　Where the defendant’s place of business is in the Mainland, substituted service is generally not ordered unless the defendant left the jurisdiction to evade service (Wilding v Bean). <small style="opacity: 0.55">往届对照 · 〔OLD-MK L30 "left the jurisdiction solely for the express purpose of evading service" ·往届仅参考；OLD-MK L28 "is not intended to apply to service on limited CO" ·往届仅参考；OLD-MK L28 "applies to service on limited CO" ·往届仅参考；OLD-MK L22 "DDL for ack. of service per Court Order" ·往届仅参考〕</small>
 
 **期限句**
 - B5-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -690,23 +789,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L345 "Apply ex parte under O.65 r.4."〕</small>
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B2 对个人送达的方式（2024-07 Q2、找不到被告，令状送不出去）；B4 推定送达日与反证（2025-01 Q1）；B6 境外送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）；B8 期限计算（期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
+**连带考点**：B1 · B2 · B4 · B6 · B7 · B8 · C9 · D1 · Master「算日方法」
 <!-- END:compiled B5 -->
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B2 对个人送达的方式（2024-07 Q2、找不到被告，令状送不出去）；B4 推定送达日与反证（2025-01 Q1）；B6 境外送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）；B8 期限计算（期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
-<!-- END:compiled B5 -->
-
-#### B6 境外送达
+### B6 境外送达
 
 <!-- BEGIN:compiled B6 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 内地↔香港新安排的生效日后续公告（2026-10-16）（答题块原文，深查看该节）
@@ -714,17 +800,14 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **题面信号**：被告是境外公司或身在境外；合约在港订立或在港违约；需追加外地当事人。
 
 **给分句**
-- B6-1　Acknowledge service indicating an intention to defend and reserve the jurisdiction objection. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-2　Apply under O.12 r.8 within the time for serving the Defence, with affidavit evidence. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-3　Do not plead to the merits meanwhile. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-4　For local service the 14-day acknowledgment period includes [service date], so the last day is [date]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-5　For service out use the period in the order. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-6　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
-- B6-7　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
-
-**后果句**
-- B6-R1　Seek to set aside [service or leave] for [defect]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-R2　Alternatively seek a stay. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B6-1　Seek leave to serve [D] out. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-2　There is a good arguable case within O.11 r.1(1)[limb] because [connecting fact]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-3　The contemporaneous [record] raises a serious issue to be tried on [cause]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-4　Hong Kong is clearly the appropriate forum given [witnesses, performance and applicable law], despite [foreign connection]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-5　File supporting evidence of D’s whereabouts and disclose the competing case. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-6　Obtain directions for service, translation and acknowledgment. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-7　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
+- B6-8　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
 
 **期限句**
 - B6-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
@@ -735,21 +818,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L372 "Seek leave under O.11. Signature at [1] supports r.1(1)(d)(i)."〕</small>
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B2 对个人送达的方式（2024-07 Q2）；B5 替代送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）
+**连带考点**：B2 · B5 · B7 · B8 · C1 · C4 · C10 · Master「算日方法」
 <!-- END:compiled B6 -->
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B2 对个人送达的方式（2024-07 Q2）；B5 替代送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled B6 -->
-
-#### B7 认收送达与管辖权异议
+### B7 认收送达与管辖权异议
 
 <!-- BEGIN:compiled B7 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 6. 一页极速记忆与速查公式（One-Page Exam（答题块原文，深查看该节）
@@ -757,13 +829,15 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **题面信号**：被告收到令状，问认收期限；被告不接受香港管辖，担心认收即服从。
 
 **给分句**
-- B7-1　D should identify an available foreign forum and show it is clearly more appropriate under Spiliada. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-2　[Location of the disputed acts and compellable witnesses] outweighs [mere residence]. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-3　P can resist by proving a real risk of substantial injustice there. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-4　If [clause] is exclusive, first decide whether it covers this dispute and whether strong cause justifies departure. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
+- B7-1　Acknowledge service indicating an intention to defend and reserve the jurisdiction objection. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-2　Apply under O.12 r.8 within the time for serving the Defence, with affidavit evidence. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-3　Do not plead to the merits meanwhile. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-4　For local service the 14-day acknowledgment period includes [service date], so the last day is [date]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-5　For service out use the period in the order. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 
 **后果句**
-- B7-R1　If D instead relies on an arbitration agreement, show a real dispute within its scope and seek a stay unless the agreement is null and void, inoperative or incapable of performance (Tommy C P Sze). <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
+- B7-R1　Seek to set aside [service or leave] for [defect]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-R2　Alternatively seek a stay. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 
 **期限句**
 - B7-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
@@ -776,19 +850,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L399 "Acknowledge service by [2], counting [1] as day one."〕〔WAK L407 "If service was valid, seek a stay on forum grounds"〕</small>
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2023-01 Q1）；B6 境外送达（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：B5 · B6 · B8 · C1 · C4 · C10 · Master「算日方法」
 <!-- END:compiled B7 -->
 
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2023-01 Q1）；B6 境外送达（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled B7 -->
-
-#### B8 期限计算
+### B8 期限计算
 
 <!-- BEGIN:compiled B8 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 两个课堂日数计算例与SG06（答题块原文，深查看该节）
@@ -820,19 +885,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L480 "Posting on [1] gives presumptive service on [2] under O.10 r.1(3)."〕</small>
 
-**往届考法**
-- 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（制度＋期限：送达是否有效，再算认收与缺席判决日期）；C1 诉答期限与关闭（制度＋期限：诉答各期限与诉答关闭）；D1 未认收与不拟抗辩（制度＋期限：送达是否有效，再算认收与缺席判决日期）；H4 充分披露与撤令（2024-01 Q3）；H8 令后转账与藐视（2024-01 Q3）；H10 冻结解除及判后追收（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；M1 聆案官上诉（制度＋期限：上诉许可与上诉通知的各个时钟）；M9 许可之后的上诉程序（制度＋期限：上诉许可与上诉通知的各个时钟）；Master「算日方法」
+**连带考点**：B4 · C1 · D1 · H4 · H8 · H10 · M1 · M9 · Master「算日方法」
 <!-- END:compiled B8 -->
 
-**往届考法**
-- 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（制度＋期限：送达是否有效，再算认收与缺席判决日期）；C1 诉答期限与关闭（制度＋期限：诉答各期限与诉答关闭）；D1 未认收与不拟抗辩（制度＋期限：送达是否有效，再算认收与缺席判决日期）；H4 充分披露与撤令（2024-01 Q3）；H8 令后转账与藐视（2024-01 Q3）；H10 冻结解除及判后追收（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；M1 聆案官上诉（制度＋期限：上诉许可与上诉通知的各个时钟）；M9 许可之后的上诉程序（制度＋期限：上诉许可与上诉通知的各个时钟）；Master「算日方法」
-<!-- END:compiled B8 -->
-
-#### B9 送达不当的后果
+### B9 送达不当的后果
 
 <!-- BEGIN:compiled B9 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
 **制度卡**：CO03 · 送达如何牵动缺席判决、抗辩期与管辖异议（答题块原文，深查看该节）
@@ -840,15 +896,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **题面信号**：被告称从未收到令状；原告已取得缺席判决；送达有程序瑕疵。
 
 **给分句**
-- B9-1　On the stated personal service route I would use O.10 r.1(3), not the corporate postal route. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-2　The registered posting on 2 June is presumed effective on 9 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-3　Counting that day as day one gives Sunday 22 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-4　Allow filing on Monday 23 June under O.3 r.4. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-5　Check the registry before entering judgment on 24 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-6　Merely posting a copy on the front door is not insertion through the letter box. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-
-**期限句**
-- B9-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
+- B9-1　Defective service is an irregularity: the court may cure it under O.2 r.1 (HSBC v Ong; 3D Gold; China Medical v Paul Weiss), but a default judgment entered without valid service is liable to be set aside. <small style="opacity: 0.55">〔LG3V L307 "the deeming provision does not apply if D is not within the jurisdiction at the time of service"〕</small>
 
 **范文**
 
@@ -856,16 +904,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 <small style="opacity: 0.55">〔WAK L780 "Once due service is proved under O.13 r.7, P can enter judgment"〕</small>
 
-**往届考法**
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B3 对公司、合伙、海外公司与无行为能力人送达（自然人邮寄和公司注册处）；D1 未认收与不拟抗辩（2025-08 Q1）；D3 撤销缺席判决（作为被告，想撤销已入的缺席判决）；G1 诉答关闭至 CMS（2025-08 Q1）
-<!-- END:compiled B9 -->
-
-**往届考法**
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B3 对公司、合伙、海外公司与无行为能力人送达（自然人邮寄和公司注册处）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2025-08 Q1）；D3 撤销缺席判决（作为被告，想撤销已入的缺席判决）；G1 诉答关闭至 CMS（2025-08 Q1）；Master「算日方法」
+**连带考点**：A1 · B3 · D1 · D3 · G1
 <!-- END:compiled B9 -->
 
 ## C　诉答、追加与修订
@@ -876,20 +915,13 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 以下是制度卡开头列出的核心规则，先通读，再看下面各子题。
 
-- **防止审讯时突袭对方（Preventing Surprise & Notice）**：<small style="opacity: 0.55">〔CO04 L227 "**防止审讯时突袭对方（Preventing Surprise & Notice）**"〕</small>
 - **Level 4（实质事实 - Material Facts）**：支撑 Level 3 每一项要件的具体事实（**即必须写入 SOC 的内容**）。<small style="opacity: 0.55">〔CO04 L425 "**Level 4（实质事实 - Material Facts）**"〕</small>
-- **事实 vs 证据 vs 法律（O.18 r.7 vs r.11）**：<small style="opacity: 0.55">〔CO04 L476 "**事实 vs 证据 vs 法律（O.18 r.7 vs r.11）**"〕</small>
-- **利息主张的规则（O.18 r.8(4) & HCO s.48）**：<small style="opacity: 0.55">〔CO04 L480 "**利息主张的规则（O.18 r.8(4) & HCO s.48）**"〕</small>
-- **真实陈述书规范（Statement of Truth - O.41A）**：<small style="opacity: 0.55">〔CO04 L483 "**真实陈述书规范（Statement of Truth - O.41A）**"〕</small>
-- **答辩书（Reply）的必要性测试（2024 Jan Q5a 核心踩分点）**：<small style="opacity: 0.55">〔CO04 L547 "**答辩书（Reply）的必要性测试（2024 Jan Q5a 核心踩分点）**"〕</small>
-- **【修改主张与既有诉答「不一致」被拒（2024 Jan Q5b 官方点名扣分区）】** ⚠️ `MATRIX` 此处写作「互相矛盾」，与本届讲义 L434「不一致即新事实或不同事实，无须互斥」不符；本卡以本届讲义为答案，矩阵卡本身的同步改写不在本卡改造范围内：<small style="opacity: 0.55">〔CO04 L1334 "**【修改主张与既有诉答「不一致」被拒（2024 Jan Q5b 官方点名扣分区）】**"〕</small>
-- **【简易判决与 SOC 瑕疵应对（2025 Jan Q4a 官方点名扣分区）】**：<small style="opacity: 0.55">〔CO04 L1343 "**【简易判决与 SOC 瑕疵应对（2025 Jan Q4a 官方点名扣分区）】**"〕</small>
-- **【O.18 r.19(1)(a) 剔除申请不得提交誓章证据的规则】**：<small style="opacity: 0.55">〔CO04 L1347 "**【O.18 r.19(1)(a) 剔除申请不得提交誓章证据的规则】**"〕</small>
-- **SG03（Drafting SoC I – Contract）**（活动计划 2026-09-22 到库，材料说明见 §1.1 溯源表 `SG3AP` 行）。<small style="opacity: 0.55">〔CO04 L1595 "**SG03（Drafting SoC I – Contract）**"〕</small>
-- **SG04（Drafting SoC II – Negligence）**。<small style="opacity: 0.55">〔CO04 L1609 "**SG04（Drafting SoC II – Negligence）**"〕</small>
-- **被告的回应与第三方通知。** 往届讲评：2025-01 卷被告否认责任，并以原告未按指示稀释产品为共同疏忽的积极抗辩；抗辩期 28 天；可就检测机构发第三方通知（O.16，无须许可）。<small style="opacity: 0.55">〔CO04 L1697 "**被告的回应与第三方通知。**"〕</small>
+- **【修改主张与既有诉答「不一致」被拒（2024 Jan Q5b 官方点名扣分区）】** ⚠️ `MATRIX` 此处写作「互相矛盾」，与本届讲义 L434「不一致即新事实或不同事实，无须互斥」不符；本卡以本届讲义为答案，矩阵卡本身的同步改写不在本卡改造范围内：<small style="opacity: 0.55">〔CO04 L1337 "**【修改主张与既有诉答「不一致」被拒（2024 Jan Q5b 官方点名扣分区）】**"〕</small>
+- **SG03（Drafting SoC I – Contract）**（活动计划 2026-09-22 到库，材料说明见 §1.1 溯源表 `SG3AP` 行）。<small style="opacity: 0.55">〔CO04 L1598 "**SG03（Drafting SoC I – Contract）**"〕</small>
+- **SG04（Drafting SoC II – Negligence）**。<small style="opacity: 0.55">〔CO04 L1612 "**SG04（Drafting SoC II – Negligence）**"〕</small>
+- **被告的回应与第三方通知。** 往届讲评：2025-01 卷被告否认责任，并以原告未按指示稀释产品为共同疏忽的积极抗辩；抗辩期 28 天；可就检测机构发第三方通知（O.16，无须许可）。<small style="opacity: 0.55">〔CO04 L1700 "**被告的回应与第三方通知。**"〕</small>
 
-#### C1 诉答期限与关闭
+### C1 诉答期限与关闭
 
 **情形区分**：一般背书并反诉；无 Reply 亦无反申索抗辩；有回应。下面范文按这些情形分段。
 
@@ -897,11 +929,6 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 **制度卡**：CO04-05-10 · 2.6 诉答生命周期、时限表与诉答完结（O.18 r.1（答题块原文，深查看该节）
 
 **题面信号**：一般背书令状，实际认收早于最后期限，后来又有反申索。
-
-**规则要点**
-- O.18 rr.1–3 从拟抗辩通知起 14 日送 SoC。
-- Defence 比 AOS 届满和 SoC 送达两日，各加 28 日取较迟。
-- Reply 或对反申索的抗辩一般 28 日。<small style="opacity: 0.55">〔K1 L20–L26 "Small Island (P): Statement of Claim within 14 days after filing of the A/S (16"〕〔O18 L15–L36 "Service of statement of claim (O. 18, r. 1)"〕〔O18 L253–L265 "Close of pleadings (O. 18, r. 20)"〕</small>
 
 **给分句**
 - C1-1　P must serve the Statement of Claim by [notice plus 14 days] unless it accompanied the writ. <small style="opacity: 0.55">〔K1 L20–L26 "Small Island (P): Statement of Claim within 14 days after filing of the A/S (16"〕〔O18 L15–L36 "Service of statement of claim (O. 18, r. 1)"〕〔O18 L253–L265 "Close of pleadings (O. 18, r. 20)"〕</small>
@@ -940,14 +967,10 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 
 > **事实改变时**　An outstanding request for particulars does not postpone deemed closure under O.18 r.20(2). Continue to diary discovery and case management. <small style="opacity: 0.55">〔M1 L59–L64 "用 AOS 法定届满日，不用实际提前 AOS；计普通日，核暑期／方向"〕</small>
 
-**往届考法**
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（制度＋期限：诉答各期限与诉答关闭、期限计算）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；F1 自动披露与遗失（2026-01 Q1）；G1 诉答关闭至 CMS（2026-01 Q1）；G3 普通延期与里程碑（2026-01 Q1）；I3 接受、撤回及提款（2023-07 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B6 · B7 · B8 · C3 · C4 · C10 · F1 · G1 · G3 · I3 · M1 · Master「算日方法」
 <!-- END:compiled C1 -->
 
-#### C2 逐段回应与 Reply
+### C2 逐段回应与 Reply
 
 **情形区分**：仅不承认；另有积极版本；附有反申索。下面范文按这些情形分段。
 
@@ -955,11 +978,6 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 **制度卡**：CO04-05-10 · 4.4 Reply的必要性与争点默示成立（答题块原文，深查看该节）
 
 **题面信号**：被告承认收货但争质量，另提出免责声明，原告问要不要回复。
-
-**规则要点**
-- 逐项 admit、deny 并给版本，或确不知情时不承认。
-- 特别抗辩要明示。
-- O.18 r.14 对 Defence 默示争点成立。<small style="opacity: 0.55">〔K2 L158–L182 "Slide 26 — Question 2(f) (5 marks)"〕〔O18 L184–L211 "Subject to paragraph (6), an allegation of fact made by a party in his pleading"〕</small>
 
 **给分句**
 - C2-1　P need not reply merely to dispute D’s account. <small style="opacity: 0.55">〔K2 L158–L182 "Slide 26 — Question 2(f) (5 marks)"〕〔O18 L184–L211 "Subject to paragraph (6), an allegation of fact made by a party in his pleading"〕</small>
@@ -970,7 +988,7 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 
 **常见错误**
 - 想引入新的积极事实反驳免责条款须 Reply，不能与原诉状矛盾。
-- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L466–L520 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L497–L551 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
 **范文**
 
@@ -989,15 +1007,12 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 <small style="opacity: 0.55">〔K2 L158–L182 "Slide 26 — Question 2(f) (5 marks)"〕〔O18 L184–L211 "Subject to paragraph (6), an allegation of fact made by a party in his pleading"〕</small>
 
 
-> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L466–L520 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L497–L551 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
-**往届考法**
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：C4 第三方与分担（2024-07 Q1）；L6 境外存款与集体清偿（2024-07 Q1）
+**连带考点**：C4 · L6
 <!-- END:compiled C2 -->
 
-#### C3 抵销与反申索
+### C3 抵销与反申索
 
 **情形区分**：同身份相互到期定额债；同一履约紧密关联；独立余额或无关联债。下面范文按这些情形分段。
 
@@ -1005,10 +1020,6 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 **制度卡**：CO04-05-10 · 5.1 Set-off与counterclaim：先核实（答题块原文，深查看该节）
 
 **题面信号**：同一交易有损失，客户还要追回超过原告申索的差额。
-
-**规则要点**
-- 区分法律抵销的相互到期确定债项与衡平抵销的紧密关联及分开执行显失公平。
-- 要独立款项救济，依 O.15 r.2 反申索。<small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
 
 **给分句**
 - C3-1　Plead a set-off to reduce P’s recovery and counterclaim for any affirmative balance. <small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
@@ -1021,7 +1032,7 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 
 **常见错误**
 - 单纯反申索未必阻却 O.14。
-- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1300–L1315 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1303–L1318 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **范文**
 
@@ -1040,15 +1051,12 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 <small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
 
 
-> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1300–L1315 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1303–L1318 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
-**往届考法**
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：C1 诉答期限与关闭（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；I3 接受、撤回及提款（2023-07 Q4）
+**连带考点**：C1 · C4 · I3
 <!-- END:compiled C3 -->
 
-#### C4 第三方与分担
+### C4 第三方与分担
 
 **情形区分**：有明示弥偿；共同造成同一损害；只是不同损害。下面范文按这些情形分段。
 
@@ -1057,10 +1065,6 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 
 **题面信号**：被告承认可能有责，制造商、分包商或共同侵权人也有责任。
 
-**规则要点**
-- 先找合同 indemnity 或同一损害的 contribution。
-- O.16 在 writ 案送 Defence 前发 third party notice 通常免许可，之后先申请。<small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
-
 **给分句**
 - C4-1　D should claim [indemnity under clause X or contribution under s.3 of Cap.377] from T. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 - C4-2　Both are answerable for [same damage] because [facts]. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
@@ -1068,6 +1072,7 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 - C4-4　Otherwise seek leave with evidence explaining the claim and timing. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 - C4-5　Serve the notice and required pleadings, obtaining leave for service out if needed. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 - C4-6　After acknowledgment seek directions to determine the common issues and any apportionment. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
+- C4-7　A defendant may not issue a third party notice without the leave of the Court unless the action was begun by writ and he issues the notice before serving his defence (O.16 r.1(2)). <small style="opacity: 0.55">〔R16 L25 "may not issue a third party notice without the leave of the "〕</small>
 
 **期限句**
 - C4-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11 <small style="opacity: 0.55">〔M1 L61 "Third Party Notice"〕</small>
@@ -1096,16 +1101,10 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 
 > **事实改变时**　Contribution reallocates the same damage between responsible parties. Indemnity requires a basis for shifting the specified liability in full. <small style="opacity: 0.55">〔CO04 L708–L764 "被告已在 Defence 中摆出己方案件"〕〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕</small>
 
-**往届考法**
-- 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-- 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2023-07 Q4）；C2 逐段回应与 Reply（2024-07 Q1）；C3 抵销与反申索（2023-07 Q4）；C10 第三方通知后的程序（被告要第三人承担责任）；E3 命令、和解及执行措辞（2022-08 Q3）；F7 新证人与传闻（2026-01 Q3）；F8 专家与第二意见（2026-01 Q3）；I3 接受、撤回及提款（2023-07 Q4）；J3 讼费基础及即时评定（子题内引用）；L6 境外存款与集体清偿（2024-07 Q1）；Master「算日方法」
+**连带考点**：B6 · B7 · B8 · C1 · C2 · C3 · C9 · C10 · E3 · F7 · F8 · I3 · J3 · L6 · Master「算日方法」
 <!-- END:compiled C4 -->
 
-#### C5 详情与剔除
+### C5 详情与剔除
 
 **情形区分**：缺少 particulars；拒绝后接写；只想知道对方如何证明。下面范文按这些情形分段。
 
@@ -1113,10 +1112,6 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 **制度卡**：CO04-05-10 · 7.4 进一步及更详细详情（F&BP - O.18 r.（答题块原文，深查看该节）
 
 **题面信号**：诉状只说欺诈，不说何时何地、谁对谁说什么。
-
-**规则要点**
-- 先按 O.18 r.12 写信逐段索取缺漏 particulars。
-- 被拒后申请，说明对公平审理或节省费用的必要性。<small style="opacity: 0.55">〔K2 L145–L154 "Slide 24 — Question 2(e) (5 marks)"〕〔O18 L135–L164 "Particulars of pleading (O. 18, r. 12)"〕</small>
 
 **给分句**
 - C5-1　D should first write under O.18 r.12(6), identifying paragraph [x] and asking who made each representation, to whom, when, where and in what terms. <small style="opacity: 0.55">〔K2 L145–L154 "Slide 24 — Question 2(e) (5 marks)"〕〔O18 L135–L164 "Particulars of pleading (O. 18, r. 12)"〕</small>
@@ -1128,7 +1123,7 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 
 **常见错误**
 - 详情澄清已有申索，不能索取证据或替对手补造诉因。
-- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L975–L1010 "0G. F&BP、amendment 与 strike-out"〕</small>
+- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L978–L1013 "0G. F&BP、amendment 与 strike-out"〕</small>
 
 **范文**
 
@@ -1147,12 +1142,12 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 <small style="opacity: 0.55">〔K2 L145–L154 "Slide 24 — Question 2(e) (5 marks)"〕〔O18 L135–L164 "Particulars of pleading (O. 18, r. 12)"〕</small>
 
 
-> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L975–L1010 "0G. F&BP、amendment 与 strike-out"〕</small>
+> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L978–L1013 "0G. F&BP、amendment 与 strike-out"〕</small>
 
-**连带考点**：C7 剔除与滥用（对方诉状含糊或不成立）
+**连带考点**：C7
 <!-- END:compiled C5 -->
 
-#### C6 修改与过时效
+### C6 修改与过时效
 
 **情形区分**：尚未关闭，首次修改；已关闭；另加已过时效诉因。下面范文按这些情形分段。
 
@@ -1160,12 +1155,6 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 **制度卡**：CO04-05-10 · 7.5 诉答修改（O.20）与剔除诉答（O.18 r.1（答题块原文，深查看该节）
 
 **题面信号**：加诉欺诈、改当事人、临近审讯才发现新版本。
-
-**规则要点**
-- 关闭前 O.20 r.3 一次免许可并送达，对方 14 日内可申请不准修改。
-- 原 Defence 截止日与修订 SoC 送达后 14 日取较迟。
-- 关闭后书面同意或 leave。
-- 临审评估额外证据及无法以钱补救的不公。<small style="opacity: 0.55">〔K2 L194–L218 "Slide 29 — Question 2(g) (10 marks)"〕〔O20 L41–L80 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small>
 
 **给分句**
 - C6-1　P should apply by summons with the proposed pleading and evidence explaining the delay. <small style="opacity: 0.55">〔K2 L194–L218 "Slide 29 — Question 2(g) (10 marks)"〕〔O20 L41–L80 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small>
@@ -1182,7 +1171,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 **常见错误**
 - 时效后新诉因须来自相同或实质相同已诉事实。
 - 更名误称与加入全新被告另核。
-- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1030–L1080 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1033–L1083 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
 **范文**
 
@@ -1201,15 +1190,12 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 <small style="opacity: 0.55">〔K2 L194–L218 "Slide 29 — Question 2(g) (10 marks)"〕〔O20 L41–L80 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small>
 
 
-> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1030–L1080 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1033–L1083 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
-**往届考法**
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C8 改令状与改认收（己方诉状要改、改地址与加诉因）；F8 专家与第二意见（2024-01 Q5）；I3 接受、撤回及提款（2024-01 Q5）；I4 被告付款与判决（2024-01 Q5）；Master「算日方法」
+**连带考点**：B8 · C8 · F8 · I3 · I4 · Master「算日方法」
 <!-- END:compiled C6 -->
 
-#### C7 剔除与滥用
+### C7 剔除与滥用
 
 **情形区分**：即使属实也不成立；重复诉讼；可修补。下面范文按这些情形分段。
 
@@ -1217,10 +1203,6 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 **制度卡**：CO04-05-10 · 7.5 诉答修改（O.20）与剔除诉答（O.18 r.1（答题块原文，深查看该节）
 
 **题面信号**：即使所述属实仍无权利，或改头换面重复诉讼。
-
-**规则要点**
-- O.18 r.19(1)(a) 无合理诉因或抗辩，只看诉状。
-- 其余分为 scandalous, frivolous or vexatious、妨碍公平审讯及 abuse。<small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
 
 **给分句**
 - C7-1　No evidence is admissible on that limb. <small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
@@ -1238,7 +1220,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 **常见错误**
 - 有可信事实争议须审讯。
 - 可补救时要求限期修订。
-- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1130–L1222 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1133–L1225 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
 **范文**
 
@@ -1257,12 +1239,12 @@ Seek particulars or a properly limited amendment. The court should not decide th
 <small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
 
 
-> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1130–L1222 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1133–L1225 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；C5 详情与剔除（对方诉状含糊或不成立）；Master「算日方法」
+**连带考点**：B8 · C5 · Master「算日方法」
 <!-- END:compiled C7 -->
 
-#### C8 改令状与改认收
+### C8 改令状与改认收
 
 **情形区分**：只改地址；实际替换当事人；改认收意向。下面范文按这些情形分段。
 
@@ -1270,10 +1252,6 @@ Seek particulars or a properly limited amendment. The court should not decide th
 **制度卡**：CO04-05-10 · 7.5 诉答修改（O.20）与剔除诉答（O.18 r.1（答题块原文，深查看该节）
 
 **题面信号**：原告地址写错、被告名称写错或认收时误勾不抗辩。
-
-**规则要点**
-- O.20 r.1 关闭前可免许可改令状一次，已送后原则上重送。
-- 送达后增删替换当事人、变身份或加换诉因不可依此捷径，附连 SoC 另看 r.3。<small style="opacity: 0.55">〔O20 L15–L39 "Amendment of writ without leave (O. 20, r. 1)"〕</small>
 
 **给分句**
 - C8-1　Correct the address on the writ under O.20 r.1 if the single amendment remains available. <small style="opacity: 0.55">〔O20 L15–L39 "Amendment of writ without leave (O. 20, r. 1)"〕</small>
@@ -1285,7 +1263,7 @@ Seek particulars or a properly limited amendment. The court should not decide th
 **常见错误**
 - r.2 可免许可改勾相反抗辩意向，但原勾不抗辩者必须赶在入判前。
 - 其他认收修改先求许可。
-- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1018–L1061 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1021–L1064 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
 **范文**
 
@@ -1304,33 +1282,27 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 <small style="opacity: 0.55">〔O20 L15–L39 "Amendment of writ without leave (O. 20, r. 1)"〕</small>
 
 
-> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1018–L1061 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1021–L1064 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
-**往届考法**
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：C6 修改与过时效（己方诉状要改、改地址与加诉因）；D3 撤销缺席判决（子题内引用）；F8 专家与第二意见（2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3）
+**连带考点**：C6 · D3 · F8 · G1 · G3
 <!-- END:compiled C8 -->
 
-#### C9 直接被告与第三方
+### C9 直接被告与第三方
 
 **情形区分**：原告要直接赔偿；只为被告分担。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled C9 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
 **制度卡**：CO04-05-10 · 6. 第三方通知、送达、directions与追偿（答题块原文，深查看该节）
 
-**题面信号**：产品由甲出售、乙检验。若只判乙有错，原告还想追回损失。
-
-**规则要点**
-- 原告要自己的金钱判决，须确立对乙的独立诉因和加入依据。
-- 原被告要在自己负担责任后转嫁，才用 O.16。
-- 先查时效与送达。<small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
+**题面信号**：产品由一方出售、另一方检验或制造；原告想直接向被告所指的第三方追偿。
 
 **给分句**
 - C9-1　P should join T as an additional defendant if P wants judgment directly against T. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 - C9-2　Plead the duty, breach and resulting loss attributable to T and address the joinder conditions under O.15. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 - C9-3　D’s O.16 notice protects D’s own recourse. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 - C9-4　If D defeats P’s claim, a contribution claim by D may achieve nothing for P, even if T’s testing was negligent. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
+- C9-5　At any stage the court may order any person who ought to have been joined as a party, or whose presence is necessary to determine all matters in dispute, to be added as a party (O.15 r.6(2)). <small style="opacity: 0.55">〔R15 L80 "any person who ought to have been joined as a party"〕</small>
+- C9-6　Third party proceedings exist only between the defendant and the third party; the court cannot give judgment for the plaintiff against a third party, so a plaintiff who wants relief against that person must join him as a defendant. <small style="opacity: 0.55">往届对照 · 〔CL10 L557 "It is also possible that TP might in turn wish"〕〔CL10 L599 "Therefore if P wishes to obtain relief from a third"〕〔AN10 L52 "P applies to join the Third Party as a defendant (D2) under O.15 r.6(2)."〕〔PAN25K L274 "in relation to the third party proceedings, it is only against rainbow and easy test" ·往届仅参考〕〔PAN25K L277 "he should amend the writ to add easy test" ·往届仅参考〕</small>
 
 **期限句**
 - C9-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11 <small style="opacity: 0.55">〔M1 L61 "Third Party Notice"〕</small>
@@ -1355,13 +1327,10 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 
 > **事实改变时**　If P has no independent right against T, do not plead D’s contractual right to indemnity as if it belonged to P. <small style="opacity: 0.55">〔CO04 L708–L764 "被告已在 Defence 中摆出己方案件"〕</small>
 
-**往届考法**
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（2025-01 Q1）；B5 替代送达（2025-01 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
+**连带考点**：B4 · B5 · B8 · C4 · D1 · Master「算日方法」
 <!-- END:compiled C9 -->
 
-#### C10 第三方通知后的程序
+### C10 第三方通知后的程序
 
 **情形区分**：Defence 已送；尚未送 Defence；第三方已拟抗辩。下面范文按这些情形分段。
 
@@ -1369,10 +1338,6 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 **制度卡**：CO04-05-10 · 6.2 通知、送达、AOS与directions（答题块原文，深查看该节）
 
 **题面信号**：被告已送 Defence，第三方是否须出庭，谁负责取得指示？
-
-**规则要点**
-- O.16 rr.2–4 下申请许可用誓章说明主申索、进度、对第三方的请求及第三方姓名地址。
-- 发 notice 后送达令状、已送诉状及 AOS 表。<small style="opacity: 0.55">〔O16 L28–L61 "Application for leave to issue third party notice (O. 16, r. 2)"〕</small>
 
 **给分句**
 - C10-1　As D has already served its Defence, apply for leave with evidence of the main claim, the stage reached, the basis and extent of D’s claim and T’s name and address. <small style="opacity: 0.55">〔O16 L28–L61 "Application for leave to issue third party notice (O. 16, r. 2)"〕</small>
@@ -1403,7 +1368,7 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
 
 > **事实改变时**　Apply for directions on the common question, whether T may defend P’s claim and when the claim over should be determined. <small style="opacity: 0.55">〔J3 L92–L99 "第三方程序的具体步骤（RDC O.16；下列引注为结构相同的RHC "〕</small>
 
-**连带考点**：C4 第三方与分担（被告要第三人承担责任）；J3 讼费基础及即时评定（子题内引用）
+**连带考点**：B6 · B7 · C1 · C4 · J3
 <!-- END:compiled C10 -->
 
 ## D　审前取判与临付
@@ -1419,15 +1384,9 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
 - **第二问：为什么标准是 believable 而不是 believed？** 若要求法官此时认定被告"将被相信"，等于用誓章作小型审讯——这正是 Ng Shou Chun 对 Murjani 被滥用所作的限制；但 believable 也不是"任说即过"——法院不搁置批判力，用同时期文件与内在可信性卡掉"老赖宪章"。<small style="opacity: 0.55">〔CO06 L362 "**第二问：为什么标准是 believable 而不是 believed？**"〕</small>
 - **第三问：为什么 conditional leave 的条件是"付款入庭"？** 被告若只是"虚影"而非"不可信"，制度不想关死他，但要对原告被拖的风险定价——款项入庭把"拖"的现金流好处拿走（Man Earn 对拖延动机的描述），也给被告一个用钱自证抗辩诚意的机会。<small style="opacity: 0.55">〔CO06 L363 "为什么 conditional leave 的条件是"〕</small>
 - **第四问：为什么 O.29 不需要先定责任？** 因为临付是"账户上的"预付、可回吐（审讯翻盘须连息偿还——往届学生稿口径），风险结构天然保守（reasonable proportion 上限＋分担过失／抵销扣减＋PI 被告类别限制）。它不是低配版简易判决，而是风险定价完全不同的另一种工具。<small style="opacity: 0.55">〔CO06 L364 "**第四问：为什么 O.29 不需要先定责任？**"〕</small>
-- **已算定金钱索赔（Liquidated Demand Only - r.1）**：<small style="opacity: 0.55">〔CO06 L435 "**已算定金钱索赔（Liquidated Demand Only - r.1）**"〕</small>
-- **未算定损害赔偿（Unliquidated Damages Only - r.2）**：<small style="opacity: 0.55">〔CO06 L438 "**未算定损害赔偿（Unliquidated Damages Only - r.2）**"〕</small>
-- **扣押货物索赔（Detention of Goods Only - r.3）**：<small style="opacity: 0.55">〔CO06 L441 "**扣押货物索赔（Detention of Goods Only - r.3）**"〕</small>
-- **收回土地占有（Possession of Land Only - r.4）**：<small style="opacity: 0.55">〔CO06 L443 "**收回土地占有（Possession of Land Only - r.4）**"〕</small>
-- **混合索赔（Mixed Claims - r.5）**：<small style="opacity: 0.55">〔CO06 L447 "**混合索赔（Mixed Claims - r.5）**"〕</small>
-- **其他索赔（Other Claims - r.6）**：<small style="opacity: 0.55">〔CO06 L449 "**其他索赔（Other Claims - r.6）**"〕</small>
 - **核验时限届满（Prescribed Time）**：送达日后 **14 整天**（计送达当日，O.12 r.5）。<small style="opacity: 0.55">〔CO06 L453 "**核验时限届满（Prescribed Time）**"〕</small>
 
-#### D1 未认收与不拟抗辩
+### D1 未认收与不拟抗辩
 
 **情形区分**：无人认收且查档仍无抗辩通知；及时明示不抗辩；选适用的救济句。下面范文按这些情形分段。
 
@@ -1436,24 +1395,20 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
 
 **题面信号**：被告收到令状后沉默，或交回不拟抗辩的 AOS。
 
-**规则要点**
-- 查有效送达、认收期限、是否已有迟交的拟抗辩通知。
-- O.13 r.6A 及时明示不抗辩时看登记处收到之日。
-- r.7 核认收、证明送达的誓章或律师签收。<small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-
 **给分句**
 - D1-1　P may enter judgment under O.13 only after checking the registry for a notice of intention to defend and proving due service under r.7. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-2　The prescribed time expired on [date] under r.6A. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-3　Enter final judgment for [liquidated demand] and interlocutory judgment for damages to be assessed for [unquantified loss]. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-4　Deal with any other relief under r.6 after serving the pleading as required. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-5　Check the accompanying admission forms and the computation of interest before entry. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
+- D1-6　Where the claim combines liquidated and unliquidated relief, the plaintiff may enter final judgment for the liquidated sum and interlocutory judgment for the unliquidated damages, to be assessed (O.13 r.5). <small style="opacity: 0.55">〔CAP-C6 L1348 "if a claim does not fall within the four claims"〕</small>
 
 **期限句**
 - D1-T1　after such acknowledgment of service or counterclaim has been filed, and not less than 2 clear days before entering judgment, the party intending to enter judgment has served notice in writing of his intention to do so on the party against whom judgment is sought or, if that party is legally represented, on his solicitor; <small style="opacity: 0.55">〔R19 L68 "after such acknowledgment of service or counterclaim has bee"〕</small>　Master 期限表「O.13／19 default」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - 定额债入 final，未定额损害先取 interlocutory 再 O.37。
-- 混合请求逐项查 r.5，其他救济转 r.6，不能由登记处直接给禁令。<small style="opacity: 0.55">〔CO06 L402–L440 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+- 混合请求逐项查 r.5，其他救济转 r.6，不能由登记处直接给禁令。<small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
 
 **范文**
 
@@ -1472,18 +1427,12 @@ Enter final judgment for the liquidated HK$[定额本金]. For [未定额损失�
 <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 
 
-> **事实改变时**　If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔CO06 L402–L440 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+> **事实改变时**　If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
 
-**往届考法**
-- 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1、尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B2 对个人送达的方式（2022-08 Q1）；B4 推定送达日与反证（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；B9 送达不当的后果（2025-08 Q1）；C9 直接被告与第三方（2025-01 Q1）；D2 未交 Defence（被告不应讼，想尽快入判）；D3 撤销缺席判决（2022-08 Q1、2024-07 Q3）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；G1 诉答关闭至 CMS（2025-08 Q1）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
+**连带考点**：A1 · A5 · B2 · B4 · B5 · B8 · B9 · C9 · D2 · D3 · D4 · D6 · G1 · J7 · Master「算日方法」
 <!-- END:compiled D1 -->
 
-#### D2 未交 Defence
+### D2 未交 Defence
 
 **情形区分**：通常须预告；法院已定或已延抗辩期限；既无律师也无本地送达地址。下面范文按这些情形分段。
 
@@ -1491,10 +1440,6 @@ Enter final judgment for the liquidated HK$[定额本金]. For [未定额损失�
 **制度卡**：CO06-09 · 2.2 原告依 O.19 申请默认判决（未抗辩违约）（答题块原文，深查看该节）
 
 **题面信号**：有拟抗辩 AOS，后来逾期，或原告没有回应反申索。
-
-**规则要点**
-- 先算 O.18 截止日及延期。
-- O.19 r.8A(1) 要向有记录律师或无律师的当事人书面预告，留 2 clear days，存档送达誓章。<small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 **给分句**
 - D2-1　Serve written notice of intention to enter judgment on [solicitor of record or D], allow at least two clear days and file an affidavit of service. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
@@ -1509,7 +1454,7 @@ Enter final judgment for the liquidated HK$[定额本金]. For [未定额损失�
 
 **常见错误**
 - r.8A(2) 明文例外是法院已命令指定或延长有关抗辩期限，或无记录律师且没有提供境内送达地址。
-- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L524–L549 "participant P as 原告 (Plaintiff)"〕</small>
+- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
 
 **范文**
 
@@ -1528,12 +1473,12 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 
-> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L524–L549 "participant P as 原告 (Plaintiff)"〕</small>
+> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；D1 未认收与不拟抗辩（被告不应讼，想尽快入判）；D3 撤销缺席判决（O.19 入判警告）；Master「算日方法」
+**连带考点**：B8 · D1 · D3 · Master「算日方法」
 <!-- END:compiled D2 -->
 
-#### D3 撤销缺席判决
+### D3 撤销缺席判决
 
 **情形区分**：判决早于截止日；O.19 漏必要预告；规则入判。下面范文按这些情形分段。
 
@@ -1541,11 +1486,6 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 **制度卡**：CO06-09 · 4.2 被告申请撤销默认判决（Setting Aside（答题块原文，深查看该节）
 
 **题面信号**：法院已入判，被告称从未收件、时间未到或有真实抗辩。
-
-**规则要点**
-- 先查 r.7 证明、未到期、缺必要预告及入判范围。
-- 实质不规则请求 set aside as of right。
-- 规则判决用 O.13 r.9 或 O.19 r.9，证明 real prospect。<small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 **给分句**
 - D3-1　Entry was irregular because [mandatory prerequisite] was missing. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
@@ -1561,7 +1501,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 **常见错误**
 - 立即求 stay。
 - 交原始信件、拟抗辩及宣誓时间表，解释违约和知情至申请两个期间。
-- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L771–L815 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **范文**
 
@@ -1580,17 +1520,12 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 
-> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L771–L815 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
-**往届考法**
-- 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-
-**连带考点**：B2 对个人送达的方式（2022-08 Q1）；B4 推定送达日与反证（2024-07 Q3）；B9 送达不当的后果（作为被告，想撤销已入的缺席判决）；D1 未认收与不拟抗辩（2022-08 Q1、2024-07 Q3）；D2 未交 Defence（O.19 入判警告）；J7 费用获判、评定与支付（2024-07 Q3）；L6 境外存款与集体清偿（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
+**连带考点**：B2 · B4 · B9 · D1 · D2 · J7 · L6 · M4 · M5
 <!-- END:compiled D3 -->
 
-#### D4 正式承认与分期
+### D4 正式承认与分期
 
 **情形区分**：定额全认或部分；仅认未定额责任；认责兼报价或分期。下面范文按这些情形分段。
 
@@ -1599,16 +1534,12 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 
 **题面信号**：纯金钱案收到 Form 16 或 16C，被告只认一部分或求分期。
 
-**规则要点**
-- O.13A 定额全认或部分用 16，原告回 16A 或 B。
-- 非定额只认责任或另报数用 16C，原告回 16D 或 E。
-- 原告通常收到后 14 日内回应。<small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
-
 **给分句**
 - D4-1　D has admitted [sum or liability] under O.13A. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-2　Use [16A for the whole debt, 16B for part, 16D for liability alone or 16E for an offered sum]. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-3　If the dispute concerns payment terms, seek determination on the financial evidence under r.9. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-4　If P disputes the amount offered in full satisfaction, say so expressly and preserve the disputed balance. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
+- D4-5　In an unliquidated claim Form 16C is used either to admit liability only (O.13A r.6) or to admit liability and offer a stated sum in satisfaction (O.13A r.7); in the second case the plaintiff may accept the sum, or reject it and request judgment on liability with damages to be assessed, by Form 16E. <small style="opacity: 0.55">〔LG6R L164 "the defendant admits liability but does not offer to pay a liquidated amount of money in satisfaction of the claim"〕〔LG6R L172 "The plaintiff may obtain judgment by filing in the Registry a request in Form No. 16D in Appendix A"〕〔LG6V L213 "If there is no such acceptance within 14 days, action stayed until he does: O.13A r.6(4)"〕〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
 
 **后果句**
 - D4-R1　Respond within 14 days of receipt or the action will be stayed until the response is filed. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
@@ -1617,7 +1548,7 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 - 逾期会 stay 至回应。
 - 部分款是否作全案清偿与是否接受还款期是两个问题。
 - 要求入息负债资料。
-- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L603–L630 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **范文**
 
@@ -1636,15 +1567,12 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 
 
-> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L603–L630 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
-**往届考法**
-- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；D9 认责、失权与重新报价（2023-07 Q5）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5）；M1 聆案官上诉（子题内引用）
+**连带考点**：A1 · A5 · D1 · D6 · D9 · F1 · F11 · M1
 <!-- END:compiled D4 -->
 
-#### D5 承认事实直接入判
+### D5 承认事实直接入判
 
 **情形区分**：明确认债；仅认事实；仅属保密议和。下面范文按这些情形分段。
 
@@ -1652,10 +1580,6 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 **制度卡**：CO06-09 · 3.1 被告依 O.13A 自认与分期偿付申请（和解减负（答题块原文，深查看该节）
 
 **题面信号**：电邮、诉状或公开会议中承认决定性事实，未填 O.13A。
-
-**规则要点**
-- O.27 r.3 可在任何阶段就无歧义承认请求相应判决，不需等其他争点。
-- 把原句与尚缺的构成要件并排。<small style="opacity: 0.55">〔O27 L24–L26 "Judgment on admissions (O. 27, r. 3)"〕</small>
 
 **给分句**
 - D5-1　Apply under O.27 r.3 for judgment limited to [admitted relief]. <small style="opacity: 0.55">〔O27 L24–L26 "Judgment on admissions (O. 27, r. 3)"〕</small>
@@ -1668,7 +1592,7 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 
 **常见错误**
 - 确认是否 WP、带条件、只认交货而不认欠款。
-- 承认可分时限于无争议部分，余下审理。<small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L333–L372 "具体ground、能否用证据及是否plain and obvious"〕</small>
+- 承认可分时限于无争议部分，余下审理。<small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L317–L356 "具体ground、能否用证据及是否plain and obvious"〕</small>
 
 **范文**
 
@@ -1687,10 +1611,10 @@ This was a conditional concession during genuine compromise negotiations. It can
 <small style="opacity: 0.55">〔O27 L24–L26 "Judgment on admissions (O. 27, r. 3)"〕</small>
 
 
-> **事实改变时**　Read the whole communication. An offer conditional on a full release may not contain the unqualified admission needed for judgment. <small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L333–L372 "具体ground、能否用证据及是否plain and obvious"〕</small>
+> **事实改变时**　Read the whole communication. An offer conditional on a full release may not contain the unqualified admission needed for judgment. <small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L317–L356 "具体ground、能否用证据及是否plain and obvious"〕</small>
 <!-- END:compiled D5 -->
 
-#### D6 简易判决入口
+### D6 简易判决入口
 
 **情形区分**：符合 O.14；无拟抗辩通知；诽谤。下面范文按这些情形分段。
 
@@ -1698,11 +1622,6 @@ This was a conditional concession during genuine compromise negotiations. It can
 **制度卡**：CO06-09 · 5.5 准入：两个前提、三种诉求形态与排除边界（答题块原文，深查看该节）
 
 **题面信号**：已经认收，欠款有签收记录，对方只称稍后再解释。
-
-**规则要点**
-- 先确认 writ、SoC 已送、拟抗辩通知及非排除类别。
-- 诽谤、恶意检控、非法禁锢等及海事对物诉讼核 r.1(2)。
-- 欺诈已无旧有概括排除。<small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 **给分句**
 - D6-1　P can seek summary judgment under O.14 after serving the Statement of Claim and receiving notice of intention to defend. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
@@ -1719,7 +1638,7 @@ This was a conditional concession during genuine compromise negotiations. It can
 
 **常见错误**
 - 原告先以有权作证者核实申索及无抗辩信念。
-- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L898–L955 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **范文**
 
@@ -1738,18 +1657,12 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 
-> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L898–L955 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
-**往届考法**
-- 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
-- 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
-- 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D7 抵御 O.14（2022-01 Q3、2025-01 Q4、被告的抗辩明显站不住）；D10 诉状本身残缺与有条件许可（2025-01 Q4、两次 O.14 阻断）；G8 把审讯控制在估时内（2023-01 Q3）；H4 充分披露与撤令（2025-08 Q3）；H6 Mareva 冻结（2025-08 Q3）；H8 令后转账与藐视（2025-08 Q3）；M1 聆案官上诉（子题内引用）；M2 CFI 法官与区院上诉（2022-01 Q3）；Master「算日方法」
+**连带考点**：A1 · A5 · B8 · D1 · D4 · D7 · D10 · G8 · H4 · H6 · H8 · M1 · M2 · Master「算日方法」
 <!-- END:compiled D6 -->
 
-#### D7 抵御 O.14
+### D7 抵御 O.14
 
 **情形区分**：须审讯；只争部分；只有独立反诉。下面范文按这些情形分段。
 
@@ -1757,10 +1670,6 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 **制度卡**：CO06-09 · 5.15 Triable Issue 与举证责任的分配（答题块原文，深查看该节）
 
 **题面信号**：被告提出口头变更、证人矛盾、可疑抗辩或独立反申索。
-
-**规则要点**
-- 用同时期材料指出 bona fide triable issue 或 other reason for trial。
-- 法官可辨识虚假说法，不能审完可信性。<small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 **给分句**
 - D7-1　D should have unconditional leave to defend. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
@@ -1774,7 +1683,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 **常见错误**
 - 真正争点给 unconditional leave。
 - 可疑但尚非虚假才考虑 conditional leave，金额须可履行。
-- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1118–L1146 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1118–L1160 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1793,17 +1702,12 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 
-> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1118–L1146 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1118–L1160 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
-**往届考法**
-- 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
-- 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
-- 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：D6 简易判决入口（2022-01 Q3、2025-01 Q4、被告的抗辩明显站不住）；D10 诉状本身残缺与有条件许可（2025-01 Q4、作为被告，想保住审讯机会、反对简易判决）；M1 聆案官上诉（2024-01 Q2）；M2 CFI 法官与区院上诉（2022-01 Q3）；M7 上诉讼费担保（2024-01 Q2）
+**连带考点**：D6 · D10 · M1 · M2 · M7
 <!-- END:compiled D7 -->
 
-#### D8 中期付款
+### D8 中期付款
 
 **情形区分**：已认责或判待评；未认责且只有资金需要；已越过门槛后核额。下面范文按这些情形分段。
 
@@ -1811,11 +1715,6 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 **制度卡**：CO06-09 · 6.4 准入：r.11(1) 三种门（损害赔偿案）与 r%20%E4%B8%89%E7%A7%8D%E9%97%A8%EF%BC%88%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%EF%BC%89%E4%B8%8E%20r.12%EF%BC%88%E9%9D%9E%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%EF%BC%89)（答题块原文，深查看该节）
 
 **题面信号**：责任已认、已判待评或庭审前急需现金。
-
-**规则要点**
-- AOS 期限后 O.29 r.10，通知 10 clear days。
-- 损害赔偿走 r.11 已认、已判待评或将获 substantial damages。
-- 人伤另核保险、公共机构或财力。<small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 
 **给分句**
 - D8-1　Seek an interim payment of HK$[amount] under O.29 after expiry of the acknowledgment period. <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
@@ -1831,7 +1730,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 **常见错误**
 - 估最终净额，扣共同疏忽、抵销反申索，取合理比例。
 - 其他款按 r.12 查算账、占用或实质款项。
-- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1432–L1465 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **范文**
 
@@ -1850,30 +1749,26 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 
 
-> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1432–L1465 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · M1 · Master「算日方法」
 <!-- END:compiled D8 -->
 
-#### D9 认责、失权与重新报价
+### D9 认责、失权与重新报价
 
 **情形区分**：尚未入判；判决及制裁均生效。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled D9 (来源：[CO06-09] Pre-Trial Judgments, Admissions and Interim Payment.md 答题块，勿在此处修改) -->
 **制度卡**：CO06-09 · 3.1 被告依 O.13A 自认与分期偿付申请（和解减负（答题块原文，深查看该节）
 
-**题面信号**：本想折价和解，误用 Form 16C，已入责任判决并错过 unless。
-
-**规则要点**
-- 按往届 Dotcon 先指出 Form 16C 已承认责任。
-- 对方不接受所报数额仍可回 Form 16E 取得责任判决。
-- 再依 G4 处理制裁，解除后才请求撤销。<small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+**题面信号**：被告本想折价和解，却以 Form 16C 提出金额，已被入责任判决，相关 unless order 期限也已届满。
 
 **给分句**
 - D9-1　The figure in Form 16C did not reserve liability. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - D9-2　D admitted liability and P could reject the sum while requesting judgment on liability by Form 16E. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - D9-3　As the unless deadline has passed, apply first for relief within 14 days of default under O.2 rr.4–5. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - D9-4　To offer money while maintaining the defence use a sanctioned payment instead. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- D9-5　Form 16C admits liability whether or not it states a sum; if the stated sum is rejected, the plaintiff may still request judgment on liability by Form 16E (O.13A rr.6–7). <small style="opacity: 0.55">〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
 
 **后果句**
 - D9-R1　If granted, seek to set aside the interlocutory judgment and explain the mistaken admission. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
@@ -1883,7 +1778,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 
 **常见错误**
 - 不能以正式承认代替不承认责任的报价。
-- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L615–L632 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L755–L765 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **范文**
 
@@ -1898,15 +1793,12 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 
 
-> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L615–L632 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L755–L765 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
-**往届考法**
-- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5、Dotcon 三次换工具）；G4 Unless order 与宽免（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；I2 正式要约与付款（先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
+**连带考点**：B8 · D4 · F1 · F11 · G4 · I2 · Master「算日方法」
 <!-- END:compiled D9 -->
 
-#### D10 诉状本身残缺与有条件许可
+### D10 诉状本身残缺与有条件许可
 
 **情形区分**：代表原告；代表被告；反对无法履行的条件。下面范文按这些情形分段。
 
@@ -1914,11 +1806,6 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 **制度卡**：CO06-09 · 5.23 Conditional leave 的条件形态（答题块原文，深查看该节）
 
 **题面信号**：原告誓章补了未诉要件，被告又只说商品合格。
-
-**规则要点**
-- Royal 题先查 SoC 是否完整。
-- 缺必要事实先撤回传票，修订、送达、再申请。
-- 答辩人要提交检验、规格和同期记录，把结论还原成可审争议。<small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 **给分句**
 - D10-1　Withdraw the summons if the pleaded claim omits [essential fact]. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
@@ -1932,7 +1819,7 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 
 **常见错误**
 - 若拟命付款担保，证明被告本人及实际可用资助来源均无力履行。
-- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1118–L1145 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1951,12 +1838,9 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 
-> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1118–L1145 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
-**往届考法**
-- 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：D6 简易判决入口（2025-01 Q4、两次 O.14 阻断）；D7 抵御 O.14（2025-01 Q4、作为被告，想保住审讯机会、反对简易判决）
+**连带考点**：D6 · D7
 <!-- END:compiled D10 -->
 
 ## E　中间申请及命令
@@ -1975,12 +1859,12 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 - **上诉阶段 S4C（O.59 r.10(5)）**：答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判给；上诉人资力不足可为判令理由，但须显示实际无力支付（*Chan Man Shun*）。<small style="opacity: 0.55">〔CO07 L47 "**上诉阶段 S4C（O.59 r.10(5)）**"〕</small>
 - **中间讼费处理（O.62 r.9A＋PD 14.3）**：裁决后即席评定、14 日付款、五种 costs terms 术语——出处全在**往届** LG17 讼费讲义（本届未讲，仅供参照）。<small style="opacity: 0.55">〔CO07 L48 "**中间讼费处理（O.62 r.9A＋PD 14.3）**"〕</small>
 - **原则**：非正审申请除纯法律争议外，涉及事实陈述、财务状况或诉讼理由者，**必须附连支持誓章（Affidavit / Affirmation in Support）**。<small style="opacity: 0.55">〔CO07 L433 "**原则**"〕</small>
-- **s.905 的举证门槛**：申请须由**誓章支持**，可信且合理地显示原告公司将无力支付胜诉被告的讼费（*Dongguan Harris Plastic Products Co Ltd v Chan Dai Chung*，HCA 289/1999；讲义 L1153）。原稿"净资产为负、查册无资产、未清偿的其他判决、已进入清盘程序（*Akai*）"清单为**自拟（非官方）**取证指引——其方向与 *Akai* 上诉庭借 s.357（s.905 前身在）作出的目的性解释一致（讲义 L1155），但讲义未如此列举。<small style="opacity: 0.55">〔CO07 L677 "**s.905 的举证门槛**"〕</small>
-- **金额基础**：申请方须计算"将会支出、以及可能已经支出"的合理金额，故担保可涵盖**已花**与**将花**讼费；例外情况下该申请亦可能在审讯进行中提出（*Henrik Andersen*，讲义 L1163–1165）。<small style="opacity: 0.55">〔CO07 L687 "**金额基础**"〕</small>
-- **时间与缴付方式**：金额与缴付日期由法庭按情况决定，实务上通常为 7 日的倍数、即 28 日，**缴存法院**；偶以 bond、股份押记、保证（guarantee）甚至就货物设定押记的方式提供（讲义 L1159；方式、时间与条件均由法庭指示，O.23 r.2，L1094）。实例：*Charter View* 第 11 段为 28 日；*Henrik Andersen* 上诉庭第 26 段改为 14 日。<small style="opacity: 0.55">〔CO07 L689 "**时间与缴付方式**"〕</small>
-- **中止效力**：命令**通常**同时规定"未提供担保前诉讼中止"，以防原告滥用（讲义 L1159）；s.905(2)(b) 亦明文授权法庭中止全部程序至担保提供为止（讲义 L1145–1146）。<small style="opacity: 0.55">〔CO07 L690 "**中止效力**"〕</small>
+- **s.905 的举证门槛**：申请须由**誓章支持**，可信且合理地显示原告公司将无力支付胜诉被告的讼费（*Dongguan Harris Plastic Products Co Ltd v Chan Dai Chung*，HCA 289/1999；讲义 L1153）。原稿"净资产为负、查册无资产、未清偿的其他判决、已进入清盘程序（*Akai*）"清单为**自拟（非官方）**取证指引——其方向与 *Akai* 上诉庭借 s.357（s.905 前身在）作出的目的性解释一致（讲义 L1155），但讲义未如此列举。<small style="opacity: 0.55">〔CO07 L685 "**s.905 的举证门槛**"〕</small>
+- **金额基础**：申请方须计算"将会支出、以及可能已经支出"的合理金额，故担保可涵盖**已花**与**将花**讼费；例外情况下该申请亦可能在审讯进行中提出（*Henrik Andersen*，讲义 L1163–1165）。<small style="opacity: 0.55">〔CO07 L695 "**金额基础**"〕</small>
+- **时间与缴付方式**：金额与缴付日期由法庭按情况决定，实务上通常为 7 日的倍数、即 28 日，**缴存法院**；偶以 bond、股份押记、保证（guarantee）甚至就货物设定押记的方式提供（讲义 L1159；方式、时间与条件均由法庭指示，O.23 r.2，L1094）。实例：*Charter View* 第 11 段为 28 日；*Henrik Andersen* 上诉庭第 26 段改为 14 日。<small style="opacity: 0.55">〔CO07 L697 "**时间与缴付方式**"〕</small>
+- **中止效力**：命令**通常**同时规定"未提供担保前诉讼中止"，以防原告滥用（讲义 L1159）；s.905(2)(b) 亦明文授权法庭中止全部程序至担保提供为止（讲义 L1145–1146）。<small style="opacity: 0.55">〔CO07 L698 "**中止效力**"〕</small>
 
-#### E1 普通传票与排期
+### E1 普通传票与排期
 
 **情形区分**：普通争议申请；O.14 或中期付款；已经不够时间。下面范文按这些情形分段。
 
@@ -2002,6 +1886,10 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 - E1-T1　A summons asking only for the extension or abridgement of any period of time may be served on the day before the day specified in the summons for the hearing thereof but, except as aforesaid and unless the Court otherwise orders or any of these rules otherwise provides, a summons must be served on every other party not less than 2 clear days before the day so specified. <small style="opacity: 0.55">〔R32 L27 "A summons asking only for the extension or abridgement of an"〕</small>　Master 期限表「一般 interlocutory summons」行（期限表；算日按 Master「算日方法」八步）
 - E1-T2　Master 期限表「普通争议 chambers skeleton」行（期限表；算日按 Master「算日方法」八步）：PD 5.4：通常申请方 72 小时、答辩方 48 小时 核 PD 项目、排除规定日及法院方向；同时安排 bundles、名单及送达 <small style="opacity: 0.55">〔M1 L75 "普通争议 chambers skelet"〕</small>
 
+**常见错误**
+- 禁令适用 PD 5.3，O.14 及 interim payment 通知更长。
+- 核实际 directions、短期及假日，反推最迟日期并附 costs schedule。<small style="opacity: 0.55">〔CO07 L369–L428 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
+
 **范文**
 
 **【普通争议申请】**
@@ -2019,15 +1907,12 @@ Seek an express abridgment with reasons or a new hearing date. Do not assume the
 <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
 
 
-> **事实改变时**　If the specific rule requires ten clear days, two clear days will not suffice even though the matter is commenced by summons. <small style="opacity: 0.55">〔CO07 L376–L435 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
+> **事实改变时**　If the specific rule requires ten clear days, two clear days will not suffice even though the matter is commenced by summons. <small style="opacity: 0.55">〔CO07 L369–L428 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · M1 · Master「算日方法」
 <!-- END:compiled E1 -->
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled E1 -->
-
-#### E2 讼费担保
+### E2 讼费担保
 
 **情形区分**：通常居外；香港有限公司；真实申索将被扼杀。下面范文按这些情形分段。
 
@@ -2050,6 +1935,11 @@ Seek an express abridgment with reasons or a new hearing date. Do not assume the
 - E2-R1　[Accounts and unsatisfied demands] give credible reason to believe the corporate plaintiff cannot pay D’s costs if unsuccessful under s.905 of Cap.622. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-R2　Seek security in [form] by [date] and an express stay pending provision. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
+**常见错误**
+- 门槛后说明跨境追索成本、申请时机、是否压制真实申索及困境是否由被告造成。
+- 主张 stifling 的原告要交本人及支持者财力证据。
+- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+
 **范文**
 
 **【通常居外】**
@@ -2067,21 +1957,12 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
 
-> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L655–L698 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L727–L779 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：F3 检视、真实性及使用（2024-07 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）
+**连带考点**：F3 · G8 · I2 · J2
 <!-- END:compiled E2 -->
 
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：F3 检视、真实性及使用（2024-07 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）
-<!-- END:compiled E2 -->
-
-#### E3 命令、和解及执行措辞
+### E3 命令、和解及执行措辞
 
 **情形区分**：简单给付；超出争议的交易；违反附表。下面范文按这些情形分段。
 
@@ -2101,6 +1982,10 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 **期限句**
 - E3-T1　Master 期限表「Draft order」行（期限表；算日按 Master「算日方法」八步）：PD 16.1：尽快、最迟宣告后 7 日呈批 从 pronouncement 核；核是否须 draw up、谁有 carriage 及何时 seal／serve <small style="opacity: 0.55">〔M1 L76 "Draft order"〕</small>
 
+**常见错误**
+- 附表不是自动可强制的禁令。
+- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+
 **范文**
 
 **【简单给付】**
@@ -2118,18 +2003,9 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 
 
-> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L489–L555 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L204–L241 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
-**往届考法**
-- 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:compiled E3 -->
-
-**往届考法**
-- 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；Master「算日方法」
+**连带考点**：B8 · C4 · I1 · M1 · Master「算日方法」
 <!-- END:compiled E3 -->
 
 ## F　披露与证据
@@ -2153,40 +2029,20 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 - **CJR 限缩（O.24 r.15A(a)）**：法院**有权**限缩至直接相关文件，排除仅引向调查线索者；无硬性规则，常见于（a）文件所涉争点仅属边缘、（b）某争点的争议范围窄；法院常援引 O.1A 基本原则支持限缩（*Sunny Tadjudin v Bank of America NA*）。<small style="opacity: 0.55">〔CO08 L329 "**CJR 限缩（O.24 r.15A(a)）**"〕</small>
 - **不得滥用**：广义相关性**不是**无限搜索权；拿"train of inquiry"当借口扩检，会被 r.15A 与比例原则截回；往届 Set 3 笔记同口径（往届学生稿，仅参考）。<small style="opacity: 0.55">〔CO08 L332 "**不得滥用**"〕</small>
 
-#### F0 先认文件类型（披露题入口）
+### F0 先认文件类型（披露题入口）
 
 <!-- BEGIN:compiled F0 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：CO08 · 0C.1 什么是文件：Cap.1 s.3 与 PDSL （答题块原文，深查看该节）
 
 **题面信号**：题面列出几份文件，问应否披露、列在清单哪一栏或可否反对查阅。先按下表逐份定性，再进入对应模块取英文段。每份文件分开写：文件本身与其附件、事实与附件要分别判断。
 
-**规则要点**
-| 题面出现的文件 | 法律定性 | 结论与清单位置 | 英文段 |
-| --- | --- | --- | --- |
-| 客户为取得法律意见写给律师的电邮或律师回复 | 法律意见特权 | Sch 1 Pt 2：列出、反对查阅 <small style="opacity: 0.55">〔CO08 L481 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small> | F2 · A |
-| 该电邮所附、诉讼前已存在的商业报告、检测报告 | 不因附于特权电邮而取得特权（pre-existing document） | Sch 1 Pt 1：须披露、可查阅 <small style="opacity: 0.55">〔CO08 L532 "先有文件（pre-existing document）"〕</small> | F2 · B |
-| 合理预期诉讼后，为诉讼目的委托第三方制作的报告（理算师、调查员） | 诉讼特权：现有或可预期诉讼、dominant purpose | Sch 1 Pt 2；预期诉讼没有时间上限，但须说明当时已预期诉讼 <small style="opacity: 0.55">〔CO08 L517 "为 dominant purpose 的沟通"〕</small> | F2 · D |
-| 主要为日常商业目的制作的内部报告、品检报告 | 无特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L494 "保密不是拒绝披露的理由"〕</small> | F2 · C |
-| 标明 Confidential 的文件 | 保密本身不是特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L494 "保密不是拒绝披露的理由"〕</small> | F2 · C |
-| 对客户不利的文件 | 有利不利都要披露；律师须提醒客户 | 按性质列 Sch 1 Pt 1 或 Pt 2，不能漏列 <small style="opacity: 0.55">〔CO08 L308 "均须披露；课堂强调要提醒客户"〕</small> | F2 · C |
-| 曾经持有、现已销毁或遗失的文件 | 仍要列出并说明下落 | Sch 2（写明何时不再持有及去向） <small style="opacity: 0.55">〔CO08 L309 "已毁文件入 Schedule II"〕</small> | F1 · B |
-| 原件已失但仍有副本 | 副本本身是文件 | 按性质列入 Sch 1；原件下落写入 Sch 2 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F1 · B |
-| 由第三方保管但客户有权索取的文件（代理人、会计师、银行） | 属客户的 power | 须列出；不在客户控制内的才考虑第三方披露 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F5 · A |
-| Without prejudice 和解函 | 和解谈判特权 | Sch 1 Pt 2；不得在实体审讯出示 <small style="opacity: 0.55">〔CO08 L86 "和解谈判特权保护"〕</small> | I1 · A |
-| Without prejudice save as to costs 函（Calderbank） | 实体裁决前受保护，讼费问题可出示 | Sch 1 Pt 2；讼费阶段再引用 <small style="opacity: 0.55">〔CO14 L64 "实体问题裁决前受 WP 保护，裁决后可在讼费问题上出示"〕</small> | I1 · C |
-| 质疑对方披露文件的真伪（认为伪造） | 真确性争议 | 查阅后 21 日内按 O.27 r.4 发通知要求证明 <small style="opacity: 0.55">〔CO08 L110 "O.27 r.4 视为承认，21 日内可争议"〕</small> | F11 · A |
-| 承认文件真实但争议内容是否属实 | 内容真伪是证据问题，不是 O.27 r.4 | 以证人或专家证据反驳，不必发真确性通知 <small style="opacity: 0.55">〔CO08 L110 "O.27 r.4 视为承认，21 日内可争议"〕</small> | F11 · D |
-| 想把对方披露的文件用于另一宗诉讼或报警 | implied undertaking | 须先取得法庭许可或对方同意，否则属藐视 <small style="opacity: 0.55">〔CO08 L60 "披露文件只限本诉讼使用、违反即 contempt"〕</small> | F3 · C |
-
-**写法提醒**　每份文件一段：先写结论（列哪一栏），再写一至两句理由，理由须具体到本案争点（例如「与约定交货日期的争议相关」），不能只写「相关」。<small style="opacity: 0.55">〔CO08 L481 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small>
-
 **期限句**
 - F0-T1　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
 
-**连带考点**：B8 期限计算（期限计算）；F1 自动披露与遗失（子题内引用）；F2 保密与法律特权（不让对方看到己方的某些文件、子题内引用）；F3 检视、真实性及使用（子题内引用）；F5 第三方资料（子题内引用）；F11 争议文件真伪（子题内引用）；I1 和解通信（子题内引用）；Master「算日方法」
+**连带考点**：B8 · F1 · F2 · F3 · F5 · F11 · I1 · Master「算日方法」
 <!-- END:compiled F0 -->
 
-#### F1 自动披露与遗失
+### F1 自动披露与遗失
 
 **情形区分**：现仍持有；原件已失；首次漏列。下面范文按这些情形分段。
 
@@ -2194,11 +2050,6 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 **制度卡**：CO08 · 0C.4 List of Documents 结构逐栏：（答题块原文，深查看该节）
 
 **题面信号**：诉答已关闭，有已销毁凭证、私人手机或不利报告。
-
-**规则要点**
-- O.24 r.2 通常关闭后 14 日互送 list。
-- 按已诉争点、相关性及现有或曾有 possession, custody or power 分类。
-- 找有权取回的副本。<small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
 
 **给分句**
 - F1-1　List [document] because it bears on [pleaded issue] or opens a relevant train of inquiry. <small style="opacity: 0.55">〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
@@ -2233,15 +2084,10 @@ Serve a supplemental list now. Destruction of the original did not remove the du
 
 > **事实改变时**　The list should explain the loss of the original even if a copy can still be obtained. The copy requires a separate decision on control and inspection. <small style="opacity: 0.55">〔CO08 L280–L324 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔J1 L103–L137 "结论：转账凭证须披露，原件毁了也要披露。Jocelyn要在文件清单里"〕</small>
 
-**往届考法**
-- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
-- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；D4 正式承认与分期（2023-07 Q5）；D9 认责、失权与重新报价（2023-07 Q5）；F2 保密与法律特权（2022-01 Q5、文件不是同一件事）；F3 检视、真实性及使用（2022-01 Q5）；F4 特定披露（文件不是同一件事）；F11 争议文件真伪（2023-07 Q5）；G1 诉答关闭至 CMS（2026-01 Q1）；G3 普通延期与里程碑（2026-01 Q1）；J1 谁是真正胜方（子题内引用）；Master「算日方法」
+**连带考点**：B8 · C1 · D4 · D9 · F2 · F3 · F4 · F11 · G1 · G3 · J1 · Master「算日方法」
 <!-- END:compiled F1 -->
 
-#### F2 保密与法律特权
+### F2 保密与法律特权
 
 **情形区分**：客户为索取法律意见；原有商业附件；内部不利文件；主要目的为已预期诉讼。下面范文按这些情形分段。
 
@@ -2249,11 +2095,6 @@ Serve a supplemental list now. Destruction of the original did not remove the du
 **制度卡**：CO08 · 0D.3 LPP 的四个细分规则（答题块原文，深查看该节）
 
 **题面信号**：律师邮件带商业报告，另有内部调查、和解函和职员通信。
-
-**规则要点**
-- 法律意见特权保护保密索取或提供法律意见的通信。
-- litigation privilege 要合理预期对抗诉讼及制作主导目的。
-- 真和解另核 WP。<small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
 
 **给分句**
 - F2-1　List the request for legal advice in Schedule 1, Part 2 and claim legal advice privilege. <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
@@ -2290,14 +2131,10 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 
 > **事实改变时**　If the report was commissioned later, identify its dominant purpose at creation. Its date alone will not establish litigation privilege. <small style="opacity: 0.55">〔CO08 L481–L533 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
 
-**往届考法**
-- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
-- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：F0 先认文件类型（披露题入口）（不让对方看到己方的某些文件）；F1 自动披露与遗失（2022-01 Q5、文件不是同一件事）；F3 检视、真实性及使用（2022-01 Q5）；F4 特定披露（文件不是同一件事）；I3 接受、撤回及提款（2025-01 Q2）；M2 CFI 法官与区院上诉（2025-01 Q2）
+**连带考点**：F0 · F1 · F3 · F4 · I3 · M2
 <!-- END:compiled F2 -->
 
-#### F3 检视、真实性及使用
+### F3 检视、真实性及使用
 
 **情形区分**：清单所列；在诉状中提及；想用在另一宗案。下面范文按这些情形分段。
 
@@ -2306,16 +2143,14 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 
 **题面信号**：收到清单、诉状提及信件，客户想外传披露文件。
 
-**规则要点**
-- O.24 r.9 同送检视通知定 7 日内检视。
-- r.10 明确提及文件另书面要求，4 日内回复，拟在回复后 7 日内检视。<small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
-
 **给分句**
 - F3-1　Serve the inspection notice with the list under O.24 r.9. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 - F3-2　For a document specifically referred to in [pleading], request inspection under r.10 and require a reply within four days. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 - F3-3　Identify any privilege objection. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 - F3-4　If authenticity is disputed, serve notice under O.27 r.4 within 21 days after inspection or expiry of the inspection period, whichever is later. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 - F3-5　Do not use a compulsorily disclosed document in another action without first establishing release or obtaining leave. <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
+- F3-6　Any undertaking, express or implied, not to use a disclosed document for purposes other than those of the proceedings ceases to apply once the document has been read to or by the Court, or referred to, in open court (O.24 r.14A). <small style="opacity: 0.55">〔R24 L162 "shall cease to apply to such document after it has been read"〕</small>
+- F3-7　Disclosed documents and information derived from them may be used only in these proceedings; any other use, such as publicity, requires release by the court or prior use in open court, and breach is a contempt of court. <small style="opacity: 0.55">〔CL8 L55 "not to use the documents for any purpose other than the proceedings"〕</small>
 
 **期限句**
 - F3-T1　A party who has served a list of documents on any other party, whether in compliance with rule 2 or with an order under rule 3 , must allow the other party to inspect the documents referred to in the list (other than any which he objects to produce) and to take copies thereof and, accordingly, he must when he serves the list on the other party also serve on him a notice stating a time within 7 day <small style="opacity: 0.55">〔R24 L111 "A party who has served a list of documents on any other part"〕</small>　Master 期限表「文件检视」行（期限表；算日按 Master「算日方法」八步）
@@ -2324,7 +2159,7 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 **常见错误**
 - O.27 r.4 真实性异议一般在实际检视与期满较迟日起 21 日内提出。
 - 真实性不等于内容属实。
-- 另案使用须查 implied undertaking 及解除。<small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L676–L707 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+- 另案使用须查 implied undertaking 及解除。<small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L678–L709 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
 
 **范文**
 
@@ -2343,17 +2178,12 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 
 
-> **事实改变时**　Production for inspection does not release the recipient from the implied undertaking. Seek permission before using the document for collateral publicity. <small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L676–L707 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+> **事实改变时**　Production for inspection does not release the recipient from the implied undertaking. Seek permission before using the document for collateral publicity. <small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L646–L668 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L678–L709 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
 
-**往届考法**
-- 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；E2 讼费担保（2024-07 Q4）；F1 自动披露与遗失（2022-01 Q5）；F2 保密与法律特权（2022-01 Q5）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）；L4 押记与出售（2024-01 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A6 · B8 · E2 · F1 · F2 · F6 · F10 · G8 · I2 · J2 · L4 · M1 · Master「算日方法」
 <!-- END:compiled F3 -->
 
-#### F4 特定披露
+### F4 特定披露
 
 **情形区分**：有根据的缺漏；过宽；同意要求。下面范文按这些情形分段。
 
@@ -2361,11 +2191,6 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 **制度卡**：CO08 · 0F.2 Specific discovery：五要件、（答题块原文，深查看该节）
 
 **题面信号**：对方漏列销售账簿，客户要求过去十年所有通信。
-
-**规则要点**
-- 先写信。
-- 清单整体失实考虑进一步清单。
-- 指定文件用 O.24 r.7，誓章界定类别、期间、存在根据、控制、关联及公平处理或节省费用的必要性。<small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
 
 **给分句**
 - F4-1　Seek specific discovery of [defined class and dates] under O.24 r.7 after a focused written request. <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
@@ -2377,7 +2202,7 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 **常见错误**
 - 用已见附件、账项或法定义务证明。
 - 若已宣誓否认，要指出客观矛盾。
-- 不能笼统搜证。<small style="opacity: 0.55">〔CO08 L774–L830 "0F. 补充清单、Further & Better List 与 S"〕</small>
+- 不能笼统搜证。<small style="opacity: 0.55">〔CO08 L776–L832 "0F. 补充清单、Further & Better List 与 S"〕</small>
 
 **范文**
 
@@ -2396,16 +2221,12 @@ Identify on affidavit what was held and what became of missing documents. Discov
 <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
 
 
-> **事实改变时**　If no responsive document was ever held, say so on oath and explain the search. Discovery of a class is distinct from immediate delivery of copies. <small style="opacity: 0.55">〔CO08 L774–L830 "0F. 补充清单、Further & Better List 与 S"〕</small>
+> **事实改变时**　If no responsive document was ever held, say so on oath and explain the search. Discovery of a class is distinct from immediate delivery of copies. <small style="opacity: 0.55">〔CO08 L776–L832 "0F. 补充清单、Further & Better List 与 S"〕</small>
 
-**往届考法**
-- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：F1 自动披露与遗失（文件不是同一件事）；F2 保密与法律特权（文件不是同一件事）；F7 新证人与传闻（2022-08 Q4）；F9 清单不全与宣誓核实（拿到对方漏列的文件）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；J2 中间费用词义（2025-08 Q2）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
+**连带考点**：F1 · F2 · F7 · F9 · F10 · F12 · H1 · J2 · L4 · M4
 <!-- END:compiled F4 -->
 
-#### F5 第三方资料
+### F5 第三方资料
 
 **情形区分**：参与交易的中介；只是独立证人。下面范文按这些情形分段。
 
@@ -2413,10 +2234,6 @@ Identify on affidavit what was held and what became of missing documents. Discov
 **制度卡**：CO08 · 0F.7 诉前与第三方披露：HCO ss.41/42、N（答题块原文，深查看该节）
 
 **题面信号**：银行知道收款户身份，未能识别被告，或诉前需文件。
-
-**规则要点**
-- 区分对现有当事人的 O.24 与无辜参与者 Norwich Pharmacal。
-- 证明可争辩错误行为、第三方卷入并有资料、为寻求救济确有需要且合比例。<small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
 
 **给分句**
 - F5-1　Seek a Norwich Pharmacal order against [intermediary] for [specific identifiers]. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
@@ -2431,7 +2248,7 @@ Identify on affidavit what was held and what became of missing documents. Discov
 **常见错误**
 - 单纯证人不够。
 - 诉前或非当事人另核 HCO ss.41–42 的适用要求。
-- 仅需审讯出示考虑 subpoena。<small style="opacity: 0.55">〔CO08 L925–L970 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+- 仅需审讯出示考虑 subpoena。<small style="opacity: 0.55">〔CO08 L927–L972 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 
 **范文**
 
@@ -2446,10 +2263,10 @@ Seek a Norwich Pharmacal order against [交易中介姓名]. By processing [收�
 <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
 
 
-> **事实改变时**　If the bank is merely a witness, identify a proper production route. Do not turn the request for information into a restraint on the bank’s own property. <small style="opacity: 0.55">〔CO08 L925–L970 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+> **事实改变时**　If the bank is merely a witness, identify a proper production route. Do not turn the request for information into a restraint on the bank’s own property. <small style="opacity: 0.55">〔CO08 L927–L972 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 <!-- END:compiled F5 -->
 
-#### F6 质问与不遵从
+### F6 质问与不遵从
 
 **情形区分**：索事实；答辩方；其实索文件。下面范文按这些情形分段。
 
@@ -2458,23 +2275,20 @@ Seek a Norwich Pharmacal order against [交易中介姓名]. By processing [收�
 
 **题面信号**：证明某项事实可以省去证人，对方却拒答或拒交文件。
 
-**规则要点**
-- O.26 用来固定必要事实，通常留至少 28 日宣誓答复，反对一般 14 日内申请。
-- 对披露失责按 O.24 r.16 寻求限期履行及制裁。<small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
-
 **给分句**
 - F6-1　Serve a focused interrogatory asking whether [material fact] occurred. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-2　An admission would remove the need for [witness or proof]. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-3　Allow at least 28 days for an affidavit in answer. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-4　The recipient should challenge oppressive or irrelevant questions within the applicable 14-day period. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-5　For a separate breach of a discovery direction seek compliance under O.24 r.16, with a precise deadline and proportionate sanction if necessary. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-6　A party may serve on any other party interrogatories relating to any matter in question between them (O.26 r.1(1)); interrogatories may be served twice without leave, objection is taken within 14 days, and at least 28 days is allowed for the answer on affidavit. <small style="opacity: 0.55">〔R26 L16 "serve on any other party interrogatories relating to any mat"〕</small><small style="opacity: 0.55">〔CL8 L80 "The time allowed must be at least 28 days from the date of service."〕</small>
 
 **期限句**
 - F6-T1　If before the expiration of 21 days after inspection of the documents specified in a list of documents or after the time limited for inspection of those documents expires, whichever is the later, the party on whom the list is served serves on the party whose list it is a notice stating, in relation to any document specified therein, that he does not admit the authenticity of that document and requ <small style="opacity: 0.55">〔R27 L35 "If before the expiration of 21 days after inspection of the"〕</small>　Master 期限表「真实性与 interrogatories」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - 不得借 interrogatories 打探证据、特权或盘问。
-- 已触发 unless 后改走 relief，不重复申请普通延期。<small style="opacity: 0.55">〔CO08 L1011–L1042 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1069–L1095 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+- 已触发 unless 后改走 relief，不重复申请普通延期。<small style="opacity: 0.55">〔CO08 L1013–L1044 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1072–L1098 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
 
 **范文**
 
@@ -2493,26 +2307,19 @@ Use discovery for the underlying records. For failure to comply with an existing
 <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 
 
-> **事实改变时**　If the answer sought is a transaction date, ask for the fact. If what matters is the supporting ledger, seek discovery of that record. <small style="opacity: 0.55">〔CO08 L1011–L1042 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1069–L1095 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+> **事实改变时**　If the answer sought is a transaction date, ask for the fact. If what matters is the supporting ledger, seek discovery of that record. <small style="opacity: 0.55">〔CO08 L1013–L1044 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1072–L1098 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
 
-**往届考法**
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；F3 检视、真实性及使用（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4、让不愿作证的证人出庭）；L4 押记与出售（2024-01 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A6 · B8 · F3 · F10 · L4 · M1 · Master「算日方法」
 <!-- END:compiled F6 -->
 
-#### F7 新证人与传闻
+### F7 新证人与传闻
 
 **情形区分**：自己看见；转述他人；已过交换期。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled F7 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：CO08 · 0G.4 事实证人陈述（Witness Statemen（答题块原文，深查看该节）
 
-**题面信号**：交换后冒出 Ronald，转述职员说过的话。
-
-**规则要点**
-- 记录亲见与听闻的区别。
-- 查 O.38 r.2A 交换期限，先取签署陈述，逾期附拟稿申请许可并说明迟延、重要性、补救及审期。<small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
+**题面信号**：证人陈述交换后出现新证人，转述他人说过的话（传闻）。
 
 **给分句**
 - F7-1　Take Ronald’s signed statement now. <small style="opacity: 0.55">〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
@@ -2526,7 +2333,7 @@ Use discovery for the underlying records. For failure to comply with an existing
 
 **常见错误**
 - 若用原话证明内容，处理 hearsay 通知、来源、无法传召理由及权重。
-- 提议让对方补证及盘问。<small style="opacity: 0.55">〔CO08 L1131–L1198 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+- 提议让对方补证及盘问。<small style="opacity: 0.55">〔CO08 L1134–L1201 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
 
 **范文**
 
@@ -2545,17 +2352,12 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 <small style="opacity: 0.55">〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
 
 
-> **事实改变时**　The witness can prove what he personally heard. If the statement is used to establish the truth of the words, address the hearsay route separately. <small style="opacity: 0.55">〔CO08 L1131–L1198 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+> **事实改变时**　The witness can prove what he personally heard. If the statement is used to establish the truth of the words, address the hearsay route separately. <small style="opacity: 0.55">〔CO08 L1134–L1201 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
 
-**往届考法**
-- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
-- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
-- 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2026-01 Q3）；F4 特定披露（2022-08 Q4）；F8 专家与第二意见（2022-01 Q4、2026-01 Q3）；F10 证人不愿作证（2022-01 Q4、2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；J3 讼费基础及即时评定（子题内引用）；Master「算日方法」
+**连带考点**：B8 · C4 · F4 · F8 · F10 · F12 · H1 · J3 · Master「算日方法」
 <!-- END:compiled F7 -->
 
-#### F8 专家与第二意见
+### F8 专家与第二意见
 
 **情形区分**：先要求澄清；缺陷仍未消除；只是私下咨询。下面范文按这些情形分段。
 
@@ -2563,10 +2365,6 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 **制度卡**：CO08 · 0G.5 专家证据（Expert Evidence un（答题块原文，深查看该节）
 
 **题面信号**：单一共同专家估值低，客户希望另聘熟人。
-
-**规则要点**
-- 先取共同指示、数据和方法，提出书面问题。
-- 明确仍未解决的专业缺陷，依 O.38 申请允许依赖另一报告并提时间、费用和专业资格。<small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
 
 **给分句**
 - F8-1　Ask the single joint expert to explain [stale comparables and omitted characteristics] and supply the underlying assumptions. <small style="opacity: 0.55">〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
@@ -2578,7 +2376,7 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 **常见错误**
 - 不满数字不足。
 - 核独立性、过往交易、专长、Code of Conduct、报告交换与会议。
-- 私聘咨询不等于可呈堂。<small style="opacity: 0.55">〔CO08 L1351–L1396 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+- 私聘咨询不等于可呈堂。<small style="opacity: 0.55">〔CO08 L1354–L1399 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
 
 **范文**
 
@@ -2597,20 +2395,12 @@ Private advice from [拟聘专家姓名] may help frame questions. It does not b
 <small style="opacity: 0.55">〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
 
 
-> **事实改变时**　State which technical issue the second expert can resolve and how much delay the new report would cause. A different figure alone does not demonstrate a defect. <small style="opacity: 0.55">〔CO08 L1351–L1396 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+> **事实改变时**　State which technical issue the second expert can resolve and how much delay the new report would cause. A different figure alone does not demonstrate a defect. <small style="opacity: 0.55">〔CO08 L1354–L1399 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
 
-**往届考法**
-- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：C4 第三方与分担（2026-01 Q3）；C6 修改与过时效（2024-01 Q5）；C8 改令状与改认收（2025-01 Q3）；F7 新证人与传闻（2022-01 Q4、2026-01 Q3）；F10 证人不愿作证（2022-01 Q4）；G1 诉答关闭至 CMS（2025-01 Q3）；G3 普通延期与里程碑（2023-07 Q2、2025-01 Q3）；I2 正式要约与付款（2023-01 Q2）；I3 接受、撤回及提款（2024-01 Q5）；I4 被告付款与判决（2024-01 Q5）；J3 讼费基础及即时评定（子题内引用）；J7 费用获判、评定与支付（2023-01 Q2）
+**连带考点**：C4 · C6 · C8 · F7 · F10 · G1 · G3 · I2 · I3 · I4 · J3 · J7
 <!-- END:compiled F8 -->
 
-#### F9 清单不全与宣誓核实
+### F9 清单不全与宣誓核实
 
 **情形区分**：尚未发 CMS；已经发 CMS；非一般案件。下面范文按这些情形分段。
 
@@ -2618,11 +2408,6 @@ Private advice from [拟聘专家姓名] may help frame questions. It does not b
 **制度卡**：CO08 · 0F.1 对方清单不足时的两条补强路径对照（答题块原文，深查看该节）
 
 **题面信号**：对方收到 list 后认为整份清单不可靠，没有指定单项遗漏。
-
-**规则要点**
-- O.24 r.2(7) 在取出 CMS 前可发核实通知。
-- 受通知方送达后 14 日内作出并存档核实誓章、送副本。
-- Form 26 是清单，Form 27 是核实。<small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
 
 **给分句**
 - F9-1　Require verification of the list before the case management summons is taken out. <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
@@ -2635,7 +2420,7 @@ Private advice from [拟聘专家姓名] may help frame questions. It does not b
 
 **常见错误**
 - 第三方程序、道路车辆碰撞诉讼中的被告及法定罚款案先核例外。
-- 若已经宣誓及有反证，指明具体缺口再用 F4。<small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L780–L807 "Further and Better List of Documents"〕</small>
+- 若已经宣誓及有反证，指明具体缺口再用 F4。<small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L782–L809 "Further and Better List of Documents"〕</small>
 
 **范文**
 
@@ -2654,12 +2439,12 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
 
 
-> **事实改变时**　If the summons has already been taken out, explain why this notice procedure is no longer available and seek appropriate discovery directions. <small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L780–L807 "Further and Better List of Documents"〕</small>
+> **事实改变时**　If the summons has already been taken out, explain why this notice procedure is no longer available and seek appropriate discovery directions. <small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L782–L809 "Further and Better List of Documents"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；F4 特定披露（拿到对方漏列的文件、子题内引用）；Master「算日方法」
+**连带考点**：B8 · F4 · Master「算日方法」
 <!-- END:compiled F9 -->
 
-#### F10 证人不愿作证
+### F10 证人不愿作证
 
 **情形区分**：下落未明；找到但不配合；需携文件。下面范文按这些情形分段。
 
@@ -2668,16 +2453,13 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 
 **题面信号**：离职职员地址不明、对方交换 WS 后决定不叫该人。
 
-**规则要点**
-- 先问地址，必要时请求人事记录中相关部分或提出质问。
-- 接触后索签署陈述。
-- 不合作时以说明拟证事项的文件申请 subpoena ad testificandum，带文件另核 duces tecum。<small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
-
 **给分句**
 - F10-1　Obtain the witness’s last known address through focused discovery or interrogatories and ask for a signed statement. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 - F10-2　File the praecipe and authorising note and pay the required fee and deposit. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 - F10-3　Serve personally within 12 weeks of issue and at least four days before attendance unless the court fixes a different period. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 - F10-4　An unused exchanged statement is not automatically evidence. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
+- F10-5　A party who fails to comply with a direction for the exchange of witness statements is not entitled to adduce the evidence concerned without the leave of the Court (O.38 r.2A). <small style="opacity: 0.55">〔R38 L65 "shall not be entitled to adduce evidence to which the direct"〕</small>
+- F10-6　A witness who has given no witness statement, usually because he is unwilling, may be compelled to attend by a writ of subpoena ad testificandum; the Master or judge only filters the application preliminarily, and relevance may be shown by a solicitor’s written statement under O.38 r.2A(5). <small style="opacity: 0.55">〔CL12 L130 "A party may compel the attendance of a witness (who did not give a witness statement, perhaps because he was unwilling to do so)"；CL12 L136 "only to provide a preliminary filter to ensure the application is not an abuse of process"；CL12 L140 "may be demonstrated by a written statement provided by the party’s solicitors under O.38 r.2A(5)"〕</small>
 
 **后果句**
 - F10-R1　If he refuses, identify the material facts he can prove and seek authority to issue a subpoena ad testificandum. <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
@@ -2687,15 +2469,13 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 
 **常见错误**
 - 按高院 O.38 r.14(5) 交 praecipe、授权便条、500 元证人开支按金和费用。
-- 对方不传唤不使其 WS 自动成为己方证据。<small style="opacity: 0.55">〔CO08 L1170–L1186 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1274–L1280 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+- 对方不传唤不使其 WS 自动成为己方证据。<small style="opacity: 0.55">〔CO08 L1173–L1189 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1279–L1285 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
 
 **范文**
 
 **【下落未明】**
 
-Seek [不合作证人姓名]’s last known address from [雇主或知址人] by targeted discovery or interrogatories. Ask for a signed statement on [可证明的争点].
-
-**【找到但不配合】**
+Seek [不合作证人姓名]’s last known address from [雇主或知址人] by targeted discovery or interrogatories. **【找到但不配合】**
 
 Seek authority for a subpoena ad testificandum. File a praecipe with the authorising note, fee and HK$500 deposit under O.38 r.14(5). Serve personally on [拟亲送日], within twelve weeks of issue and at least four days before [出庭日] unless otherwise directed.
 
@@ -2706,29 +2486,19 @@ Specify the required records in a subpoena duces tecum. Compelling attendance do
 <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　A subpoena compels attendance. It does not compel a witness to adopt our account or remove the need to explain a late witness. <small style="opacity: 0.55">〔CO08 L1170–L1186 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1274–L1280 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+> **事实改变时**　A subpoena compels attendance. It does not compel a witness to adopt our account or remove the need to explain a late witness. <small style="opacity: 0.55">〔CO08 L1173–L1189 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1279–L1285 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
 
-**往届考法**
-- 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
-- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q4）；A6 费用与诉讼资格（2024-01 Q4）；B8 期限计算（期限计算）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2022-08 Q4）；F6 质问与不遵从（2024-01 Q4、让不愿作证的证人出庭）；F7 新证人与传闻（2022-01 Q4、2022-08 Q4）；F8 专家与第二意见（2022-01 Q4）；F12 证人在境外（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）；I8 连续报价计算（2025-08 Q4）；L4 押记与出售（2024-01 Q4）；M6 被上诉人与终审法院（2025-08 Q4）；Master「算日方法」
+**连带考点**：A1 · A6 · B8 · F3 · F4 · F6 · F7 · F8 · F12 · H1 · I8 · L4 · M6 · Master「算日方法」
 <!-- END:compiled F10 -->
 
-#### F11 争议文件真伪
+### F11 争议文件真伪
 
 **情形区分**：清单中已有，诉状未否认；诉状已否认真伪；收到 r.5 通知。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled F11 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：CO08 · 0E.2 真实性：O.27 r.4 视为承认与 21 日（答题块原文，深查看该节）
 
-**题面信号**：收到对方版本的招股书或签名，想保留伪造抗辩。
-
-**规则要点**
-- O.27 r.4 先查已否在诉状否认真实性。
-- 否则在检视或可检视期满两者较迟后 21 日内，送达不承认真伪及要求庭上证明的通知。<small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+**题面信号**：对方持有的文件（招股书、签名、合约副本）被指伪造或被改动，客户想在审讯中争议真伪。
 
 **给分句**
 - F11-1　Identify the disputed version and check whether authenticity was denied in the pleading. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
@@ -2769,14 +2539,10 @@ For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] 
 
 > **事实改变时**　Even if authenticity is admitted, reserve the separate contention that the figures are inaccurate or the document does not bear the meaning alleged. <small style="opacity: 0.55">〔CO08 L646–L669 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
 
-**往届考法**
-- 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5）；D9 认责、失权与重新报价（2023-07 Q5、Dotcon 三次换工具）；F1 自动披露与遗失（2023-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5）；Master「算日方法」
+**连带考点**：A7 · B8 · D4 · D9 · F1 · G4 · I2 · Master「算日方法」
 <!-- END:compiled F11 -->
 
-#### F12 证人在境外
+### F12 证人在境外
 
 **情形区分**：只须处理文书；须到庭作证；可信性关键。下面范文按这些情形分段。
 
@@ -2784,11 +2550,6 @@ For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] 
 **制度卡**：CO08 · 0G.4 事实证人陈述（Witness Statemen（答题块原文，深查看该节）
 
 **题面信号**：证人远行、只在假期回港，客户与证人是不同主体。
-
-**规则要点**
-- 先问海外期间是否本人必须到场。
-- 尽快保全证言并确定争点。
-- 须在香港聆讯作证时，依 PD 29 先查技术档期和各方意见，再申请 video link。<small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
 
 **给分句**
 - F12-1　Preserve the evidence by taking a statement before departure. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
@@ -2821,10 +2582,7 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 
 > **事实改变时**　If cross-examination in person is important, explain which contested issue turns on credibility and how the proposed arrangements address it. <small style="opacity: 0.55">往届对照 · 〔G93 L104–L110 "Hogwarts, not Dumbledore, is the plaintiff, and his absence does not suspend any time limit."〕〔OLD-BANK L567–L569 "2022 Aug Q4(d) (7 Marks) What if Sandy then tells you that she will"·往届仅参考〕</small>
 
-**往届考法**
-- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；H1 禁止性临时禁令（2022-08 Q4）
+**连带考点**：F4 · F7 · F10 · H1
 <!-- END:compiled F12 -->
 
 ## G　案管、违令与审讯
@@ -2841,14 +2599,14 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 - **发现会迟延，先核延期路径。** §0D 说明法院如何延长或缩短期限（包括 retrospective leave）、何时可凭 written consent 延期，以及 *The Decurion* 和 *Zida* 如何处理迟延与 prejudice。<small style="opacity: 0.55">〔CO11 L57 "**发现会迟延，先核延期路径。**"〕</small>
 - **违令后先核实际制裁。** §0E 说明如何按 O.42 r.2(1) 和 PD 16.5 拟定 unless order。制裁依 O.2 r.4 自动生效后，违令方须从违令日起算 14 日内申请 relief from sanctions，并用证据回应 O.2 r.5 的十项因素。<small style="opacity: 0.55">〔CO11 L58 "**违令后先核实际制裁。**"〕</small>
 - **排期、备册后开庭。** §0F 说明 PTR 的四项工作、Certificate of Counsel、setting down、Running List 与 Fixture List（含 Warned List）、A–E 文件册的 250 页及 72 小时要求、正审举证与缺席后果，以及 O.37 的 damages assessment。<small style="opacity: 0.55">〔CO11 L59 "**排期、备册后开庭。**"〕</small>
-- **双方同意后仍须法院批准。** 若各方提交 consent summons，法院会重视双方同意的 directions，但会拒绝不相称的安排。往届 *Li Shiu To v Li Shiu Tsang* HCA 416/2003 中，案件已可排两天审期，法院拒绝双方同意押后第二次 striking-out application，因为继续处理该申请会造成不相称的迟延。<small style="opacity: 0.55">〔CO11 L360 "**双方同意后仍须法院批准。**"〕</small>
-- **当事人须先交自己的 TQ。** *Faith Bright* 中，法院拒绝听取没有提交 TQ 的当事人提出的 CMS；缺报者应补交并解释迟延。<small style="opacity: 0.55">〔CO11 L361 "**当事人须先交自己的 TQ。**"〕</small>
-- **原告不推动，被告可申请。** 若原告不交 TQ 或不发 CMS，被告可按 O.25 r.1(4) 自行发 CMS 或申请驳回。按往届例示，法院可依 r.1(5) 把驳回申请当作 CMS 处理，以便定下 directions。<small style="opacity: 0.55">〔CO11 L362 "**原告不推动，被告可申请。**"〕</small>
-- **原告在 CMS 摆明双方立场。** 原告可以写明双方均同意 28 日内交换 witness statements，但对中间申请时限分别主张 14 日和 28 日，并列明是否需要 CMC 的分歧。CMS 将争议交给法院；CMC 则是法院指定的管理会议。<small style="opacity: 0.55">〔CO11 L363 "**原告在 CMS 摆明双方立场。**"〕</small>
-- **课堂更正（2026-10-09 讲师当场自纠）**：课件所载样本命令标题为 "Order for case management conference"，讲师当场说明——实务命令抬头**仅写 "Order"**，不写命令内容描述，该样本 "not a very good sample"；命令起草板块仍以 CO07 卡§3.3 为准。<small style="opacity: 0.55">〔CO11 L364 "**课堂更正（2026-10-09 讲师当场自纠）**"〕</small>
-- **和解意向在问卷上的申报义务**：问卷 Part A 就是要法院锁定各方调解立场与"何时材料足够调解"；无理拒绝于问卷中作应有的承认／同意，可受讼费制裁。<small style="opacity: 0.55">〔CO11 L491 "**和解意向在问卷上的申报义务**"〕</small>
+- **双方同意后仍须法院批准。** 若各方提交 consent summons，法院会重视双方同意的 directions，但会拒绝不相称的安排。往届 *Li Shiu To v Li Shiu Tsang* HCA 416/2003 中，案件已可排两天审期，法院拒绝双方同意押后第二次 striking-out application，因为继续处理该申请会造成不相称的迟延。<small style="opacity: 0.55">〔CO11 L366 "**双方同意后仍须法院批准。**"〕</small>
+- **当事人须先交自己的 TQ。** *Faith Bright* 中，法院拒绝听取没有提交 TQ 的当事人提出的 CMS；缺报者应补交并解释迟延。<small style="opacity: 0.55">〔CO11 L367 "**当事人须先交自己的 TQ。**"〕</small>
+- **原告不推动，被告可申请。** 若原告不交 TQ 或不发 CMS，被告可按 O.25 r.1(4) 自行发 CMS 或申请驳回。按往届例示，法院可依 r.1(5) 把驳回申请当作 CMS 处理，以便定下 directions。<small style="opacity: 0.55">〔CO11 L368 "**原告不推动，被告可申请。**"〕</small>
+- **原告在 CMS 摆明双方立场。** 原告可以写明双方均同意 28 日内交换 witness statements，但对中间申请时限分别主张 14 日和 28 日，并列明是否需要 CMC 的分歧。CMS 将争议交给法院；CMC 则是法院指定的管理会议。<small style="opacity: 0.55">〔CO11 L369 "**原告在 CMS 摆明双方立场。**"〕</small>
+- **课堂更正（2026-10-09 讲师当场自纠）**：课件所载样本命令标题为 "Order for case management conference"，讲师当场说明——实务命令抬头**仅写 "Order"**，不写命令内容描述，该样本 "not a very good sample"；命令起草板块仍以 CO07 卡§3.3 为准。<small style="opacity: 0.55">〔CO11 L370 "**课堂更正（2026-10-09 讲师当场自纠）**"〕</small>
+- **和解意向在问卷上的申报义务**：问卷 Part A 就是要法院锁定各方调解立场与"何时材料足够调解"；无理拒绝于问卷中作应有的承认／同意，可受讼费制裁。<small style="opacity: 0.55">〔CO11 L503 "**和解意向在问卷上的申报义务**"〕</small>
 
-#### G1 诉答关闭至 CMS
+### G1 诉答关闭至 CMS
 
 **情形区分**：问卷；全同意；有分歧或缺答。下面范文按这些情形分段。
 
@@ -2869,6 +2627,11 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 - G1-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
 - G1-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
 
+**常见错误**
+- 别把两种算法混用。
+- 未回复不属全体同意。
+- CMS 留至少 14 日回院，order nisi 作出后 14 日内申请变更，否则转正。<small style="opacity: 0.55">〔CO11 L228–L246 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
+
 **范文**
 
 **【问卷】**
@@ -2886,25 +2649,12 @@ P should issue the CMS by [各触发日加14日中的较早日] under para.16. A
 <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
 
 
-> **事实改变时**　A missing questionnaire is not agreement. Issue the summons in time and identify both the agreed directions and those still requiring determination. <small style="opacity: 0.55">〔CO11 L241–L259 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
+> **事实改变时**　A missing questionnaire is not agreement. Issue the summons in time and identify both the agreed directions and those still requiring determination. <small style="opacity: 0.55">〔CO11 L228–L246 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
 
-**往届考法**
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A1 · B8 · B9 · C1 · C8 · D1 · F1 · F8 · G3 · M1 · Master「算日方法」
 <!-- END:compiled G1 -->
 
-**往届考法**
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；Master「算日方法」
-<!-- END:compiled G1 -->
-
-#### G2 调解与早期和解
+### G2 调解与早期和解
 
 **情形区分**：愿意调解；暂时拒绝；谈判未果。下面范文按这些情形分段。
 
@@ -2921,6 +2671,11 @@ P should issue the CMS by [各触发日加14日中的较早日] under para.16. A
 
 **后果句**
 - G2-R1　An unreasonable failure to engage may affect costs even if the client wins. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+
+**常见错误**
+- 说明拒绝是否有实质理由、争议是否可分、可否短时调解。
+- 保留公开程序记录，不能泄露 WP 内容。
+- 无理拒绝可影响费用。<small style="opacity: 0.55">〔CO11 L497–L513 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
 **范文**
 
@@ -2939,18 +2694,17 @@ Keep the open record of participation separate from protected negotiations. Cont
 <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
 
 
-> **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L485–L501 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
-<!-- END:compiled G2 -->
+> **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L497–L513 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 <!-- END:compiled G2 -->
 
-#### G3 普通延期与里程碑
+### G3 普通延期与里程碑
 
 **情形区分**：普通短延；反对空泛理由；会移动里程碑。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled G3 (来源：[CO11] Case Management and Trial Organisation System.md 答题块，勿在此处修改) -->
 **制度卡**：CO11 · 0D.1 延长或缩短普通时限的三种路径与法定限制（答题块原文，深查看该节）
 
-**题面信号**：接获两项延时请求，被告称工作繁忙，审期已定。
+**题面信号**：对方请求延期，或己方来不及在期限内完成，审期已定。
 
 **给分句**
 - G3-1　A short extension for [step] is supportable under O.3 r.5 if [specific work] can be completed by [date] without moving trial. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
@@ -2967,6 +2721,11 @@ Keep the open record of participation separate from protected negotiations. Cont
 - G3-T1　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
 - G3-T2　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
 - G3-T3　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
+
+**常见错误**
+- CMC、PTR、trial 或固定审期只能由法院按 exceptional circumstances 改动。
+- 便利或同意不足。
+- 对方可要求短延、分阶段交件及费用。<small style="opacity: 0.55">〔CO11 L664–L727 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
 
 **范文**
 
@@ -2985,25 +2744,12 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 <small style="opacity: 0.55">〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
 
 
-> **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L663–L726 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
+> **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L664–L727 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
 
-**往届考法**
-- 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2023-07 Q2、2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3、2026-01 Q1）；J1 谁是真正胜方（子题内引用）；Master「算日方法」
+**连带考点**：B8 · C1 · C8 · F1 · F8 · G1 · J1 · Master「算日方法」
 <!-- END:compiled G3 -->
 
-**往届考法**
-- 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2023-07 Q2、2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3、2026-01 Q1）；Master「算日方法」
-<!-- END:compiled G3 -->
-
-#### G4 Unless order 与宽免
+### G4 Unless order 与宽免
 
 **情形区分**：自动制裁；求宽免；无自动后果。下面范文按这些情形分段。
 
@@ -3017,6 +2763,7 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 - G4-2　Exhibit the completed step, explain responsibility and every delay, address previous compliance and show how the trial can be kept. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
 - G4-3　Offer costs and a short timetable. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
 - G4-4　Weigh the actual prejudice against terminating [identified viable claim or defence]. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+- G4-5　On an application for relief from sanctions the court considers all the circumstances, including the ten factors in O.2 r.5, and may order the defaulting party to pay the costs. <small style="opacity: 0.55">〔CL11M L681 "once a breach of the unless order occurs, the only recourse is to apply for relief from sanction"〕〔CL11M L685 "Evidence in support (normally in the form of affidavit) of the application is expressed required by O.2 r.5(2)"〕</small>
 
 **后果句**
 - G4-R1　Late compliance alone cannot revive the pleading. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
@@ -3024,6 +2771,10 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 
 **期限句**
 - G4-T1　Master 期限表「Unless order」行（期限表；算日按 Master「算日方法」八步）：O.2 rr.4–5：制裁生效；违后 14 日申请 relief 记录违约日，不从知道日起；逾期核 EOT 并解释整段延误 <small style="opacity: 0.55">〔M1 L93 "Unless order"〕</small>
+
+**常见错误**
+- 立即补办，交代迅速性、故意、原因、过往、责任人、自诉能力、审期、违令和恢复对双方及司法公正的影响。
+- 对手证明无法补救的证据或排期损害。<small style="opacity: 0.55">〔CO11 L768–L803 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
 
 **范文**
 
@@ -3042,21 +2793,12 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
 
 
-> **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L745–L780 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
+> **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L768–L803 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
 
-**往届考法**
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；F11 争议文件真伪（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A7 · B8 · D9 · F11 · I2 · M1 · Master「算日方法」
 <!-- END:compiled G4 -->
 
-**往届考法**
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；F11 争议文件真伪（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
-<!-- END:compiled G4 -->
-
-#### G5 CMC 与缺席
+### G5 CMC 与缺席
 
 **情形区分**：会前；原告缺席被暂时剔除；被告缺席。下面范文按这些情形分段。
 
@@ -3079,6 +2821,11 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 - G5-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
 - G5-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
 
+**常见错误**
+- 原告或反申索人不到时核 O.25 暂时剔除和 3 个月恢复机制。
+- 被告缺席可在其缺席下作指示。
+- 与 O.35 审讯缺席区分。<small style="opacity: 0.55">〔CO11 L300–L335 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+
 **范文**
 
 **【会前】**
@@ -3096,15 +2843,12 @@ Directions may be made in D’s absence. Obtain the order immediately and addres
 <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
 
 
-> **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L286–L321 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L300–L335 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · M1 · Master「算日方法」
 <!-- END:compiled G5 -->
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled G5 -->
-
-#### G6 PTR 与审讯文件
+### G6 PTR 与审讯文件
 
 **情形区分**：审前覆核；交册。下面范文按这些情形分段。
 
@@ -3124,6 +2868,10 @@ Directions may be made in D’s absence. Obtain the order immediately and addres
 - G6-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
 - G6-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
 
+**常见错误**
+- PD 5.6 通常开审前至少 72 小时交审讯册，核排除日及个别方向。
+- 争议文件标清，入册不自动证明内容。<small style="opacity: 0.55">〔CO11 L896–L966 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+
 **范文**
 
 **【审前覆核】**
@@ -3137,15 +2885,12 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
 
 
-> **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L869–L939 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L896–L966 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · M1 · Master「算日方法」
 <!-- END:compiled G6 -->
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled G6 -->
-
-#### G7 正审与缺席
+### G7 正审与缺席
 
 **情形区分**：尚可盘问；已漏问；缺席判决。下面范文按这些情形分段。
 
@@ -3162,6 +2907,10 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 
 **期限句**
 - G7-T1　Master 期限表「Trial bundle／缺席」行（期限表；算日按 Master「算日方法」八步）：PD 5.6 ¶8 通常 ≥72 小时；O.35 r.2 申请一般审后 7 日 Bundle 排除周六日和公众假期；缺席从 trial 算，不等 seal <small style="opacity: 0.55">〔M1 L94 "Trial bundle／缺席"〕</small>
+
+**常见错误**
+- 缺席一方应按 O.35 r.2 一般审后 7 日内求撤销。
+- 说明原因、发现后行动、可争案件及重审损害，不能套用 O.13。<small style="opacity: 0.55">〔CO11 L1012–L1047 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
 
 **范文**
 
@@ -3180,15 +2929,12 @@ The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7�
 <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
 
 
-> **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L979–L1014 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
+> **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L1012–L1047 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · M1 · Master「算日方法」
 <!-- END:compiled G7 -->
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled G7 -->
-
-#### G8 把审讯控制在估时内
+### G8 把审讯控制在估时内
 
 **情形区分**：审期不足；患病要求延期。下面范文按这些情形分段。
 
@@ -3207,6 +2953,10 @@ The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7�
 **后果句**
 - G8-R1　Identify any prejudice which costs cannot cure. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
 
+**常见错误**
+- 延期须证不能出庭属实、证言重要和替代安排为何不行。
+- 对方说明证人流失等不能以费用补偿的损害。<small style="opacity: 0.55">〔CO11 L1012–L1041 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+
 **范文**
 
 **【审期不足】**
@@ -3220,25 +2970,12 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
 
 
-> **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L979–L1008 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+> **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L1012–L1041 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
 
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：D6 简易判决入口（2023-01 Q3）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I8 连续报价计算（2022-08 Q5）；J2 中间费用词义（2024-07 Q4）
+**连带考点**：D6 · E2 · F3 · I2 · I3 · I4 · I8 · J2
 <!-- END:compiled G8 -->
 
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：D6 简易判决入口（2023-01 Q3）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I8 连续报价计算（2022-08 Q5）；J2 中间费用词义（2024-07 Q4）
-<!-- END:compiled G8 -->
-
-#### G9 认收之后到审讯的全部步骤
+### G9 认收之后到审讯的全部步骤
 
 **情形区分**：要求列出全部步骤；只问其中一段。下面范文按这些情形分段。
 
@@ -3257,6 +2994,9 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 - G9-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
 - G9-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
 - G9-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
+
+**常见错误**
+- 每一步都要写期限和依据，不能只列名称；被告还未提交抗辩时，第一步从抗辩期写起。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
 
 **范文**
 
@@ -3277,10 +3017,7 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 
 <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled G9 -->
-
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：B8 · Master「算日方法」
 <!-- END:compiled G9 -->
 
 ## H　禁令与财产保全
@@ -3304,7 +3041,7 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 - **证据必须重要，并在 inter partes 聆讯前面临真实的毁失危险。** 原告须识别具体文件、设备或资料，说明其对实体争议具有重大甚至关键价值，并以 strong prima facie evidence 证明被告在收到通知后可能毁损、隐藏或移走。被告不诚实可以支持推论，但原告仍须把失信行为与目标证据连接起来；Yousif v Salama 正是把被告的不诚实和已识别文件结合后才准令。被告可反击原告早已知情却长期不申请，或已有 preservation order 足以保护资料。Lau Wui Kwai King 中，原告在新证据出现后才发现欺诈，故不存在先知情而无理迟延。<small style="opacity: 0.55">〔CO13 L1041 "**证据必须重要，并在 inter partes 聆讯前面临真实的毁失危险。**"〕</small>
 - **执行造成的损害须与保全目的相称。** 法院比较拒令对原告的损害与批令对被告的损害，尤其须考虑取走营业存货或关键文件会否妨碍正常经营。依 Lock Int’l 的 graduated response，即使被告曾窃取名单，法院也须先判断 delivery up 或 preservation order 能否消除危险；只有较窄措施不足，才应授权搜索。Tamco 所批评的 Ryan order 同时要求被告 forthwith 披露账户及应收款，又容许七日内以誓章披露，受令者无法从条款确定期限。命令还要求立即披露全球全部应收款，并以 contempt 强制执行，范围超出原告最终可求救济的需要。<small style="opacity: 0.55">〔CO13 L1042 "**执行造成的损害须与保全目的相称。**"〕</small>
 
-#### H1 禁止性临时禁令
+### H1 禁止性临时禁令
 
 **情形区分**：无可挽回损害；金钱足够；双方损害均难估。下面范文按这些情形分段。
 
@@ -3312,11 +3049,6 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 **制度卡**：CO13 · 0B.4 American Cyanamid：按顺序审查（答题块原文，深查看该节）
 
 **题面信号**：持续侵害，要求在审前停止销售或披露。
-
-**规则要点**
-- HCO s.21L、O.29，American Cyanamid 先查 serious issue to be tried。
-- 假设拒绝后原告胜，赔偿能否弥补且可收回。
-- 再反向查担保。<small style="opacity: 0.55">〔CL13 L70–L76 "“High Court Ordinance, Cap. 4, s 21L and the District Court Ordinance, Cap. 336, s."〕〔CL13 L164–L214 "The modern day law relating to interlocutory injunctions was and still is defined by the"〕</small>
 
 **给分句**
 - H1-1　Under American Cyanamid Co v Ethicon [1975] AC 396 the court asks in turn: (1) whether there is a serious issue to be tried; (2) whether damages would adequately compensate the applicant if the injunction were refused; (3) whether the undertaking as to damages would adequately compensate the respondent if it were granted; and (4) where doubt remains, where the balance of convenience lies. <small style="opacity: 0.55">〔CL13 L164 "was and still is defined by the House of Lords in the case of American Cyanimid"〕〔CL13 L150 "is without “proving” the case"〕〔CL13 L154 "to maintain the “status quo” between the parties"〕〔CL13 L166 "the relevant questions to be answered, in the following order, are"〕〔CAP-C13A L837-L838 "you must, as the applicant, satisfy these steps in the order in which they are presented"〕</small>
@@ -3352,14 +3084,10 @@ Compare the irreversible consequences either way. Preserving [申请前无争议
 
 > **事实改变时**　If reliable sales records permit a monetary assessment and D can pay, explain why damages would adequately protect P pending trial. <small style="opacity: 0.55">〔CO13 L186–L235 "0B. 一般临时禁制令与 American Cyanamid 测试"〕〔J2 L206–L236 "Top Mart should take four steps: prepare the evidence, issue proceedings and prepare the papers,"〕</small>
 
-**往届考法**
-- 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H2 强制令与实质终局（2026-01 Q2、要求对方停止某行为）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：F4 · F7 · F10 · F12 · H2 · H3 · H5 · J2
 <!-- END:compiled H1 -->
 
-#### H2 强制令与实质终局
+### H2 强制令与实质终局
 
 **情形区分**：实质强制；仅阻止未来行为；会实际终结争议。下面范文按这些情形分段。
 
@@ -3367,12 +3095,6 @@ Compare the irreversible consequences either way. Preserving [申请前无争议
 **制度卡**：CO13 · 0B.5 相对实力与强制性临时禁制令（答题块原文，深查看该节）
 
 **题面信号**：已完成交付，原告要拆除或恢复。另有商品尚未推出。
-
-**规则要点**
-- 看实际效果。
-- 要求正面行为通常需 high degree of assurance。
-- 按产品及日期分别判断恢复成本和现状。
-- 若临时决定会 dispose of the action，查 at least likely to succeed at trial。<small style="opacity: 0.55">〔CL13 L234–L249 "Where there is (1) no real dispute regarding the facts (2) there is agreement by"〕</small>
 
 **给分句**
 - H2-1　Ordinarily the court decides only whether there is a serious issue to be tried and does not resolve the merits at the interlocutory stage. <small style="opacity: 0.55">〔CL13 L226 "the normal rule that the parties can properly have their disputes await trial"〕</small>
@@ -3408,13 +3130,10 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 
 > **事实改变时**　If both products can be considered separately, refuse relief for the established line without necessarily refusing protection against the imminent launch. <small style="opacity: 0.55">〔CO13 L267–L314 "若仅有名义赔偿的基础，或强制履行的负担显著超出申请人所得利益，法院可"〕〔J2 L222–L236 "The difficulties differ. For Hero One and Two, the main problems are delay and the"〕</small>
 
-**往届考法**
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：H1 禁止性临时禁令（2026-01 Q2、要求对方停止某行为）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：H1 · H3 · H5 · J2
 <!-- END:compiled H2 -->
 
-#### H3 通知、法院与聆讯
+### H3 通知、法院与聆讯
 
 **情形区分**：短通知可行；通知会使救济落空；接程序段。下面范文按这些情形分段。
 
@@ -3422,12 +3141,6 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 **制度卡**：CO13 · 0D.1 紧急程度、保密需要与通知（答题块原文，深查看该节）
 
 **题面信号**：情况紧急但对方可在短时间内出庭，或预告会使救济落空。
-
-**规则要点**
-- 普通向 Judge 申请 inter partes。
-- 时间短仍可通知用 ex parte on notice。
-- 若通知本身会造成转款或毁证才不通知。
-- 预备 writ、summons、affidavit、skeleton 和 draft order。<small style="opacity: 0.55">〔CL13 L380–L426 "With regard to the issue of disclosure by the plaintiff of alleged confidential information, I"〕〔K2 L130–L137 "issue the Writ (or if extremely urgent- undertaking to issue Writ with draft Writ) and"〕</small>
 
 **给分句**
 - H3-1　The usual route is an inter partes summons. In an urgent case the applicant may apply ex parte on affidavit; if proceedings cannot first be issued, the applicant must explain why and may produce a draft writ and statement of claim. <small style="opacity: 0.55">往届对照 · 〔CL13 L160 "such application may be made ex parte on affidavit but, except as aforesaid"；CL13 L162 "except where the case is one of urgency"〕〔OLD-SET3L13 L386 "customary to attach draft writ + S/C for court’s reference"·往届仅参考〕〔CL13 L158 "whether or not a claim for the injunction was included"；CL13 L162 "(3) The plaintiff may not make such an application before the issue of the writ"〕〔CL13 L162 "(3) The plaintiff may not make such an application before the issue of the writ"；CL13 L528 "- 26. Usually the issue of a writ or originating summons and the swearing of"〕</small>
@@ -3465,14 +3178,10 @@ File the writ or give the urgent undertaking to issue, supporting affidavit, ske
 
 > **事实改变时**　If warning poses no real risk, explain why short notice and a prompt return hearing protect both sides. Urgency alone does not explain complete secrecy. <small style="opacity: 0.55">〔CO13 L517–L577 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔CO13 L568–L642 "命令送达满 2 clear days 后的首个 Summons Da"〕〔M1 L73–L75 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
-**往届考法**
-- 2023-01 Q4：变现仍可在本地执行，五分问不应重写整个实体案。 <small style="opacity: 0.55">〔PPC L31 "2023-01 Q4"·往届仅参考〕</small>
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；H6 Mareva 冻结（2023-01 Q4、Eton 的五分与十分）；J2 中间费用词义（2026-01 Q2）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · H1 · H2 · H5 · H6 · J2 · M1 · Master「算日方法」
 <!-- END:compiled H3 -->
 
-#### H4 充分披露与撤令
+### H4 充分披露与撤令
 
 **情形区分**：代表被申请人；代表申请人；重新批令。下面范文按这些情形分段。
 
@@ -3480,10 +3189,6 @@ File the writ or give the urgent undertaking to issue, supporting affidavit, ske
 **制度卡**：CO13 · 0D.4 披露不足、错误陈述及撤令裁量（答题块原文，深查看该节）
 
 **题面信号**：申请人漏写许可、抵销、失败申请、拖延或无辜解释；或申请人一方的客户想在誓章中略去不利或难为情的事实。
-
-**规则要点**
-- 单方时主动查明并公平陈述会影响法官的 material facts，解释被告最佳说法，持续纠正。
-- 被申请人依 O.32 r.6 立即求 discharge 或 variation。<small style="opacity: 0.55">〔CL13 L432–L472 "In addition to the interlocutory injunction, a party will typically also seek ancillary relief,"〕〔O32 L45–L47 "Order made ex parte may be set aside (O. 32, r. 6)"〕</small>
 
 **给分句**
 - H4-1　On an ex parte application the applicant must make full and frank disclosure of all material facts, especially adverse facts and foreseeable defences (R v Kensington Income Tax Commissioners; Brink’s-MAT; Bank Mellat v Nikpour). <small style="opacity: 0.55">〔CL13 L468 "the order may be set aside without regard to the merits"〕〔CL13 L472 "no injunction obtained ex parte should stand if it had been obtained"〕〔CAP-C13B L69-L79 "the applicant must make full and frank disclosure of all material facts."〕〔CL13 L472 "make the fullest and frankest disclosure that it"〕</small>
@@ -3522,14 +3227,10 @@ Even if the original order is discharged, assess afresh on the complete evidence
 
 > **事实改变时**　A discharge for non-disclosure does not conclude the underlying claim. Decide afresh whether the now-complete evidence justifies inter partes relief. <small style="opacity: 0.55">〔CO13 L517–L558 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔D02 L92–L94 "只披露不处理，申请仍可能失败；本届 LG16 建议在题面允许时单列 "〕</small>
 
-**往届考法**
-- 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
-- 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（2024-01 Q3）；D6 简易判决入口（2025-08 Q3）；H5 赔偿承诺与强化（作为被告，被冻结后要恢复必要开支）；H6 Mareva 冻结（2025-08 Q3、制度＋文件：Mareva 申请须披露什么、命令送达谁）；H8 令后转账与藐视（2024-01 Q3、2025-08 Q3、制度＋文件：Mareva 申请须披露）；H10 冻结解除及判后追收（作为被告，被冻结后要恢复必要开支）
+**连带考点**：B8 · D6 · H5 · H6 · H8 · H10
 <!-- END:compiled H4 -->
 
-#### H5 赔偿承诺与强化
+### H5 赔偿承诺与强化
 
 **情形区分**：有资料支持补强；只有营业额。下面范文按这些情形分段。
 
@@ -3537,11 +3238,6 @@ Even if the original order is discharged, assess afresh on the complete evidence
 **制度卡**：CO13 · 0C.3 强化担保的条件与计算（答题块原文，深查看该节）
 
 **题面信号**：原告在誓章承诺赔偿，未说明财力，被告面临长期停业。
-
-**规则要点**
-- 申请人向法院给 undertaking as to damages。
-- 被告以因禁令新增的可证净损失估算 fortification。
-- 查账目、现金、未抵押财产，建议保函或缴款。<small style="opacity: 0.55">〔CL13 L250–L265 "A cross-undertaking / undertaking as to damages –"〕〔CAP-C13A L1410–L1444 "Sometimes the court might take the extra step after the application by the defendant or"〕</small>
 
 **给分句**
 - H5-1　The applicant normally gives the court an undertaking as to damages. It is enforced by the court and is not a contract between the parties (Chinacast). <small style="opacity: 0.55">〔CL13 L252 "give an undertaking to pay damages to the defendant for any loss suffered"〕〔CL13 L254 "given to the Court, not to the party enjoined"〕〔CL13 L254 "The nature of the undertaking in damages is that it"〕〔CAP-C13A L1275-L1282 "It's a promise given to the court."〕〔CL13 L572 "- (1) to give an undertaking in damages;"〕</small>
@@ -3574,13 +3270,10 @@ Turnover does not measure the loss caused by the injunction. Obtain accounts and
 
 > **事实改变时**　If the alleged loss would have occurred without the restraint, remove it from the estimate and explain why the remaining figure is attributable to the order. <small style="opacity: 0.55">〔CO13 L432–L469 "法院批出 interlocutory injunction 时，通常"〕〔J2 L236–L247 "Bottom Mart will likely argue that Top Mart cannot honour its cross-undertaking as to damages,"〕</small>
 
-**往届考法**
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H4 充分披露与撤令（作为被告，被冻结后要恢复必要开支）；H10 冻结解除及判后追收（作为被告，被冻结后要恢复必要开支）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：H1 · H2 · H3 · H4 · H10 · J2
 <!-- END:compiled H5 -->
 
-#### H6 Mareva 冻结
+### H6 Mareva 冻结
 
 **情形区分**：只有变现；有具体异常转移。下面范文按这些情形分段。
 
@@ -3588,10 +3281,6 @@ Turnover does not measure the loss caused by the injunction. Obtain accounts and
 **制度卡**：CO13 · 0E.2 准入条件与证据（答题块原文，深查看该节）
 
 **题面信号**：债权人发现变卖股票或清空账户，主张金钱赔偿。
-
-**规则要点**
-- 证明 good arguable case、境内资产及 real risk of dissipation 令未来判决落空，最后说明 just and convenient。
-- 追查资金去向、异常交易、隐瞒、境外通道和正常商业解释。<small style="opacity: 0.55">〔K2 L118–L137 "Slide 17 — Question 2(b) (5 marks)"〕〔CL13 L696–L744 "(g) There must be the risk of dissipation of those assets so that refusal of"〕</small>
 
 **给分句**
 - H6-1　The applicant must show a good arguable case on the merits (Nicekind): more than a serious issue to be tried, less than a strong prima facie case, and not necessarily a better than even chance. <small style="opacity: 0.55">〔CL13 L684 "the preferable threshold test has been held to be “a good arguable case”"；OLD-SET3L13 L502 "More than barely capable of serious argument"·往届仅参考〕〔CAP-C13C L405-L410 "Now, as I mentioned, you have to have a good arguable case."〕〔CL13 L684 "(a) The existence of a “good arguable case” on a substantive legal or equitable"〕</small>
@@ -3624,14 +3313,10 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 
 > **事实改变时**　If the securities remain traceable as cash in Hong Kong, identify an additional fact linking the sale to frustration of enforcement before seeking a freeze. <small style="opacity: 0.55">〔CO13 L688–L738 "在 *Mareva Cia Naviera SA v Interna"〕</small>
 
-**往届考法**
-- 2023-01 Q4：变现仍可在本地执行，五分问不应重写整个实体案。 <small style="opacity: 0.55">〔PPC L31 "2023-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：A5 诉前信与调解（担心发诉前信会让对方转移资产）；D6 简易判决入口（2025-08 Q3）；H3 通知、法院与聆讯（2023-01 Q4、Eton 的五分与十分）；H4 充分披露与撤令（2025-08 Q3、制度＋文件：Mareva 申请须披露什么、命令送达谁）；H7 财产权、收款公司与银行（担心发诉前信会让对方转移资产、防止对方转移资产）；H8 令后转账与藐视（2025-08 Q3、防止对方转移资产、制度＋文件：Mareva 申请须披露什么）
+**连带考点**：A5 · D6 · H3 · H4 · H7 · H8
 <!-- END:compiled H6 -->
 
-#### H7 财产权、收款公司与银行
+### H7 财产权、收款公司与银行
 
 **情形区分**：有可追踪权利；公司仅与个人关联；另有代持证据。下面范文按这些情形分段。
 
@@ -3639,11 +3324,6 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 **制度卡**：CO13 · 0F. 所有权禁制令：保全可识别财产及其收益（答题块原文，深查看该节）
 
 **题面信号**：被骗款进入另一公司账户，原告想冻结所有相关主体。
-
-**规则要点**
-- 能追踪特定财产时问 proprietary injunction。
-- 对收款人有独立诉因逐人举证。
-- 无直接诉因的名义被告按 Chabra jurisdiction 证明资产可用于清偿对主被告的判决。<small style="opacity: 0.55">往届对照 · 〔CL13 L746–L770 "Proprietary injunction(s), differences and compatibility"〕〔G81 L312–L319 "If Chanton HK is not joined, an order against Pang alone will not freeze the"〕〔OLD-L13 L558 "Mareva injunction may cover assets which, though appear on their face to belong to TP,"·往届仅参考〕</small>
 
 **给分句**
 - H7-1　A proprietary injunction preserves a specific asset or its traceable proceeds claimed by the applicant until title is decided (Societe Generale). A Mareva injunction only prevents dissipation of assets available for execution (Polly Peck). <small style="opacity: 0.55">〔CL13 L748 "focused on specific assets, or the traceable proceeds thereof"；CL13 L748 "The putative ownership of the assets dictates that different approaches are required"〕〔CL13 L758 "restraining the defendant from dissipating or secreting away his ‍assets in order to make himself judgment proof"〕</small>
@@ -3677,22 +3357,17 @@ The statement “[代持或归属原文]” gives good reason to suppose that th
 
 > **事实改变时**　If D2 received the funds for its own benefit, examine the substantive claim against D2 first. Separate incorporation still matters even where D1 directs D2. <small style="opacity: 0.55">〔CO13 L707–L777 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
 
-**连带考点**：A5 诉前信与调解（担心发诉前信会让对方转移资产）；F5 第三方资料（子题内引用）；H6 Mareva 冻结（担心发诉前信会让对方转移资产、防止对方转移资产）；H8 令后转账与藐视（防止对方转移资产）
+**连带考点**：A5 · F5 · H6 · H8
 <!-- END:compiled H7 -->
 
-#### H8 令后转账与藐视
+### H8 令后转账与藐视
 
 **情形区分**：本人已知，银行未知；行为先于命令；第三人。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled H8 (来源：[CO13] Interim Relief and Risk Protection System.md 答题块，勿在此处修改) -->
 **制度卡**：CO13 · 0E.6 标准命令、银行通知及费用例外（答题块原文，深查看该节）
 
-**题面信号**：命令已经宣告但未盖印，银行未获通知，被告想叫妹妹代售；被冻结一方问能否在银行接获通知前动用款项。
-
-**规则要点**
-- 先查命令覆盖、限额、例外及行为时间。
-- 宣告后即生效，原则上不追溯。
-- 知悉且受约束者不可藉代理规避。<small style="opacity: 0.55">〔KR L2388–L2427 "As far as Eaton, Chong knew his banks did not know the existence of the"〕〔CL13 L538–L558 "30. Affidavits should not contain submissions and argument."〕</small>
+**题面信号**：冻结令已宣告但银行尚未接获通知，被告或其亲友想在此之前取款或转移资产。
 
 **给分句**
 - H8-1　A Mareva injunction takes effect as soon as it is pronounced by the judge and binds later dealings with the listed assets. It has no retrospective effect. <small style="opacity: 0.55">〔CL13 L618 "no retrospective effect and is effective from the time of the making or service"〕〔CL13 L736 "takes effect from the moment it is pronounced"〕</small>
@@ -3734,14 +3409,10 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 
 > **事实改变时**　If a bank is notified after D has dealt, establish separately what each actor knew and when. Do not infer knowing assistance from processing alone. <small style="opacity: 0.55">〔CO13 L776–L811 "若原告需要监察被冻结业务是否在正常经营，可请求被告定期提交经审计账目"〕</small>
 
-**往届考法**
-- 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
-- 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（2024-01 Q3）；D6 简易判决入口（2025-08 Q3）；H4 充分披露与撤令（2024-01 Q3、2025-08 Q3、制度＋文件：Mareva 申请须披露）；H6 Mareva 冻结（2025-08 Q3、防止对方转移资产、制度＋文件：Mareva 申请须披露什么）；H7 财产权、收款公司与银行（防止对方转移资产）
+**连带考点**：B8 · D6 · H4 · H6 · H7
 <!-- END:compiled H8 -->
 
-#### H9 Search order 与保全
+### H9 Search order 与保全
 
 **情形区分**：高门槛成立；较窄保全足够；执行限制。下面范文按这些情形分段。
 
@@ -3749,11 +3420,6 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 **制度卡**：CO13 · 0G.3 搜索令的证据门槛（答题块原文，深查看该节）
 
 **题面信号**：担心电脑记录被毁，客户要求直接进入取走全部设备。
-
-**规则要点**
-- Anton Piller 要 strong prima facie case、严重现实或潜在损害及真实毁证危险。
-- 依 graduated response 比较执行损害，过重时须缩窄范围。
-- 较弱风险考虑 O.29 r.2 检视、保存。<small style="opacity: 0.55">〔CL13 L810–L821 "(a) The existence of a strong prima facie case in a civil cause of action"〕〔O29 L24–L37 "Detention, preservation etc., of subject-matter of cause or matter (O. 29, r. 2)"〕</small>
 
 **给分句**
 - H9-1　The applicant must show by affidavit a strong prima facie case on each cause of action (Ng Chun Fai Stephen v Tamco; NHS Luton). <small style="opacity: 0.55">〔CL13 L810 "suspicion or a “serious question to be tried” is simply not enough"〕〔📄CL13AX2 p.5〕〔📄CL13AX p.11〕〔CAP-C13D L549-L559 "Note that the main thing about the Anton Piller is the high threshold is a strong"〕〔CL13 L810 "(a) The existence of a strong prima facie case in a civil cause of"〕</small>
@@ -3790,7 +3456,7 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 > **事实改变时**　A search order preserves identified evidence. It is not permission to enter by force or to search generally for a cause of action. <small style="opacity: 0.55">〔CO13 L1021–L1094 "在盗版证据有重大危险会于通知后被移走或销毁时，法院可运用 inher"〕〔M0 L106–L114 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 <!-- END:compiled H9 -->
 
-#### H10 冻结解除及判后追收
+### H10 冻结解除及判后追收
 
 **情形区分**：个人判债；声称直接取得被冻结款项；申请变更。下面范文按这些情形分段。
 
@@ -3798,10 +3464,6 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 **制度卡**：CO13 · 0E.7 存续、变更与解除（答题块原文，深查看该节）
 
 **题面信号**：被告提出可替代担保，或原告已经取得缺席判决想直接领钱；复讯时法院押后聆讯，并定下存档誓章、书面陈词的期限，问各项最后日期。
-
-**规则要点**
-- 先核 return date、已披露余额、解冻替代条件及命令期限。
-- 追债须从保全转到可执行判决及资产工具。<small style="opacity: 0.55">〔CL13 L746–L760 "Proprietary injunction(s), differences and compatibility"〕〔O49 L15–L35 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
 **给分句**
 - H10-1　A freezing order may be sought before trial, continued after judgment, or sought after judgment before execution. The standard order usually runs to the return date and may lapse on payment into court or the provision of security. <small style="opacity: 0.55">〔CL13 L726 "sought before trial, be continued after judgment, or even between judgment and execution"〕〔CL13S3 L57 "remain in force up to and including"〕〔CL13 L722 "As with ex parte injunctions generally, a Mareva may be discharged for material non-disclosure but"〕</small>
@@ -3820,7 +3482,7 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 **常见错误**
 - 冻结并无转移所有权。
 - 要求 vesting 另证法律基础与可识别权益。
-- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L466–L503 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
+- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L478–L515 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **范文**
 
@@ -3841,12 +3503,12 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 > **长题需要展开时**
 > A freezing order does not transfer the balance to P. Maintain protection only so far as needed pending enforcement and consider equivalent security on variation. After judgment identify whether the order declares a proprietary entitlement or merely directs payment. For a money judgment investigate attachment of the bank’s debt under O.49. For a vesting order identify an independent statutory basis and the property to which it applies. Do not infer either from default alone. <small style="opacity: 0.55">〔CL13 L746–L760 "Proprietary injunction(s), differences and compatibility"〕〔O49 L15–L35 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
-> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L466–L503 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
+> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L478–L515 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
 
-**连带考点**：B8 期限计算（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；H4 充分披露与撤令（作为被告，被冻结后要恢复必要开支）；H5 赔偿承诺与强化（作为被告，被冻结后要恢复必要开支）；Master「算日方法」
+**连带考点**：B8 · H4 · H5 · Master「算日方法」
 <!-- END:compiled H10 -->
 
-#### H11 境外冻结与资产披露
+### H11 境外冻结与资产披露
 
 **情形区分**：本地明显不足；只知海外亲属。下面范文按这些情形分段。
 
@@ -3855,14 +3517,9 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 
 **题面信号**：被告把财产转往海外亲友，原告还不清楚账号及余额。
 
-**规则要点**
-- 寻求全球范围须解释香港资产不足、境外存在资产及实际转移风险。
-- 按执行需要另求宣誓披露地点和价值。
-- 被告主张自证其罪特权时按命令提出。<small style="opacity: 0.55">〔CL13 L692–L746 "(e) That the balance of convenience is in favour of grant;"〕</small>
-
 **给分句**
 - H11-1　For a worldwide freezing order the applicant must show that local assets are insufficient, that assets abroad are available for execution, and that dissipation would endanger enforcement (International Connex); delay must be explained. <small style="opacity: 0.55">〔CL13 L690 "(d) The defendant must have assets within the jurisdiction (or in the case of a"；CL13 L712 "that a respondent has insufficient assets in the jurisdiction to satisfy"〕〔CL13 L712 "particularly sensitive towards the issue of delay"〕〔CL13 L744 "a real risk of asset dissipation based on substantial transfers of assets to family members"〕〔CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕〔CL13 L726 "sought before trial, be continued after judgment"；CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕</small>
-- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). 
+- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). <small style="opacity: 0.55">〔CO13 L768 "(1) **针对受令被告：**"〕</small>
 - H11-3　Where the applicant needs to identify the assets covered, the court may order the defendant to list by affidavit assets above a specified value (China Metal Recycling). <small style="opacity: 0.55">〔CL13 L716 "discovery, cross-examination of deponents"；CL13S3 L141 "The object of an order for cross-examination is to enable a Mareva injunction to be made more effective"〕〔CAP-C13C L219-L230 "one of the main forms of ancillary relief, if not the key one, is disclosure of information"〕〔CAP-C13C L465-L486 "Note here from the Yellow Couloir case 13."〕〔CL13 L716 "discovery, cross-examination of deponents"；CL13 L434 "- As Rogers VP observed in CSAV Group (Hong Kong) Ltd v Jamshed Safdar [2006]"〕</small>
 
 **常见错误**
@@ -3896,13 +3553,13 @@ A family connection abroad identifies neither an asset nor an imminent transfer.
 
 以下是制度卡开头列出的核心规则，先通读，再看下面各子题。
 
-- **接受付款后要取款。** 往届讲评：接受 sanctioned payment 后许多考生漏答取款：须按 O.22 r.17 以 Form 25 申请取出；讼费依 O.22 r.20 计至接受日。<small style="opacity: 0.55">〔CO14 L959 "**接受付款后要取款。**"〕</small>
-- **不愿和解时用 sanctioned payment。** 往届讲评：被告决意抗辩到底，节省费用的方法是 sanctioned payment，不是调解。<small style="opacity: 0.55">〔CO14 L960 "**不愿和解时用 sanctioned payment。**"〕</small>
-- **付款包括利息。** 往届讲评：sanctioned payment 除另有限定外包括利息；判决额为「250 万加利息」时，须先确定利息如何计算，才能比较判决是否胜过付款。<small style="opacity: 0.55">〔CO14 L961 "**付款包括利息。**"〕</small>
-- **逾期接受。** 往届讲评：逾期接受须双方就讼费达成协议或经法庭许可（O.22 r.15）；无特别理由时，接受方须承担 28 天期限后因迟延接受而产生的讼费。题目问命令时须写出命令。<small style="opacity: 0.55">〔CO14 L455 "**逾期接受。**"〕</small>
-- **drop hands 只能用 Calderbank 信。** 往届讲评：客户要撤回申索、各自承担讼费时，O.22 没有「no order as to costs」的自动后果，不能用 sanctioned offer。<small style="opacity: 0.55">〔CO14 L963 "**drop hands 只能用 Calderbank 信。**"〕</small>
+- **接受付款后要取款。** 往届讲评：接受 sanctioned payment 后许多考生漏答取款：须按 O.22 r.17 以 Form 25 申请取出；讼费依 O.22 r.20 计至接受日。<small style="opacity: 0.55">〔CO14 L934 "**接受付款后要取款。**"〕</small>
+- **不愿和解时用 sanctioned payment。** 往届讲评：被告决意抗辩到底，节省费用的方法是 sanctioned payment，不是调解。<small style="opacity: 0.55">〔CO14 L935 "**不愿和解时用 sanctioned payment。**"〕</small>
+- **付款包括利息。** 往届讲评：sanctioned payment 除另有限定外包括利息；判决额为「250 万加利息」时，须先确定利息如何计算，才能比较判决是否胜过付款。<small style="opacity: 0.55">〔CO14 L936 "**付款包括利息。**"〕</small>
+- **逾期接受。** 往届讲评：逾期接受须双方就讼费达成协议或经法庭许可（O.22 r.15）；无特别理由时，接受方须承担 28 天期限后因迟延接受而产生的讼费。题目问命令时须写出命令。<small style="opacity: 0.55">〔CO14 L449 "**逾期接受。**"〕</small>
+- **drop hands 只能用 Calderbank 信。** 往届讲评：客户要撤回申索、各自承担讼费时，O.22 没有「no order as to costs」的自动后果，不能用 sanctioned offer。<small style="opacity: 0.55">〔CO14 L938 "**drop hands 只能用 Calderbank 信。**"〕</small>
 
-#### I1 和解通信
+### I1 和解通信
 
 **情形区分**：真实议和；普通催款；只为证明和解或费用。下面范文按这些情形分段。
 
@@ -3919,6 +3576,10 @@ A family connection abroad identifies neither an asset nor an imminent transfer.
 
 **后果句**
 - I1-R1　A bare demand without compromise is different. <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
+
+**常见错误**
+- 标签本身不决定特权。
+- 若为证明已达成协议或涉及明确不当行为，只在例外目的内使用，不能整封公开。<small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L505–L524 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
 **范文**
 
@@ -3939,16 +3600,10 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 
 > **事实改变时**　If the communication simply asserts the full claim and makes no genuine attempt at compromise, the label alone will not protect it. <small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L505–L524 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
-**连带考点**：E3 命令、和解及执行措辞（和解分期付款，要保密且违约即可执行）
+**连带考点**：E3 · I6
 <!-- END:compiled I1 -->
 
-**连带考点**：E3 命令、和解及执行措辞（和解分期付款，要保密且违约即可执行）
-<!-- END:compiled I1 -->
-
-**连带考点**：E3 命令、和解及执行措辞（和解分期付款，要保密且违约即可执行）
-<!-- END:compiled I1 -->
-
-#### I2 正式要约与付款
+### I2 正式要约与付款
 
 **情形区分**：被告纯金钱；被告混合方案；原告作出提议。下面范文按这些情形分段。
 
@@ -3964,6 +3619,12 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 - I2-4　Specify the claims covered, interest and treatment of earlier payments. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-5　The effective date is service of the notice, not payment into court. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-6　Serve the Director of Legal Aid where required. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
+
+**常见错误**
+- 明确全部或部分、利息、已付款及反申索。
+- 由送达而非入款日算。
+- 受法援另送署长。
+- 若条款复杂，另核合同履行和 Tomlin。<small style="opacity: 0.55">〔CO14 L328–L369 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
 
 **范文**
 
@@ -3982,42 +3643,12 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 <small style="opacity: 0.55">〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 
 
-> **事实改变时**　Treat the counterclaimant as claimant for that claim. An offer settling only the main action leaves the counterclaim to be resolved. <small style="opacity: 0.55">〔CO14 L322–L363 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
+> **事实改变时**　Treat the counterclaimant as claimant for that claim. An offer settling only the main action leaves the counterclaim to be resolved. <small style="opacity: 0.55">〔CO14 L328–L369 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2024-01 Q1）；A2 时效与保护性令状（2024-01 Q1）；A7 未成年人和解（2024-07 Q5）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F8 专家与第二意见（2023-01 Q2）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；G8 把审讯控制在估时内（2024-07 Q4）；I3 接受、撤回及提款（2022-01 Q2）；I4 被告付款与判决（2026-01 Q4）；I5 原告要约与平局（想和解，同时给对方讼费压力）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（想和解，同时给对方讼费压力）；J2 中间费用词义（2024-07 Q4）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（2023-01 Q2）
+**连带考点**：A1 · A2 · A7 · D9 · E2 · F3 · F8 · F11 · G4 · G8 · I3 · I4 · I5 · I6 · I8 · J2 · J4 · J5 · J7
 <!-- END:compiled I2 -->
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2024-01 Q1）；A2 时效与保护性令状（2024-01 Q1）；A7 未成年人和解（2024-07 Q5）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F8 专家与第二意见（2023-01 Q2）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；G8 把审讯控制在估时内（2024-07 Q4）；I3 接受、撤回及提款（2022-01 Q2）；I4 被告付款与判决（2026-01 Q4）；I5 原告要约与平局（想和解，同时给对方讼费压力）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（想和解，同时给对方讼费压力）；J2 中间费用词义（2024-07 Q4）；J4 正式评税与复核（2026-01 Q4）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（2023-01 Q2）
-<!-- END:compiled I2 -->
-
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2024-01 Q1）；A2 时效与保护性令状（2024-01 Q1）；A7 未成年人和解（2024-07 Q5）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F8 专家与第二意见（2023-01 Q2）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；G8 把审讯控制在估时内（2024-07 Q4）；I3 接受、撤回及提款（2022-01 Q2）；I4 被告付款与判决（2026-01 Q4）；I5 原告要约与平局（想和解，同时给对方讼费压力）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（想和解，同时给对方讼费压力）；J2 中间费用词义（2024-07 Q4）；J4 正式评税与复核（2026-01 Q4）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（2023-01 Q2）
-<!-- END:compiled I2 -->
-
-#### I3 接受、撤回及提款
+### I3 接受、撤回及提款
 
 **情形区分**：期内接受；逾期，仍有效；距审讯不足28日。下面范文按这些情形分段。
 
@@ -4039,6 +3670,12 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 **后果句**
 - I3-R1　The proceedings are stayed to the extent settled. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 
+**常见错误**
+- 付款用 Form 24 存档送达接受、Form 25 提款。
+- 对应部分 stay。
+- 晚接受按 O.22 rr.15–16 请求费用分段。
+- 不得把 28 日当失效日。<small style="opacity: 0.55">〔CO14 L441–L497 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
+
 **范文**
 
 **【期内接受】**
@@ -4056,39 +3693,12 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 
 
-> **事实改变时**　If a withdrawal application is pending, check whether leave is required before acceptance. Do not treat every proposal as open on identical terms. <small style="opacity: 0.55">〔CO14 L447–L503 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
+> **事实改变时**　If a withdrawal application is pending, check whether leave is required before acceptance. Do not treat every proposal as open on identical terms. <small style="opacity: 0.55">〔CO14 L441–L497 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：C1 诉答期限与关闭（2023-07 Q4）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；C6 修改与过时效（2024-01 Q5）；F2 保密与法律特权（2025-01 Q2）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2022-01 Q2）；I4 被告付款与判决（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；M2 CFI 法官与区院上诉（2025-01 Q2）
+**连带考点**：C1 · C3 · C4 · C6 · F2 · F8 · G8 · I2 · I4 · I6 · I8 · J3 · M2
 <!-- END:compiled I3 -->
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：C1 诉答期限与关闭（2023-07 Q4）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；C6 修改与过时效（2024-01 Q5）；F2 保密与法律特权（2025-01 Q2）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2022-01 Q2）；I4 被告付款与判决（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；M2 CFI 法官与区院上诉（2025-01 Q2）
-<!-- END:compiled I3 -->
-
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：C1 诉答期限与关闭（2023-07 Q4）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；C6 修改与过时效（2024-01 Q5）；F2 保密与法律特权（2025-01 Q2）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2022-01 Q2）；I4 被告付款与判决（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；M2 CFI 法官与区院上诉（2025-01 Q2）
-<!-- END:compiled I3 -->
-
-#### I4 被告付款与判决
+### I4 被告付款与判决
 
 **情形区分**：低于或等于；接利息；原告胜过。下面范文按这些情形分段。
 
@@ -4103,6 +3713,12 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 - I4-3　Under O.22 r.23, unless unjust, seek P’s costs to [cut-off] and D’s costs thereafter on the indemnity basis. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 - I4-4　Seek disallowance of interest on damages for the relevant later period and interest on D’s costs up to ten percentage points above judgment rate. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 - I4-5　Address the information available when P declined and explain why later offers do not move the first trigger. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
+
+**常见错误**
+- 列前后两段费用、损害利息及费用利息。
+- 除非不公，逾期部分 indemnity。
+- 利率上限非自动值。
+- 未胜前不向实体法官披露。<small style="opacity: 0.55">〔CO14 L586–L600 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **范文**
 
@@ -4121,40 +3737,19 @@ P’s adjusted recovery of HK$[该日判额连适用利息] exceeds HK$[正式�
 <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 
 
-> **事实改变时**　Where recovery exactly equals D’s payment, P has not done better. State why that equality engages r.23 before addressing injustice. <small style="opacity: 0.55">〔CO14 L601–L615 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+> **事实改变时**　Where recovery exactly equals D’s payment, P has not done better. State why that equality engages r.23 before addressing injustice. <small style="opacity: 0.55">〔CO14 L586–L600 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：C6 修改与过时效（2024-01 Q5）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2026-01 Q4）；I3 接受、撤回及提款（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）
+**连带考点**：C6 · F8 · G8 · I2 · I3 · I8 · J3 · J4 · J5
 <!-- END:compiled I4 -->
 
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：C6 修改与过时效（2024-01 Q5）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2026-01 Q4）；I3 接受、撤回及提款（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2026-01 Q4）；J5 评税要约与净额（2026-01 Q4）
-<!-- END:compiled I4 -->
-
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：C6 修改与过时效（2024-01 Q5）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2026-01 Q4）；I3 接受、撤回及提款（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I8 连续报价计算（2022-08 Q5）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2026-01 Q4）；J5 评税要约与净额（2026-01 Q4）
-<!-- END:compiled I4 -->
-
-#### I5 原告要约与平局
+### I5 原告要约与平局
 
 **情形区分**：判决优于原告提议；打平或更低。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled I5 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：CO14 · 6.3 被告未胜过原告的要约（r.24）（答题块原文，深查看该节）
 
-**题面信号**：原告自己愿收 100 万，最终同额或更高，双方争惩罚利息。
+**题面信号**：原告作出要约，最终判决与要约同额或更高，双方争议加计利息与 indemnity 讼费。
 
 **给分句**
 - I5-1　P must improve on its own offer to engage O.22 r.24. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
@@ -4162,6 +3757,11 @@ P’s adjusted recovery of HK$[该日判额连适用利息] exceeds HK$[正式�
 - I5-3　Unless unjust, seek ordinary costs up to [cut-off], indemnity costs thereafter, enhanced interest on damages and interest on those indemnity costs for the appropriate period. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 - I5-4　The ceiling is ten percentage points above judgment rate, not an automatic award. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 - I5-5　Explain why [information, time to assess and conduct] justify the requested rate. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
+
+**常见错误**
+- 说明何以不公或不应给上限。
+- 若是被告付款，平局结论相反。
+- 距审讯不足 28 日另核触发时点。<small style="opacity: 0.55">〔CO14 L722–L745 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
 
 **范文**
 
@@ -4176,18 +3776,12 @@ P did not improve on its HK$[原告要约] offer. Equality does not trigger r.24
 <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 
 
-> **事实改变时**　If the adjusted recovery merely equals P’s offer, r.24 does not apply. Return to the ordinary costs position and any separate effective payment. <small style="opacity: 0.55">〔CO14 L747–L770 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
+> **事实改变时**　If the adjusted recovery merely equals P’s offer, r.24 does not apply. Return to the ordinary costs position and any separate effective payment. <small style="opacity: 0.55">〔CO14 L722–L745 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
 
-**连带考点**：I2 正式要约与付款（想和解，同时给对方讼费压力）；I8 连续报价计算（想和解，同时给对方讼费压力、连续提议）
+**连带考点**：I2 · I8
 <!-- END:compiled I5 -->
 
-**连带考点**：I2 正式要约与付款（想和解，同时给对方讼费压力）；I8 连续报价计算（想和解，同时给对方讼费压力、连续提议）
-<!-- END:compiled I5 -->
-
-**连带考点**：I2 正式要约与付款（想和解，同时给对方讼费压力）；I8 连续报价计算（想和解，同时给对方讼费压力、连续提议）
-<!-- END:compiled I5 -->
-
-#### I6 Calderbank 与正式制度
+### I6 Calderbank 与正式制度
 
 **情形区分**：普通付款可实现；不能由正式机制完整实现。下面范文按这些情形分段。
 
@@ -4204,6 +3798,10 @@ P did not improve on its HK$[原告要约] offer. Equality does not trigger r.24
 - I6-R1　Under O.62 r.5(1)(d) the court excludes a Calderbank proposal where the maker could have obtained equivalent protection by a sanctioned offer or payment (Wealthy Plus). <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
 - I6-R2　If [inseparable third-party term] genuinely fell outside O.22, invite the court to consider the letter in exercising its ordinary costs discretion, identifying why refusal was unreasonable. <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
 
+**常见错误**
+- 切勿把任何非金钱建议都当成例外。
+- 判断为何不能以 mixed offer 达到相同结果。<small style="opacity: 0.55">〔CO14 L846–L859 "8. 实务陷阱、披露限制与职业操守"〕</small>
+
 **范文**
 
 **【普通付款可实现】**
@@ -4217,27 +3815,12 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
 
 
-> **事实改变时**　A short acceptance period selected by the sender does not by itself establish that a sanctioned payment was unavailable. <small style="opacity: 0.55">〔CO14 L894–L907 "8. 实务陷阱、披露限制与职业操守"〕</small>
+> **事实改变时**　A short acceptance period selected by the sender does not by itself establish that a sanctioned payment was unavailable. <small style="opacity: 0.55">〔CO14 L846–L859 "8. 实务陷阱、披露限制与职业操守"〕</small>
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2022-01 Q2）；I3 接受、撤回及提款（2022-01 Q2）；I7 撤诉与重诉（双方都撤回、各自承担讼费）
+**连带考点**：I1 · I2 · I3 · I7
 <!-- END:compiled I6 -->
 
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2022-01 Q2）；I3 接受、撤回及提款（2022-01 Q2）；I7 撤诉与重诉（双方都撤回、各自承担讼费）
-<!-- END:compiled I6 -->
-
-**往届考法**
-- 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2022-01 Q2）；I3 接受、撤回及提款（2022-01 Q2）；I7 撤诉与重诉（双方都撤回、各自承担讼费）
-<!-- END:compiled I6 -->
-
-#### I7 撤诉与重诉
+### I7 撤诉与重诉
 
 **情形区分**：期限内；期限后。下面范文按这些情形分段。
 
@@ -4258,6 +3841,10 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 **期限句**
 - I7-T1　Subject to paragraph (2A) the plaintiff in an action begun by writ may, without the leave of the Court , discontinue the action, or withdraw any particular claim made by him therein, as against any or all of the defendants at any time not later than 14 days after service of the defence on him or, if there are two or more defendants, of the defence last served, by serving a notice to that effect on <small style="opacity: 0.55">〔R21 L20 "Subject to paragraph (2A) the plaintiff in an action begun b"〕</small>　Master 期限表「O.21 撤诉」行（期限表；算日按 Master「算日方法」八步）
 
+**常见错误**
+- 核尚存反申索、终止方费用、旧费未付的 stay 和时效。
+- 撤诉不等同对方放弃反诉。<small style="opacity: 0.55">〔CO14 L258–L281 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
+
 **范文**
 
 **【期限内】**
@@ -4271,18 +3858,12 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
 
 
-> **事实改变时**　If D maintains the counterclaim, seek an agreement or directions about that claim before telling the client the litigation is over. <small style="opacity: 0.55">〔CO14 L253–L276 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
+> **事实改变时**　If D maintains the counterclaim, seek an agreement or directions about that claim before telling the client the litigation is over. <small style="opacity: 0.55">〔CO14 L258–L281 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；I6 Calderbank 与正式制度（双方都撤回、各自承担讼费）；Master「算日方法」
+**连带考点**：B8 · I6 · Master「算日方法」
 <!-- END:compiled I7 -->
 
-**连带考点**：B8 期限计算（期限计算）；I6 Calderbank 与正式制度（双方都撤回、各自承担讼费）；Master「算日方法」
-<!-- END:compiled I7 -->
-
-**连带考点**：B8 期限计算（期限计算）；I6 Calderbank 与正式制度（双方都撤回、各自承担讼费）；Master「算日方法」
-<!-- END:compiled I7 -->
-
-#### I8 连续报价计算
+### I8 连续报价计算
 
 **情形区分**：被告追加付款；首次未胜过即止；另有非正式数字。下面范文按这些情形分段。
 
@@ -4301,6 +3882,11 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 - I8-R2　The first proposal fails to trigger because [figures]. <small style="opacity: 0.55">往届对照 · 〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 - I8-R3　A later Calderbank letter cannot replace the available sanctioned procedure. <small style="opacity: 0.55">往届对照 · 〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
+**常见错误**
+- 先剔除不能作同口径比较的数字。
+- 判额减利息后才是比较基础之一，不能从已含息金额再加同一期间利息。
+- 明确哪份首次触发及其后为何不再改起点。<small style="opacity: 0.55">〔CO14 L588–L625 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+
 **范文**
 
 **【被告追加付款】**
@@ -4318,27 +3904,9 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 <small style="opacity: 0.55">往届对照 · 〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　If a later notice only adds to an existing payment, compare the cumulative amount actually in court. Do not add an unsuccessful negotiation figure. <small style="opacity: 0.55">〔CO14 L603–L640 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+> **事实改变时**　If a later notice only adds to an existing payment, compare the cumulative amount actually in court. Do not add an unsuccessful negotiation figure. <small style="opacity: 0.55">〔CO14 L588–L625 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q4）；F10 证人不愿作证（2025-08 Q4）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（想和解，同时给对方讼费压力）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I5 原告要约与平局（想和解，同时给对方讼费压力、连续提议）；J4 正式评税与复核（子题内引用）；M6 被上诉人与终审法院（2025-08 Q4）
-<!-- END:compiled I8 -->
-
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q4）；F10 证人不愿作证（2025-08 Q4）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（想和解，同时给对方讼费压力）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I5 原告要约与平局（想和解，同时给对方讼费压力、连续提议）；M6 被上诉人与终审法院（2025-08 Q4）
-<!-- END:compiled I8 -->
-
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q4）；F10 证人不愿作证（2025-08 Q4）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（想和解，同时给对方讼费压力）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I5 原告要约与平局（想和解，同时给对方讼费压力、连续提议）；M6 被上诉人与终审法院（2025-08 Q4）
+**连带考点**：A1 · F10 · G8 · I2 · I3 · I4 · I5 · J4 · M6
 <!-- END:compiled I8 -->
 
 ## J　讼费与评税
@@ -4356,7 +3924,7 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 - **往届讲评：简易评估只覆盖该次中间申请。** 往届 2024-07 讲评：撤销缺席判决后，summary assessment 只覆盖该次中间聆讯；字幕把付款说成 payment within 14 days。准备抗辩书的讼费要等整案结束才评税，不能和这次申请的讼费一起立刻追讨。字幕里的 some reassessment 按上下文指 summary assessment，不另立程序。<small style="opacity: 0.55">〔CO17 L415 "**往届讲评：简易评估只覆盖该次中间申请。**"〕</small>
 - **往届讲评：不当庭申请就要等到整案结束。** 往届 2023-01 讲评把这一点列为失分：中间申请处置后若不立刻申请 summary assessment，就要等到整案结束并且胜诉，才能取回该次讼费；讲评称简易评估的金额 payable within 14 days。<small style="opacity: 0.55">〔CO17 L416 "**往届讲评：不当庭申请就要等到整案结束。**"〕</small>
 
-#### J1 谁是真正胜方
+### J1 谁是真正胜方
 
 **情形区分**：通常规则；反向削减。下面范文按这些情形分段。
 
@@ -4373,6 +3941,10 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 - J1-R2　Exclude or apportion those identifiable costs rather than counting successful arguments. <small style="opacity: 0.55">〔K1 L62–L64 "Default basis: party-and-party (costs necessary or proper for the litigation); common fund and"〕〔O62 L44–L79 "Order as to entitlement to costs (O. 62, r. 3)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕〔📄CL17 p.5〕</small>
 - J1-R3　Address unreasonable refusal of mediation and any operative O.22 cut-off before proposing the final order. <small style="opacity: 0.55">〔K1 L62–L64 "Default basis: party-and-party (costs necessary or proper for the litigation); common fund and"〕〔O62 L44–L79 "Order as to entitlement to costs (O. 62, r. 3)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕〔📄CL17 p.5〕</small>
 
+**常见错误**
+- 必须取得明示费用令。
+- 先核 O.22 对前后期的覆盖，不能仅以胜诉或胜诉比例下结论。<small style="opacity: 0.55">〔CO17 L125–L134 "1.1 裁量的来源与基本规则"〕</small>
+
 **范文**
 
 **【通常规则】**
@@ -4388,10 +3960,8 @@ Although [实质胜方] won overall, the separate issue of [独立败诉争点] 
 
 > **事实改变时**　Identify the costs actually generated by the failed issue. An adverse finding which added no substantial work may not justify a separate order. <small style="opacity: 0.55">〔CO17 L125–L134 "1.1 裁量的来源与基本规则"〕</small>
 <!-- END:compiled J1 -->
-<!-- END:compiled J1 -->
-<!-- END:compiled J1 -->
 
-#### J2 中间费用词义
+### J2 中间费用词义
 
 **情形区分**：costs in the cause；in any event 或 forthwith；原告专属或保留。下面范文按这些情形分段。
 
@@ -4410,6 +3980,12 @@ Although [实质胜方] won overall, the separate issue of [独立败诉争点] 
 - J2-R1　Seek the costs of this application in any event, payable forthwith. <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 - J2-R2　Plaintiff’s costs in the cause allow P to recover the application costs only if P obtains the relevant final costs order. <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 
+**常见错误**
+- in any event 决定归属不受终局影响。
+- forthwith 管支付时间。
+- no order 通常各负。
+- 上诉另请求覆盖下级聆讯。<small style="opacity: 0.55">〔CO17 L297–L322 "3. 评税基础：能追回几成"〕</small>
+
 **范文**
 
 **【costs in the cause】**
@@ -4427,33 +4003,12 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
 <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 
 
-> **事实改变时**　Distinguish entitlement from amount. A party winning an interim issue may still need assessment before it can recover a quantified sum. <small style="opacity: 0.55">〔CO17 L298–L323 "3. 评税基础：能追回几成"〕</small>
+> **事实改变时**　Distinguish entitlement from amount. A party winning an interim issue may still need assessment before it can recover a quantified sum. <small style="opacity: 0.55">〔CO17 L297–L322 "3. 评税基础：能追回几成"〕</small>
 
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F4 特定披露（2025-08 Q2）；G8 把审讯控制在估时内（2024-07 Q4）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；I2 正式要约与付款（2024-07 Q4）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
+**连带考点**：E2 · F3 · F4 · G8 · H1 · H2 · H3 · H5 · I2 · L4 · M4
 <!-- END:compiled J2 -->
 
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F4 特定披露（2025-08 Q2）；G8 把审讯控制在估时内（2024-07 Q4）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；I2 正式要约与付款（2024-07 Q4）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
-<!-- END:compiled J2 -->
-
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F4 特定披露（2025-08 Q2）；G8 把审讯控制在估时内（2024-07 Q4）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；I2 正式要约与付款（2024-07 Q4）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
-<!-- END:compiled J2 -->
-
-#### J3 讼费基础及即时评定
+### J3 讼费基础及即时评定
 
 **情形区分**：要求即席评定；反对高额费用；已有 indemnity 令。下面范文按这些情形分段。
 
@@ -4476,6 +4031,10 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
 - J3-T1　within 14 days of the date of the direction or order; or <small style="opacity: 0.55">〔R62 L349 "within 14 days of the date of the direction or order; or"〕</small>　Master 期限表「Summary assessment」行（期限表；算日按 Master「算日方法」八步）
 - J3-T2　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
 
+**常见错误**
+- 按 PD 14.3 带逐项费用表，反对重复人手、时间和费率。
+- 分清 summary assessment 与保留 taxation。<small style="opacity: 0.55">〔CO17 L331–L370 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
+
 **范文**
 
 **【要求即席评定】**
@@ -4493,27 +4052,12 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
 
 
-> **事实改变时**　If the schedule cannot be assessed fairly at the hearing, ask for taxation and preserve the basis of assessment in the order. <small style="opacity: 0.55">〔CO17 L329–L368 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
+> **事实改变时**　If the schedule cannot be assessed fairly at the hearing, ask for taxation and preserve the basis of assessment in the order. <small style="opacity: 0.55">〔CO17 L331–L370 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
 
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；I3 接受、撤回及提款（制度＋讼费：逾期接受付款后的讼费与利息命令）；I4 被告付款与判决（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2022-08 Q2）；J7 费用获判、评定与支付（中间申请胜诉后尽快拿到讼费）；M1 聆案官上诉（子题内引用）；M7 上诉讼费担保（2022-08 Q2）；Master「算日方法」
+**连带考点**：B8 · I3 · I4 · J4 · J7 · M1 · M7 · Master「算日方法」
 <!-- END:compiled J3 -->
 
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；I3 接受、撤回及提款（制度＋讼费：逾期接受付款后的讼费与利息命令）；I4 被告付款与判决（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2022-08 Q2）；J7 费用获判、评定与支付（中间申请胜诉后尽快拿到讼费）；M7 上诉讼费担保（2022-08 Q2）；Master「算日方法」
-<!-- END:compiled J3 -->
-
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；I3 接受、撤回及提款（制度＋讼费：逾期接受付款后的讼费与利息命令）；I4 被告付款与判决（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2022-08 Q2）；J7 费用获判、评定与支付（中间申请胜诉后尽快拿到讼费）；M7 上诉讼费担保（2022-08 Q2）；Master「算日方法」
-<!-- END:compiled J3 -->
-
-#### J4 正式评税与复核
+### J4 正式评税与复核
 
 **情形区分**：收取方；支付方；评税结果争议。下面范文按这些情形分段。
 
@@ -4529,6 +4073,14 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 - J4-4　If unresolved, obtain a taxation appointment. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 - J4-5　Challenge a provisional assessment within 14 days if justified. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 - J4-6　After taxation preserve objections before the final certificate by seeking review by the taxing master within the prescribed period and requesting reasons. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
+
+**期限句**
+- J4-T1　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
+
+**常见错误**
+- 书面暂评通常 14 日内申请聆讯。
+- 正式评税后按 r.33 在终证前通常 14 日内向原 Master 复核。
+- 向法官复核一般于 final certificate 签署后 14 日内发传票。<small style="opacity: 0.55">〔CO17 L510–L524 "4.3 O.62A 评税要约"〕〔CO17 L443–L455 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
 
 **范文**
 
@@ -4547,30 +4099,12 @@ For a provisional assessment request a hearing within 14 days. After taxation se
 <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 
 
-> **事实改变时**　Separate the deadline for disputing individual items from the window for challenging a provisional assessment. Record the triggering document for each. <small style="opacity: 0.55">〔CO17 L528–L542 "4.3 O.62A 评税要约"〕〔CO17 L452–L464 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
+> **事实改变时**　Separate the deadline for disputing individual items from the window for challenging a provisional assessment. Record the triggering document for each. <small style="opacity: 0.55">〔CO17 L510–L524 "4.3 O.62A 评税要约"〕〔CO17 L443–L455 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
 
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J3 讼费基础及即时评定（2022-08 Q2）；J5 评税要约与净额（2026-01 Q4、对讼费单金额有异议）；M7 上诉讼费担保（2022-08 Q2）；Master「算日方法」
+**连带考点**：B8 · I2 · I4 · J3 · J5 · M7 · Master「算日方法」
 <!-- END:compiled J4 -->
 
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J3 讼费基础及即时评定（2022-08 Q2）；J5 评税要约与净额（2026-01 Q4、对讼费单金额有异议）；M7 上诉讼费担保（2022-08 Q2）；Master「算日方法」
-<!-- END:compiled J4 -->
-
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J3 讼费基础及即时评定（2022-08 Q2）；J5 评税要约与净额（2026-01 Q4、对讼费单金额有异议）；M7 上诉讼费担保（2022-08 Q2）
-<!-- END:compiled J4 -->
-
-#### J5 评税要约与净额
+### J5 评税要约与净额
 
 **情形区分**：支付方非受助；收取方；受法援。下面范文按这些情形分段。
 
@@ -4589,6 +4123,12 @@ For a provisional assessment request a hearing within 14 days. After taxation se
 **后果句**
 - J5-R1　To limit the costs of taxation, make a sanctioned payment under O.62A by Form 93 on the items in dispute. <small style="opacity: 0.55">〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
 
+**常见错误**
+- 有关当事人现时或曾受法援时先查 r.1(2) 的排除。
+- 只接受部分时其余继续。
+- 把本金、损害利息、双方获准费用、费用利息及已付款分列再抵。
+- 不能用 O.22 的 28 日。<small style="opacity: 0.55">〔CO17 L540–L553 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
+
 **范文**
 
 **【支付方非受助】**
@@ -4606,27 +4146,12 @@ Check past as well as current legal aid in these proceedings. O.62A r.1(2) exclu
 <small style="opacity: 0.55">〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
 
 
-> **事实改变时**　Check whether either party has been legally aided in these proceedings. O.62A r.1(2) excludes the relevant aided party. <small style="opacity: 0.55">〔CO17 L546–L559 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
+> **事实改变时**　Check whether either party has been legally aided in these proceedings. O.62A r.1(2) excludes the relevant aided party. <small style="opacity: 0.55">〔CO17 L540–L553 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
 
-**往届考法**
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J4 正式评税与复核（2026-01 Q4、对讼费单金额有异议、子题内引用）
+**连带考点**：I2 · I4 · J4
 <!-- END:compiled J5 -->
 
-**往届考法**
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J4 正式评税与复核（2026-01 Q4、对讼费单金额有异议）
-<!-- END:compiled J5 -->
-
-**往届考法**
-- 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
-
-**连带考点**：I2 正式要约与付款（2026-01 Q4）；I4 被告付款与判决（2026-01 Q4）；J4 正式评税与复核（2026-01 Q4、对讼费单金额有异议）
-<!-- END:compiled J5 -->
-
-#### J6 非当事人与律师责任
+### J6 非当事人与律师责任
 
 **情形区分**：非当事人；代表律师；客户自行决定。下面范文按这些情形分段。
 
@@ -4640,6 +4165,10 @@ Check past as well as current legal aid in these proceedings. O.62A r.1(2) exclu
 - J6-2　If just, seek a non-party costs order under s.52A HCO and O.62 r.6A after notice and an opportunity to be heard. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
 - J6-3　For [lawyer’s act], instead identify improper, unreasonable or negligent conduct under O.62 r.8, the wasted work it caused and the amount justly attributable to it. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
 - J6-4　Do not infer misconduct merely from defeat or invite disclosure of privileged advice. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
+
+**常见错误**
+- 给被指者通知和答辩机会，保护客户特权。
+- 董事身份、单纯出资或败诉均不足。<small style="opacity: 0.55">〔CO17 L121–L142 "5. 非当事人讼费（s.52A、O.62 r.6A）"〕</small>
 
 **范文**
 
@@ -4660,10 +4189,8 @@ The expense followed the client’s instruction despite proper advice. An advers
 
 > **事实改变时**　If the additional expense came from the client’s decision despite proper advice, identify why a wasted costs order against the solicitor would be inappropriate. <small style="opacity: 0.55">〔CO17 L121–L142 "5. 非当事人讼费（s.52A、O.62 r.6A）"〕</small>
 <!-- END:compiled J6 -->
-<!-- END:compiled J6 -->
-<!-- END:compiled J6 -->
 
-#### J7 费用获判、评定与支付
+### J7 费用获判、评定与支付
 
 **情形区分**：通常即席付款；另定付款日；判决中暂准费用令。下面范文按这些情形分段。
 
@@ -4682,6 +4209,11 @@ The expense followed the client’s instruction despite proper advice. An advers
 **期限句**
 - J7-T1　within 14 days of the date of the direction or order; or <small style="opacity: 0.55">〔R62 L349 "within 14 days of the date of the direction or order; or"〕</small>　Master 期限表「Summary assessment」行（期限表；算日按 Master「算日方法」八步）
 
+**常见错误**
+- 受助人有例外。
+- 判决中 costs order nisi 不是 Master 的 provisional taxation，不可直接套 r.21B。
+- 若要约受保密限制，要在可披露时尽快交给作费用裁判的法官。<small style="opacity: 0.55">〔CO17 L410–L426 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L443–L453 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
+
 **范文**
 
 **【通常即席付款】**
@@ -4699,27 +4231,9 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 <small style="opacity: 0.55">〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕〔O62 L345–L353 "Time for complying with direction or order for summary assessment (O. 62, r. 9B)"〕〔O62 L568 "The order nisi becomes absolute 14 days after it is made unless a party entitled"〕</small>
 
 
-> **事实改变时**　If the order fixes a different payment date, follow it. An aided person does not fall within the ordinary r.9B(1) rule. <small style="opacity: 0.55">〔CO17 L410–L426 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L452–L462 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
+> **事实改变时**　If the order fixes a different payment date, follow it. An aided person does not fall within the ordinary r.9B(1) rule. <small style="opacity: 0.55">〔CO17 L410–L426 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L443–L453 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
 
-**往届考法**
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；J3 讼费基础及即时评定（中间申请胜诉后尽快拿到讼费）；J4 正式评税与复核（子题内引用）；Master「算日方法」
-<!-- END:compiled J7 -->
-
-**往届考法**
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；J3 讼费基础及即时评定（中间申请胜诉后尽快拿到讼费）；Master「算日方法」
-<!-- END:compiled J7 -->
-
-**往届考法**
-- 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；J3 讼费基础及即时评定（中间申请胜诉后尽快拿到讼费）；Master「算日方法」
+**连带考点**：B4 · B8 · D1 · D3 · F8 · I2 · J3 · J4 · Master「算日方法」
 <!-- END:compiled J7 -->
 
 ## L　执行及回收
@@ -4730,20 +4244,20 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 
 以下是制度卡开头列出的核心规则，先通读，再看下面各子题。
 
-- **须由债权人申请，法院不能自行下令。** 理由之一是监禁会让债权人负担赡养费，法院不应自行加诸债权人。<small style="opacity: 0.55">〔CO18 L247 "**须由债权人申请，法院不能自行下令。**"〕</small>
-- **证明标准是排除合理怀疑。** 监禁与藐视程序同属刑事性质（讲师："more criminally related"）。<small style="opacity: 0.55">〔CO18 L255 "**证明标准是排除合理怀疑。**"〕</small>
-- **只适用于个人。** 对公司或公司 officer，监禁在概念上难以成立（讲师："difficult to put a company in prison"）。<small style="opacity: 0.55">〔CO18 L271 "**只适用于个人。**"〕</small>
-- **除外**：债务人的营业工具，以及本人和受养家人的必要衣物与寝具，合计不超过 HK$10,000（讲义口径，见 open O-18-6）。<small style="opacity: 0.55">〔CO18 L301 "**除外**"〕</small>
-- **约束时点**：writ 自交付执达吏时起约束债务人的货物（s.21C HCO）；执达吏只取得扣押权，不取得业权；债务人其后转让的货物仍受追及；例外是善意有偿取得而不知 writ 已交付者。执达吏须在 writ 背面批注收到的时间。<small style="opacity: 0.55">〔CO18 L438 "**约束时点**"〕</small>
-- **扣押**：进入货物所在处所并表达扣押意图。实务上，执达吏通常先发通知（讲师经验约 2–3 次），入场后列清单，派保安看管、锁场，给债务人约 5 个工作日清偿，否则公开拍卖。<small style="opacity: 0.55">〔CO18 L362 "**扣押**"〕</small>
-- **售卖**：执达吏必须变卖，不能把货物直接交给债权人抵债；原则上公开拍卖（O.47 r.6(1)）；债权人、债务人或执达吏可以传票申请其他方式（如私人出售），须说明理由（O.47 r.6(2)），并在 return day 前不少于 4 个整天送达各方。须在合理时间内以可得的最佳价格出售；买家取得良好业权；售后 14 个整天内把扣除执行费用后的所得付给债权人。<small style="opacity: 0.55">〔CO18 L313 "**售卖**"〕</small>
-- **前提**：须是已确定的款项；尚未评估的损害赔偿、尚未完全评定的讼费单都不行（*Cheung Yuk Chun v Yeung Wo Fai*，讲义口径）。权力来自 ss.20–20B HCO（区院 s.48、ss.52A–52AB DCO）；O.50 规定程序，本身不产生全部实体权限。<small style="opacity: 0.55">〔CO18 L307 "**前提**"〕</small>
-- **可押财产只有三类**：土地（包括实益权益及售卖收益）；证券（政府债券、香港公司股票、股东名册在港的海外公司股票、香港单位信托）；法院存款（例如讼费担保金）。车辆等动产不可押记。为第三人以信托持有的财产不可押记（*S-J v Chau Mei Ha*，讲义口径）。<small style="opacity: 0.55">〔CO18 L572 "**可押财产只有三类**"〕</small>
-- **土地**：优先次序按注册日期（s.3(1) LRO）。例：A 于 5 月 5 日取得押记，6 月 3 日才注册；B 于 5 月 19 日取得、5 月 26 日注册，则 B 优先。不注册，对其后善意付费的买家或承按人无效；resulting 或 constructive trust 不能注册，可能优先于其后注册的押记（*Si Tou Choi Kam v Wealth Credit*，讲义口径）；注册 5 年后失效，可重新注册（s.17 LRO）。售卖所得先清偿按揭银行，再到押记人。<small style="opacity: 0.55">〔CO18 L478 "**土地**"〕</small>
-- **证券**：nisi 后债务人的任何处分对债权人无效；获送达者不得转让证券或支付股息利息，除非法院许可，违者须赔偿；absolute 后连同 stop notice 送达保管机构，阻止转让登记，stop notice 送达后才生约束。<small style="opacity: 0.55">〔CO18 L455 "**证券**"〕</small>
-- **衡平执行接管人（O.51）**：法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定是否公正便利。<small style="opacity: 0.55">〔CO18 L702 "**衡平执行接管人（O.51）**"〕</small>
+- **须由债权人申请，法院不能自行下令。** 理由之一是监禁会让债权人负担赡养费，法院不应自行加诸债权人。<small style="opacity: 0.55">〔CO18 L254 "**须由债权人申请，法院不能自行下令。**"〕</small>
+- **证明标准是排除合理怀疑。** 监禁与藐视程序同属刑事性质（讲师："more criminally related"）。<small style="opacity: 0.55">〔CO18 L262 "**证明标准是排除合理怀疑。**"〕</small>
+- **只适用于个人。** 对公司或公司 officer，监禁在概念上难以成立（讲师："difficult to put a company in prison"）。<small style="opacity: 0.55">〔CO18 L278 "**只适用于个人。**"〕</small>
+- **除外**：债务人的营业工具，以及本人和受养家人的必要衣物与寝具，合计不超过 HK$10,000（讲义口径，见 open O-18-6）。<small style="opacity: 0.55">〔CO18 L308 "**除外**"〕</small>
+- **约束时点**：writ 自交付执达吏时起约束债务人的货物（s.21C HCO）；执达吏只取得扣押权，不取得业权；债务人其后转让的货物仍受追及；例外是善意有偿取得而不知 writ 已交付者。执达吏须在 writ 背面批注收到的时间。<small style="opacity: 0.55">〔CO18 L450 "**约束时点**"〕</small>
+- **扣押**：进入货物所在处所并表达扣押意图。实务上，执达吏通常先发通知（讲师经验约 2–3 次），入场后列清单，派保安看管、锁场，给债务人约 5 个工作日清偿，否则公开拍卖。<small style="opacity: 0.55">〔CO18 L373 "**扣押**"〕</small>
+- **售卖**：执达吏必须变卖，不能把货物直接交给债权人抵债；原则上公开拍卖（O.47 r.6(1)）；债权人、债务人或执达吏可以传票申请其他方式（如私人出售），须说明理由（O.47 r.6(2)），并在 return day 前不少于 4 个整天送达各方。须在合理时间内以可得的最佳价格出售；买家取得良好业权；售后 14 个整天内把扣除执行费用后的所得付给债权人。<small style="opacity: 0.55">〔CO18 L320 "**售卖**"〕</small>
+- **前提**：须是已确定的款项；尚未评估的损害赔偿、尚未完全评定的讼费单都不行（*Cheung Yuk Chun v Yeung Wo Fai*，讲义口径）。权力来自 ss.20–20B HCO（区院 s.48、ss.52A–52AB DCO）；O.50 规定程序，本身不产生全部实体权限。<small style="opacity: 0.55">〔CO18 L314 "**前提**"〕</small>
+- **可押财产只有三类**：土地（包括实益权益及售卖收益）；证券（政府债券、香港公司股票、股东名册在港的海外公司股票、香港单位信托）；法院存款（例如讼费担保金）。车辆等动产不可押记。为第三人以信托持有的财产不可押记（*S-J v Chau Mei Ha*，讲义口径）。<small style="opacity: 0.55">〔CO18 L591 "**可押财产只有三类**"〕</small>
+- **土地**：优先次序按注册日期（s.3(1) LRO）。例：A 于 5 月 5 日取得押记，6 月 3 日才注册；B 于 5 月 19 日取得、5 月 26 日注册，则 B 优先。不注册，对其后善意付费的买家或承按人无效；resulting 或 constructive trust 不能注册，可能优先于其后注册的押记（*Si Tou Choi Kam v Wealth Credit*，讲义口径）；注册 5 年后失效，可重新注册（s.17 LRO）。售卖所得先清偿按揭银行，再到押记人。<small style="opacity: 0.55">〔CO18 L490 "**土地**"〕</small>
+- **证券**：nisi 后债务人的任何处分对债权人无效；获送达者不得转让证券或支付股息利息，除非法院许可，违者须赔偿；absolute 后连同 stop notice 送达保管机构，阻止转让登记，stop notice 送达后才生约束。<small style="opacity: 0.55">〔CO18 L467 "**证券**"〕</small>
+- **衡平执行接管人（O.51）**：法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定是否公正便利。<small style="opacity: 0.55">〔CO18 L711 "**衡平执行接管人（O.51）**"〕</small>
 
-#### L1 判后资产与问询
+### L1 判后资产与问询
 
 **情形区分**：公司欠债；个人金钱判债。下面范文按这些情形分段。
 
@@ -4762,6 +4276,11 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 - L1-R1　Check the unsatisfied judgment balance and any actual stay first. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
 - L1-R2　It does not make an officer personally liable for the company’s debt. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
 
+**常见错误**
+- 公司董事被问不因此成为个人债务人。
+- 缺席或故意规避另查法定措施。
+- 不能从无财产直接推监禁。<small style="opacity: 0.55">〔CO18 L130–L205 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
+
 **范文**
 
 **【公司欠债】**
@@ -4777,11 +4296,8 @@ Consider O.49B as well as O.48. Ask what property and receivables are presently 
 
 > **事实改变时**　Ask what receivables are presently available, their debtor and maturity date. A refusal to answer is a different problem from an inability to pay. <small style="opacity: 0.55">〔CO18 L130–L205 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
 <!-- END:compiled L1 -->
-<!-- END:compiled L1 -->
-<!-- END:compiled L1 -->
-<!-- END:compiled L1 -->
 
-#### L2 扣押动产
+### L2 扣押动产
 
 **情形区分**：属于债务人；第三人主张；已满六年。下面范文按这些情形分段。
 
@@ -4794,6 +4310,7 @@ Consider O.49B as well as O.48. Ask what property and receivables are presently 
 - L2-1　Issue a writ of fieri facias directed to [location] for goods owned by the judgment debtor, after obtaining leave under O.46 r.2 if required. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 - L2-2　Provide the bailiff with the inventory, deposit and ownership information. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 - L2-3　A third-party claim may require interpleader. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
+- L2-4　Premises that are merely rented cannot be the subject of execution; goods held under hire-purchase in which the debtor has no beneficial title cannot be seized. <small style="opacity: 0.55">〔SG9REC L193 "which enforcement action to take"〕〔SG9REC L193 "might be worth very little"〕〔SG9REC L193 "subject to hire purchase agreements"〕〔SG9REC L193 "garnishee order under Order 49"〕</small>
 
 **后果句**
 - L2-R1　Exclude leased goods and compare expected sale proceeds with seizure and storage costs. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
@@ -4801,6 +4318,10 @@ Consider O.49B as well as O.48. Ask what property and receivables are presently 
 
 **期限句**
 - L2-T1　Master 期限表「Writ of execution」行（期限表；算日按 Master「算日方法」八步）：O.46 r.2：判决已满 6 年等情形先求 leave 记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 stay <small style="opacity: 0.55">〔M1 L103 "Writ of execution"〕</small>
+
+**常见错误**
+- 第三人主张可触发 interpleader。
+- 债务人以特殊情况或无力一次偿付申请 O.47 stay，提出可靠分期。<small style="opacity: 0.55">〔CO18 L377–L427 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
 **范文**
 
@@ -4819,21 +4340,12 @@ More than six years have passed since [判决日]. Seek leave before issuing the
 <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 
 
-> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L366–L416 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
+> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L377–L427 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 · L4 · M1 · Master「算日方法」
 <!-- END:compiled L2 -->
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled L2 -->
-
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled L2 -->
-
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled L2 -->
-
-#### L3 银行扣债
+### L3 银行扣债
 
 **情形区分**：有账户线索；接排期；只有旧记录或透支。下面范文按这些情形分段。
 
@@ -4849,6 +4361,11 @@ More than six years have passed since [判决日]. Seek leave before issuing the
 - L3-4　Serve the bank personally at least 15 days before the return day. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-5　Unless otherwise ordered serve the debtor at least seven days later and at least seven days before the hearing. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-6　Seek an absolute order if unopposed. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
+
+**常见错误**
+- 亲送银行至少早 15 天，自送达约束。
+- 其后至少 7 日再送债务人，且至少在回庭前 7 日。
+- 查联名、透支、抵销及竞争权利。<small style="opacity: 0.55">〔CO18 L478–L529 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 
 **范文**
 
@@ -4867,13 +4384,10 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
 
-> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L466–L517 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
-<!-- END:compiled L3 -->
-<!-- END:compiled L3 -->
-<!-- END:compiled L3 -->
+> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L478–L529 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 <!-- END:compiled L3 -->
 
-#### L4 押记与出售
+### L4 押记与出售
 
 **情形区分**：存在可执行权益；接实现步骤；不值得申请。下面范文按这些情形分段。
 
@@ -4888,9 +4402,15 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 - L4-3　Register both the nisi and, when made, the absolute order where appropriate and serve the nisi papers at least seven days before the hearing unless directed otherwise. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-4　Address prejudice to other creditors before seeking an absolute order. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-5　To realise the security, apply separately for sale by originating summons with affidavit evidence under O.50 r.9A. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
-- L4-6　Whether the judgment can be enforced against the property depends first on whether any equity remains after prior charges such as the mortgage. <small style="opacity: 0.55">往届对照 · 〔📄MS24 p.4·往届仅参考〕</small>
-- L4-7　A charging order attaches only to the interest the judgment debtor actually holds; once the debtor has contracted to sell, the beneficial interest passes to the purchaser (Ho King-yim v Lau King-mo [1980] HKLR 42; the past mark sheet cites Tse Fook Choy, Joey Callan v Kwong On Bank Ltd). <small style="opacity: 0.55">往届对照 · 〔CV-HY L13 "押记令**只能及于判定债务人实际拥有的权益**"〕〔CV-HY L14 "**注册优先不因“协议并入转让契”而失去**"〕〔CL18 L265 "Ho King-yim v Lau King-mo"〕〔📄MS24 p.4·往届仅参考〕</small>
-- L4-8　Where the debtor’s spouse has a pending application for ancillary relief over the matrimonial home, the court will usually not make the order absolute but will transfer the application to be heard with the ancillary relief proceedings (Harman v Glencross). <small style="opacity: 0.55">〔CV-CT L13 "通常做法是把 absolute 申请移交家事法庭与妻子附属济助申请一并处理"〕〔CL18 L263 "Chan Ting Wai William"〕</small>
+- L4-6　For premises run by a partnership, check whether they were bought or rented and, if bought, whether title is held in the debtor’s own name (whatever his share) or in the partnership’s name; valuable goods in the shop belonging to the debtor may be taken by writ of fi fa. <small style="opacity: 0.55">往届对照 · 〔📄MS24 p.4·往届仅参考〕</small>
+- L4-7　Whether the judgment can be enforced against the property depends first on whether any equity remains after prior charges such as the mortgage. <small style="opacity: 0.55">往届对照 · 〔📄MS24 p.4·往届仅参考〕</small>
+- L4-8　A charging order attaches only to the interest the judgment debtor actually holds; once the debtor has contracted to sell, the beneficial interest passes to the purchaser (Ho King-yim v Lau King-mo [1980] HKLR 42; the past mark sheet cites Tse Fook Choy, Joey Callan v Kwong On Bank Ltd). <small style="opacity: 0.55">往届对照 · 〔CV-HY L13 "押记令**只能及于判定债务人实际拥有的权益**"〕〔CV-HY L14 "**注册优先不因“协议并入转让契”而失去**"〕〔CL18 L265 "Ho King-yim v Lau King-mo"〕〔📄MS24 p.4·往届仅参考〕</small>
+- L4-9　Where the debtor’s spouse has a pending application for ancillary relief over the matrimonial home, the court will usually not make the order absolute but will transfer the application to be heard with the ancillary relief proceedings (Harman v Glencross). <small style="opacity: 0.55">〔CV-CT L13 "通常做法是把 absolute 申请移交家事法庭与妻子附属济助申请一并处理"〕〔CL18 L263 "Chan Ting Wai William"〕</small>
+
+**常见错误**
+- 通常至少提前 7 日送达。
+- absolute 是担保，收款仍须另求 sale。
+- 优先权和他人损害影响法院决定。<small style="opacity: 0.55">〔CO18 L584–L617 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
 **范文**
 
@@ -4909,37 +4429,12 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 
 
-> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L565–L598 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
+> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L584–L617 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
-**往届考法**
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
+**连带考点**：A6 · F3 · F4 · F6 · F10 · J2 · L2 · L5 · M4
 <!-- END:compiled L4 -->
 
-**往届考法**
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
-<!-- END:compiled L4 -->
-
-**往届考法**
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；L5 收款策略与竞合（想执行公司董事或债务人配偶的财产）；M4 新证据与新论点（2025-08 Q2）
-<!-- END:compiled L4 -->
-
-**往届考法**
-- 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；L5 收款策略与竞合（想执行公司董事或债务人配偶的财产）；M4 新证据与新论点（2025-08 Q2）
-<!-- END:compiled L4 -->
-
-#### L5 收款策略与竞合
+### L5 收款策略与竞合
 
 **情形区分**：多种资产；集体程序已开始。下面范文按这些情形分段。
 
@@ -4953,9 +4448,14 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 - L5-2　Secure the remaining shortfall against [equity after prior charges]. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 - L5-3　Credit all realisations against one running balance and notify the court of overlapping orders. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 - L5-4　For property abroad obtain advice on recognition and enforcement where the property is situated. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
+- L5-5　In Hong Kong a judgment cannot be enforced against the property of the judgment debtor’s spouse. <small style="opacity: 0.55">〔CAP-C18 L2798 "in Hong Kong, the answer is no"〕</small>
 
 **后果句**
 - L5-R1　If collective insolvency proceedings have intervened, check any stay, priority and proof-of-debt route before incurring more execution costs. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
+
+**常见错误**
+- 不得以破产或清盘迫付有实质争议的债务。
+- 外国资产须向所在地核承认、登记及当地执行。<small style="opacity: 0.55">〔CO18 L312–L333 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L368–L392 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
 
 **范文**
 
@@ -4970,17 +4470,12 @@ Check the stay, priority and proof-of-debt position before individual execution.
 <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 
 
-> **事实改变时**　Prioritise recovery after costs and ranking, not the face value of the asset. Avoid further expenditure if a collective process now controls recovery. <small style="opacity: 0.55">〔CO18 L303–L324 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L352–L376 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
-<!-- END:compiled L5 -->
+> **事实改变时**　Prioritise recovery after costs and ranking, not the face value of the asset. Avoid further expenditure if a collective process now controls recovery. <small style="opacity: 0.55">〔CO18 L312–L333 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L368–L392 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
+
+**连带考点**：L4
 <!-- END:compiled L5 -->
 
-**连带考点**：L4 押记与出售（想执行公司董事或债务人配偶的财产）
-<!-- END:compiled L5 -->
-
-**连带考点**：L4 押记与出售（想执行公司董事或债务人配偶的财产）
-<!-- END:compiled L5 -->
-
-#### L6 境外存款与集体清偿
+### L6 境外存款与集体清偿
 
 **情形区分**：境外存款；单纯清盘传闻；已见正式文件。下面范文按这些情形分段。
 
@@ -4997,6 +4492,10 @@ Check the stay, priority and proof-of-debt position before individual execution.
 - L6-R1　Obtain expert evidence whether payment under the Hong Kong order would discharge the deposit debt under the law governing it (Société Eram). <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 - L6-R2　Without discharge the bank risks paying twice. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 - L6-R3　Mere rumours of winding up do not establish that refusing an absolute order would secure distribution among creditors. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
+
+**常见错误**
+- 日本定存不能只凭本地分行扣押。
+- 清盘传闻、财困或未落实方案不等于集体清偿已开始或迫在眉睫。<small style="opacity: 0.55">〔CO18 L495–L502 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L567–L582 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
 
 **范文**
 
@@ -5015,34 +4514,9 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L483–L490 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L548–L563 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L495–L502 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L567–L582 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
 
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
-<!-- END:compiled L6 -->
-
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
-<!-- END:compiled L6 -->
-
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
-<!-- END:compiled L6 -->
-
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
+**连带考点**：A7 · C2 · C4 · D3 · M4 · M5
 <!-- END:compiled L6 -->
 
 ## M　上诉及暂缓
@@ -5058,7 +4532,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 - **区域法院法官驳回简易判决。** 往届讲评：题目写明是法官而不是聆案官，上诉由区域法院法官到上诉法庭：先向该法官申请上诉许可，被拒再向上诉法庭申请；驳回简易判决属非正审决定，考生误用正审的 28 天。除非明文规定不得上诉，任何决定都可以复核或上诉。<small style="opacity: 0.55">〔CO19 L808 "**区域法院法官驳回简易判决。**"〕</small>
 - **上诉只改赔偿额时的原审讼费。** 往届讲评：上诉只就赔偿额获部分胜诉，原告仍是原审胜方，原审讼费仍按结果判给原告。<small style="opacity: 0.55">〔CO19 L809 "**上诉只改赔偿额时的原审讼费。**"〕</small>
 
-#### M1 聆案官上诉
+### M1 聆案官上诉
 
 **情形区分**：普通 CFI Master；接聆讯效果；特殊事项。下面范文按这些情形分段。
 
@@ -5066,10 +4540,6 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 **制度卡**：CO19 · 2.1 往届给分的操作顺序：先认决定者，再数天数（答题块原文，深查看该节）
 
 **题面信号**：原讼法庭 Master 作出特定披露等普通中间命令。
-
-**规则要点**
-- O.58 r.1 无须许可向 Judge in Chambers。
-- 决定后 14 日内 issue，发后 5 日内 serve，送达后至少 2 clear days 才聆讯。<small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 
 **给分句**
 - M1-1　Appeal as of right to a Judge in Chambers under O.58 r.1. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
@@ -5089,7 +4559,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 **常见错误**
 - 由上诉人先陈词，重新聆讯。
 - 没有自动 stay。
-- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L193–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L196–L203 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -5108,28 +4578,19 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 
 
-> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L193–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L196–L203 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
-**往届考法**
-- 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟、期限计算）；D7 抵御 O.14（2024-01 Q2）；M2 CFI 法官与区院上诉（同一 Rainbow 案改变法院）；M4 新证据与新论点（推翻聆案官的决定）；M7 上诉讼费担保（2024-01 Q2）；M9 许可之后的上诉程序（制度＋期限：上诉许可与上诉通知的各个时钟、同一 Rainbow 案改变法院）；Master「算日方法」
+**连带考点**：B8 · D7 · M2 · M4 · M7 · M9 · Master「算日方法」
 <!-- END:compiled M1 -->
 
-#### M2 CFI 法官与区院上诉
+### M2 CFI 法官与区院上诉
 
 **情形区分**：CFI 普通终局；须许可的中间裁决；区院法官终局。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled M2 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：CO19 · 1.1 上诉庭拒绝“向上诉庭上诉”的许可，不能再去终审法（答题块原文，深查看该节）
 
-**题面信号**：原审是 Judge，问题要写直至聆讯。
-
-**规则要点**
-- CFI 一般终局无需 leave，28 日内送 notice。
-- 须许可的中间决定通常 14 日先向原审。
-- DC 法官终局 28 日、中间 14 日申请。
-- 列 summons、拟上诉通知及明确 grounds。<small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
+**题面信号**：原审由原讼法庭法官或区域法院法官作出，问上诉的路径、许可与期限。
 
 **给分句**
 - M2-1　Identify [court and final or interlocutory decision] first. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
@@ -5147,7 +4608,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 
 **常见错误**
 - 一般拒后 14 日向 CA 再求，获准后 7 日送 notice。
-- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L217–L232 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L200 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L163 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
 **范文**
 
@@ -5166,16 +4627,12 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 
 
-> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L217–L232 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L200 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L163 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
-**往届考法**
-- 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
-- 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；D6 简易判决入口（2022-01 Q3）；D7 抵御 O.14（2022-01 Q3）；F2 保密与法律特权（2025-01 Q2）；I3 接受、撤回及提款（2025-01 Q2）；M1 聆案官上诉（同一 Rainbow 案改变法院）；M9 许可之后的上诉程序（同一 Rainbow 案改变法院）；Master「算日方法」
+**连带考点**：B8 · D6 · D7 · F2 · I3 · M1 · M9 · Master「算日方法」
 <!-- END:compiled M2 -->
 
-#### M3 许可、事实与裁量
+### M3 许可、事实与裁量
 
 **情形区分**：只有不同看法；客观矛盾；裁量争议。下面范文按这些情形分段。
 
@@ -5183,11 +4640,6 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 **制度卡**：CO19 · 3.1 许可门槛：多于“fanciful”，不必“pro（答题块原文，深查看该节）
 
 **题面信号**：客户只是不同意法官相信哪位证人或金额高低。
-
-**规则要点**
-- 许可须 reasonable prospect of success 或 interests of justice 的其他原因。
-- 事实查 plainly wrong。
-- 裁量查原则错误、遗漏重要因素、考虑无关事项或结果明显错误。<small style="opacity: 0.55">〔K1 L28–L36 "Final DC judgement, leave is required (RDC O.58 r.2). Apply for leave to apply by"〕〔📄CL19 p.13〕〔📄CL19 p.14〕</small>
 
 **给分句**
 - M3-1　The proposed appeal needs a reasonable prospect of success or some other reason in the interests of justice. <small style="opacity: 0.55">〔K1 L28–L36 "Final DC judgement, leave is required (RDC O.58 r.2). Apply for leave to apply by"〕〔📄CL19 p.13〕〔📄CL19 p.14〕</small>
@@ -5225,10 +4677,10 @@ Identify a wrong principle or material omission, not simply a preferable result.
 
 > **事实改变时**　Identify the passage of the judgment and the objective record said to contradict it. An alternative view of credibility is not enough by itself. <small style="opacity: 0.55">〔CO19 L331–L372 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：B8 · Master「算日方法」
 <!-- END:compiled M3 -->
 
-#### M4 新证据与新论点
+### M4 新证据与新论点
 
 **情形区分**：原审尽力仍拿不到；一直可搜到；上诉才提的新论点。下面范文按这些情形分段。
 
@@ -5236,10 +4688,6 @@ Identify a wrong principle or material omission, not simply a preferable result.
 **制度卡**：CO19 · 4.1 审讯前已存在的新证据：Ladd v Marsha（答题块原文，深查看该节）
 
 **题面信号**：上诉才找到旧邮件、判后发生新事件，或想换论点。
-
-**规则要点**
-- Ladd v Marshall 对原有材料问合理勤勉仍无法取得、对结果有重要影响、表面可信。
-- 列发现日期、搜索记录、原件与证人。<small style="opacity: 0.55">〔📄CL19 p.3〕〔📄CL19 p.15〕〔O59 L228–L242 "At any time after an appeal has been set down in accordance with rule 5"〕</small>
 
 **给分句**
 - M4-1　Seek permission to adduce [record] by affidavit explaining the search and discovery. <small style="opacity: 0.55">〔📄CL19 p.3〕〔📄CL19 p.15〕〔O59 L228–L242 "At any time after an appeal has been set down in accordance with rule 5"〕</small>
@@ -5277,14 +4725,10 @@ On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no fur
 
 > **事实改变时**　If the email remained searchable in the appellant’s own records throughout, explain why reasonable diligence was nevertheless insufficient. <small style="opacity: 0.55">〔CO19 L421–L475 "4. 新证据与新论点：Ladd v Marshall 与 Flywi"〕</small>
 
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-- 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
-
-**连带考点**：D3 撤销缺席判决（2023-01 Q5）；F4 特定披露（2025-08 Q2）；J2 中间费用词义（2025-08 Q2）；L4 押记与出售（2025-08 Q2）；L6 境外存款与集体清偿（2023-01 Q5）；M1 聆案官上诉（推翻聆案官的决定）；M5 Stay 与逾期（2023-01 Q5）
+**连带考点**：D3 · F4 · J2 · L4 · L6 · M1 · M5
 <!-- END:compiled M4 -->
 
-#### M5 Stay 与逾期
+### M5 Stay 与逾期
 
 **情形区分**：要求暂缓；反对暂缓；已过期限。下面范文按这些情形分段。
 
@@ -5292,11 +4736,6 @@ On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no fur
 **制度卡**：CO19 · 5. 暂缓执行：必须另行申请（答题块原文，深查看该节）
 
 **题面信号**：已上诉，胜方要执行，败方错过期限。
-
-**规则要点**
-- O.59 上诉不自动暂缓。
-- 提出执行令上诉失去意义的实证，权衡胜方享用判决及还款风险。
-- 可建议担保或部分执行。<small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
 
 **给分句**
 - M5-1　Filing notice alone does not suspend enforcement. <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
@@ -5330,13 +4769,10 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 
 > **事实改变时**　If repayment is demonstrably secure, consider payment of the undisputed part instead of seeking a blanket stay. <small style="opacity: 0.55">〔CO19 L528–L560 "O.58 r.1(4)、RDC O.58 r.3、O.59 r.13"〕〔CO19 L205–L216 "判例：*Wynn Resorts (Macau) S.A. v Mo"〕</small>
 
-**往届考法**
-- 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
-
-**连带考点**：D3 撤销缺席判决（2023-01 Q5）；L6 境外存款与集体清偿（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）
+**连带考点**：D3 · L6 · M4
 <!-- END:compiled M5 -->
 
-#### M6 被上诉人与终审法院
+### M6 被上诉人与终审法院
 
 **情形区分**：被上诉人；实体判决赴 CFA；只是拒绝赴 CA。下面范文按这些情形分段。
 
@@ -5344,10 +4780,6 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 **制度卡**：CO19 · 7. 终审法院：许可、担保与程序（答题块原文，深查看该节）
 
 **题面信号**：希望维持判决但采用其他理由、改变命令或挑战 CA 判决。
-
-**规则要点**
-- O.59 r.6 核 respondent’s notice，通常中间 14 日、其他 21 日。
-- 向 CFA 须有重大广泛或公众重要问题或 otherwise ought。<small style="opacity: 0.55">往届对照 · 〔O59 L150–L168 "Respondent’s notice (O. 59, r. 6)"〕〔📄CL19 p.16〕〔📄CL19 p.18〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 **给分句**
 - M6-1　Serve a respondent’s notice under O.59 r.6 if seeking variation or relying on additional grounds for affirmance. <small style="opacity: 0.55">往届对照 · 〔O59 L150–L168 "Respondent’s notice (O. 59, r. 6)"〕〔📄CL19 p.16〕〔📄CL19 p.18〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
@@ -5385,13 +4817,10 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 
 > **事实改变时**　Separate an appeal from a substantive judgment of the Court of Appeal from an attempt to reopen that court’s refusal of leave to appeal to it. <small style="opacity: 0.55">〔CO19 L126–L145 "的终审法院路线，针对的是上诉庭已经作出的判决。另一条路在许可阶"〕〔CO19 L714–L725 "上诉庭的判决（终局或中间）可上诉至终审法院，须上诉庭或终审法院认为所"〕〔M1 L107 "查 respondent 是否求改变命令；CFA 被拒后再核 28 "〕</small>
 
-**往届考法**
-- 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q4）；B8 期限计算（期限计算）；F10 证人不愿作证（2025-08 Q4）；I8 连续报价计算（2025-08 Q4）；M1 聆案官上诉（子题内引用）；M7 上诉讼费担保（上诉层级）；Master「算日方法」
+**连带考点**：A1 · B8 · F10 · I8 · M1 · M7 · Master「算日方法」
 <!-- END:compiled M6 -->
 
-#### M7 上诉讼费担保
+### M7 上诉讼费担保
 
 **情形区分**：CA；区院 Master 至 Judge；仅判债未付。下面范文按这些情形分段。
 
@@ -5399,11 +4828,6 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 **制度卡**：CO19 · 5. 暂缓执行：必须另行申请（答题块原文，深查看该节）
 
 **题面信号**：区院聆案官裁决后对方向法官上诉，或案件已进入 CA。
-
-**规则要点**
-- 先确定上诉层级。
-- O.59 r.10(5) 在 CA 须 special circumstances。
-- 先致函要求，附具体无力支付和预计费用证据。<small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
 
 **给分句**
 - M7-1　If this is an appeal to the Court of Appeal, first request security by letter. <small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
@@ -5415,7 +4839,7 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 
 **常见错误**
 - 区院 Master 至 Judge in Chambers 的普通上诉不能直接引用 CA 权力。
-- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1087 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1098 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
 **范文**
 
@@ -5434,16 +4858,12 @@ Inability to satisfy the entire judgment does not without more establish inabili
 <small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1087 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1098 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
-**往届考法**
-- 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
-- 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
-
-**连带考点**：D7 抵御 O.14（2024-01 Q2）；J3 讼费基础及即时评定（2022-08 Q2）；J4 正式评税与复核（2022-08 Q2）；M1 聆案官上诉（2024-01 Q2）；M6 被上诉人与终审法院（上诉层级）
+**连带考点**：D7 · J3 · J4 · M1 · M6
 <!-- END:compiled M7 -->
 
-#### M8 宣判后未盖印
+### M8 宣判后未盖印
 
 **情形区分**：尚未盖印；已经盖印。下面范文按这些情形分段。
 
@@ -5451,10 +4871,6 @@ Inability to satisfy the entire judgment does not without more establish inabili
 **制度卡**：CO19 · 2.1 往届给分的操作顺序：先认决定者，再数天数（答题块原文，深查看该节）
 
 **题面信号**：法官漏判已请求的利息，书面命令尚未盖印。
-
-**规则要点**
-- 先查诉状及已呈材料是否支持，立即请原审法官在 sealing 前重开有关问题，附计算表和拟修订条款。
-- 按 In re L 区分有权重审与必定改判。<small style="opacity: 0.55">往届对照 · 〔O42 L32–L42 "Date from which judgment or order takes effect (O. 42, r. 3)"〕〔📄OLD-M23-07 p.2·往届仅参考〕</small>
 
 **给分句**
 - M8-1　Ask the trial judge promptly to reconsider the omitted interest before the formal order is sealed (In re L). <small style="opacity: 0.55">往届对照 · 〔O42 L32–L42 "Date from which judgment or order takes effect (O. 42, r. 3)"〕〔📄OLD-M23-07 p.2·往届仅参考〕</small>
@@ -5468,7 +4884,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 
 **常见错误**
 - O.42 r.3 通常从宣告日生效，尚未盖印不等于未生效。
-- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -5483,15 +4899,12 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 <small style="opacity: 0.55">往届对照 · 〔O42 L32–L42 "Date from which judgment or order takes effect (O. 42, r. 3)"〕〔📄OLD-M23-07 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
-**往届考法**
-- 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2023-07 Q3）
+**连带考点**：A1
 <!-- END:compiled M8 -->
 
-#### M9 许可之后的上诉程序
+### M9 许可之后的上诉程序
 
 **情形区分**：通知正文；送达后。下面范文按这些情形分段。
 
@@ -5499,10 +4912,6 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 **制度卡**：CO19 · 6. 上诉庭的程序与结果（答题块原文，深查看该节）
 
 **题面信号**：已准 leave，客户问下一步直至 hearing，或被上诉人另争理由。
-
-**规则要点**
-- O.59 rr.3–5 下写明争议部分、具体 grounds 和所求命令，向所有直接受影响方送达。
-- 送达后 7 日内向 Registrar 交已盖印命令、书面理由及两份通知副本。<small style="opacity: 0.55">〔O59 L95–L105 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔O59 L138–L148 "Setting down appeal (O. 59, r. 5)"〕</small>
 
 **给分句**
 - M9-1　Serve notice identifying the precise parts challenged, the grounds and the relief sought on everyone directly affected. <small style="opacity: 0.55">〔O59 L95–L105 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔O59 L138–L148 "Setting down appeal (O. 59, r. 5)"〕</small>
@@ -5515,7 +4924,7 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 - 两份通知分别加费用及送达日证明。
 - setting down 后 4 日内通知先前受送达人。
 - 新理由另求许可。
-- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -5530,9 +4939,9 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 <small style="opacity: 0.55">〔O59 L95–L105 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔O59 L138–L148 "Setting down appeal (O. 59, r. 5)"〕</small>
 
 
-> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
-**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟）；M1 聆案官上诉（制度＋期限：上诉许可与上诉通知的各个时钟、同一 Rainbow 案改变法院）；M2 CFI 法官与区院上诉（同一 Rainbow 案改变法院）；M6 被上诉人与终审法院（子题内引用）
+**连带考点**：B8 · M1 · M2 · M6
 <!-- END:compiled M9 -->
 
 ## 附　往届与本届口径冲突、易错选路（知识卷）
@@ -5542,9 +4951,9 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 | 对照 | 本届怎样写 | 对应 |
 | --- | --- | --- |
 | 押后聆讯指示中的日期规则号 | 往届 2024-01 Q3(b) 评分表把「from today 起 21 日」的依据写作 O.3 r.2(3)，「5 clear days」写作 O.3 r.2(4)。现行 RHC O.3 r.2(2) 才是「after or from a specified date」，r.2(3) 是「before a specified date」。写 O.3 r.2(2)，并说明 5 clear days 依 r.2(4)、r.2(5) 排除周六及公众假期。日期结论与评分表一致：26 January 2024、18 March 2024。 <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified period after or from"〕往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕</small> | [H10](#h10-冻结解除及判后追收) · [B8](#b8-期限计算) |
-| 自然人邮寄和公司注册处 | 往届 2025-08 Q1(b) 给 6 月 20 日。按本届自然人挂号送达规则由 6 月 2 日加七日，AOS 期末为周日。登记处次日重开，确认未认收后最早 24 日入判。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔O12 L60–L65 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O3 L45–L56 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L1597–L1601 "「2025 Aug Q1b：挂号信寄给自然人后，推定送达日与最早可申"〕</small> | [B9](#b9-送达不当的后果) · [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
+| 自然人邮寄和公司注册处 | 往届 2025-08 Q1(b) 给 6 月 20 日。按本届自然人挂号送达规则由 6 月 2 日加七日，AOS 期末为周日。登记处次日重开，确认未认收后最早 24 日入判。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔O12 L60–L65 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O3 L45–L56 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L1601–L1605 "「2025 Aug Q1b：挂号信寄给自然人后，推定送达日与最早可申"〕</small> | [B9](#b9-送达不当的后果) · [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
 | 改地址与加诉因 | 先查何时送达，再看改令状还是改 pleading。修订 SoC 后的 Defence 比较原期限及修订送达后 14 日。不要照着幻灯的简写直接减掉剩余时间。 <small style="opacity: 0.55">〔K2 L196–L203 "Slide 30 — Question 2(g) (10 marks)"〕〔O20 L15–L27 "Amendment of writ without leave (O. 20, r. 1)"〕〔O20 L44–L48 "(2) Where an amended statement of claim is served on a defendant—"〕</small> | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
-| O.19 入判警告 | r.8A(2) 明文为法院已指定或延长有关期限，或无记录律师兼无境内送达地址。不能仅因为 AOS 一栏空白就套这个例外。 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔CO06 L542–L545 "致命合规步骤：发送 2 Clear Days 书面通知（O.19 r"〕</small> | [D2](#d2-未交-defence) · [D3](#d3-撤销缺席判决) |
+| O.19 入判警告 | r.8A(2) 明文为法院已指定或延长有关期限，或无记录律师兼无境内送达地址。不能仅因为 AOS 一栏空白就套这个例外。 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔CO06 L543–L546 "致命合规步骤：发送 2 Clear Days 书面通知（O.19 r"〕</small> | [D2](#d2-未交-defence) · [D3](#d3-撤销缺席判决) |
 | Dotcon 三次换工具 | 往届 2023-07 Q5 先认责，后有 unless。先解除已触发的制裁，再求撤判。对方伪造副本的质疑还须另保 O.27 r.4 权利。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-07 p.3·往届仅参考〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL11M L673–L690 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small> | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [F11](#f11-争议文件真伪) |
 | 两次 O.14 阻断 | 往届 2023-01 的诽谤先卡适用范围。2025-01 的瑕疵是原告诉状不完整。后者可以补正后重发传票。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔📄OLD-M25-01 p.4·往届仅参考〕〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕</small> | [D6](#d6-简易判决入口) · [D10](#d10-诉状本身残缺与有条件许可) |
 | 文件不是同一件事 | 表列文件不等于交付全部副本。往届 Rainbow 的法律意见请求与附上的检测报告分开列。对方要求整类往来时另论必要性及范围。 <small style="opacity: 0.55">往届对照 · 〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕</small> | [F1](#f1-自动披露与遗失) · [F2](#f2-保密与法律特权) · [F4](#f4-特定披露) |
@@ -5552,7 +4961,7 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 | 撤销与重新批出 | 往届 2024-01 先处理单方欠披露，再独立判断双方到庭后能否重批。问对原令如何处置，不去列无关的附带救济。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.3·往届仅参考〕〔OLD-K24 L649–L677 "apart from the Moravian Junction, the court can also order specific discovery or can also"·往届仅参考〕〔CO13 L598–L612 "若申请人请求法院行使自由裁量权延续或重新批令，则法院仅在具备极其充分"〕</small> | [H4](#h4-充分披露与撤令) · [H8](#h8-令后转账与藐视) |
 | 承诺数额 | 本届实录按净利润，不按营业额。10 万乘 12 个月为 120 万。28 日取自示例命令，并非每一案的强制期限。 <small style="opacity: 0.55">〔CAP-C13A L1410–L1444 "Sometimes the court might take the extra step after the application by the defendant or"〕〔CO13 L432–L469 "法院批出 interlocutory injunction 时，通常"〕</small> | [H5](#h5-赔偿承诺与强化) |
 | 连续提议 | 往届 2025-08 评分用各个接受期末的名义本息逐次比较。初次被告付款未触发，不妨碍原告稍后的有效要约触发 r.24。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕</small> | [I8](#i8-连续报价计算) · [I5](#i5-原告要约与平局) |
-| 未成年人及清盘 | 往届 common fund 批注用于未成年人的和解。另一问清盘传闻只提示风险，须继续查集体程序是否已开始或迫在眉睫。 <small style="opacity: 0.55">往届对照 · 〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕〔OLD-K24J L1387–L1417 "Usually you need to have the cost tax on a common fund basis."·往届仅参考〕〔📄OLD-M24-07 p.26·往届仅参考〕〔CO18 L548–L563 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small> | [A7](#a7-未成年人和解) · [L6](#l6-境外存款与集体清偿) |
+| 未成年人及清盘 | 往届 common fund 批注用于未成年人的和解。另一问清盘传闻只提示风险，须继续查集体程序是否已开始或迫在眉睫。 <small style="opacity: 0.55">往届对照 · 〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕〔OLD-K24J L1387–L1417 "Usually you need to have the cost tax on a common fund basis."·往届仅参考〕〔📄OLD-M24-07 p.26·往届仅参考〕〔CO18 L567–L582 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small> | [A7](#a7-未成年人和解) · [L6](#l6-境外存款与集体清偿) |
 | 同一 Rainbow 案改变法院 | 往届原题由 Judge 作决定，向 CA 上诉先求 leave。本届改编由 Master 作决定，普通上诉转 Judge in Chambers。不能同时写两个结论。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-JAN p.4·往届仅参考〕〔📄OLD-M25-01 p.2·往届仅参考〕〔K1 L46–L54 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕</small> | [M1](#m1-聆案官上诉) · [M2](#m2-cfi-法官与区院上诉) · [M9](#m9-许可之后的上诉程序) |
 | 上诉层级 | 往届 2024-01 的区院 Master 上诉不能借用 CA 的 O.59 r.10(5) 请求担保。2025-08 两级均拒绝向 CA 上诉许可，不能改向 CFA 复争该项拒绝。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕</small> | [M7](#m7-上诉讼费担保) · [M6](#m6-被上诉人与终审法院) |
 
@@ -5708,4 +5117,16 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 > | CAP-C7 | PCLL8010 LG7 PT | 本届讲义 | 2026-27 |
 > | LG7B2 | 本届课堂幻灯·CL LG7 B 2-2（s.905、Akai 上诉庭、担保金额与 stifling·177 行） | 本届讲义 | 2026-27 |
 > | LG7B1 | 本届课堂幻灯·CL LG7 B 1-2（O.23：Henrik Andersen、Vianini、Tronic 等·179 行） | 本届讲义 | 2026-27 |
+> | OLD-MK | 往届 Civ Lit MARKING | 往届官方 | 2024-25 |
+> | R15 | RHC O15.md | 库外法源 | 2026-27 |
+> | AN10 | ＊NEW LG10 Additional Notes.md（本届补充讲义；docx 转本；标题误写“for LG6”） | 本届讲义 | 2026-27 |
+> | PAN25K | 2025-01 Knowledge review captions | 往届官方 | 2024-25 |
+> | CL10 | LG10 抗辩反申索及第三方（99 镜像；本届 2026 授课日期、内页仍写 2025-2026；2026-10-10 自 Supplement 图例并入） | 本届讲义 | 2026-27 |
+> | R16 | RHC O16.md | 库外法源 | 2026-27 |
+> | CAP-C6 | PCLL8010 LG6 PT | 本届讲义 | 2026-27 |
+> | LG6R | LG6 - Reference Material（本届官方·RHC O.13／O.13A／O.19 原文＋Appendix A 表格·916 行） | 本届官方 | 2026-27 |
+> | R26 | RHC O26.md | 库外法源 | 2026-27 |
+> | R38 | RHC O38.md | 库外法源 | 2026-27 |
+> | CAP-C18 | 8010_PT_625fb424.md（LG18 PT字幕，2026-11-16，ASR未人工校对） | 本届讲义 | 2026-27 |
+> | SG9REC | 8010_SG09_Otter_Transcript_Combined.md（SG09 课堂转录） | 本届讲义 | 2026-27 |
 <!-- END:cite-legend -->

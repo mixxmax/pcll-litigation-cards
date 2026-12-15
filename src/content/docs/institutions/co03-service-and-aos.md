@@ -308,6 +308,13 @@ flowchart TD
 
 **题面信号**：令状将满一年，原告一直没找到被告。
 
+**规则要点**
+- 令状须在有效期内送达；有效期自签发日起计 12 个月。<small style="opacity: 0.55">〔WAK L264 "remains valid for service through"〕</small>
+- 有效期届满前未能送达的，须在届满前申请续期，并以誓章说明已作的送达尝试和为何未能送达。<small style="opacity: 0.55">〔WAK L268 "Apply before [2] under O.6 r.8"〕</small>
+- 被点名却一直没有获送达的被告，可发通知要求原告送达或终止诉讼（O.12 r.8A）。<small style="opacity: 0.55">〔CO03 L227 "被点名却未获送达者可另核 O.12 r.8A notice"〕</small>
+
+**常见问题与往届**：等到有效期过了才想续期；续期誓章只写「已尝试」而没有逐次交代。
+
 **给分句**
 - B1-1　Use a writ because [disputed conduct] requires findings on contested facts. <small style="opacity: 0.55">〔INTRO3 L114–L136 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
 - B1-2　It is initially valid for service for 12 months beginning with issue under O.6 r.8. <small style="opacity: 0.55">〔INTRO3 L114–L136 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕</small>
@@ -332,9 +339,6 @@ flowchart TD
 <small style="opacity: 0.55">〔WAK L264 "remains valid for service through"〕〔WAK L268 "Apply before [2] under O.6 r.8"〕</small>
 
 **连带考点**：A2 时效与保护性令状（时效快到期，来不及准备）；B2 对个人送达的方式（找不到被告，令状送不出去）；B5 替代送达（找不到被告，令状送不出去）；B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled B1 -->
-
-**连带考点**：A2 时效与保护性令状（时效快到期，来不及准备）；B2 对个人送达的方式（找不到被告，令状送不出去）；B5 替代送达（找不到被告，令状送不出去）；B8 期限计算（期限计算）；Master「算日方法」
 <!-- END:answer-block B1 -->
 
 <!-- BEGIN:answer-block B4 -->
@@ -342,13 +346,16 @@ flowchart TD
 
 **题面信号**：题目问送达日；挂号信寄出日与实际收件日不同；邮件被退回；被告寄发时不在香港。
 
+**规则要点**
+- 挂号或投信箱的，除非有相反证据，推定在寄出或投入后的第 7 日送达；这 7 日不排除周末与公众假期。<small style="opacity: 0.55">〔O10 L25 "the date of service shall, unless the contrary is shown, be deemed to be the seventh day"〕</small>
+- 推定日由所采用的送达方法决定：留置公司注册办事处是留置当日；向本地公司注册办事处邮寄的，按 PD 19.2 挂号为第 4 个工作日、平邮为第 2 个工作日；O.10 r.1(3) 是第 7 日；境外送达按当地法律及命令。<small style="opacity: 0.55">〔CO03 L224 "原告按具体送达方式确定日期"〕</small>
+- 邮件被退回可推翻推定；被告较早实际知悉的，以知悉日为准；被告在寄发时身在香港以外，不能用本地方式（Barclays Bank v Hahn）。<small style="opacity: 0.55">〔CO03 L46 "退件推翻、提前知悉取代推定日"〕〔CO03 L46 "*Barclays Bank v Hahn* 属地规则"〕</small>
+- 证明挂号或投信箱送达的誓章，须陈述宣誓人认为副本会送达被告，以及（邮寄的）邮件没有被退回；明知被告已搬迁的，不能作此陈述。<small style="opacity: 0.55">〔O10 L26 "any affidavit proving due service of the writ must contain a statement"〕〔CO03 L1336 "明知被告搬迁不得作知悉陈述"〕</small>
+
+**常见问题与往届**：把寄出日当送达日；对个人用 PD 19.2「第 4 个工作日」计算（本届讲义按 O.10 r.1(3)；2025-08 评分表另用 PD 19.2，答题可加脚注）。
+
 **给分句**
-- B4-1　Apply ex parte under O.65 r.4 by summons supported by an affidavit and draft order. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-2　Visits at [different dates and times] and [inquiries] show why ordinary service is impracticable. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-3　D’s replies identifying [transaction] connect D to [account]. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-4　Seek an order specifying the documents, address, exact steps and deemed date. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-5　Preserve proof of each step. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B4-6　If D is known to be abroad, first establish the jurisdictional basis for service out. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B4-1　Where a writ is sent by registered post or inserted through the letter box, the date of service is, unless the contrary is shown, deemed to be the seventh day after posting or insertion, ignoring O.3 r.2(5) (O.10 r.1(3)). <small style="opacity: 0.55">〔R10 L25 "be deemed to be the seventh day"〕</small>
 
 **期限句**
 - B4-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -367,20 +374,21 @@ flowchart TD
 - 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
 - 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
 
-**连带考点**：B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
-<!-- END:compiled B4 -->
-
-**往届考法**
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
+**连带考点**：B2 对个人送达的方式（挂号信、投入信箱、实际收件日）；B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
 <!-- END:answer-block B4 -->
 
 <!-- BEGIN:answer-block B8 -->
 **答题块 B8｜期限计算**（本卡 0C. 时间计算与 deemed service；考试时在 EX01-K 同号子题下抄写）
 
 **题面信号**：题面出现 within、after、before、clear days、周末、公众假期、八月、恶劣天气。
+
+**规则要点**
+- 期间在 7 日或以下的，排除其间的指明日子（周六、周日、公众假期等）；超过 7 日的照常连续计算。<small style="opacity: 0.55">〔O3 L29 "being a period of 7 days or less"〕</small>
+- 须在法院办事处做的事，期限届满日办事处不开门的，可在下一个开门日做（O.3 r.4；Cap. 1 s.71(1A)）。<small style="opacity: 0.55">〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small>
+- 高等法院诉答文书的送达、存档与修改期间不计 8 月 1 日至 31 日；认收期限不因 8 月暂停。<small style="opacity: 0.55">〔CO03 L286 "暑期休庭（Summer Vacation）"〕〔CO03 L1346 "暑期对附 SOC 令状的 AOS 不暂停"〕</small>
+- 认收期限届满而被告未认收的，原告先核送达是否有效、案卷状态和 O.13 的条件，再于届满后申请缺席判决。<small style="opacity: 0.55">〔CO03 L230 "被告逾期未交 AOS 时，原告先核送达"〕</small>
+
+**常见问题与往届**：对 14 日认收期限也排除周末；把 8 月休庭期套用到认收期限。
 
 **给分句**
 - B8-1　The trigger is [event] on [date]. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
@@ -406,12 +414,6 @@ flowchart TD
 > Posting on [寄出日] gives presumptive service on [第 7 日] under O.10 r.1(3). Counting service as day one gives [第 14 日]. Allow filing up to [登记处开门的最后日] after the registry adjustment. Recheck the file before seeking judgment on [可申请日].
 
 <small style="opacity: 0.55">〔WAK L480 "Posting on [1] gives presumptive service on [2] under O.10 r.1(3)."〕</small>
-
-**往届考法**
-- 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
-
-**连带考点**：B4 推定送达日与反证（制度＋期限：送达是否有效，再算认收与缺席判决日期）；C1 诉答期限与关闭（制度＋期限：诉答各期限与诉答关闭）；D1 未认收与不拟抗辩（制度＋期限：送达是否有效，再算认收与缺席判决日期）；H4 充分披露与撤令（2024-01 Q3）；H8 令后转账与藐视（2024-01 Q3）；H10 冻结解除及判后追收（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；M1 聆案官上诉（制度＋期限：上诉许可与上诉通知的各个时钟）；M9 许可之后的上诉程序（制度＋期限：上诉许可与上诉通知的各个时钟）；Master「算日方法」
-<!-- END:compiled B8 -->
 
 **往届考法**
 - 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
@@ -509,6 +511,15 @@ flowchart TD
 
 **题面信号**：被告是自然人；住处无人、本人拒收、有律师代表。
 
+**规则要点**
+- 令状须亲自送达每名被告：交付盖印副本，确认对方身份并说明是法庭文件；本人拒收的，向其说明后放在其面前即可（Cheung Ping）。<small style="opacity: 0.55">〔O10 L17 "A writ must be served personally on each defendant"〕〔CO03 L42 "亲自送达（*Cheung Ping* 三要件）"〕</small>
+- 在香港境内也可以挂号寄往被告通常或最后已知的地址，或把装在密封信封内的副本投入该地址的信箱。<small style="opacity: 0.55">〔O10 L20 "by sending a copy of the writ by registered post"〕〔O10 L22 "through the letter box"〕</small>
+- 被告的律师在令状上背书表示代为接收的，视为已妥为送达（O.10 r.1(4)）；被告提交认收书也可补正送达（O.10 r.1(5)）。<small style="opacity: 0.55">〔CO03 L42 "律师背书代收（O.10 r.1(4)）"〕</small>
+- 把副本贴在门上不是规则所列的方式，不能据此取得缺席判决（2025-08 卷，评分表给 2 分）。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "Posting up the Writ is not a proper method of service"·往届仅参考〕</small>
+- 答题时要把 O.10 下各种方式逐一对照事实，不能只写一种。<small style="opacity: 0.55">〔CO03 L1254 "答题要把 O.10 下各方式逐一对照事实，不能只写一种"〕</small>
+
+**常见问题与往届**：只写「亲自送达」而不对照其他方式；把贴门当作有效送达。
+
 **给分句**
 - B2-1　Serve [D] personally if practicable. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
 - B2-2　Alternatively, use registered post or insert the writ through the letter box at the usual or last known address under O.10 r.1. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
@@ -531,14 +542,7 @@ flowchart TD
 - 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
 - 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
 
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B5 替代送达（2024-07 Q2、找不到被告，令状送不出去）；B6 境外送达（2024-07 Q2）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2022-08 Q1）；D3 撤销缺席判决（2022-08 Q1）；Master「算日方法」
-<!-- END:compiled B2 -->
-
-**往届考法**
-- 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B5 替代送达（2024-07 Q2、找不到被告，令状送不出去）；B6 境外送达（2024-07 Q2）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2022-08 Q1）；D3 撤销缺席判决（2022-08 Q1）；Master「算日方法」
+**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B4 推定送达日与反证（挂号信、投入信箱、实际收件日）；B5 替代送达（2024-07 Q2、找不到被告，令状送不出去）；B6 境外送达（2024-07 Q2）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2022-08 Q1）；D3 撤销缺席判决（2022-08 Q1）；Master「算日方法」
 <!-- END:answer-block B2 -->
 
 ## 0E. 特殊主体与 substituted service
@@ -609,6 +613,13 @@ flowchart TD
 
 **题面信号**：被告是有限公司、合伙商号、海外注册公司、未成年人；令状交给了保安、店员或走廊上的人。
 
+**规则要点**
+- 个人与公司的送达规则不同，答题要分别展开：个人依 O.10，公司依 Companies Ordinance (Cap. 622) s.827。<small style="opacity: 0.55">〔CO03 L1254 "个人与公司的送达规则不同"〕</small>
+- 本地有限公司有两条路径：依 s.827 把令状留置于或邮寄至注册办事处；或依 O.10 r.1(2) 配合 O.65 r.3(2)（Stevenson Wong）。海外注册公司依 s.803 按先后次序送达；合伙商号依 O.81 r.3 三种方式选一；无行为能力人依 O.80 r.2。<small style="opacity: 0.55">〔CO03 L43 "本地有限公司（s.827 CO 路径甲"〕〔CO03 L43 "合伙商号（O.81 r.3 三选一）"〕〔CO03 L43 "无行为能力人（O.80 r.2）"〕</small>
+- 把令状交给大厦走廊上自称员工的人，既不是留置于注册办事处，也不是 O.10 r.1 的方式（2023-01 Q5a，与 Po Kwong Marble 相似）。
+
+**常见问题与往届**：对公司用了个人的送达方式；只把令状交到大堂；没有查册核实注册办事处地址。
+
 **给分句**
 - B3-1　The company was served when the writ was left at its registered office on [date] under s.827 of the Companies Ordinance. <small style="opacity: 0.55">〔LG3V L395–L416 "S827 Companies Ordinance (Cap.622) s.827"〕〔O10 L40–L53 "Service of writ on agent of overseas principal (O. 10, r. 2)"〕</small>
 - B3-2　Produce the search confirming that address and the server’s account. <small style="opacity: 0.55">〔LG3V L395–L416 "S827 Companies Ordinance (Cap.622) s.827"〕〔O10 L40–L53 "Service of writ on agent of overseas principal (O. 10, r. 2)"〕</small>
@@ -626,10 +637,7 @@ flowchart TD
 
 <small style="opacity: 0.55">〔WAK L318 "Leaving the writ for [1] at its registered office"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；B9 送达不当的后果（自然人邮寄和公司注册处）；Master「算日方法」
-<!-- END:compiled B3 -->
-
-**连带考点**：B8 期限计算（期限计算）；B9 送达不当的后果（自然人邮寄和公司注册处）；Master「算日方法」
+**连带考点**：A4 人伤、死亡与未成年（人身伤害、死亡、未成年人、精神上无行为能力人）；A7 未成年人和解（人身伤害、死亡、未成年人、精神上无行为能力人）；B8 期限计算（期限计算）；B9 送达不当的后果（自然人邮寄和公司注册处）；Master「算日方法」
 <!-- END:answer-block B3 -->
 
 <!-- BEGIN:answer-block B5 -->
@@ -637,14 +645,21 @@ flowchart TD
 
 **题面信号**：多次上门不遇；被告仍用同一电话、WhatsApp 或电邮回复。
 
+**规则要点**
+- 须亲自送达或适用 O.10 r.1 的文件，若按规则送达不可行，法院可命令以其他方法送达；申请以单方传票及誓章提出。<small style="opacity: 0.55">〔O65 L30 "Substituted service (O. 65, r. 4)"〕</small>
+- 誓章要证明两点：按 O.10 送达不可行；拟用方法能使被告知悉（写法见 EX01-D 第四节）。
+- 被告在香港以外的，不能只靠本地替代送达，须先考虑 O.11；普通方式不可行时才评估替代送达。<small style="opacity: 0.55">〔CO03 L221 "域外先核 O.11 许可与执行方法"〕</small>
+
+**常见问题与往届**：只建议登报；被告已离港仍申请本地替代送达（2025-01 Q1）。
+
 **给分句**
-- B5-1　Seek leave to serve [D] out. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-2　There is a good arguable case within O.11 r.1(1)[limb] because [connecting fact]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-3　The contemporaneous [record] raises a serious issue to be tried on [cause]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-4　Hong Kong is clearly the appropriate forum given [witnesses, performance and applicable law], despite [foreign connection]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-5　File supporting evidence of D’s whereabouts and disclose the competing case. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-6　Obtain directions for service, translation and acknowledgment. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B5-7　Substituted service under O.65 r.4 is confined to service within the jurisdiction; it cannot replace leave to serve the writ out of the jurisdiction under O.11. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M25-01 p.1·往届仅参考〕</small>
+- B5-1　Apply ex parte under O.65 r.4 by summons supported by an affidavit and draft order. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-2　Visits at [different dates and times] and [inquiries] show why ordinary service is impracticable. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-3　D’s replies identifying [transaction] connect D to [account]. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-4　Seek an order specifying the documents, address, exact steps and deemed date. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-5　Preserve proof of each step. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-6　If D is known to be abroad, first establish the jurisdictional basis for service out. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
+- B5-7　Where the defendant’s place of business is in the Mainland, substituted service is generally not ordered unless the defendant left the jurisdiction to evade service (Wilding v Bean). <small style="opacity: 0.55">往届对照 · 〔OLD-MK L30 "left the jurisdiction solely for the express purpose of evading service" ·往届仅参考；OLD-MK L28 "is not intended to apply to service on limited CO" ·往届仅参考；OLD-MK L28 "applies to service on limited CO" ·往届仅参考；OLD-MK L22 "DDL for ack. of service per Court Order" ·往届仅参考〕</small>
 
 **期限句**
 - B5-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -655,14 +670,6 @@ flowchart TD
 > Apply ex parte under O.65 r.4. The failed visits on [到访日期] at the only address found, [地址], show impracticability.
 
 <small style="opacity: 0.55">〔WAK L345 "Apply ex parte under O.65 r.4."〕</small>
-
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B1 令状有效期与续期（找不到被告，令状送不出去）；B2 对个人送达的方式（2024-07 Q2、找不到被告，令状送不出去）；B4 推定送达日与反证（2025-01 Q1）；B6 境外送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）；B8 期限计算（期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
-<!-- END:compiled B5 -->
 
 **往届考法**
 - 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
@@ -751,18 +758,24 @@ flowchart TD
 
 **题面信号**：被告是境外公司或身在境外；合约在港订立或在港违约；需追加外地当事人。
 
-**给分句**
-- B6-1　Acknowledge service indicating an intention to defend and reserve the jurisdiction objection. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-2　Apply under O.12 r.8 within the time for serving the Defence, with affidavit evidence. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-3　Do not plead to the merits meanwhile. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-4　For local service the 14-day acknowledgment period includes [service date], so the last day is [date]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-5　For service out use the period in the order. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-6　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
-- B6-7　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
+**规则要点**
+- 在香港以外送达令状须先取得许可。许可有三关：属 O.11 r.1(1) 的事由之一（有良好可争辩的理据）、有严重争议、香港是最合适的审讯地；部分情况依 O.11 r.1(2) 免许可。合约约定境外送达也仍须许可（O.10 r.3(2)）。<small style="opacity: 0.55">〔CO03 L45 "许可三关"〕〔CO03 L45 "合同约定域外送达仍须许可（O.10 r.3(2)）"〕</small>
+- 常用事由：合约在香港订立 r.1(1)(d)(i)；合约受香港法律管辖 r.1(1)(d)(iii)；合约有香港法院管辖条款 r.1(1)(d)(iv)；违约在香港发生 r.1(1)(e)。<small style="opacity: 0.55">〔CO03 L62 "O.11 r.1(1) 所列连接点事由"〕</small>
+- 取得许可后按目的地选执行途径：内地依 O.11 r.5A；海牙公约国依 r.6；领事途径；私人送达。<small style="opacity: 0.55">〔CO03 L45 "执行途径（内地 r.5A"〕</small>
+- 海牙公约国是否接受邮寄要逐国查；内地虽是公约成员，但不接受邮寄。<small style="opacity: 0.55">〔CO03 L708 "海牙公约国：邮寄是否可行要逐国查"〕〔CO03 L708 "内地虽是公约成员，但不接受邮寄"〕</small>
+- 境外送达的认收期限由许可命令限定。
 
-**后果句**
-- B6-R1　Seek to set aside [service or leave] for [defect]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
-- B6-R2　Alternatively seek a stay. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+**常见问题与往届**：把单方提出的管辖建议当作管辖条款（2025-08）；以为合约有送达条款就不需要许可；对内地被告用邮寄。
+
+**给分句**
+- B6-1　Seek leave to serve [D] out. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-2　There is a good arguable case within O.11 r.1(1)[limb] because [connecting fact]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-3　The contemporaneous [record] raises a serious issue to be tried on [cause]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-4　Hong Kong is clearly the appropriate forum given [witnesses, performance and applicable law], despite [foreign connection]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-5　File supporting evidence of D’s whereabouts and disclose the competing case. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-6　Obtain directions for service, translation and acknowledgment. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
+- B6-7　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
+- B6-8　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
 
 **期限句**
 - B6-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
@@ -777,14 +790,7 @@ flowchart TD
 - 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
 - 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
 
-**连带考点**：B2 对个人送达的方式（2024-07 Q2）；B5 替代送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）
-<!-- END:compiled B6 -->
-
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-- 2024-07 Q2：先选送达途径，再找相应 AOS 期限。 <small style="opacity: 0.55">〔PPC L44 "2024-07 Q2"·往届仅参考〕</small>
-
-**连带考点**：B2 对个人送达的方式（2024-07 Q2）；B5 替代送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：B2 对个人送达的方式（2024-07 Q2）；B5 替代送达（2023-01 Q1、2024-07 Q2）；B7 认收送达与管辖权异议（2023-01 Q1、境外送达＋认收＋抗辩期限＋第三方通知）；B8 期限计算（期限计算）；C1 诉答期限与关闭（境外送达＋认收＋抗辩期限＋第三方通知）；C4 第三方与分担（境外送达＋认收＋抗辩期限＋第三方通知）；C10 第三方通知后的程序（境外送达＋认收＋抗辩期限＋第三方通知）；Master「算日方法」
 <!-- END:answer-block B6 -->
 
 ## 0G. AOS 与 jurisdictional challenge
@@ -967,14 +973,25 @@ flowchart TD
 
 **题面信号**：被告收到令状，问认收期限；被告不接受香港管辖，担心认收即服从。
 
+**规则要点**
+- 域内送达的认收期限是送达后 14 日，包括送达当日；境外送达按许可命令所定期限。<small style="opacity: 0.55">〔O12 L63 "fourteen days after service of the writ (including the day of service)"〕〔CO03 L47 "域内 14 日含送达日（r.5(a)）"〕</small>
+- 被告要争议管辖权，须提交认收书（Form 14）表明拟抗辩，再在抗辩书送达期限内以传票并附誓章依 O.12 r.8 申请。<small style="opacity: 0.55">〔CO03 L227 "若争管辖，被告应依规定提交 Form 14 并在 Defence 期限内发传票、备誓章"〕</small>
+- 逾期没有依 r.8 申请的，认收视为服从香港法院管辖（O.12 r.8(6)、(7)）；只写 O.12 r.7 不得全分。<small style="opacity: 0.55">〔CO03 L978 "争议管辖：认收书不当然免于接受管辖"〕</small>
+- 在认收书上写明只就「香港法院无管辖权」这一具体理由抗辩，不写一般拟抗辩（2023-01 Q1b）。
+- 送达有瑕疵的，依 r.8(1) 申请撤销送达；送达有效但认为香港不是合适法院的，依 r.8(2) 申请搁置（Spiliada）。<small style="opacity: 0.55">〔CO03 L980 "r8(1)瑕疵／leave／writ等与r8(2)不应exercise分开"〕</small>
+
+**常见问题与往届**：认收后先提交抗辩书，失去管辖异议；引错条文。
+
 **给分句**
-- B7-1　D should identify an available foreign forum and show it is clearly more appropriate under Spiliada. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-2　[Location of the disputed acts and compellable witnesses] outweighs [mere residence]. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-3　P can resist by proving a real risk of substantial injustice there. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
-- B7-4　If [clause] is exclusive, first decide whether it covers this dispute and whether strong cause justifies departure. <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
+- B7-1　Acknowledge service indicating an intention to defend and reserve the jurisdiction objection. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-2　Apply under O.12 r.8 within the time for serving the Defence, with affidavit evidence. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-3　Do not plead to the merits meanwhile. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-4　For local service the 14-day acknowledgment period includes [service date], so the last day is [date]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-5　For service out use the period in the order. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 
 **后果句**
-- B7-R1　If D instead relies on an arbitration agreement, show a real dispute within its scope and seek a stay unless the agreement is null and void, inoperative or incapable of performance (Tommy C P Sze). <small style="opacity: 0.55">〔LG3V L635–L705 "It is up to D to either submit to HK jurisdiction, or to contest HK"〕</small>
+- B7-R1　Seek to set aside [service or leave] for [defect]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-R2　Alternatively seek a stay. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 
 **期限句**
 - B7-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
@@ -990,13 +1007,7 @@ flowchart TD
 **往届考法**
 - 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
 
-**连带考点**：B5 替代送达（2023-01 Q1）；B6 境外送达（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:compiled B7 -->
-
-**往届考法**
-- 2023-01 Q1：先代理被告保留管辖异议，再换回原告回应。 <small style="opacity: 0.55">〔PPC L28 "2023-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B5 替代送达（2023-01 Q1）；B6 境外送达（2023-01 Q1）；B8 期限计算（期限计算）；Master「算日方法」
+**连带考点**：B5 替代送达（2023-01 Q1）；B6 境外送达（2023-01 Q1、境外送达＋认收＋抗辩期限＋第三方通知）；B8 期限计算（期限计算）；C1 诉答期限与关闭（境外送达＋认收＋抗辩期限＋第三方通知）；C4 第三方与分担（境外送达＋认收＋抗辩期限＋第三方通知）；C10 第三方通知后的程序（境外送达＋认收＋抗辩期限＋第三方通知）；Master「算日方法」
 <!-- END:answer-block B7 -->
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
@@ -1295,16 +1306,15 @@ flowchart TD
 
 **题面信号**：被告称从未收到令状；原告已取得缺席判决；送达有程序瑕疵。
 
-**给分句**
-- B9-1　On the stated personal service route I would use O.10 r.1(3), not the corporate postal route. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-2　The registered posting on 2 June is presumed effective on 9 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-3　Counting that day as day one gives Sunday 22 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-4　Allow filing on Monday 23 June under O.3 r.4. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-5　Check the registry before entering judgment on 24 June. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
-- B9-6　Merely posting a copy on the front door is not insertion through the letter box. <small style="opacity: 0.55">往届对照 · 〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕</small>
+**规则要点**
+- 送达不规则而取得的缺席判决，法院会作为权利撤销，无须审查抗辩理据。<small style="opacity: 0.55">〔CO03 L69 "不规则默认判决（Irregular default judgment）"〕</small>
+- 送达只有瑕疵（而非根本未送达）的，法院可依 O.2 r.1 酌情追认。<small style="opacity: 0.55">〔CO03 L46 "O.2 r.1 追认裁量"〕</small>
+- 代理原告时，面对这种撤销申请应不予抵抗，重新妥为送达（2023-01 Q5a）。
 
-**期限句**
-- B9-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
+**常见问题与往届**：明知送达不当仍抵抗撤销申请，导致讼费损失。
+
+**给分句**
+- B9-1　Defective service is an irregularity: the court may cure it under O.2 r.1 (HSBC v Ong; 3D Gold; China Medical v Paul Weiss), but a default judgment entered without valid service is liable to be set aside. <small style="opacity: 0.55">〔LG3V L307 "the deeming provision does not apply if D is not within the jurisdiction at the time of service"〕</small>
 
 **范文**
 
@@ -1315,13 +1325,7 @@ flowchart TD
 **往届考法**
 - 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B3 对公司、合伙、海外公司与无行为能力人送达（自然人邮寄和公司注册处）；D1 未认收与不拟抗辩（2025-08 Q1）；D3 撤销缺席判决（作为被告，想撤销已入的缺席判决）；G1 诉答关闭至 CMS（2025-08 Q1）
-<!-- END:compiled B9 -->
-
-**往届考法**
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B3 对公司、合伙、海外公司与无行为能力人送达（自然人邮寄和公司注册处）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2025-08 Q1）；D3 撤销缺席判决（作为被告，想撤销已入的缺席判决）；G1 诉答关闭至 CMS（2025-08 Q1）；Master「算日方法」
+**连带考点**：A1 诉权与法院（2025-08 Q1）；B3 对公司、合伙、海外公司与无行为能力人送达（自然人邮寄和公司注册处）；D1 未认收与不拟抗辩（2025-08 Q1）；D3 撤销缺席判决（被告称未收到令状、送达瑕疵、作为被告，想撤销已入的缺席判决）；G1 诉答关闭至 CMS（2025-08 Q1）
 <!-- END:answer-block B9 -->
 
 ## 从败局倒推须保住的环节

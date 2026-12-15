@@ -789,7 +789,7 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 
 **给分句**
 - H11-1　For a worldwide freezing order the applicant must show that local assets are insufficient, that assets abroad are available for execution, and that dissipation would endanger enforcement (International Connex); delay must be explained. <small style="opacity: 0.55">〔CL13 L690 "(d) The defendant must have assets within the jurisdiction (or in the case of a"；CL13 L712 "that a respondent has insufficient assets in the jurisdiction to satisfy"〕〔CL13 L712 "particularly sensitive towards the issue of delay"〕〔CL13 L744 "a real risk of asset dissipation based on substantial transfers of assets to family members"〕〔CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕〔CL13 L726 "sought before trial, be continued after judgment"；CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕</small>
-- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). 
+- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). <small style="opacity: 0.55">〔CO13 L768 "(1) **针对受令被告：**"〕</small>
 - H11-3　Where the applicant needs to identify the assets covered, the court may order the defendant to list by affidavit assets above a specified value (China Metal Recycling). <small style="opacity: 0.55">〔CL13 L716 "discovery, cross-examination of deponents"；CL13S3 L141 "The object of an order for cross-examination is to enable a Mareva injunction to be made more effective"〕〔CAP-C13C L219-L230 "one of the main forms of ancillary relief, if not the key one, is disclosure of information"〕〔CAP-C13C L465-L486 "Note here from the Yellow Couloir case 13."〕〔CL13 L716 "discovery, cross-examination of deponents"；CL13 L434 "- As Rogers VP observed in CSAV Group (Hong Kong) Ltd v Jamshed Safdar [2006]"〕</small>
 
 **常见错误**
@@ -830,7 +830,7 @@ Draft order 须为被告保留具体数额的合理生活费用、正常且正�
 <!-- BEGIN:answer-block H8 -->
 **答题块 H8｜令后转账与藐视**（本卡 0E.6；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：命令已经宣告但未盖印，银行未获通知，被告想叫妹妹代售；被冻结一方问能否在银行接获通知前动用款项。
+**题面信号**：冻结令已宣告但银行尚未接获通知，被告或其亲友想在此之前取款或转移资产。
 
 **规则要点**
 - 先查命令覆盖、限额、例外及行为时间。
@@ -920,7 +920,7 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 **常见错误**
 - 冻结并无转移所有权。
 - 要求 vesting 另证法律基础与可识别权益。
-- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L466–L503 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
+- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L478–L515 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **范文**
 
@@ -941,7 +941,7 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 > **长题需要展开时**
 > A freezing order does not transfer the balance to P. Maintain protection only so far as needed pending enforcement and consider equivalent security on variation. After judgment identify whether the order declares a proprietary entitlement or merely directs payment. For a money judgment investigate attachment of the bank’s debt under O.49. For a vesting order identify an independent statutory basis and the property to which it applies. Do not infer either from default alone. <small style="opacity: 0.55">〔CL13 L746–L760 "Proprietary injunction(s), differences and compatibility"〕〔O49 L15–L35 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
-> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L466–L503 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
+> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L772–L826 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L478–L515 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L921 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **连带考点**：B8 期限计算（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；H4 充分披露与撤令（作为被告，被冻结后要恢复必要开支）；H5 赔偿承诺与强化（作为被告，被冻结后要恢复必要开支）；Master「算日方法」
 <!-- END:answer-block H10 -->

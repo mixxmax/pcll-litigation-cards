@@ -30,7 +30,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | 4 | 是否「净日」（clear days） | 做该事的日子与指定日之间，至少须相隔该数目的整日，两端都不计 | <small style="opacity: 0.55">〔O3 L27 "clear days before or after a specified date"〕</small> |
 | 5 | 期间是否 7 日或以下 | 7 日或以下的期间，排除其间的指明日子（周六、公众假期、八号风球日、黑雨日等）；超过 7 日的照常连续计算；O.10 的第 7 日推定明文不适用这一排除 | <small style="opacity: 0.55">〔O3 L29 "being a period of 7 days or less"〕〔O10 L25 "the date of service shall, unless the contrary is shown, be deemed to be the seventh day"〕</small> |
 | 6 | 以月计的期间 | 「月」指历月 | <small style="opacity: 0.55">〔O3 L15 "Month (月) means calendar month"〕</small> |
-| 7 | 高等法院、跨 8 月的诉答期限 | 除非法院另有指示，8 月 1 日至 31 日不计入送达、存档或修改诉答文书的期间；区域法院不适用；认收期限不因 8 月暂停 | <small style="opacity: 0.55">〔O3 L43 "the period of the Summer Vacation shall be excluded"〕〔CO03 L1342 "暑期对附 SOC 令状的 AOS 不暂停"〕</small> |
+| 7 | 高等法院、跨 8 月的诉答期限 | 除非法院另有指示，8 月 1 日至 31 日不计入送达、存档或修改诉答文书的期间；区域法院不适用；认收期限不因 8 月暂停 | <small style="opacity: 0.55">〔O3 L43 "the period of the Summer Vacation shall be excluded"〕〔CO03 L1346 "暑期对附 SOC 令状的 AOS 不暂停"〕</small> |
 | 8 | 届满日办事处是否开门 | 须在法院办事处做的事，届满日为周六、公众假期、八号风球日、黑雨日或办事处关闭日的，顺延至下一个开门日 | <small style="opacity: 0.55">〔O3 L45 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small> |
 
 算完后再写第 9 步：期限届满后对方未做，己方最早何日可以采取什么行动（例如认收期限届满后的翌日才可申请缺席判决）。

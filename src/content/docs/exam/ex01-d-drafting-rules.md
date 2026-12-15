@@ -125,7 +125,7 @@ updated: "2026-12-13"
 
 每段分三栏：从材料里找什么；写这一段要用到的规则和知识；常见问题与往届例子。写模板某一段时，翻到这里的同号一段即可。
 
-#### 开头　文书标题与诉讼标题
+### 开头　文书标题与诉讼标题
 
 **从材料里找**：题末指示（是否附连令状、是否要求写诉讼标题、今天日期）；申索总额（决定法院）。
 
@@ -144,7 +144,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-#### 第 1 段　原告
+### 第 1 段　原告
 
 **从材料里找**：Attendance note（客户身份、谁签约）；合约抬头与签署栏；公司查册（法定全名、注册地）。
 
@@ -161,7 +161,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-#### 第 2 段　被告
+### 第 2 段　被告
 
 **从材料里找**：合约抬头与签署栏（真正的订约方）；商业登记证（商号属于谁）；公司查册；attendance note 中对方职员的身份。
 
@@ -185,7 +185,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L33 "1. The Plaintiff, Evelyn"〕</small>
 
-#### 第 3 段　合约
+### 第 3 段　合约
 
 **从材料里找**：书面合约、报价单、采购单、确认函；口头合约看会议记录（时间、地点、在场者、谈了什么）。
 
@@ -209,7 +209,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L37 "3. By a written agreemen"〕</small>
 
-#### 第 4 段　被告订约前已知悉的特殊情况
+### 第 4 段　被告订约前已知悉的特殊情况
 
 **从材料里找**：订约前的电邮、会议记录中原告告诉被告的用途和后果（例如要出租物业、要在婚礼上拍推广片）。
 
@@ -226,7 +226,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-#### 第 5 段　明示条款
+### 第 5 段　明示条款
 
 **从材料里找**：合约条款（交付或完工日期、地点、付款期限、time of essence、法律选择、管辖、违约金）。
 
@@ -245,7 +245,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-#### 第 6 段　默示条款
+### 第 6 段　默示条款
 
 **从材料里找**：合约性质（货品、服务或两者）；第 4 段的告知事实；原告是否倚赖被告的专业。
 
@@ -271,7 +271,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L41 "5. The Plaintiff relied "〕</small>
 
-#### 第 7 段　原告的履行
+### 第 7 段　原告的履行
 
 **从材料里找**：付款记录、收据、银行转账；卖方案件看送货单、发票。
 
@@ -288,7 +288,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
-#### 第 8 段　订约后、违约前的其他重要事件
+### 第 8 段　订约后、违约前的其他重要事件
 
 **从材料里找**：原告与第三方订立的下游安排（租约、推广协议、活动安排）、支付的中介费；被告开始履行或交货的日期。
 
@@ -304,7 +304,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
-#### 第 9 段　违约
+### 第 9 段　违约
 
 **从材料里找**：事故经过、迟延情况、往来催促函件、被告的回复。
 
@@ -330,7 +330,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L45 "7. In breach of the impl"〕〔WPD L49 "(a) At about 12.30 p.m.,"〕〔WPD L51 "(b) The arrangement fail"〕</small>
 
-#### 第 10 段　违约后果与原告的应对
+### 第 10 段　违约后果与原告的应对
 
 **从材料里找**：原告因违约不得不做的事（取消租约、赔偿第三方、清理现场、取消拍摄）；原告有没有通知被告终止合约。
 
@@ -352,7 +352,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L53 "8. The breach deprived t"〕</small>
 
-#### 第 11 段　减损
+### 第 11 段　减损
 
 **从材料里找**：原告另找租客、另购替代品、另请他人完成工程的日期和金额。
 
@@ -367,7 +367,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
-#### 第 12 段　损失
+### 第 12 段　损失
 
 **从材料里找**：发票、报价、租约金额、第三方赔偿、原告扣住未付的余款。
 
@@ -402,7 +402,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L59 "(a) Emergency cleaning c"〕〔WPD L65 "(d) Loss of the collabor"〕</small>
 
-#### 第 13 段　利息
+### 第 13 段　利息
 
 **从材料里找**：合约有没有利息条款及利率。
 
@@ -418,7 +418,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
-#### 第 14 段　区域法院管辖
+### 第 14 段　区域法院管辖
 
 **规则和知识**：PD 27 第 4 段要求区院令状载明救济在区院管辖之内并指明条文，可放在祈求前的最后一段；往届讲评认为附连令状的 SoC 严格说不需要，写上不扣分。原讼法庭案件删去本段。<small style="opacity: 0.55">〔D01 L93 "**区院管辖陈述**"〕</small>
 
@@ -428,7 +428,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
-#### 祈求
+### 祈求
 
 **规则和知识**：文末总列全部救济（O.18 r.15）；定额的写金额，不定额的写 Damages，再写利息和讼费；"further or other relief" 一般没有法律效果。<small style="opacity: 0.55">〔D01 L94 "**Prayer**"〕</small>
 
@@ -441,7 +441,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
-#### Statement of Truth
+### Statement of Truth
 
 **规则和知识**：自然人原告本人签，"I believe that the facts stated in this Statement of Claim are true."；公司原告写 "The Plaintiff believes"，由担任高级职位的人签；一般不由律师签。<small style="opacity: 0.55">〔D01 L95 "**Statement of Truth**"〕</small>
 
@@ -459,7 +459,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
-#### 全文通用（写每一段时都适用）
+### 全文通用（写每一段时都适用）
 
 - 只写 material facts，不写证据（文件、收据、发票、电邮），证据留给誓章。<small style="opacity: 0.55">〔D01 L96 "**只写 material facts，不写证据**"〕</small>
 - 不写无关事实，不写法律论证；可以引用默示条款的条文。<small style="opacity: 0.55">〔D01 L97 "**不写无关事实**"〕</small>
@@ -476,7 +476,7 @@ updated: "2026-12-13"
 
 ### 二·1 逐段写作指引（与模板同号）
 
-#### 动笔前
+### 动笔前
 
 **从材料里找**：题目指示（写全文、写到标题、只写正文或只写某几个要件；是否要证物页和背页）；宣誓人人选；宣誓人有无宗教信仰。
 
@@ -488,7 +488,7 @@ updated: "2026-12-13"
 **常见问题**：题目只要正文却写了全套形式；宣誓人选错，全篇成为传闻。
 
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：申请性质（单方、已定聆讯）；案号与当事人。
 
@@ -506,7 +506,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L18 "DCCJ 1644/2026"〕〔S7AS L26 "HENRY WAN trading as WAN LUXE PHOTOGRAPHY"〕</small>
 
-#### 文书标题与开头语
+### 文书标题与开头语
 
 **从材料里找**：宣誓人有无宗教信仰。
 
@@ -523,7 +523,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L30 "AFFIRMATION OF ANDREW CHAN"〕〔S7AS L32 "I, Andrew Chan, clerk of"〕</small>
 
-#### 第 1 至 4 段　身份、知识、目的、背景
+### 第 1 至 4 段　身份、知识、目的、背景
 
 **从材料里找**：宣誓人身份与授权；事实来源；所求命令；后文会出现的人物。
 
@@ -541,7 +541,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L34 "1. I am a clerk of Messrs. Lowe & Lowe Law Firm"〕〔S7AS L36 "2. Unless otherwise stated, the facts I depose to herein"〕</small>
 
-#### 第 5 段　按申请要件设标题，写事实、证据与推论
+### 第 5 段　按申请要件设标题，写事实、证据与推论
 
 **从材料里找**：每个要件对应的事实；证明它的文件；可以合理推出的结论。
 
@@ -561,7 +561,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L42 "5. On 23 September 2026, I conducted a directors"〕</small>
 
-#### 第 6 段　全面坦白披露
+### 第 6 段　全面坦白披露
 
 **从材料里找**：对申请不利的事实及其回应。
 
@@ -571,7 +571,7 @@ updated: "2026-12-13"
 **常见问题**：只披露不回应；隐去不利事实。
 
 
-#### 第 7 段、Jurat 与存档背书
+### 第 7 段、Jurat 与存档背书
 
 **从材料里找**：宣誓地点；独立律师。
 
@@ -589,7 +589,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L73 "Before me,"〕〔S7AS L79 "This Affirmation is filed on behalf of the Plaintiff."〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 不写法律陈词，不写成诉答。<small style="opacity: 0.55">〔D02 L94 "**不写法律陈词，不写成诉答**"〕</small>
 - 不写无关材料；题面会故意放入无关事实。<small style="opacity: 0.55">〔D02 L95 "**不写无关材料**"〕</small>
@@ -604,7 +604,7 @@ updated: "2026-12-13"
 
 ### 三·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：令状上的案号、法院、当事人名称。
 
@@ -622,7 +622,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L18 "DCCJ 1644/2026"〕〔S7AS L26 "HENRY WAN trading as WAN LUXE PHOTOGRAPHY"〕</small>
 
-#### 文书标题与开头语
+### 文书标题与开头语
 
 **从材料里找**：宣誓人有没有宗教信仰（题目或 attendance note）。
 
@@ -639,7 +639,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L30 "AFFIRMATION OF ANDREW CHAN"〕〔S7AS L32 "I, Andrew Chan, clerk of"〕</small>
 
-#### 第 1 段　宣誓人身份与授权
+### 第 1 段　宣誓人身份与授权
 
 **从材料里找**：谁实际去送达（文员、送达员）；他属于哪家律师行或送达公司。
 
@@ -655,7 +655,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L34 "1. I am a clerk of Messrs. Lowe & Lowe Law Firm"〕</small>
 
-#### 第 2 段　知识与相信
+### 第 2 段　知识与相信
 
 **从材料里找**：—
 
@@ -670,7 +670,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L36 "2. Unless otherwise stated, the facts I depose to herein"〕</small>
 
-#### 第 3 段　受谁指示、送达哪些文件
+### 第 3 段　受谁指示、送达哪些文件
 
 **从材料里找**：主理律师姓名；要送达的文件清单。
 
@@ -685,7 +685,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L38 "3. I have been directed by Mr. Morris Ma"〕</small>
 
-#### 第 4 至 7 段　查询（查册、材料所载地址、网上搜寻）
+### 第 4 至 7 段　查询（查册、材料所载地址、网上搜寻）
 
 **从材料里找**：公司注册处或土地注册处查册结果；合约所载地址、电邮、电话；网上搜寻结果（社交媒体活动）。
 
@@ -705,7 +705,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L42 "5. On 23 September 2026, I conducted a directors"〕〔S7AS L44 "6. I also reviewed the contract dated 2 May 2026"〕〔S7AS L46 "7. I carried out an open internet search"〕</small>
 
-#### 第 8 至 10 段　到访
+### 第 8 至 10 段　到访
 
 **从材料里找**：每次到访的日期、星期、钟点；建筑情况、信箱、敲门结果；向谁查问及答复；照片。
 
@@ -725,7 +725,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L50 "8. I did on Friday, 25 September 2026"〕〔S7AS L52 "9. When I arrived, I found that the building has only 5 floors"〕〔S7AS L54 "10. I did on Monday, 28 September 2026"〕</small>
 
-#### 第 11 至 13 段　电话、WhatsApp、电邮
+### 第 11 至 13 段　电话、WhatsApp、电邮
 
 **从材料里找**：通话记录、WhatsApp 发送状态、电邮是否退回。
 
@@ -745,7 +745,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L58 "11. On 25 and 28 September 2026, I telephoned"〕〔S7AS L60 "12. On 25 and 28 September 2026, I sent WhatsApp"〕〔S7AS L62 "13. On 28 September 2026, I sent a test email"〕</small>
 
-#### 第 14 段　他人告知的事实
+### 第 14 段　他人告知的事实
 
 **从材料里找**：客户告诉宣誓人的事（例如之前发过的提醒信息已读未回）。
 
@@ -760,7 +760,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L64 "14. I am informed by the Plaintiff and verily believe"〕</small>
 
-#### Jurat 与存档背书
+### Jurat 与存档背书
 
 **从材料里找**：宣誓地点；独立律师姓名。
 
@@ -777,7 +777,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7AS L73 "Before me,"〕〔S7AS L79 "This Affirmation is filed on behalf of the Plaintiff."〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 只记事实，不下法律结论，不请求命令；送达确认书不是申请誓章，没有请求段，也不需要全面坦白披露一节。<small style="opacity: 0.55">〔D03 L38 "**只记事实，不下法律结论，不请求命令**"〕〔D03 L57 "**范本没有的部分**"〕</small>
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
@@ -791,7 +791,7 @@ updated: "2026-12-13"
 
 ### 四·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：令状的案号与当事人。
 
@@ -808,7 +808,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L18 "DCCJ 1644/2026"〕〔S7SS L26 "HENRY WAN trading as WAN LUXE PHOTOGRAPHY"〕</small>
 
-#### 文书标题、开头语与第 1 段
+### 文书标题、开头语与第 1 段
 
 **从材料里找**：谁最了解被告下落和拟用联系方式（通常是客户本人）；有无宗教信仰。
 
@@ -829,7 +829,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L30 "AFFIDAVIT OF HENRY WAN"〕〔S7SS L32 "I, Henry Wan, sole proprietor of Wan Luxe Photography"〕〔S7SS L34 "1. I am the sole proprietor of Wan Luxe Photography"〕</small>
 
-#### 第 2 段　知识与相信
+### 第 2 段　知识与相信
 
 **从材料里找**：—
 
@@ -844,7 +844,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L36 "2. Unless otherwise stated"〕</small>
 
-#### 第 3 至 7 段　背景（Introduction）
+### 第 3 至 7 段　背景（Introduction）
 
 **从材料里找**：原告业务；被告如何接触、经什么渠道商谈；合约日期、标的、价款；已付和未付款项；原告履行；令状发出日。
 
@@ -864,7 +864,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L40 "3. The Plaintiff operates a luxury wedding photography"〕〔S7SS L42 "4. In early 2026, the Defendant, Daniel Sun, contacted"〕〔S7SS L46 "6. The Defendant paid a deposit of HK$120,000"〕</small>
 
-#### 第 8 至 12 段　按 O.10 送达不可行
+### 第 8 至 12 段　按 O.10 送达不可行
 
 **从材料里找**：合约所载地址及来源；送达员每次到访的结果（来自送达确认书）；电话、WhatsApp、电邮的结果；有没有其他地址。
 
@@ -887,7 +887,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L52 "8. The Contract records the Defendant"〕〔S7SS L54 "9. I am informed by Mr. Andrew Chan"〕〔S7SS L58 "11. Apart from the Mongkok Address"〕〔S7SS L60 "12. In the premises, I believe that it is impracticable"〕</small>
 
-#### 第 13 至 20 段　拟用方法有效
+### 第 13 至 20 段　拟用方法有效
 
 **从材料里找**：被告最初经什么渠道联络；整个交易期间用什么渠道；每则讯息的日期、内容、送达状态（已送达、已读）；社交媒体账户是否仍活跃、头像是否相同。
 
@@ -910,7 +910,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L64 "13. The Defendant first contacted the Plaintiff"〕〔S7SS L70 "16. On 28 July 2026, I sent the Defendant an email"〕〔S7SS L76 "19. The Defendant's Facebook profile remains active"〕〔S7SS L78 "20. In the premises, I believe that service of the Writ"〕</small>
 
-#### 第 21 段　全面坦白披露
+### 第 21 段　全面坦白披露
 
 **从材料里找**：对申请不利的事实：讯息未读、被告停止回复、可能已离港。
 
@@ -926,7 +926,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L82 "21. I wish to draw the Court's attention"〕</small>
 
-#### 第 22 段、Jurat 与存档背书
+### 第 22 段、Jurat 与存档背书
 
 **从材料里找**：—
 
@@ -944,7 +944,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L84 "22. I accordingly ask this Honourable Court"〕〔S7SS L95 "This Affidavit is filed on behalf of the Plaintiff."〕</small>
 
-#### 替代送达令（四·B）
+### 替代送达令（四·B）
 
 **从材料里找**：誓章第 20 段的方法；令状发出日；送达确认书和誓章的存档日期。
 
@@ -962,7 +962,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔S7SS L105 "Sample draft Order"〕〔S7SS L130 "Service of a copy of this Order and a sealed copy of the Writ of Summons"〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>
@@ -976,7 +976,7 @@ updated: "2026-12-13"
 
 ### 五·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：今天是否已发出令状；法院（金额）；SoC 中的当事人名称。
 
@@ -996,7 +996,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.1〕</small>
 
-#### 第 1 至 4 段　宣誓人、目的、当事人、申索概要
+### 第 1 至 4 段　宣誓人、目的、当事人、申索概要
 
 **从材料里找**：谁了解订约和履行（董事、经理，或原告本人）；草拟令状；双方注册地与业务；合约日期、地点、申索性质。
 
@@ -1015,7 +1015,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.1〕〔📄JO16 p.2〕</small>
 
-#### 第 5 至 9 段　申请所依据的事由
+### 第 5 至 9 段　申请所依据的事由
 
 **从材料里找**：合约在哪里订立、谁出席；合约有无法律选择条款或管辖条款；违约在哪里发生（交货地、安装地）；证明这些事实的文件（合约、传真、送货单、公司查册）。
 
@@ -1044,7 +1044,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L91 "1. I signed the agreement with Joanne Mok"〕〔WPD L95 "3. On 14 August I proposed adding a Hong Kong jurisdiction clause by email"〕</small>
 
-#### 第 10 至 18 段　原告有良好诉因（严重争议）
+### 第 10 至 18 段　原告有良好诉因（严重争议）
 
 **从材料里找**：订约细节、原告履行、被告违约、损失；被告在函件中的抗辩或反申索；原告尚欠被告的款项。
 
@@ -1065,7 +1065,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.5〕〔📄JO16 p.6〕</small>
 
-#### 第 19 段　被告所在
+### 第 19 段　被告所在
 
 **从材料里找**：往来函件中的被告地址；外地公司查册。
 
@@ -1080,7 +1080,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.6〕</small>
 
-#### 第 20 段　香港是最合适的审讯地
+### 第 20 段　香港是最合适的审讯地
 
 **从材料里找**：订约地、违约地、适用法律、证人所在、货物或文件所在；被告是否常来港。
 
@@ -1096,7 +1096,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.6〕〔📄JO16 p.7〕</small>
 
-#### 第 21 段、Jurat 与存档背书
+### 第 21 段、Jurat 与存档背书
 
 **从材料里找**：—
 
@@ -1114,7 +1114,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄JO16 p.7〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"，不写 my solicitors。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>
@@ -1129,7 +1129,7 @@ updated: "2026-12-13"
 
 ### 六·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：令状是否已发出；金额；被告人数。
 
@@ -1149,7 +1149,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.2〕</small>
 
-#### 第 1 至 4 段　宣誓人、所求救济、为何单方紧急
+### 第 1 至 4 段　宣誓人、所求救济、为何单方紧急
 
 **从材料里找**：宣誓人的职位与职责；申索金额；要冻结谁的资产。
 
@@ -1167,7 +1167,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.2〕〔📄SG8SA p.3〕</small>
 
-#### 第 5 至 9 段　当事人与要件
+### 第 5 至 9 段　当事人与要件
 
 **从材料里找**：员工记录、雇佣合约；被告职责；收款公司查册（成立日、股东、董事）。
 
@@ -1185,7 +1185,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.4〕</small>
 
-#### 第 10 至 21 段　良好可争辩的理据
+### 第 10 至 21 段　良好可争辩的理据
 
 **从材料里找**：离职信与所给理由；审计或对账发现；每笔付款的日期、金额、收款账户；真电邮与假电邮；同事和供应商的说法；联络被告的结果。
 
@@ -1206,7 +1206,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.5〕〔📄SG8SA p.8〕</small>
 
-#### 第 22 段　在港资产
+### 第 22 段　在港资产
 
 **从材料里找**：员工记录中的工资账户；收款公司的账户；可查的物业。
 
@@ -1221,7 +1221,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.9〕</small>
 
-#### 第 23 段　耗散风险
+### 第 23 段　耗散风险
 
 **从材料里找**：被告说谎、以欺诈手段取得款项、下落不明、款项转出。
 
@@ -1236,7 +1236,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.10〕</small>
 
-#### 第 24 至 25 段　便利平衡
+### 第 24 至 25 段　便利平衡
 
 **从材料里找**：申索金额。
 
@@ -1253,7 +1253,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.10〕</small>
 
-#### 第 26 至 28 段　全面坦白披露与损害赔偿承诺
+### 第 26 至 28 段　全面坦白披露与损害赔偿承诺
 
 **从材料里找**：原告的财务状况（亏损）；有无股东愿提供担保；被告可能的无辜解释。
 
@@ -1271,7 +1271,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.11〕</small>
 
-#### 第 29 段、Jurat 与存档背书
+### 第 29 段、Jurat 与存档背书
 
 **从材料里找**：须送达命令的银行。
 
@@ -1286,7 +1286,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG8SA p.11〕</small>
 
-#### 冻结令（六·B）
+### 冻结令（六·B）
 
 **从材料里找**：冻结上限；已知账户与物业；复讯日；每周生活费与业务开支。
 
@@ -1298,7 +1298,7 @@ updated: "2026-12-13"
 
 **范文**：见 EX02-D 六·B（PD 11.2 标准令原文改编）。
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"，不写 my solicitors。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>
@@ -1313,7 +1313,7 @@ updated: "2026-12-13"
 
 ### 七·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：聆讯日期与聆案官；为哪名被告申请。
 
@@ -1331,7 +1331,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.1〕</small>
 
-#### 第 1 至 2 段　宣誓人与目的
+### 第 1 至 2 段　宣誓人与目的
 
 **从材料里找**：谁最了解判决如何被取得及抗辩内容；判决种类与日期。
 
@@ -1347,7 +1347,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.1〕</small>
 
-#### 第 3 至 6 段　背景
+### 第 3 至 6 段　背景
 
 **从材料里找**：被告业务；宣誓人职责；原地址与注册办事处；迁址时间与原因。
 
@@ -1362,7 +1362,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.2〕</small>
 
-#### 第 7 至 11 段　解释未应诉
+### 第 7 至 11 段　解释未应诉
 
 **从材料里找**：何时、如何得知诉讼与判决；文件被谁收下、为何没有转交；知悉后何时交律师和申请；补救措施；谁可佐证。
 
@@ -1381,7 +1381,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.3〕〔📄MKY16 p.4〕</small>
 
-#### 第 12 至 18 段　有理据的抗辩
+### 第 12 至 18 段　有理据的抗辩
 
 **从材料里找**：原告的申索；被告的事实版本和证据（陈述书、警方记录、文件）；其他抗辩理由；反申索及证据。
 
@@ -1399,7 +1399,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.4〕〔📄MKY16 p.6〕</small>
 
-#### 第 19 段、Jurat 与存档背书
+### 第 19 段、Jurat 与存档背书
 
 **从材料里找**：—
 
@@ -1417,7 +1417,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄MKY16 p.8〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"，不写 my solicitors。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>
@@ -1432,7 +1432,7 @@ updated: "2026-12-13"
 
 ### 八·1 逐段写作指引（与模板同号）
 
-#### 首页背书与诉讼标题
+### 首页背书与诉讼标题
 
 **从材料里找**：判决案号；三方当事人全名。
 
@@ -1450,7 +1450,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L171 "Ex parte application P / TT / 1st / 05.01.2029"〕〔WPD L187 "TO TUNG RESTAURANT LIMITED Defendant (Judgment Debtor)"〕</small>
 
-#### 文书标题、开头语与第 1 段
+### 文书标题、开头语与第 1 段
 
 **从材料里找**：宣誓人（律师或判定债权人的董事）。
 
@@ -1467,7 +1467,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L197 "1. I am an assistant solicitor with Messrs. Spring, Autumn and Winter"〕</small>
 
-#### 第 2 段　判定债务人
+### 第 2 段　判定债务人
 
 **从材料里找**：判定债务人全名；最后已知地址；查册日期。
 
@@ -1483,7 +1483,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L199 "2. The Judgment Debtor is To Tung Restaurant Limited"〕</small>
 
-#### 第 3 至 4 段　判决与尚欠数额
+### 第 3 至 4 段　判决与尚欠数额
 
 **从材料里找**：判决日期、本金、判前与判后利率及起止日；已付款项；今天日期。
 
@@ -1502,7 +1502,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L201 "3. On 6 October 2028 judgment was entered"〕〔WPD L203 "4. I am informed by Portia Poon"〕</small>
 
-#### 第 5 至 7 段　第三债务人
+### 第 5 至 7 段　第三债务人
 
 **从材料里找**：银行在港地址；判定债务人在该银行的账户证据（转账、支票）；分行。
 
@@ -1523,7 +1523,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L211 "5. I believe the Garnishee is within Hong Kong"〕〔WPD L213 "6. I believe the Garnishee is indebted to the Judgment Debtor"〕〔WPD L215 "7. I do not know the branch"〕</small>
 
-#### 第 8 段、Jurat 与存档背书
+### 第 8 段、Jurat 与存档背书
 
 **从材料里找**：—
 
@@ -1538,7 +1538,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L217 "8. I respectfully ask for an order requiring the Garnishee to show cause"〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"，不写 my solicitors。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>
@@ -1553,7 +1553,7 @@ updated: "2026-12-13"
 
 ### 九·1 逐段写作指引（与模板同号）
 
-#### 形式部分
+### 形式部分
 
 **从材料里找**：题目指示（是否只写正文）。
 
@@ -1564,7 +1564,7 @@ updated: "2026-12-13"
 
 **范文**：见 EX02-D 九（本库成稿只写正文）。
 
-#### 第 1 至 2 段　判决与尚欠数额
+### 第 1 至 2 段　判决与尚欠数额
 
 **从材料里找**：判决日期、本金、利率；已付款项；今天日期。
 
@@ -1582,7 +1582,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L229 "1. On 6 October 2028 the Plaintiff obtained judgment against To Tung Restaurant Limited"〕〔WPD L231 "2. As at 5 January 2029 the outstanding amount"〕</small>
 
-#### 第 3 至 4 段　押记标的与实益拥有
+### 第 3 至 4 段　押记标的与实益拥有
 
 **从材料里找**：物业地址；土地查册（业主、地段、份数、按揭）；判定债务人拥有物业的其他证据。
 
@@ -1603,7 +1603,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L233 "3. The property sought to be charged"〕〔WPD L235 "4. I understand from the proceedings in which our firm held a watching brief"〕</small>
 
-#### 第 5 至 7 段　其他债权人、披露与请求
+### 第 5 至 7 段　其他债权人、披露与请求
 
 **从材料里找**：按揭银行等其他债权人；查册日期。
 
@@ -1619,7 +1619,7 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔WPD L237 "5. [Identify all other creditors ascertainable after inquiry"〕</small>
 
-#### 全文通用
+### 全文通用
 
 - 第一人称、简单英语、一段一事；证物编号连续，写清每项证物是什么。<small style="opacity: 0.55">〔D02 L87 "**第一人称、从宣誓人视角讲**"〕〔D02 L90 "**证物**"〕</small>
 - 他人告知的写来源与相信；法律事项写 "I am advised by the Plaintiff’s solicitors and verily believe"，不写 my solicitors。<small style="opacity: 0.55">〔D02 L88 "**传闻与法律事项写明来源和相信**"〕</small>

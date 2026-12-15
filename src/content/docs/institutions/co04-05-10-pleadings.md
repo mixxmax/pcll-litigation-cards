@@ -391,7 +391,7 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 - 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
 - 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（制度＋期限：诉答各期限与诉答关闭、期限计算）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；F1 自动披露与遗失（2026-01 Q1）；G1 诉答关闭至 CMS（2026-01 Q1）；G3 普通延期与里程碑（2026-01 Q1）；I3 接受、撤回及提款（2023-07 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B6 境外送达（境外送达＋认收＋抗辩期限＋第三方通知）；B7 认收送达与管辖权异议（境外送达＋认收＋抗辩期限＋第三方通知）；B8 期限计算（制度＋期限：诉答各期限与诉答关闭、期限计算）；C3 抵销与反申索（2023-07 Q4）；C4 第三方与分担（2023-07 Q4、境外送达＋认收＋抗辩期限＋第三方通知）；C10 第三方通知后的程序（境外送达＋认收＋抗辩期限＋第三方通知）；F1 自动披露与遗失（2026-01 Q1）；G1 诉答关闭至 CMS（2026-01 Q1）；G3 普通延期与里程碑（2026-01 Q1）；I3 接受、撤回及提款（2023-07 Q4）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block C1 -->
 
 ## 0D. Statement of Claim 起草
@@ -582,7 +582,7 @@ flowchart LR
 
 **常见错误**
 - 想引入新的积极事实反驳免责条款须 Reply，不能与原诉状矛盾。
-- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L466–L520 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L497–L551 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
 **范文**
 
@@ -601,7 +601,7 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 <small style="opacity: 0.55">〔K2 L158–L182 "Slide 26 — Question 2(f) (5 marks)"〕〔O18 L184–L211 "Subject to paragraph (6), an allegation of fact made by a party in his pleading"〕</small>
 
 
-> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L466–L520 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L497–L551 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
 **往届考法**
 - 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
@@ -662,7 +662,7 @@ O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的�
 
 **常见错误**
 - 单纯反申索未必阻却 O.14。
-- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1300–L1315 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1303–L1318 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **范文**
 
@@ -681,7 +681,7 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 <small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
 
 
-> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1300–L1315 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L626–L658 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1303–L1318 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **往届考法**
 - 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
@@ -712,7 +712,7 @@ O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与�
 <!-- BEGIN:answer-block C9 -->
 **答题块 C9｜直接被告与第三方**（本卡 6. 第三方通知、送达；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：产品由甲出售、乙检验。若只判乙有错，原告还想追回损失。
+**题面信号**：产品由一方出售、另一方检验或制造；原告想直接向被告所指的第三方追偿。
 
 **规则要点**
 - 原告要自己的金钱判决，须确立对乙的独立诉因和加入依据。
@@ -724,6 +724,8 @@ O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与�
 - C9-2　Plead the duty, breach and resulting loss attributable to T and address the joinder conditions under O.15. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 - C9-3　D’s O.16 notice protects D’s own recourse. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 - C9-4　If D defeats P’s claim, a contribution claim by D may achieve nothing for P, even if T’s testing was negligent. <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
+- C9-5　At any stage the court may order any person who ought to have been joined as a party, or whose presence is necessary to determine all matters in dispute, to be added as a party (O.15 r.6(2)). <small style="opacity: 0.55">〔R15 L80 "any person who ought to have been joined as a party"〕</small>
+- C9-6　Third party proceedings exist only between the defendant and the third party; the court cannot give judgment for the plaintiff against a third party, so a plaintiff who wants relief against that person must join him as a defendant. <small style="opacity: 0.55">往届对照 · 〔CL10 L557 "It is also possible that TP might in turn wish"〕〔CL10 L599 "Therefore if P wishes to obtain relief from a third"〕〔AN10 L52 "P applies to join the Third Party as a defendant (D2) under O.15 r.6(2)."〕〔PAN25K L274 "in relation to the third party proceedings, it is only against rainbow and easy test" ·往届仅参考〕〔PAN25K L277 "he should amend the writ to add easy test" ·往届仅参考〕</small>
 
 **期限句**
 - C9-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11 <small style="opacity: 0.55">〔M1 L61 "Third Party Notice"〕</small>
@@ -751,7 +753,7 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 **往届考法**
 - 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
 
-**连带考点**：B4 推定送达日与反证（2025-01 Q1）；B5 替代送达（2025-01 Q1）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
+**连带考点**：B4 推定送达日与反证（2025-01 Q1）；B5 替代送达（2025-01 Q1）；B8 期限计算（期限计算）；C4 第三方与分担（制造商、分包商、检验机构、共同侵权人、原告想直接向被告提出的第三方追偿）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
 <!-- END:answer-block C9 -->
 
 ### 12.9 结果算式与起草位置
@@ -806,6 +808,7 @@ flowchart TD
 - C4-4　Otherwise seek leave with evidence explaining the claim and timing. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 - C4-5　Serve the notice and required pleadings, obtaining leave for service out if needed. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 - C4-6　After acknowledgment seek directions to determine the common issues and any apportionment. <small style="opacity: 0.55">〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
+- C4-7　A defendant may not issue a third party notice without the leave of the Court unless the action was begun by writ and he issues the notice before serving his defence (O.16 r.1(2)). <small style="opacity: 0.55">〔R16 L25 "may not issue a third party notice without the leave of the "〕</small>
 
 **期限句**
 - C4-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11 <small style="opacity: 0.55">〔M1 L61 "Third Party Notice"〕</small>
@@ -840,7 +843,7 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 - 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
 - 2026-01 Q3：转代理 Mandy 后再谈专家和新证人。 <small style="opacity: 0.55">〔PPC L58 "2026-01 Q3"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2023-07 Q4）；C2 逐段回应与 Reply（2024-07 Q1）；C3 抵销与反申索（2023-07 Q4）；C10 第三方通知后的程序（被告要第三人承担责任）；E3 命令、和解及执行措辞（2022-08 Q3）；F7 新证人与传闻（2026-01 Q3）；F8 专家与第二意见（2026-01 Q3）；I3 接受、撤回及提款（2023-07 Q4）；J3 讼费基础及即时评定（子题内引用）；L6 境外存款与集体清偿（2024-07 Q1）；Master「算日方法」
+**连带考点**：B6 境外送达（境外送达＋认收＋抗辩期限＋第三方通知）；B7 认收送达与管辖权异议（境外送达＋认收＋抗辩期限＋第三方通知）；B8 期限计算（期限计算）；C1 诉答期限与关闭（2023-07 Q4、境外送达＋认收＋抗辩期限＋第三方通知）；C2 逐段回应与 Reply（2024-07 Q1）；C3 抵销与反申索（2023-07 Q4）；C9 直接被告与第三方（制造商、分包商、检验机构、共同侵权人、原告想直接向被告提出的第三方追偿）；C10 第三方通知后的程序（第三方通知、第三方是否出庭、被告要第三人承担责任、境外送达＋认收＋抗辩期限＋第三）；E3 命令、和解及执行措辞（2022-08 Q3）；F7 新证人与传闻（2026-01 Q3）；F8 专家与第二意见（2026-01 Q3）；I3 接受、撤回及提款（2023-07 Q4）；J3 讼费基础及即时评定（子题内引用）；L6 境外存款与集体清偿（2024-07 Q1）；Master「算日方法」
 <!-- END:answer-block C4 -->
 
 ### 6.2 通知、送达、AOS与directions
@@ -893,7 +896,7 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
 
 > **事实改变时**　Apply for directions on the common question, whether T may defend P’s claim and when the claim over should be determined. <small style="opacity: 0.55">〔J3 L92–L99 "第三方程序的具体步骤（RDC O.16；下列引注为结构相同的RHC "〕</small>
 
-**连带考点**：C4 第三方与分担（被告要第三人承担责任）；J3 讼费基础及即时评定（子题内引用）
+**连带考点**：B6 境外送达（境外送达＋认收＋抗辩期限＋第三方通知）；B7 认收送达与管辖权异议（境外送达＋认收＋抗辩期限＋第三方通知）；C1 诉答期限与关闭（境外送达＋认收＋抗辩期限＋第三方通知）；C4 第三方与分担（第三方通知、第三方是否出庭、被告要第三人承担责任、境外送达＋认收＋抗辩期限＋第三）；J3 讼费基础及即时评定（子题内引用）
 <!-- END:answer-block C10 -->
 
 ### 6.3 Default、判决、独立性与执行
@@ -1067,7 +1070,7 @@ flowchart TD
 
 **常见错误**
 - 详情澄清已有申索，不能索取证据或替对手补造诉因。
-- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L975–L1010 "0G. F&BP、amendment 与 strike-out"〕</small>
+- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L978–L1013 "0G. F&BP、amendment 与 strike-out"〕</small>
 
 **范文**
 
@@ -1086,7 +1089,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 <small style="opacity: 0.55">〔K2 L145–L154 "Slide 24 — Question 2(e) (5 marks)"〕〔O18 L135–L164 "Particulars of pleading (O. 18, r. 12)"〕</small>
 
 
-> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L975–L1010 "0G. F&BP、amendment 与 strike-out"〕</small>
+> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L978–L1013 "0G. F&BP、amendment 与 strike-out"〕</small>
 
 **连带考点**：C7 剔除与滥用（对方诉状含糊或不成立）
 <!-- END:answer-block C5 -->
@@ -1172,7 +1175,7 @@ flowchart TD
 **常见错误**
 - 时效后新诉因须来自相同或实质相同已诉事实。
 - 更名误称与加入全新被告另核。
-- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1030–L1080 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1033–L1083 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
 **范文**
 
@@ -1191,7 +1194,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 <small style="opacity: 0.55">〔K2 L194–L218 "Slide 29 — Question 2(g) (10 marks)"〕〔O20 L41–L80 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small>
 
 
-> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1030–L1080 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1033–L1083 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
 **往届考法**
 - 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
@@ -1224,7 +1227,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 **常见错误**
 - 有可信事实争议须审讯。
 - 可补救时要求限期修订。
-- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1130–L1222 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1133–L1225 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
 **范文**
 
@@ -1243,7 +1246,7 @@ Seek particulars or a properly limited amendment. The court should not decide th
 <small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
 
 
-> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1130–L1222 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1133–L1225 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；C5 详情与剔除（对方诉状含糊或不成立）；Master「算日方法」
 <!-- END:answer-block C7 -->
@@ -1267,7 +1270,7 @@ Seek particulars or a properly limited amendment. The court should not decide th
 **常见错误**
 - r.2 可免许可改勾相反抗辩意向，但原勾不抗辩者必须赶在入判前。
 - 其他认收修改先求许可。
-- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1018–L1061 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1021–L1064 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
 **范文**
 
@@ -1286,7 +1289,7 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 <small style="opacity: 0.55">〔O20 L15–L39 "Amendment of writ without leave (O. 20, r. 1)"〕</small>
 
 
-> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1018–L1061 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1021–L1064 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
 **往届考法**
 - 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
@@ -2094,6 +2097,8 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 > | OLD-M25-01 | 12. PCLL Civil Litigation - Knowledge Examination Scoresheets - Jan 2025 (final).pdf.pdf) | 往届官方 | 2024-25 |
 > | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
 > | R18 | RHC O18.md | 库外法源 | 2026-27 |
+> | R15 | RHC O15.md | 库外法源 | 2026-27 |
+> | R16 | RHC O16.md | 库外法源 | 2026-27 |
 <!-- END:cite-legend -->
 
 <!-- BEGIN:open -->

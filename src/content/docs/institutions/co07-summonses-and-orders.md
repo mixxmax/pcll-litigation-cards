@@ -499,6 +499,11 @@ flowchart TD
 
 **题面信号**：客户要中间命令，法院已定聆讯日。
 
+**规则要点**
+- O.32 r.3 一般留 2 clear days。
+- 列具体请求、依据、证据及拟令。
+- PD 5.4 通常申请方 72、答辩方 48 小时交 skeleton。<small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
+
 **给分句**
 - E1-1　Issue an inter partes summons specifying [operative relief] and serve it with supporting evidence. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
 - E1-2　Unless a special rule or direction applies, leave at least two clear days under O.32 r.3. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
@@ -511,6 +516,10 @@ flowchart TD
 **期限句**
 - E1-T1　A summons asking only for the extension or abridgement of any period of time may be served on the day before the day specified in the summons for the hearing thereof but, except as aforesaid and unless the Court otherwise orders or any of these rules otherwise provides, a summons must be served on every other party not less than 2 clear days before the day so specified. <small style="opacity: 0.55">〔R32 L27 "A summons asking only for the extension or abridgement of an"〕</small>　Master 期限表「一般 interlocutory summons」行（期限表；算日按 Master「算日方法」八步）
 - E1-T2　Master 期限表「普通争议 chambers skeleton」行（期限表；算日按 Master「算日方法」八步）：PD 5.4：通常申请方 72 小时、答辩方 48 小时 核 PD 项目、排除规定日及法院方向；同时安排 bundles、名单及送达 <small style="opacity: 0.55">〔M1 L75 "普通争议 chambers skelet"〕</small>
+
+**常见错误**
+- 禁令适用 PD 5.3，O.14 及 interim payment 通知更长。
+- 核实际 directions、短期及假日，反推最迟日期并附 costs schedule。<small style="opacity: 0.55">〔CO07 L369–L428 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
 **范文**
 
@@ -529,12 +538,9 @@ Seek an express abridgment with reasons or a new hearing date. Do not assume the
 <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
 
 
-> **事实改变时**　If the specific rule requires ten clear days, two clear days will not suffice even though the matter is commenced by summons. <small style="opacity: 0.55">〔CO07 L376–L435 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
+> **事实改变时**　If the specific rule requires ten clear days, two clear days will not suffice even though the matter is commenced by summons. <small style="opacity: 0.55">〔CO07 L369–L428 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:compiled E1 -->
-
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
 <!-- END:answer-block E1 -->
 
 ## 0D. Consent Order 与 Tomlin Order
@@ -609,6 +615,10 @@ sequenceDiagram
 
 **题面信号**：要交换货物、互免、保密及履行后撤诉。
 
+**规则要点**
+- 法院有权直接命令且可执行的条款可用 consent order。
+- 超出诉讼的复杂合约安排用 Tomlin，正文 stay、costs、liberty to apply，附表列交易。<small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
+
 **给分句**
 - E3-1　Use a Tomlin order for [commercial terms outside the pleaded relief]. <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 - E3-2　Put quantities, inspection, delivery, payment, releases and consequences of default in the schedule. <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
@@ -619,6 +629,10 @@ sequenceDiagram
 
 **期限句**
 - E3-T1　Master 期限表「Draft order」行（期限表；算日按 Master「算日方法」八步）：PD 16.1：尽快、最迟宣告后 7 日呈批 从 pronouncement 核；核是否须 draw up、谁有 carriage 及何时 seal／serve <small style="opacity: 0.55">〔M1 L76 "Draft order"〕</small>
+
+**常见错误**
+- 附表不是自动可强制的禁令。
+- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **范文**
 
@@ -637,18 +651,12 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 
 
-> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L489–L555 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L204–L241 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **往届考法**
 - 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:compiled E3 -->
-
-**往届考法**
-- 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；Master「算日方法」
 <!-- END:answer-block E3 -->
 
 ## 0F. Security for Costs 申请与裁量
@@ -742,6 +750,10 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 
 **题面信号**：原告常居海外、空壳、地址虚假或靠他人出资。
 
+**规则要点**
+- O.23 r.1 查通常居外、无力的名义原告、欠缺或虚报地址及规避后果而迁址。
+- 香港有限公司另按 s.905 提 credible testimony 显示败诉将无力支付。<small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
+
 **给分句**
 - E2-1　D should apply promptly for security under [gateway]. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-2　Show the enforcement difficulty and provide a staged costs estimate. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
@@ -755,6 +767,11 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 **后果句**
 - E2-R1　[Accounts and unsatisfied demands] give credible reason to believe the corporate plaintiff cannot pay D’s costs if unsuccessful under s.905 of Cap.622. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-R2　Seek security in [form] by [date] and an express stay pending provision. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
+
+**常见错误**
+- 门槛后说明跨境追索成本、申请时机、是否压制真实申索及困境是否由被告造成。
+- 主张 stifling 的原告要交本人及支持者财力证据。
+- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **范文**
 
@@ -773,13 +790,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
 
-> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L655–L698 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L727–L779 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
-
-**往届考法**
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：F3 检视、真实性及使用（2024-07 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）
-<!-- END:compiled E2 -->
+> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **往届考法**
 - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>

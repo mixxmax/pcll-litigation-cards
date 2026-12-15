@@ -138,7 +138,7 @@ flowchart TD
 <!-- BEGIN:answer-block M2 -->
 **答题块 M2｜CFI 法官与区院上诉**（本卡 1. 先画法院路线；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：原审是 Judge，问题要写直至聆讯。
+**题面信号**：原审由原讼法庭法官或区域法院法官作出，问上诉的路径、许可与期限。
 
 **规则要点**
 - CFI 一般终局无需 leave，28 日内送 notice。
@@ -162,7 +162,7 @@ flowchart TD
 
 **常见错误**
 - 一般拒后 14 日向 CA 再求，获准后 7 日送 notice。
-- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L217–L232 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L200 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L163 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
 **范文**
 
@@ -181,7 +181,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 
 
-> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L217–L232 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L200 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L163 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -257,7 +257,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 **常见错误**
 - 由上诉人先陈词，重新聆讯。
 - 没有自动 stay。
-- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L193–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L196–L203 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -276,7 +276,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 
 
-> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L193–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L196–L203 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **往届考法**
 - 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
@@ -305,7 +305,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 
 **常见错误**
 - O.42 r.3 通常从宣告日生效，尚未盖印不等于未生效。
-- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -320,7 +320,7 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 <small style="opacity: 0.55">往届对照 · 〔O42 L32–L42 "Date from which judgment or order takes effect (O. 42, r. 3)"〕〔📄OLD-M23-07 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **往届考法**
 - 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
@@ -625,7 +625,7 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 
 **常见错误**
 - 区院 Master 至 Judge in Chambers 的普通上诉不能直接引用 CA 权力。
-- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1087 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1098 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
 **范文**
 
@@ -644,7 +644,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 <small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1087 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1098 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L530 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
 **往届考法**
 - 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
@@ -691,7 +691,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 - 两份通知分别加费用及送达日证明。
 - setting down 后 4 日内通知先前受送达人。
 - 新理由另求许可。
-- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -706,7 +706,7 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 <small style="opacity: 0.55">〔O59 L95–L105 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔O59 L138–L148 "Setting down appeal (O. 59, r. 5)"〕</small>
 
 
-> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L191–L200 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L196–L205 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟）；M1 聆案官上诉（制度＋期限：上诉许可与上诉通知的各个时钟、同一 Rainbow 案改变法院）；M2 CFI 法官与区院上诉（同一 Rainbow 案改变法院）；M6 被上诉人与终审法院（子题内引用）
 <!-- END:answer-block M9 -->

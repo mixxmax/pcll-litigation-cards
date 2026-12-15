@@ -478,13 +478,14 @@ stateDiagram-v2
 - D1-3　Enter final judgment for [liquidated demand] and interlocutory judgment for damages to be assessed for [unquantified loss]. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-4　Deal with any other relief under r.6 after serving the pleading as required. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-5　Check the accompanying admission forms and the computation of interest before entry. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
+- D1-6　Where the claim combines liquidated and unliquidated relief, the plaintiff may enter final judgment for the liquidated sum and interlocutory judgment for the unliquidated damages, to be assessed (O.13 r.5). <small style="opacity: 0.55">〔CAP-C6 L1348 "if a claim does not fall within the four claims"〕</small>
 
 **期限句**
 - D1-T1　after such acknowledgment of service or counterclaim has been filed, and not less than 2 clear days before entering judgment, the party intending to enter judgment has served notice in writing of his intention to do so on the party against whom judgment is sought or, if that party is legally represented, on his solicitor; <small style="opacity: 0.55">〔R19 L68 "after such acknowledgment of service or counterclaim has bee"〕</small>　Master 期限表「O.13／19 default」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - 定额债入 final，未定额损害先取 interlocutory 再 O.37。
-- 混合请求逐项查 r.5，其他救济转 r.6，不能由登记处直接给禁令。<small style="opacity: 0.55">〔CO06 L402–L440 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+- 混合请求逐项查 r.5，其他救济转 r.6，不能由登记处直接给禁令。<small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
 
 **范文**
 
@@ -503,7 +504,7 @@ Enter final judgment for the liquidated HK$[定额本金]. For [未定额损失�
 <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 
 
-> **事实改变时**　If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔CO06 L402–L440 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+> **事实改变时**　If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
 
 **往届考法**
 - 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
@@ -574,7 +575,7 @@ sequenceDiagram
 
 **常见错误**
 - r.8A(2) 明文例外是法院已命令指定或延长有关抗辩期限，或无记录律师且没有提供境内送达地址。
-- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L524–L549 "participant P as 原告 (Plaintiff)"〕</small>
+- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
 
 **范文**
 
@@ -593,7 +594,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 
-> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L524–L549 "participant P as 原告 (Plaintiff)"〕</small>
+> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；D1 未认收与不拟抗辩（被告不应讼，想尽快入判）；D3 撤销缺席判决（O.19 入判警告）；Master「算日方法」
 <!-- END:answer-block D2 -->
@@ -644,6 +645,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 - D4-2　Use [16A for the whole debt, 16B for part, 16D for liability alone or 16E for an offered sum]. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-3　If the dispute concerns payment terms, seek determination on the financial evidence under r.9. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-4　If P disputes the amount offered in full satisfaction, say so expressly and preserve the disputed balance. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
+- D4-5　In an unliquidated claim Form 16C is used either to admit liability only (O.13A r.6) or to admit liability and offer a stated sum in satisfaction (O.13A r.7); in the second case the plaintiff may accept the sum, or reject it and request judgment on liability with damages to be assessed, by Form 16E. <small style="opacity: 0.55">〔LG6R L164 "the defendant admits liability but does not offer to pay a liquidated amount of money in satisfaction of the claim"〕〔LG6R L172 "The plaintiff may obtain judgment by filing in the Registry a request in Form No. 16D in Appendix A"〕〔LG6V L213 "If there is no such acceptance within 14 days, action stayed until he does: O.13A r.6(4)"〕〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
 
 **后果句**
 - D4-R1　Respond within 14 days of receipt or the action will be stayed until the response is filed. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
@@ -652,7 +654,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 - 逾期会 stay 至回应。
 - 部分款是否作全案清偿与是否接受还款期是两个问题。
 - 要求入息负债资料。
-- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L603–L630 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **范文**
 
@@ -671,12 +673,12 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 
 
-> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L603–L630 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；D9 认责、失权与重新报价（2023-07 Q5）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5）；M1 聆案官上诉（子题内引用）
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；D9 认责、失权与重新报价（2023-07 Q5、Form 16、16A、16C，承认欠款、分期）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5）；M1 聆案官上诉（子题内引用）
 <!-- END:answer-block D4 -->
 
 <!-- BEGIN:answer-block D5 -->
@@ -699,7 +701,7 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 
 **常见错误**
 - 确认是否 WP、带条件、只认交货而不认欠款。
-- 承认可分时限于无争议部分，余下审理。<small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L333–L372 "具体ground、能否用证据及是否plain and obvious"〕</small>
+- 承认可分时限于无争议部分，余下审理。<small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L317–L356 "具体ground、能否用证据及是否plain and obvious"〕</small>
 
 **范文**
 
@@ -718,13 +720,13 @@ This was a conditional concession during genuine compromise negotiations. It can
 <small style="opacity: 0.55">〔O27 L24–L26 "Judgment on admissions (O. 27, r. 3)"〕</small>
 
 
-> **事实改变时**　Read the whole communication. An offer conditional on a full release may not contain the unqualified admission needed for judgment. <small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L333–L372 "具体ground、能否用证据及是否plain and obvious"〕</small>
+> **事实改变时**　Read the whole communication. An offer conditional on a full release may not contain the unqualified admission needed for judgment. <small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L317–L356 "具体ground、能否用证据及是否plain and obvious"〕</small>
 <!-- END:answer-block D5 -->
 
 <!-- BEGIN:answer-block D9 -->
 **答题块 D9｜认责、失权与重新报价**（本卡 3.1 被告依 O.13A；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：本想折价和解，误用 Form 16C，已入责任判决并错过 unless。
+**题面信号**：被告本想折价和解，却以 Form 16C 提出金额，已被入责任判决，相关 unless order 期限也已届满。
 
 **规则要点**
 - 按往届 Dotcon 先指出 Form 16C 已承认责任。
@@ -736,6 +738,7 @@ This was a conditional concession during genuine compromise negotiations. It can
 - D9-2　D admitted liability and P could reject the sum while requesting judgment on liability by Form 16E. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - D9-3　As the unless deadline has passed, apply first for relief within 14 days of default under O.2 rr.4–5. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - D9-4　To offer money while maintaining the defence use a sanctioned payment instead. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- D9-5　Form 16C admits liability whether or not it states a sum; if the stated sum is rejected, the plaintiff may still request judgment on liability by Form 16E (O.13A rr.6–7). <small style="opacity: 0.55">〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
 
 **后果句**
 - D9-R1　If granted, seek to set aside the interlocutory judgment and explain the mistaken admission. <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
@@ -745,7 +748,7 @@ This was a conditional concession during genuine compromise negotiations. It can
 
 **常见错误**
 - 不能以正式承认代替不承认责任的报价。
-- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L615–L632 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L755–L765 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **范文**
 
@@ -760,12 +763,12 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 
 
-> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L615–L632 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L755–L765 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5、Dotcon 三次换工具）；G4 Unless order 与宽免（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；I2 正式要约与付款（先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5、Form 16、16A、16C，承认欠款、分期）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5、Dotcon 三次换工具）；G4 Unless order 与宽免（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；I2 正式要约与付款（先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
 <!-- END:answer-block D9 -->
 
 ## 0E. Setting Aside Default Judgment
@@ -854,7 +857,7 @@ graph TD
 **常见错误**
 - 立即求 stay。
 - 交原始信件、拟抗辩及宣誓时间表，解释违约和知情至申请两个期间。
-- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L771–L815 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **范文**
 
@@ -873,14 +876,14 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 
-> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L771–L815 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **往届考法**
 - 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
 - 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
 
-**连带考点**：B2 对个人送达的方式（2022-08 Q1）；B4 推定送达日与反证（2024-07 Q3）；B9 送达不当的后果（作为被告，想撤销已入的缺席判决）；D1 未认收与不拟抗辩（2022-08 Q1、2024-07 Q3）；D2 未交 Defence（O.19 入判警告）；J7 费用获判、评定与支付（2024-07 Q3）；L6 境外存款与集体清偿（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
+**连带考点**：B2 对个人送达的方式（2022-08 Q1）；B4 推定送达日与反证（2024-07 Q3）；B9 送达不当的后果（被告称未收到令状、送达瑕疵、作为被告，想撤销已入的缺席判决）；D1 未认收与不拟抗辩（2022-08 Q1、2024-07 Q3）；D2 未交 Defence（O.19 入判警告）；J7 费用获判、评定与支付（2024-07 Q3）；L6 境外存款与集体清偿（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
 <!-- END:answer-block D3 -->
 
 ## 0F. O.14 summary judgment
@@ -960,7 +963,7 @@ Summons须附支持affidavit/affirmation，核实请求事实并说明相信没�
 
 **常见错误**
 - 原告先以有权作证者核实申索及无抗辩信念。
-- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L898–L955 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **范文**
 
@@ -979,7 +982,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 
-> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L898–L955 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -987,7 +990,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
 - 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D7 抵御 O.14（2022-01 Q3、2025-01 Q4、被告的抗辩明显站不住）；D10 诉状本身残缺与有条件许可（2025-01 Q4、两次 O.14 阻断）；G8 把审讯控制在估时内（2023-01 Q3）；H4 充分披露与撤令（2025-08 Q3）；H6 Mareva 冻结（2025-08 Q3）；H8 令后转账与藐视（2025-08 Q3）；M1 聆案官上诉（子题内引用）；M2 CFI 法官与区院上诉（2022-01 Q3）；Master「算日方法」
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D7 抵御 O.14（2022-01 Q3、2025-01 Q4、简易判决、O.14、没有真实抗辩、被）；D10 诉状本身残缺与有条件许可（2025-01 Q4、两次 O.14 阻断）；G8 把审讯控制在估时内（2023-01 Q3）；H4 充分披露与撤令（2025-08 Q3）；H6 Mareva 冻结（2025-08 Q3）；H8 令后转账与藐视（2025-08 Q3）；M1 聆案官上诉（子题内引用）；M2 CFI 法官与区院上诉（2022-01 Q3）；Master「算日方法」
 <!-- END:answer-block D6 -->
 
 ### 5.6 程序次序：传票 → 10 clear days → callover → 证据方向 → 实体聆讯
@@ -1115,7 +1118,7 @@ stateDiagram-v2
 **常见错误**
 - 真正争点给 unconditional leave。
 - 可疑但尚非虚假才考虑 conditional leave，金额须可履行。
-- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1118–L1146 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1118–L1160 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1134,14 +1137,14 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 
-> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1118–L1146 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1118–L1160 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
 - 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
 
-**连带考点**：D6 简易判决入口（2022-01 Q3、2025-01 Q4、被告的抗辩明显站不住）；D10 诉状本身残缺与有条件许可（2025-01 Q4、作为被告，想保住审讯机会、反对简易判决）；M1 聆案官上诉（2024-01 Q2）；M2 CFI 法官与区院上诉（2022-01 Q3）；M7 上诉讼费担保（2024-01 Q2）
+**连带考点**：D6 简易判决入口（2022-01 Q3、2025-01 Q4、简易判决、O.14、没有真实抗辩、被）；D10 诉状本身残缺与有条件许可（2025-01 Q4、作为被告，想保住审讯机会、反对简易判决）；M1 聆案官上诉（2024-01 Q2）；M2 CFI 法官与区院上诉（2022-01 Q3）；M7 上诉讼费担保（2024-01 Q2）
 <!-- END:answer-block D7 -->
 
 ### 5.16 举证责任的分配与转移：四步
@@ -1247,7 +1250,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 
 **常见错误**
 - 若拟命付款担保，证明被告本人及实际可用资助来源均无力履行。
-- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1118–L1145 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1266,7 +1269,7 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 
-> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1118–L1145 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
@@ -1459,7 +1462,7 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 **常见错误**
 - 估最终净额，扣共同疏忽、抵销反申索，取合理比例。
 - 其他款按 r.12 查算账、占用或实质款项。
-- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1432–L1465 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **范文**
 
@@ -1478,7 +1481,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 
 
-> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1432–L1465 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block D8 -->
