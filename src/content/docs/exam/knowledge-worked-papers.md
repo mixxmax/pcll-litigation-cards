@@ -15,37 +15,37 @@ updated: "2026-12-13"
 
 | 题目 | 对应 EX01-K 子题 |
 | --- | --- |
-| [Set 1 Q1(a) · Small Island｜三份诉答](#Set%201%20Q1%28a%29%20%C2%B7%20Small%20Island%EF%BD%9C%E4%B8%89%E4%BB%BD%E8%AF%89%E7%AD%94) | B8 期限计算 · C1 诉答期限与关闭 · C3 抵销与反申索 |
-| [Set 1 Q1(b) · Small Island｜事实认定上诉](#Set%201%20Q1%28b%29%20%C2%B7%20Small%20Island%EF%BD%9C%E4%BA%8B%E5%AE%9E%E8%AE%A4%E5%AE%9A%E4%B8%8A%E8%AF%89) | M2 CFI 法官与区院上诉 · M3 许可、事实与裁量 |
-| [Set 1 Q2(a) · Rainbow｜邮件与两个报告](#Set%201%20Q2%28a%29%20%C2%B7%20Rainbow%EF%BD%9C%E9%82%AE%E4%BB%B6%E4%B8%8E%E4%B8%A4%E4%B8%AA%E6%8A%A5%E5%91%8A) | F1 自动披露与遗失 · F2 保密与法律特权 |
-| [Set 1 Q2(b) · Rainbow｜Master 作出决定](#Set%201%20Q2%28b%29%20%C2%B7%20Rainbow%EF%BD%9CMaster%20%E4%BD%9C%E5%87%BA%E5%86%B3%E5%AE%9A) | M1 聆案官上诉 · M4 新证据与新论点 · M5 Stay 与逾期 |
-| [Set 1 Q2(c) · Rainbow｜三笔费用](#Set%201%20Q2%28c%29%20%C2%B7%20Rainbow%EF%BD%9C%E4%B8%89%E7%AC%94%E8%B4%B9%E7%94%A8) | J1 谁是真正胜方 · J2 中间费用词义 · J3 讼费基础及即时评定 |
-| [Set 2 Q1(a) · Fitz｜迟接受 7 分](#Set%202%20Q1%28a%29%20%C2%B7%20Fitz%EF%BD%9C%E8%BF%9F%E6%8E%A5%E5%8F%97%207%20%E5%88%86) | I3 接受、撤回及提款 · I4 被告付款与判决 |
-| [Set 2 Q1(b) · Fitz｜另函 8 分](#Set%202%20Q1%28b%29%20%C2%B7%20Fitz%EF%BD%9C%E5%8F%A6%E5%87%BD%208%20%E5%88%86) | I4 被告付款与判决 · I6 Calderbank 与正式制度 |
-| [Set 2 Q1(c) · Fitz｜期内提款 7 分](#Set%202%20Q1%28c%29%20%C2%B7%20Fitz%EF%BD%9C%E6%9C%9F%E5%86%85%E6%8F%90%E6%AC%BE%207%20%E5%88%86) | I3 接受、撤回及提款 |
-| [Set 2 Q1(d) · Fitz｜正式付款反超 6 分](#Set%202%20Q1%28d%29%20%C2%B7%20Fitz%EF%BD%9C%E6%AD%A3%E5%BC%8F%E4%BB%98%E6%AC%BE%E5%8F%8D%E8%B6%85%206%20%E5%88%86) | I4 被告付款与判决 · J2 中间费用词义 |
-| [Set 2 Q2(a) · Richard｜为何证据不足 5 分](#Set%202%20Q2%28a%29%20%C2%B7%20Richard%EF%BD%9C%E4%B8%BA%E4%BD%95%E8%AF%81%E6%8D%AE%E4%B8%8D%E8%B6%B3%205%20%E5%88%86) | H6 Mareva 冻结 |
-| [Set 2 Q2(b) · Richard｜补证 10 分](#Set%202%20Q2%28b%29%20%C2%B7%20Richard%EF%BD%9C%E8%A1%A5%E8%AF%81%2010%20%E5%88%86) | H6 Mareva 冻结 · H7 财产权、收款公司与银行 |
-| [Set 2 Q2(c) · Richard｜程序 10 分](#Set%202%20Q2%28c%29%20%C2%B7%20Richard%EF%BD%9C%E7%A8%8B%E5%BA%8F%2010%20%E5%88%86) | H3 通知、法院与聆讯 · H4 充分披露与撤令 · H5 赔偿承诺与强化 · H6 Mareva 冻结 |
-| [Set 2 Q2(d) · Eton｜银行未收令 5 分](#Set%202%20Q2%28d%29%20%C2%B7%20Eton%EF%BD%9C%E9%93%B6%E8%A1%8C%E6%9C%AA%E6%94%B6%E4%BB%A4%205%20%E5%88%86) | H8 令后转账与藐视 |
-| [Set 2 Q2(e) · Eton｜失实陈述欠详情 5 分](#Set%202%20Q2%28e%29%20%C2%B7%20Eton%EF%BD%9C%E5%A4%B1%E5%AE%9E%E9%99%88%E8%BF%B0%E6%AC%A0%E8%AF%A6%E6%83%85%205%20%E5%88%86) | C5 详情与剔除 |
-| [Set 2 Q2(f) · Richard｜Reply 5 分](#Set%202%20Q2%28f%29%20%C2%B7%20Richard%EF%BD%9CReply%205%20%E5%88%86) | C2 逐段回应与 Reply |
-| [Set 2 Q2(g) · Richard｜三次独立假设 10 分](#Set%202%20Q2%28g%29%20%C2%B7%20Richard%EF%BD%9C%E4%B8%89%E6%AC%A1%E7%8B%AC%E7%AB%8B%E5%81%87%E8%AE%BE%2010%20%E5%88%86) | C6 修改与过时效 |
-| [SG10 · Q1(a) Two deadlines](#SG10%20%C2%B7%20Q1%28a%29%20Two%20deadlines) | C1 诉答期限与关闭 · F1 自动披露与遗失 · G1 诉答关闭至 CMS |
-| [SG10 · Q1(b) Destroyed records](#SG10%20%C2%B7%20Q1%28b%29%20Destroyed%20records) | F1 自动披露与遗失 · F3 检视、真实性及使用 |
-| [SG10 · Q1(c) Extension](#SG10%20%C2%B7%20Q1%28c%29%20Extension) | G3 普通延期与里程碑 · G4 Unless order 与宽免 |
-| [SG10 · Q2(a) Application steps](#SG10%20%C2%B7%20Q2%28a%29%20Application%20steps) | H3 通知、法院与聆讯 · H4 充分披露与撤令 |
-| [SG10 · Q2(b) Two product groups](#SG10%20%C2%B7%20Q2%28b%29%20Two%20product%20groups) | H1 禁止性临时禁令 · H2 强制令与实质终局 |
-| [SG10 · Q2(c) Cross-undertaking](#SG10%20%C2%B7%20Q2%28c%29%20Cross-undertaking) | H5 赔偿承诺与强化 |
-| [SG10 · Q2(d)(1) Costs](#SG10%20%C2%B7%20Q2%28d%29%281%29%20Costs) | J2 中间费用词义 |
-| [SG10 · Q2(d)(2) Return hearing](#SG10%20%C2%B7%20Q2%28d%29%282%29%20Return%20hearing) | H3 通知、法院与聆讯 |
-| [SG10 · Q3(a) Reducing liability](#SG10%20%C2%B7%20Q3%28a%29%20Reducing%20liability) | C4 第三方与分担 |
-| [SG10 · Q3(b) Joint expert](#SG10%20%C2%B7%20Q3%28b%29%20Joint%20expert) | F8 专家与第二意见 |
-| [SG10 · Q3(c) Ronald](#SG10%20%C2%B7%20Q3%28c%29%20Ronald) | F7 新证人与传闻 |
-| [SG10 · Q4(a) Advice and further information](#SG10%20%C2%B7%20Q4%28a%29%20Advice%20and%20further%20information) | C2 逐段回应与 Reply · I1 和解通信 |
-| [SG10 · Q4(b) Five-year services proposal](#SG10%20%C2%B7%20Q4%28b%29%20Five-year%20services%20proposal) | I2 正式要约与付款 · E3 命令、和解及执行措辞 |
-| [SG10 · Q4(c) Meaning of the costs order](#SG10%20%C2%B7%20Q4%28c%29%20Meaning%20of%20the%20costs%20order) | J2 中间费用词义 |
-| [SG10 · Q4(d) Minimising ServerX's costs liability](#SG10%20%C2%B7%20Q4%28d%29%20Minimising%20ServerX%27s%20costs%20liability) | I4 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额 |
+| [Set 1 Q1(a) · Small Island｜三份诉答](#set-1-q1a--small-island三份诉答) | B8 期限计算 · C1 诉答期限与关闭 · C3 抵销与反申索 |
+| [Set 1 Q1(b) · Small Island｜事实认定上诉](#set-1-q1b--small-island事实认定上诉) | M2 CFI 法官与区院上诉 · M3 许可、事实与裁量 |
+| [Set 1 Q2(a) · Rainbow｜邮件与两个报告](#set-1-q2a--rainbow邮件与两个报告) | F1 自动披露与遗失 · F2 保密与法律特权 |
+| [Set 1 Q2(b) · Rainbow｜Master 作出决定](#set-1-q2b--rainbowmaster-作出决定) | M1 聆案官上诉 · M4 新证据与新论点 · M5 Stay 与逾期 |
+| [Set 1 Q2(c) · Rainbow｜三笔费用](#set-1-q2c--rainbow三笔费用) | J1 谁是真正胜方 · J2 中间费用词义 · J3 讼费基础及即时评定 |
+| [Set 2 Q1(a) · Fitz｜迟接受 7 分](#set-2-q1a--fitz迟接受-7-分) | I3 接受、撤回及提款 · I4 被告付款与判决 |
+| [Set 2 Q1(b) · Fitz｜另函 8 分](#set-2-q1b--fitz另函-8-分) | I4 被告付款与判决 · I6 Calderbank 与正式制度 |
+| [Set 2 Q1(c) · Fitz｜期内提款 7 分](#set-2-q1c--fitz期内提款-7-分) | I3 接受、撤回及提款 |
+| [Set 2 Q1(d) · Fitz｜正式付款反超 6 分](#set-2-q1d--fitz正式付款反超-6-分) | I4 被告付款与判决 · J2 中间费用词义 |
+| [Set 2 Q2(a) · Richard｜为何证据不足 5 分](#set-2-q2a--richard为何证据不足-5-分) | H6 Mareva 冻结 |
+| [Set 2 Q2(b) · Richard｜补证 10 分](#set-2-q2b--richard补证-10-分) | H6 Mareva 冻结 · H7 财产权、收款公司与银行 |
+| [Set 2 Q2(c) · Richard｜程序 10 分](#set-2-q2c--richard程序-10-分) | H3 通知、法院与聆讯 · H4 充分披露与撤令 · H5 赔偿承诺与强化 · H6 Mareva 冻结 |
+| [Set 2 Q2(d) · Eton｜银行未收令 5 分](#set-2-q2d--eton银行未收令-5-分) | H8 令后转账与藐视 |
+| [Set 2 Q2(e) · Eton｜失实陈述欠详情 5 分](#set-2-q2e--eton失实陈述欠详情-5-分) | C5 详情与剔除 |
+| [Set 2 Q2(f) · Richard｜Reply 5 分](#set-2-q2f--richardreply-5-分) | C2 逐段回应与 Reply |
+| [Set 2 Q2(g) · Richard｜三次独立假设 10 分](#set-2-q2g--richard三次独立假设-10-分) | C6 修改与过时效 |
+| [SG10 · Q1(a) Two deadlines](#sg10--q1a-two-deadlines) | C1 诉答期限与关闭 · F1 自动披露与遗失 · G1 诉答关闭至 CMS |
+| [SG10 · Q1(b) Destroyed records](#sg10--q1b-destroyed-records) | F1 自动披露与遗失 · F3 检视、真实性及使用 |
+| [SG10 · Q1(c) Extension](#sg10--q1c-extension) | G3 普通延期与里程碑 · G4 Unless order 与宽免 |
+| [SG10 · Q2(a) Application steps](#sg10--q2a-application-steps) | H3 通知、法院与聆讯 · H4 充分披露与撤令 |
+| [SG10 · Q2(b) Two product groups](#sg10--q2b-two-product-groups) | H1 禁止性临时禁令 · H2 强制令与实质终局 |
+| [SG10 · Q2(c) Cross-undertaking](#sg10--q2c-cross-undertaking) | H5 赔偿承诺与强化 |
+| [SG10 · Q2(d)(1) Costs](#sg10--q2d1-costs) | J2 中间费用词义 |
+| [SG10 · Q2(d)(2) Return hearing](#sg10--q2d2-return-hearing) | H3 通知、法院与聆讯 |
+| [SG10 · Q3(a) Reducing liability](#sg10--q3a-reducing-liability) | C4 第三方与分担 |
+| [SG10 · Q3(b) Joint expert](#sg10--q3b-joint-expert) | F8 专家与第二意见 |
+| [SG10 · Q3(c) Ronald](#sg10--q3c-ronald) | F7 新证人与传闻 |
+| [SG10 · Q4(a) Advice and further information](#sg10--q4a-advice-and-further-information) | C2 逐段回应与 Reply · I1 和解通信 |
+| [SG10 · Q4(b) Five-year services proposal](#sg10--q4b-five-year-services-proposal) | I2 正式要约与付款 · E3 命令、和解及执行措辞 |
+| [SG10 · Q4(c) Meaning of the costs order](#sg10--q4c-meaning-of-the-costs-order) | J2 中间费用词义 |
+| [SG10 · Q4(d) Minimising ServerX's costs liability](#sg10--q4d-minimising-serverxs-costs-liability) | I4 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额 |
 
 ## Set 1 Q1(a) · Small Island｜三份诉答
 

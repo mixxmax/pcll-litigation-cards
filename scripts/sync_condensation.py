@@ -52,6 +52,73 @@ def clean_obsidian_uri(text: str) -> str:
     return text
 
 
+def github_slug(text: str) -> str:
+    """Replicates github-slugger (used by Starlight) closely enough:
+    lowercase; strip everything except letters/marks/numbers/connector
+    punctuation, hyphen and ASCII space (full-width spaces are dropped);
+    ASCII spaces become hyphens."""
+    import unicodedata
+    out = []
+    for ch in text.strip().lower():
+        if ch in ('-', ' '):
+            out.append(ch)
+            continue
+        cat = unicodedata.category(ch)
+        if cat[0] in ('L', 'M', 'N') or cat == 'Pc':
+            out.append(ch)
+    return ''.join(out).replace(' ', '-')
+
+
+def strip_md_inline(text: str) -> str:
+    text = re.sub(r'<[^>]+>', '', text)
+    text = re.sub(r'[*_`]+', '', text)
+    text = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', text)
+    return text.strip()
+
+
+def heading_id_map(body: str) -> dict:
+    """Map normalized heading text -> slug id, mirroring Starlight's
+    per-document dedup (-1, -2 ...)."""
+    import unicodedata
+    def norm(s: str) -> str:
+        return re.sub(r'[^\w一-鿿]', '', s).lower()
+    mapping = {}
+    counts = {}
+    for m in re.finditer(r'^(#{1,6})\s+(.+?)\s*#*\s*$', body, re.M):
+        text = strip_md_inline(m.group(2))
+        sid = github_slug(text)
+        n = counts.get(sid, 0)
+        counts[sid] = n + 1
+        if n:
+            sid = f'{sid}-{n}'
+        mapping.setdefault(norm(text), sid)
+    return mapping
+
+
+def rewrite_heading_anchors(body: str) -> str:
+    """Rewrite Obsidian-style in-page anchors (#A5 诉前信与调解, possibly
+    percent-encoded) to the slug ids Starlight actually generates, so
+    in-content index links jump correctly."""
+    from urllib.parse import unquote
+    mapping = heading_id_map(body)
+    if not mapping:
+        return body
+    def norm(s: str) -> str:
+        return re.sub(r'[^\w一-鿿]', '', s).lower()
+    def repl(m: 're.Match') -> str:
+        label, target = m.group(1), m.group(2)
+        if not target.startswith('#'):
+            return m.group(0)
+        anchor = unquote(target[1:])
+        sid = mapping.get(norm(anchor))
+        if not sid:
+            return m.group(0)
+        return f'[{label}](#{sid})'
+    return re.sub(r'\[([^\]]+)\]\((#[^)\s]+)\)', repl, body)
+
+
+
+
 def clean_frontmatter(frontmatter: str) -> str:
     lines = frontmatter.splitlines()
     out = []
@@ -90,6 +157,7 @@ def main() -> None:
         else:
             frontmatter, body = '', raw
         frontmatter = clean_frontmatter(frontmatter)
+        body = rewrite_heading_anchors(body)
         body = clean_obsidian_uri(body)
         fm = f'title: "{title}"\ndescription: "{description}"'
         if frontmatter:

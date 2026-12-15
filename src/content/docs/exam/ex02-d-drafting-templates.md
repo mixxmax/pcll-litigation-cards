@@ -15,15 +15,15 @@ updated: "2026-12-13"
 
 | 节 | 文书 | 规则 |
 | --- | --- | --- |
-| [一](#%E4%B8%80%E3%80%81%E5%90%88%E7%BA%A6%20Statement%20of%20Claim) | 合约 Statement of Claim | EX01-D 一 |
-| [二](#%E4%BA%8C%E3%80%81%E8%AA%93%E7%AB%A0%E4%B8%8E%E7%A1%AE%E8%AE%A4%E4%B9%A6%E7%9A%84%E5%85%B1%E5%90%8C%E6%A0%BC%E5%BC%8F) | 誓章与确认书的共同格式 | EX01-D 二 |
-| [三](#%E4%B8%89%E3%80%81%E9%80%81%E8%BE%BE%E7%A1%AE%E8%AE%A4%E4%B9%A6%EF%BC%88Affirmation%20of%20Service%EF%BC%89) | 送达确认书（Affirmation of Service） | EX01-D 三 |
-| [四](#%E5%9B%9B%E3%80%81%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E8%AA%93%E7%AB%A0%E5%8F%8A%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E4%BB%A4) | 替代送达誓章及替代送达令 | EX01-D 四 |
-| [五](#%E4%BA%94%E3%80%81%E5%A2%83%E5%A4%96%E9%80%81%E8%BE%BE%E8%AE%B8%E5%8F%AF%E8%AA%93%E7%AB%A0%EF%BC%88O.11%EF%BC%89) | 境外送达许可誓章（O.11） | EX01-D 五 |
-| [六](#%E5%85%AD%E3%80%81Mareva%20%E8%AA%93%E7%AB%A0%E5%8F%8A%E5%86%BB%E7%BB%93%E4%BB%A4) | Mareva 誓章及冻结令 | EX01-D 六 |
-| [七](#%E4%B8%83%E3%80%81%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3%E8%AA%93%E7%AB%A0) | 撤销缺席判决誓章 | EX01-D 七 |
-| [八](#%E5%85%AB%E3%80%81Garnishee%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) | Garnishee 确认书 | EX01-D 八 |
-| [九](#%E4%B9%9D%E3%80%81Charging%20Order%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) | Charging Order 确认书 | EX01-D 九 |
+| [一](#一合约-statement-of-claim) | 合约 Statement of Claim | EX01-D 一 |
+| [二](#二誓章与确认书的共同格式) | 誓章与确认书的共同格式 | EX01-D 二 |
+| [三](#三送达确认书affirmation-of-service) | 送达确认书（Affirmation of Service） | EX01-D 三 |
+| [四](#四替代送达誓章及替代送达令) | 替代送达誓章及替代送达令 | EX01-D 四 |
+| [五](#五境外送达许可誓章o11) | 境外送达许可誓章（O.11） | EX01-D 五 |
+| [六](#六mareva-誓章及冻结令) | Mareva 誓章及冻结令 | EX01-D 六 |
+| [七](#七撤销缺席判决誓章) | 撤销缺席判决誓章 | EX01-D 七 |
+| [八](#八garnishee-确认书) | Garnishee 确认书 | EX01-D 八 |
+| [九](#九charging-order-确认书) | Charging Order 确认书 | EX01-D 九 |
 
 ## 一、合约 Statement of Claim
 

@@ -18,7 +18,7 @@ LG课表安排: "2026-11-16 19:00–21:00；原XLSX工作表12!B13:B18；已授�
 
 # CO18 — Judgment Enforcement and Asset Recovery
 
-> **当前状态（2026-12-09）**：LG18 已于 2026-11-16（PT）授课。本卡以本届讲义（Outline、PPT 及课堂表格的转写伴生）、课堂字幕和 O.45–O.52、O.88 规则文本为主要论述；主要判例已核读判词，事实与理由写在各“判例”框内。2026-12-09 起，SG09 Q6 的导师讲法写在 [2.7 本届 SG09](#2.7%20%E6%9C%AC%E5%B1%8A%20SG09%EF%BC%9A%E5%85%88%E5%8F%96%E5%BE%97%E5%8F%AF%E9%9D%A0%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%B8%AA%E4%BA%BA%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E5%88%86%E5%BC%80%E9%97%AE) 与 [9 课堂练习与 SG 衔接](#9.%20%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A0%E4%B8%8E%20SG%20%E8%A1%94%E6%8E%A5)，往届执行题的评分说法写在 [3.1 顺序看事实](#3.1%20%E9%A1%BA%E5%BA%8F%E7%9C%8B%E4%BA%8B%E5%AE%9E%EF%BC%8C%E4%B8%8D%E6%8C%89%E4%B8%80%E5%BC%A0%E5%9B%BA%E5%AE%9A%E6%B8%85%E5%8D%95)、[4.6 铺位](#4.6%20%E9%93%BA%E4%BD%8D%EF%BC%9A%E5%85%88%E9%97%AE%E6%98%AF%E8%B0%81%E7%9A%84%EF%BC%8C%E5%86%8D%E5%86%B3%E5%AE%9A%E6%89%A3%E8%B4%A7%E8%BF%98%E6%98%AF%E6%8A%BC%E8%AE%B0)、[5.2 成立条件](#5.2%20%E6%88%90%E7%AB%8B%E6%9D%A1%E4%BB%B6%EF%BC%88O.49%20r.1(1)%EF%BC%89)、[5.5 债务人破产或清盘时](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6) 与 [6.6 往届两道押记题](#6.6%20%E5%BE%80%E5%B1%8A%E4%B8%A4%E9%81%93%E6%8A%BC%E8%AE%B0%E9%A2%98%EF%BC%9A%E8%AE%BE%E9%97%AE%E4%B8%8D%E5%90%8C%EF%BC%8C%E7%AD%94%E6%A1%88%E7%BB%93%E6%9E%84%E4%B8%8D%E5%90%8C)，均标“往届仅参考”。同日第二轮把 2024-07 知识卷“为何不追银行存款”写入 [5.5 债务人破产或清盘时](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6)。往届讲义只在引注中出现并标“往届仅参考”。规则文本为 2025-10-01 整合再刊，正式案件须核现行版本。
+> **当前状态（2026-12-09）**：LG18 已于 2026-11-16（PT）授课。本卡以本届讲义（Outline、PPT 及课堂表格的转写伴生）、课堂字幕和 O.45–O.52、O.88 规则文本为主要论述；主要判例已核读判词，事实与理由写在各“判例”框内。2026-12-09 起，SG09 Q6 的导师讲法写在 [2.7 本届 SG09](#27-本届-sg09先取得可靠信息个人与公司董事分开问) 与 [9 课堂练习与 SG 衔接](#9-课堂练习与-sg-衔接)，往届执行题的评分说法写在 [3.1 顺序看事实](#31-顺序看事实不按一张固定清单)、[4.6 铺位](#46-铺位先问是谁的再决定扣货还是押记)、[5.2 成立条件](#52-成立条件o49-r11)%EF%BC%89)、[5.5 债务人破产或清盘时](#55-债务人破产或清盘时) 与 [6.6 往届两道押记题](#66-往届两道押记题设问不同答案结构不同)，均标“往届仅参考”。同日第二轮把 2024-07 知识卷“为何不追银行存款”写入 [5.5 债务人破产或清盘时](#55-债务人破产或清盘时)。往届讲义只在引注中出现并标“往届仅参考”。规则文本为 2025-10-01 整合再刊，正式案件须核现行版本。
 
 ## 速读定位层
 
@@ -30,8 +30,8 @@ LG课表安排: "2026-11-16 19:00–21:00；原XLSX工作表12!B13:B18；已授�
 | 不管 | 判决前防止资产流失的冻结令（Mareva） | CO13 |
 | 不管 | 上诉及上诉期间暂缓执行 | CO19 |
 | 不管 | 讼费评定本身（本卡只讲执行程序的讼费归属） | CO17 |
-| 只作入口 | 破产与清盘：本卡只讲它作为执行的替代路线何时值得用 | 本卡 [7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) |
-| 只作入口 | 非金钱判决（土地占有、交付货物、作为或不作为）依 O.45 r.3–r.5 另有执行方式 | 本卡 [1 执行的起点](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) |
+| 只作入口 | 破产与清盘：本卡只讲它作为执行的替代路线何时值得用 | 本卡 [7 其他手段与集体清偿](#7-其他手段与集体清偿) |
+| 只作入口 | 非金钱判决（土地占有、交付货物、作为或不作为）依 O.45 r.3–r.5 另有执行方式 | 本卡 [1 执行的起点](#1-执行的起点判决不会自动兑现) |
 
 ### 关键术语
 
@@ -50,13 +50,13 @@ LG课表安排: "2026-11-16 19:00–21:00；原XLSX工作表12!B13:B18；已授�
 
 | 环节 | 解决的问题 | 本卡章节 |
 |---|---|---|
-| 判后核数与催付 | 欠多少、何时到期、有无暂缓 | [1 执行的起点](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) |
-| 问询（O.48／O.49B） | 不知道债务人有什么可执行的财产 | [2 先查资产](#2.%20%E5%85%88%E6%9F%A5%E8%B5%84%E4%BA%A7%EF%BC%9AO.48%20%E4%B8%8E%20O.49B%20%E9%97%AE%E8%AF%A2) |
-| 选手段 | 财产是什么、属于谁、在哪里，决定用哪种手段 | [3 选择手段](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) |
-| fi fa | 债务人手中的货物动产 | [4 Fi fa](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9) |
-| garnishee | 第三人欠债务人的钱，典型是银行存款 | [5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1) |
-| charging order | 土地、证券、法院存款：先设担保，再申请售卖 | [6 Charging order](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96) |
-| 其他手段与集体清偿 | 接管人、交付羁押、破产与清盘 | [7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) |
+| 判后核数与催付 | 欠多少、何时到期、有无暂缓 | [1 执行的起点](#1-执行的起点判决不会自动兑现) |
+| 问询（O.48／O.49B） | 不知道债务人有什么可执行的财产 | [2 先查资产](#2-先查资产o48-与-o49b-问询) |
+| 选手段 | 财产是什么、属于谁、在哪里，决定用哪种手段 | [3 选择手段](#3-选择手段从财产倒推) |
+| fi fa | 债务人手中的货物动产 | [4 Fi fa](#4-fi-fa扣押并变卖债务人的货物) |
+| garnishee | 第三人欠债务人的钱，典型是银行存款 | [5 Garnishee](#5-garnishee扣第三人欠债务人的钱) |
+| charging order | 土地、证券、法院存款：先设担保，再申请售卖 | [6 Charging order](#6-charging-order先设担保再申请售卖) |
+| 其他手段与集体清偿 | 接管人、交付羁押、破产与清盘 | [7 其他手段与集体清偿](#7-其他手段与集体清偿) |
 
 > [!NOTE]
 > 判决前为防止资产流失而申请的 Mareva 冻结令属于 CO13。它是临时的衡平救济，不是执行程序，也不给申请人任何优先受偿权。判决后要收钱，靠的是本卡的执行手段。
@@ -92,28 +92,28 @@ flowchart TD
 
 | 图中节点 | 章节 |
 |---|---|
-| 判后核数、催付、利息 | [1](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) |
-| O.48／O.49B 分工、谁可问、问什么、程序 | [2.1](#2.1%20%E4%B8%A4%E7%A7%8D%E9%97%AE%E8%AF%A2%E7%9A%84%E5%88%86%E5%B7%A5) · [2.2](#2.2%20%E8%B0%81%E5%8F%AF%E4%BB%A5%E8%A2%AB%E9%97%AE%E8%AF%A2%EF%BC%9A%E5%85%AC%E5%8F%B8%E7%9A%84%20officer) · [2.3](#2.3%20%E5%8F%AF%E4%BB%A5%E9%97%AE%E4%BB%80%E4%B9%88%EF%BC%9A%E7%8E%B0%E6%97%B6%E5%8F%AF%E7%94%A8%E7%9A%84%E8%B4%A2%E4%BA%A7) · [2.4](#2.4%20%E7%A8%8B%E5%BA%8F%E4%B8%8E%E8%AE%BC%E8%B4%B9) |
-| 分期令与监禁 | [2.5](#2.5%20%E9%97%AE%E8%AF%A2%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%88%86%E6%9C%9F%E4%BB%A4%E4%B8%8E%E7%9B%91%E7%A6%81) |
-| O.49B 确保到场 | [2.6](#2.6%20O.49B%20%E7%89%B9%E6%9C%89%EF%BC%9A%E7%A1%AE%E4%BF%9D%E5%80%BA%E5%8A%A1%E4%BA%BA%E5%88%B0%E5%9C%BA) |
-| 资产→手段 | [3](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) |
-| fi fa | [4.1](#4.1%20%E6%80%A7%E8%B4%A8%E4%B8%8E%E5%8F%AF%E6%89%A3%E8%8C%83%E5%9B%B4) · [4.2](#4.2%20%E5%8F%AA%E8%83%BD%E6%89%A3%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9%EF%BC%9A%E6%89%80%E6%9C%89%E6%9D%83%E4%B8%8E%20interpleader) · [4.3](#4.3%20%E7%AD%BE%E5%8F%91%E4%B8%8E%E7%BA%A6%E6%9D%9F%E6%97%B6%E7%82%B9) · [4.4](#4.4%20%E6%89%A3%E6%8A%BC%E4%B8%8E%E5%94%AE%E5%8D%96) · [4.5 暂缓](#4.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E6%8A%B5%E5%BE%A1%EF%BC%9A%E6%9A%82%E7%BC%93%E6%89%A7%E8%A1%8C%EF%BC%88O.47%20r.1%EF%BC%89) |
-| garnishee | [5.2](#5.2%20%E6%88%90%E7%AB%8B%E6%9D%A1%E4%BB%B6%EF%BC%88O.49%20r.1%281%29%EF%BC%89) · [5.3](#5.3%20%E7%A8%8B%E5%BA%8F%EF%BC%9A%E5%85%88%20nisi%EF%BC%8C%E5%86%8D%20absolute) · [5.4](#5.4%20return%20day%EF%BC%9A%E6%B3%95%E9%99%A2%E4%B8%BA%E4%BD%95%E4%BC%9A%E6%8B%92%E4%BD%9C%20absolute) · [5.5](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6) |
-| charging order | [6.2](#6.2%20%E7%A8%8B%E5%BA%8F) · [6.3](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F) · [6.4](#6.4%20%E6%8A%BC%E8%AE%B0%E7%9A%84%E6%95%88%E5%8A%9B%E4%B8%8E%E4%BC%98%E5%85%88%E6%AC%A1%E5%BA%8F) · [6.5](#6.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6) |
-| 接管人、破产清盘 | [7](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) |
-| 出错的后果 | [8](#8.%20%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) |
+| 判后核数、催付、利息 | [1](#1-执行的起点判决不会自动兑现) |
+| O.48／O.49B 分工、谁可问、问什么、程序 | [2.1](#21-两种问询的分工) · [2.2](#22-谁可以被问询公司的-officer) · [2.3](#23-可以问什么现时可用的财产) · [2.4](#24-程序与讼费) |
+| 分期令与监禁 | [2.5](#25-问询之后分期令与监禁) |
+| O.49B 确保到场 | [2.6](#26-o49b-特有确保债务人到场) |
+| 资产→手段 | [3](#3-选择手段从财产倒推) |
+| fi fa | [4.1](#41-性质与可扣范围) · [4.2](#42-只能扣债务人的货物所有权与-interpleader) · [4.3](#43-签发与约束时点) · [4.4](#44-扣押与售卖) · [4.5 暂缓](#45-债务人的抵御暂缓执行o47-r1) |
+| garnishee | [5.2](#52-成立条件o49-r11) · [5.3](#53-程序先-nisi再-absolute) · [5.4](#54-return-day法院为何会拒作-absolute) · [5.5](#55-债务人破产或清盘时) |
+| charging order | [6.2](#62-程序) · [6.3](#63-absolute-的裁量) · [6.4](#64-押记的效力与优先次序) · [6.5](#65-债务人破产或清盘时) |
+| 接管人、破产清盘 | [7](#7-其他手段与集体清偿) |
+| 出错的后果 | [8](#8-后果链总表) |
 
 | 任务 | 定位 | 产物 |
 |---|---|---|
-| 判决下来，先做什么 | [1 执行的起点](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) | 余额表、催付函、利息计算 |
-| 不知道对方有什么财产 | [2 先查资产](#2.%20%E5%85%88%E6%9F%A5%E8%B5%84%E4%BA%A7%EF%BC%9AO.48%20%E4%B8%8E%20O.49B%20%E9%97%AE%E8%AF%A2) | O.48／O.49B 申请、call-over 文件清单 |
-| 已知财产，选哪种手段 | [3 选择手段](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) | 资产→手段对照表 |
-| 扣货、扣存款、押物业的具体程序 | [4 Fi fa](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9)–[6 Charging order](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96) | 文件、送达时限、return day |
-| 债务人可能怎样反击 | [4 Fi fa](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9)（stay、interpleader）、[5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)–[6 Charging order](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96)（反对 absolute） | 应对要点 |
-| 债务人可能资不抵债 | [5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)–[7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) | 时点判断、集体清偿取舍 |
-| 什么环节出错会怎样 | [8 后果链总表](#8.%20%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) | 后果链总表 |
-| 课堂练习与 SG 对照 | [2.7 本届 SG09](#2.7%20%E6%9C%AC%E5%B1%8A%20SG09%EF%BC%9A%E5%85%88%E5%8F%96%E5%BE%97%E5%8F%AF%E9%9D%A0%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%B8%AA%E4%BA%BA%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E5%88%86%E5%BC%80%E9%97%AE)、[9 课堂练习与 SG 衔接](#9.%20%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A0%E4%B8%8E%20SG%20%E8%A1%94%E6%8E%A5) | SG09 Q6 的问询顺序与存疑转写 |
-| 往届题：问能否执行，还是问程序，还是问为何不做 | [3.1 顺序看事实](#3.1%20%E9%A1%BA%E5%BA%8F%E7%9C%8B%E4%BA%8B%E5%AE%9E%EF%BC%8C%E4%B8%8D%E6%8C%89%E4%B8%80%E5%BC%A0%E5%9B%BA%E5%AE%9A%E6%B8%85%E5%8D%95)、[4.6 铺位](#4.6%20%E9%93%BA%E4%BD%8D%EF%BC%9A%E5%85%88%E9%97%AE%E6%98%AF%E8%B0%81%E7%9A%84%EF%BC%8C%E5%86%8D%E5%86%B3%E5%AE%9A%E6%89%A3%E8%B4%A7%E8%BF%98%E6%98%AF%E6%8A%BC%E8%AE%B0)、[5.5 债务人破产或清盘时](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6)、[6.6 往届两道押记题](#6.6%20%E5%BE%80%E5%B1%8A%E4%B8%A4%E9%81%93%E6%8A%BC%E8%AE%B0%E9%A2%98%EF%BC%9A%E8%AE%BE%E9%97%AE%E4%B8%8D%E5%90%8C%EF%BC%8C%E7%AD%94%E6%A1%88%E7%BB%93%E6%9E%84%E4%B8%8D%E5%90%8C) | 先看设问，再决定写前提、写步骤，或写不做的理由 |
+| 判决下来，先做什么 | [1 执行的起点](#1-执行的起点判决不会自动兑现) | 余额表、催付函、利息计算 |
+| 不知道对方有什么财产 | [2 先查资产](#2-先查资产o48-与-o49b-问询) | O.48／O.49B 申请、call-over 文件清单 |
+| 已知财产，选哪种手段 | [3 选择手段](#3-选择手段从财产倒推) | 资产→手段对照表 |
+| 扣货、扣存款、押物业的具体程序 | [4 Fi fa](#4-fi-fa扣押并变卖债务人的货物)–[6 Charging order](#6-charging-order先设担保再申请售卖) | 文件、送达时限、return day |
+| 债务人可能怎样反击 | [4 Fi fa](#4-fi-fa扣押并变卖债务人的货物)（stay、interpleader）、[5 Garnishee](#5-garnishee扣第三人欠债务人的钱)–[6 Charging order](#6-charging-order先设担保再申请售卖)（反对 absolute） | 应对要点 |
+| 债务人可能资不抵债 | [5 Garnishee](#5-garnishee扣第三人欠债务人的钱)–[7 其他手段与集体清偿](#7-其他手段与集体清偿) | 时点判断、集体清偿取舍 |
+| 什么环节出错会怎样 | [8 后果链总表](#8-后果链总表) | 后果链总表 |
+| 课堂练习与 SG 对照 | [2.7 本届 SG09](#27-本届-sg09先取得可靠信息个人与公司董事分开问)、[9 课堂练习与 SG 衔接](#9-课堂练习与-sg-衔接) | SG09 Q6 的问询顺序与存疑转写 |
+| 往届题：问能否执行，还是问程序，还是问为何不做 | [3.1 顺序看事实](#31-顺序看事实不按一张固定清单)、[4.6 铺位](#46-铺位先问是谁的再决定扣货还是押记)、[5.5 债务人破产或清盘时](#55-债务人破产或清盘时)、[6.6 往届两道押记题](#66-往届两道押记题设问不同答案结构不同) | 先看设问，再决定写前提、写步骤，或写不做的理由 |
 
 ## 考试用法
 
@@ -122,12 +122,12 @@ flowchart TD
 
 | 本卡章节 | EX01-K 子题 |
 | --- | --- |
-| [5. Garnishee：扣第三人欠债务人的钱](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1) | H10 冻结解除及判后追收 · L3 银行扣债 · L6 境外存款与集体清偿 |
-| [1. 执行的起点：判决不会自动兑现](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) | L1 判后资产与问询 |
-| [4. Fi fa：扣押并变卖债务人的货物](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9) | L2 扣押动产 |
-| [6. Charging order：先设担保，再申请售卖](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96) | L4 押记与出售 |
-| [3. 选择手段：从财产倒推](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) | L5 收款策略与竞合 |
-| [8. 后果链总表](#8.%20%E5%90%8E%E6%9E%9C%E9%93%BE%E6%80%BB%E8%A1%A8) | L5 收款策略与竞合 |
+| [5. Garnishee：扣第三人欠债务人的钱](#5-garnishee扣第三人欠债务人的钱) | H10 冻结解除及判后追收 · L3 银行扣债 · L6 境外存款与集体清偿 |
+| [1. 执行的起点：判决不会自动兑现](#1-执行的起点判决不会自动兑现) | L1 判后资产与问询 |
+| [4. Fi fa：扣押并变卖债务人的货物](#4-fi-fa扣押并变卖债务人的货物) | L2 扣押动产 |
+| [6. Charging order：先设担保，再申请售卖](#6-charging-order先设担保再申请售卖) | L4 押记与出售 |
+| [3. 选择手段：从财产倒推](#3-选择手段从财产倒推) | L5 收款策略与竞合 |
+| [8. 后果链总表](#8-后果链总表) | L5 收款策略与竞合 |
 
 ## 1. 执行的起点：判决不会自动兑现
 
@@ -137,13 +137,13 @@ flowchart TD
 
 | O.45 r.1(1) | 手段 | 规则 | 适用限制 |
 |---|---|---|---|
-| (a) | Writ of fieri facias | O.47 | [4 Fi fa](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9)〔CL18 L103 "O.45 r.1(1)(a)；O.47"〕 |
-| (b) | Garnishee proceedings | O.49 | [5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)〔CL18 L104 "O.45 r.1(1)(b)；O.49"〕 |
-| (c) | Charging order | O.50 | [6 Charging order](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96)〔CL18 L105 "O.45 r.1(1)(c)；O.50"〕 |
-| (d) | Receiver（衡平执行接管人） | O.51 | [7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF)〔CL18 L106 "O.45 r.1(1)(d)；O.51"〕 |
+| (a) | Writ of fieri facias | O.47 | [4 Fi fa](#4-fi-fa扣押并变卖债务人的货物)〔CL18 L103 "O.45 r.1(1)(a)；O.47"〕 |
+| (b) | Garnishee proceedings | O.49 | [5 Garnishee](#5-garnishee扣第三人欠债务人的钱)〔CL18 L104 "O.45 r.1(1)(b)；O.49"〕 |
+| (c) | Charging order | O.50 | [6 Charging order](#6-charging-order先设担保再申请售卖)〔CL18 L105 "O.45 r.1(1)(c)；O.50"〕 |
+| (d) | Receiver（衡平执行接管人） | O.51 | [7 其他手段与集体清偿](#7-其他手段与集体清偿)〔CL18 L106 "O.45 r.1(1)(d)；O.51"〕 |
 | (e) | Committal（交付羁押） | O.52 | 只限判令指明付款时限〔CL18 L107 "O.52（仅当判令指明付款时限）"〕 |
 | (f) | Sequestration（扣押财产令状） | O.46 r.5 | 只限判令指明付款时限〔CL18 L108 "O.46 r.5（仅当判令指明付款时限）"〕 |
-| (g) | Imprisonment（监禁） | O.48／O.49B | [2 先查资产](#2.%20%E5%85%88%E6%9F%A5%E8%B5%84%E4%BA%A7%EF%BC%9AO.48%20%E4%B8%8E%20O.49B%20%E9%97%AE%E8%AF%A2)〔CL18 L109 "O.45 r.1(1)(g)；O.48 / O.49B"〕 |
+| (g) | Imprisonment（监禁） | O.48／O.49B | [2 先查资产](#2-先查资产o48-与-o49b-问询)〔CL18 L109 "O.45 r.1(1)(g)；O.48 / O.49B"〕 |
 
 **执行前的六个问题。** ① 命令类型是什么；② 已量化的净余额（本金、利息、讼费）是多少；③ 履行期限是否已到；④ 有没有有效的暂缓或分期命令；⑤ 财产实际属于谁、在哪里；⑥ 扣除按揭和执行成本后的净回收是否值得。手段可以并用，但不能双重受偿：每次回款都要更新余额表，并通知需要通知的人。上诉本身一般不暂缓执行（CO19）；个别的 O.47 暂缓也不必然冻结其他执行途径，要看命令的实际范围。
 
@@ -160,8 +160,8 @@ flowchart TD
 | 适用判决 | 金钱判决（r.1），也可用于其他判决（r.2）。〔CL18 L40 "金钱判决（r.1）**及所有其他判决**（r.2）"〕 | 只适用于指定金额的金钱判决。〔R49B L17 "a judgment for the payment of a specified sum of money"〕 |
 | 被问询人 | 自然人债务人；债务人是公司时，问其 officer。〔R48 L16 "if the judgment debtor is a body corporate, an officer thereof"〕 | 只限自然人债务人，不包括公司的 officer。 |
 | 问询范围 | 有何债项欠债务人；有何其他财产或清偿手段；可命出示簿册文件。〔R48 L20 "what other property or means of satisfying"〕 | 须全面披露资产、负债、收入、支出，以及资产或收入的处分。〔R49B L35 "all his assets, liabilities, income and expenditure"〕 |
-| 确保到场 | 违令不到属藐视法庭，可申请交付羁押。 | 另有禁止离港、逮捕到庭及押后期间的监禁（[2.6 O.49B 特有](#2.6%20O.49B%20%E7%89%B9%E6%9C%89%EF%BC%9A%E7%A1%AE%E4%BF%9D%E5%80%BA%E5%8A%A1%E4%BA%BA%E5%88%B0%E5%9C%BA)）。〔R49B L21 "may be ineffective to secure the attendance"〕 |
-| 问询后的权力 | O.49B r.1B 明文适用于 O.48 问询之后。〔R49B L49 "following an examination conducted under Order 48"〕 | 同左：监禁最长 3 个月，或命分期清偿（[2.5 问询之后](#2.5%20%E9%97%AE%E8%AF%A2%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%88%86%E6%9C%9F%E4%BB%A4%E4%B8%8E%E7%9B%91%E7%A6%81)）。〔R49B L56 "not exceeding 3 months"〕 |
+| 确保到场 | 违令不到属藐视法庭，可申请交付羁押。 | 另有禁止离港、逮捕到庭及押后期间的监禁（[2.6 O.49B 特有](#26-o49b-特有确保债务人到场)）。〔R49B L21 "may be ineffective to secure the attendance"〕 |
+| 问询后的权力 | O.49B r.1B 明文适用于 O.48 问询之后。〔R49B L49 "following an examination conducted under Order 48"〕 | 同左：监禁最长 3 个月，或命分期清偿（[2.5 问询之后](#25-问询之后分期令与监禁)）。〔R49B L56 "not exceeding 3 months"〕 |
 
 讲义的速记是“O.48 查公司，O.49B 查个人”。准确说法是：公司只能用 O.48；个人两种都可以，但讲师建议个人案一律用 O.49B，因为它可以逮捕、监禁，确保债务人到场。〔CAP-C18 L2567 "All right, so order 48. Only order 48 applies to companies."〕〔CAP-C18 L875 "you would always want to go for order 49 B"〕两者没有先后层级，不必先用一种再用另一种（*Poon Ting Chau v Wong Kwok Chi*；*Leung Chi Tung v Au Yeung Fan*，讲义写法）。〔CL18 L95 "Poon Ting Chau v Wong Kwok Chi"〕
 
@@ -223,7 +223,7 @@ O.48 所说的 officer，指“anyone, however described, actively concerned in 
 
 问询范围包括欠债务人的债项、应收账款等对第三人的权利，以及未清算的申索（*Bloomsbury*，讲义写法）；可以问域外资产（*Interpool v Galani*，讲义写法）；不能针对政府；O.49B 须交“current and recent”文件（*Hebei Enterprises v Livasiri*，讲义写法）。〔CL18 L47 "包括对第三人的权利（如 accounts receivables）"〕〔CL18 L48 "文件（*Hebei Enterprises Ltd v Livasiri & Co*"〕
 
-问询的焦点是债务人**现在有**什么可以用来清偿，不是破产式的全面财务调查。这一点由 *Hua Chiao* 确立，下文 [2.5 问询之后](#2.5%20%E9%97%AE%E8%AF%A2%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%88%86%E6%9C%9F%E4%BB%A4%E4%B8%8E%E7%9B%91%E7%A6%81) 的监禁门槛也由此而来。〔CV-HC L13 "“means”只指现时可即时动用的资产"〕
+问询的焦点是债务人**现在有**什么可以用来清偿，不是破产式的全面财务调查。这一点由 *Hua Chiao* 确立，下文 [2.5 问询之后](#25-问询之后分期令与监禁) 的监禁门槛也由此而来。〔CV-HC L13 "“means”只指现时可即时动用的资产"〕
 
 call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日，交出过去若干年香港及域外所有银行户口（公司名义或联名）的结单、过去 6 年的业务账目、报税表及评税、股票、车辆登记、负债及其他判决、公司簿册。〔CAP-C18 L602 "no later than 21 days before"〕
 
@@ -236,7 +236,7 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 5. 问询在聆案官席前公开进行，聆案官对问题范围有广泛裁量；疑难可转交法官。
 6. 证供须记录在案（O.48 r.3；O.49B r.1AA）。
 
-**讼费**：申请讼费归债权人；问询有成果，讼费归债权人，无成果则 no order as to costs；债务人说谎，按 indemnity 基础付讼费（*Hung Kai Finance*，见 [2.5 问询之后](#2.5%20%E9%97%AE%E8%AF%A2%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%88%86%E6%9C%9F%E4%BB%A4%E4%B8%8E%E7%9B%91%E7%A6%81) 判例框）；讼费加入判债。〔CL18 L83 "no order as to costs（*Trading Consultants*）"〕
+**讼费**：申请讼费归债权人；问询有成果，讼费归债权人，无成果则 no order as to costs；债务人说谎，按 indemnity 基础付讼费（*Hung Kai Finance*，见 [2.5 问询之后](#25-问询之后分期令与监禁) 判例框）；讼费加入判债。〔CL18 L83 "no order as to costs（*Trading Consultants*）"〕
 
 ### 2.5 问询之后：分期令与监禁
 
@@ -280,7 +280,7 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 
 **监禁的后果。** 最长 3 个月；监禁不消灭债务，债务人出狱后仍须清偿。〔R49B L56 "not exceeding 3 months"〕〔R49B L77 "shall not satisfy or extinguish"〕监禁期间债权人须付债务人赡养费（讲义写法为每日 HK$725），该款加入判决讼费追收；债务清偿、债权人请求或债权人未付赡养费时，债务人获释。讲师提醒，先问客户是否值得为此付三个月的费用。〔CL18 L63 "监禁期间债权人须付债务人赡养费"〕〔CAP-C18 L428 "Is it worth paying"〕
 
-保障到庭的逮捕（[2.6 O.49B 特有](#2.6%20O.49B%20%E7%89%B9%E6%9C%89%EF%BC%9A%E7%A1%AE%E4%BF%9D%E5%80%BA%E5%8A%A1%E4%BA%BA%E5%88%B0%E5%9C%BA)）与问询后的监禁是两种不同权力。前者确保问询能进行；后者针对问询后证实的不当行为。两者都不能因为债务人单纯没钱就施加。
+保障到庭的逮捕（[2.6 O.49B 特有](#26-o49b-特有确保债务人到场)）与问询后的监禁是两种不同权力。前者确保问询能进行；后者针对问询后证实的不当行为。两者都不能因为债务人单纯没钱就施加。
 
 ### 2.6 O.49B 特有：确保债务人到场
 
@@ -300,7 +300,7 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 
 两次问询做完，才判断采取哪一种执行。导师当场补充的取舍是：新公司的股份即使可以押记，出售也可能所值无几；租用的处所无法执行；公司自有设备可以 fi fa，租购项下没有实益业权的不能扣；公司车辆同样走 fi fa；婚姻居所要先查真正业主和按揭余额，法院在出售令里会考虑它是婚姻居所；银行要有实质结余，才申请 garnishee。〔SG9REC L193 "which enforcement action to take"〕〔SG9REC L193 "might be worth very little"〕〔SG9REC L193 "subject to hire purchase agreements"〕〔SG9REC L193 "garnishee order under Order 49"〕
 
-学生在 0:31:43 的发言只是被导师接着纠正和补全的课堂回答，不写成导师讲法。往届评分模板与这组事实同型（个人持有公司全部股份、租用办事处、部分设备租购、公司车辆、已按揭的婚姻居所、余额不明的户口），给分落在估价、租购除外、O.49B 与 O.48 的分工上，见 [3 选择手段](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) 与 [9 课堂练习与 SG 衔接](#9.%20%E8%AF%BE%E5%A0%82%E7%BB%83%E4%B9%A0%E4%B8%8E%20SG%20%E8%A1%94%E6%8E%A5)。那是往届参考，不是本届已公布的评分。〔MKG L77 "may not be economical to enforce"·往届仅参考〕〔MKG L81 "subject to an oral examination under O.49B"·往届仅参考〕〔MKG L81 "subject to oral examination under O.48"·往届仅参考〕
+学生在 0:31:43 的发言只是被导师接着纠正和补全的课堂回答，不写成导师讲法。往届评分模板与这组事实同型（个人持有公司全部股份、租用办事处、部分设备租购、公司车辆、已按揭的婚姻居所、余额不明的户口），给分落在估价、租购除外、O.49B 与 O.48 的分工上，见 [3 选择手段](#3-选择手段从财产倒推) 与 [9 课堂练习与 SG 衔接](#9-课堂练习与-sg-衔接)。那是往届参考，不是本届已公布的评分。〔MKG L77 "may not be economical to enforce"·往届仅参考〕〔MKG L81 "subject to an oral examination under O.49B"·往届仅参考〕〔MKG L81 "subject to oral examination under O.48"·往届仅参考〕
 
 ## 3. 选择手段：从财产倒推
 
@@ -308,17 +308,17 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 
 | 财产线索 | 手段 | 前提与理由 | 出处 |
 |---|---|---|---|
-| 债务人办公室、仓库内的货物 | fi fa | 只扣属于债务人的货物；第三人主张业权则进入 interpleader（[4 Fi fa](#4.%20Fi%20fa%EF%BC%9A%E6%89%A3%E6%8A%BC%E5%B9%B6%E5%8F%98%E5%8D%96%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9)） | 〔CAP-C18 L2624 "The director is not personally liable"〕 |
-| 债务人在香港的储蓄或往来户口 | garnishee | 银行欠债务人的到期债项（[5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)） | 〔CL18 L188 "活期/储蓄户口（s.21 HCO）可"〕 |
+| 债务人办公室、仓库内的货物 | fi fa | 只扣属于债务人的货物；第三人主张业权则进入 interpleader（[4 Fi fa](#4-fi-fa扣押并变卖债务人的货物)） | 〔CAP-C18 L2624 "The director is not personally liable"〕 |
+| 债务人在香港的储蓄或往来户口 | garnishee | 银行欠债务人的到期债项（[5 Garnishee](#5-garnishee扣第三人欠债务人的钱)） | 〔CL18 L188 "活期/储蓄户口（s.21 HCO）可"〕 |
 | 透支户口 | 不可 | 是债务人欠银行，银行不欠债务人 | 〔CAP-C18 L2675 "Okay. Now the company has a. Overdraft account."〕 |
-| 联名户口、遗产或信托款 | 不可 | 须由债务人单独且实益拥有（*CCIG Credit*，[5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)） | 〔CL18 L187 "联名户口不可"〕 |
-| 债务人的物业、证券、法院存款 | charging order，再申请售卖 | 只限这三类财产（[6 Charging order](#6.%20Charging%20order%EF%BC%9A%E5%85%88%E8%AE%BE%E6%8B%85%E4%BF%9D%EF%BC%8C%E5%86%8D%E7%94%B3%E8%AF%B7%E5%94%AE%E5%8D%96)） | 〔CAP-C18 L2780 "All right. So not Vehicles. Okay."〕 |
+| 联名户口、遗产或信托款 | 不可 | 须由债务人单独且实益拥有（*CCIG Credit*，[5 Garnishee](#5-garnishee扣第三人欠债务人的钱)） | 〔CL18 L187 "联名户口不可"〕 |
+| 债务人的物业、证券、法院存款 | charging order，再申请售卖 | 只限这三类财产（[6 Charging order](#6-charging-order先设担保再申请售卖)） | 〔CAP-C18 L2780 "All right. So not Vehicles. Okay."〕 |
 | 车辆等动产 | fi fa，不能 charging | 押记令不适用于动产 | 〔CAP-C18 L2780 "All right. So not Vehicles. Okay."〕 |
 | 公司董事或股东个人的财产 | 不可 | 判决只针对公司；董事个人不负责任，财产在境外也不在管辖内 | 〔CAP-C18 L2624 "The director is not personally liable"〕（往届讲义同例，仅参考）〔OLD18 L907 "Mr Sun is only one of the directors"·往届仅参考〕 |
 | 债务人配偶的财产 | 不可 | 香港不能针对债务人的配偶执行（讲师说法） | 〔CAP-C18 L2798 "in Hong Kong, the answer is no"〕 |
-| 债务人在海外银行的存款 | 原则上不可 | 先查该银行在港分行是否提供银行服务；即使 garnishee 在管辖内，也须按债项所在地法能解除其责任（*Société Eram*，[5 Garnishee](#5.%20Garnishee%EF%BC%9A%E6%89%A3%E7%AC%AC%E4%B8%89%E4%BA%BA%E6%AC%A0%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E9%92%B1)） | 〔CAP-C18 L1580 "there would be a double recovery"〕（往届讲义同一原理，仅参考）〔OLD18 L571 "it can extinguish the garnishee’s liability"·往届仅参考〕 |
+| 债务人在海外银行的存款 | 原则上不可 | 先查该银行在港分行是否提供银行服务；即使 garnishee 在管辖内，也须按债项所在地法能解除其责任（*Société Eram*，[5 Garnishee](#5-garnishee扣第三人欠债务人的钱)） | 〔CAP-C18 L1580 "there would be a double recovery"〕（往届讲义同一原理，仅参考）〔OLD18 L571 "it can extinguish the garnishee’s liability"·往届仅参考〕 |
 | 私人公司股份 | 可考虑 charging order | 证券类财产 | 〔CL18 L224 "imposing on any such property of the debtor as may be specified in the order a"〕 |
-| 现金流或其他难以直接执行的权益 | 评估 receiver | 看可取金额与成本（[7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF)） | 〔R51 L17 "to the amount likely to be obtained by the receiver"〕 |
+| 现金流或其他难以直接执行的权益 | 评估 receiver | 看可取金额与成本（[7 其他手段与集体清偿](#7-其他手段与集体清偿)） | 〔R51 L17 "to the amount likely to be obtained by the receiver"〕 |
 
 ### 3.1 顺序看事实，不按一张固定清单
 
@@ -552,7 +552,7 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 > **理由**：检验是有没有“reasonable ground”不应作出（*Roberts v Death*）。法院要顾及其他债权人，但就公司债务人而言，只有拒作 absolute 会带来平均分配时（清盘已开始，或等同的 scheme 迫在眉睫），法院才有“让一个债权人优先，还是让全体平均受偿”的选择（*Wardley v Aik San*）。原审已认定没有违反保密，再以良心理由拒作，是考虑了不应考虑的因素。
 > **支撑的原理**：集体清偿机制尚未启动时，执行是“先到先得”，勤勉的债权人可以保有成果；债务人可能资不抵债，加上一份未落实的建议，并不足以剥夺它。〔CV-RK L13 "检验是有无“**reasonable ground**”不应作出"〕〔CV-RK L14 "**只有当拒作 absolute 会带来 pari passu 分配**"〕
 
-讲义列出的可拒情形：债务人已表示清偿意愿并已着手（*Hsieh Ming Yin v Au Sin Yee*，讲义写法）；债务人已无力偿债或破产（*Roberts Petroleum*）；公司清盘或债务重整在即。〔CL18 L208 "Rooke v HV Construction"〕〔CL18 L209 "Roberts Petroleum Ltd v Kenny"〕按 *Rooke* 与 *Roberts Petroleum*（[6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F)），关键不是“债务人可能资不抵债”，而是法定的集体清偿机制是否已经启动或迫在眉睫。
+讲义列出的可拒情形：债务人已表示清偿意愿并已着手（*Hsieh Ming Yin v Au Sin Yee*，讲义写法）；债务人已无力偿债或破产（*Roberts Petroleum*）；公司清盘或债务重整在即。〔CL18 L208 "Rooke v HV Construction"〕〔CL18 L209 "Roberts Petroleum Ltd v Kenny"〕按 *Rooke* 与 *Roberts Petroleum*（[6.3 absolute 的裁量](#63-absolute-的裁量)），关键不是“债务人可能资不抵债”，而是法定的集体清偿机制是否已经启动或迫在眉睫。
 
 ### 5.5 债务人破产或清盘时
 
@@ -562,7 +562,7 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 
 往届口播把这一问放回执行课，不另写成商法规则。读得通的句子是：判定债权人没有抵押、属于无担保；清盘时各债权人 pari passu；第三债务人令不会被作 absolute，因为不能优先于其他债权人。句首 “The wine,” 转写不清。口播里 “you can't execute the garnish order” 是在学生说这题像商法时的回答，不写成第三债务人令一概不可用。转写 “binding up petition” 按清盘呈请理解，不另造术语。供应商欠款口播先说成 18 million，同段后文与试卷都是 80 million，正文取试卷数字。〔REV47 L547 "the judgment creditor here is an unsecured creditors"·往届仅参考〕〔REV47 L550 "all creditors will run pari passu"·往届仅参考〕〔REV47 L562 "garnish order will not be made absolute anyway because of the pending winding up"·往届仅参考〕〔REV47 L565 "not going to get the money in priority to the other creditors"·往届仅参考〕〔REV47 L1120 "you can't execute the garnish order on the bank account"·往届仅参考〕〔REV47 L1123 "know about the binding up petition"·往届仅参考〕
 
-往届幻灯片把拒绝执行写在清盘令作出之时，往届口播则说到 pending winding up 就不作 absolute。本届 *Rooke* 与 *Roberts Petroleum* 要求集体清偿已经启动或迫在眉睫，单纯无力偿债不够（[5.4 return day](#5.4%20return%20day%EF%BC%9A%E6%B3%95%E9%99%A2%E4%B8%BA%E4%BD%95%E4%BC%9A%E6%8B%92%E4%BD%9C%20absolute)、[6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F)）。有清盘传闻不等于必然拒作 absolute。见文末 O-18-20。
+往届幻灯片把拒绝执行写在清盘令作出之时，往届口播则说到 pending winding up 就不作 absolute。本届 *Rooke* 与 *Roberts Petroleum* 要求集体清偿已经启动或迫在眉睫，单纯无力偿债不够（[5.4 return day](#54-return-day法院为何会拒作-absolute)、[6.3 absolute 的裁量](#63-absolute-的裁量)）。有清盘传闻不等于必然拒作 absolute。见文末 O-18-20。
 
 ## 6. Charging order：先设担保，再申请售卖
 
@@ -580,7 +580,7 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 | nisi | 单方面申请（O.50 r.1(2)），誓章（r.1(3)）加 nisi 草稿：判决及未付额；债务人姓名及申请人能识别的其他债权人；押记标的完整资料（证券的全称、数量、持有人，法院存款的账号）；核实拟押权益由债务人实益拥有；须全面坦白披露 | 抵押及其他权利都要披露。〔R50 L31 "owned beneficially by the judgment debtor"〕 |
 | 审阅 | 聆案官私下审阅，作 nisi（Form 75），定 return day，nisi 即施加押记 | — |
 | 送达 | nisi 及誓章送达债务人、证券的保管人或登记人、登记处（法院存款）、法院指定的受托人，以及其他利害关系人（例如占用婚姻居所的配偶）；至少在 return day 前 7 天 | 让所有需要回应的人都有机会回应。〔R50 L55 "at least seven days before"〕〔CL18 L249 "送达 order nisi ＋ 誓章副本（O.50 r.2(1)(a)）"〕 |
-| absolute | 法院须作 absolute（可附修改），或撤销 nisi | 裁量见 [6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F) |
+| absolute | 法院须作 absolute（可附修改），或撤销 nisi | 裁量见 [6.3 absolute 的裁量](#63-absolute-的裁量) |
 | 实现 | 以原诉传票加誓章申请售卖（O.50 r.9A；O.88 r.5A），列明押记令及标的、押记金额及余额、债务人业权、其他负担及其持有人、拟售卖方式、估价与费用；若是土地并要求收楼，列明占用人 | 先扣优先负担及售卖成本才有净额；nisi 或 absolute 都不等于即日强制出售。〔R88 L85 "the manner of sale of the property charged"〕〔CL18 L287 "SKK (HK) Co Ltd v Tsui Po Hing"〕 |
 | 解除或变更 | 债务人或“any other person interested in the subject matter of a charge”（包括债权人）可申请，须通知相关人；理据包括单方面申请时未尽坦白义务（*HSBC v Tai Yue For*，讲义写法） | 披露不全或业权错误要及时处理，不能无视命令。〔R50 L93 "any other person interested in the subject"〕〔CL18 L283 "any other person interested in the subject matter of a charge"〕 |
 
@@ -687,7 +687,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 
 ### 6.5 债务人破产或清盘时
 
-押记的“执行”以作出 nisi 为准，absolute 作出后溯及 nisi 日期（s.45(2)(a) BO；*Dah Sing Bank v Daylight*，讲义写法）；债权人须在知悉破产呈请前已完成执行，否则不能对受托人保留其利益。清盘情形相同（s.269 CWUMPO）。这与 [6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F) *Roberts Petroleum* 的裁量配合：nisi 已作，但 absolute 之前清盘开始，法院通常拒作 absolute。〔CL18 L271 "否则不得对受托人保留执行利益（s.45(1) BO）"〕
+押记的“执行”以作出 nisi 为准，absolute 作出后溯及 nisi 日期（s.45(2)(a) BO；*Dah Sing Bank v Daylight*，讲义写法）；债权人须在知悉破产呈请前已完成执行，否则不能对受托人保留其利益。清盘情形相同（s.269 CWUMPO）。这与 [6.3 absolute 的裁量](#63-absolute-的裁量) *Roberts Petroleum* 的裁量配合：nisi 已作，但 absolute 之前清盘开始，法院通常拒作 absolute。〔CL18 L271 "否则不得对受托人保留执行利益（s.45(1) BO）"〕
 
 ### 6.6 往届两道押记题：设问不同，答案结构不同
 
@@ -697,7 +697,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 
 往届 2025-08 知识卷 Q2(d) 则明确要求写出对工厂物业执行的程序，分值按步骤给：先 O.50 charging order，再按 O.50 r.9A 与 O.88 申请 order for sale；以符合规则所载资料的誓章申请 nisi；nisi 后注册于该物业并送达债务人；债务人未提出反对则作 absolute；absolute 再注册并再送达；以 originating summons 申请出售。〔SC25 L27 "Charging Order under O.50"·往届仅参考〕〔SC25 L27 "order for sale under o.50 r.9A and o.88"·往届仅参考〕〔SC25 L27 "If Healthy fails to show cause"·往届仅参考〕〔SC25 L27 "by issuing an originating summons"·往届仅参考〕
 
-2025-08 评分表把“未提出反对则作 absolute”写成给分句。本届讲义与 *Roberts Petroleum* 同时要求法院裁量，举证在债务人，清盘已经开始可以成为拒作的理由（[6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F)）。两套说法并列：题目要常规步骤时，按评分表写程序；事实出现资不抵债或集体清偿时，不能把“未反对就必然 absolute”当成没有例外。见文末 O-18-17。
+2025-08 评分表把“未提出反对则作 absolute”写成给分句。本届讲义与 *Roberts Petroleum* 同时要求法院裁量，举证在债务人，清盘已经开始可以成为拒作的理由（[6.3 absolute 的裁量](#63-absolute-的裁量)）。两套说法并列：题目要常规步骤时，按评分表写程序；事实出现资不抵债或集体清偿时，不能把“未反对就必然 absolute”当成没有例外。见文末 O-18-17。
 
 ## 7. 其他手段与集体清偿
 
@@ -772,22 +772,22 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 
 | 环节 | 漏做或做错 | 后果 | 补救 | 依据 |
 |---|---|---|---|---|
-| 余额与暂缓 | 没核净余额、利息或有效暂缓 | 超收或违令，须返还并负担讼费 | 单一回款账表；先核有效命令 | [1 执行的起点](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0) |
-| 问询 | 没问询就盲目选手段 | 执行落空，成本沉没 | 先 O.48／O.49B，再按净回收选手段 | [2 先查资产](#2.%20%E5%85%88%E6%9F%A5%E8%B5%84%E4%BA%A7%EF%BC%9AO.48%20%E4%B8%8E%20O.49B%20%E9%97%AE%E8%AF%A2) |
-| 监禁申请 | 证据只够怀疑；或问询时已明确放弃 | 申请失败；难以重开 | 按 r.1B 三情形逐项举证；不要轻言放弃 | [2.5 问询之后](#2.5%20%E9%97%AE%E8%AF%A2%E4%B9%8B%E5%90%8E%EF%BC%9A%E5%88%86%E6%9C%9F%E4%BB%A4%E4%B8%8E%E7%9B%91%E7%A6%81)（*Glory Link*；*Hung Kai*） |
-| 所有权与优先权 | 扣了他人的货，或物业没有净值 | interpleader、争讼成本超过回款 | 业权调查、按揭余额、改选合适财产 | [4.2 只能扣债务人的货物](#4.2%20%E5%8F%AA%E8%83%BD%E6%89%A3%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%9A%84%E8%B4%A7%E7%89%A9%EF%BC%9A%E6%89%80%E6%9C%89%E6%9D%83%E4%B8%8E%20interpleader)、[6.4 押记的效力与优先次序](#6.4%20%E6%8A%BC%E8%AE%B0%E7%9A%84%E6%95%88%E5%8A%9B%E4%B8%8E%E4%BC%98%E5%85%88%E6%AC%A1%E5%BA%8F) |
-| garnishee 送达顺序 | 未在期限内送达，或三个日期不合规 | 未生约束力，return day 须押后、补送 | 15 日与 7＋7 日分开计算 | [5.3 程序](#5.3%20%E7%A8%8B%E5%BA%8F%EF%BC%9A%E5%85%88%20nisi%EF%BC%8C%E5%86%8D%20absolute) |
-| garnishee 对象 | 扣联名户口、透支、薪金或海外债 | nisi 被撤销，并负讼费 | 先核户口性质与债项所在地 | [5.2 成立条件](#5.2%20%E6%88%90%E7%AB%8B%E6%9D%A1%E4%BB%B6%EF%BC%88O.49%20r.1(1)%EF%BC%89)（*CCIG*；*Eram*） |
-| charging order | 只取得押记，没申请售卖 | 有担保却没有现金 | 另以原诉传票申请售卖，做净值分析，保持注册有效 | [6.2 程序](#6.2%20%E7%A8%8B%E5%BA%8F) |
-| charging order 注册 | 未注册，或 5 年未重新注册 | 被后注册者或善意买家优先 | 立即注册、按时重新注册 | [6.4 押记的效力与优先次序](#6.4%20%E6%8A%BC%E8%AE%B0%E7%9A%84%E6%95%88%E5%8A%9B%E4%B8%8E%E4%BC%98%E5%85%88%E6%AC%A1%E5%BA%8F) |
-| 婚姻居所 | 离婚程序中径自作 absolute | 被撤销，移交家事法庭 | 预先评估净值，准备与附属济助一并审理 | [6.3 absolute 的裁量](#6.3%20absolute%20%E7%9A%84%E8%A3%81%E9%87%8F)（*Chan Ting Wai*） |
-| 债务人破产或清盘 | 只比判决先后，不看执行是否已完成 | 执行成果须交给受托人或清盘人 | 核 BO 及 CWUMPO 规定的完成时点（garnishee 以收款为准，charging 以 nisi 为准） | [5.5 债务人破产或清盘时](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6)、[6.5 债务人破产或清盘时](#6.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6) |
-| 无可执行资产 | 照样启动执行或破产 | 成本沉没 | 先调查，再决定是否值得 | [1 执行的起点](#1.%20%E6%89%A7%E8%A1%8C%E7%9A%84%E8%B5%B7%E7%82%B9%EF%BC%9A%E5%88%A4%E5%86%B3%E4%B8%8D%E4%BC%9A%E8%87%AA%E5%8A%A8%E5%85%91%E7%8E%B0)、[7 其他手段与集体清偿](#7.%20%E5%85%B6%E4%BB%96%E6%89%8B%E6%AE%B5%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) |
-| 清盘呈请在即仍追小额存款 | 无担保债权人清盘后按比例分配，清盘令后针对户口的执行会被拒绝 | 收回很少，还可能白做程序 | 先核其他无担保债权的规模，以及呈请是否已经提出 | [5.5 债务人破产或清盘时](#5.5%20%E5%80%BA%E5%8A%A1%E4%BA%BA%E7%A0%B4%E4%BA%A7%E6%88%96%E6%B8%85%E7%9B%98%E6%97%B6) |
+| 余额与暂缓 | 没核净余额、利息或有效暂缓 | 超收或违令，须返还并负担讼费 | 单一回款账表；先核有效命令 | [1 执行的起点](#1-执行的起点判决不会自动兑现) |
+| 问询 | 没问询就盲目选手段 | 执行落空，成本沉没 | 先 O.48／O.49B，再按净回收选手段 | [2 先查资产](#2-先查资产o48-与-o49b-问询) |
+| 监禁申请 | 证据只够怀疑；或问询时已明确放弃 | 申请失败；难以重开 | 按 r.1B 三情形逐项举证；不要轻言放弃 | [2.5 问询之后](#25-问询之后分期令与监禁)（*Glory Link*；*Hung Kai*） |
+| 所有权与优先权 | 扣了他人的货，或物业没有净值 | interpleader、争讼成本超过回款 | 业权调查、按揭余额、改选合适财产 | [4.2 只能扣债务人的货物](#42-只能扣债务人的货物所有权与-interpleader)、[6.4 押记的效力与优先次序](#64-押记的效力与优先次序) |
+| garnishee 送达顺序 | 未在期限内送达，或三个日期不合规 | 未生约束力，return day 须押后、补送 | 15 日与 7＋7 日分开计算 | [5.3 程序](#53-程序先-nisi再-absolute) |
+| garnishee 对象 | 扣联名户口、透支、薪金或海外债 | nisi 被撤销，并负讼费 | 先核户口性质与债项所在地 | [5.2 成立条件](#52-成立条件o49-r11)%EF%BC%89)（*CCIG*；*Eram*） |
+| charging order | 只取得押记，没申请售卖 | 有担保却没有现金 | 另以原诉传票申请售卖，做净值分析，保持注册有效 | [6.2 程序](#62-程序) |
+| charging order 注册 | 未注册，或 5 年未重新注册 | 被后注册者或善意买家优先 | 立即注册、按时重新注册 | [6.4 押记的效力与优先次序](#64-押记的效力与优先次序) |
+| 婚姻居所 | 离婚程序中径自作 absolute | 被撤销，移交家事法庭 | 预先评估净值，准备与附属济助一并审理 | [6.3 absolute 的裁量](#63-absolute-的裁量)（*Chan Ting Wai*） |
+| 债务人破产或清盘 | 只比判决先后，不看执行是否已完成 | 执行成果须交给受托人或清盘人 | 核 BO 及 CWUMPO 规定的完成时点（garnishee 以收款为准，charging 以 nisi 为准） | [5.5 债务人破产或清盘时](#55-债务人破产或清盘时)、[6.5 债务人破产或清盘时](#65-债务人破产或清盘时) |
+| 无可执行资产 | 照样启动执行或破产 | 成本沉没 | 先调查，再决定是否值得 | [1 执行的起点](#1-执行的起点判决不会自动兑现)、[7 其他手段与集体清偿](#7-其他手段与集体清偿) |
+| 清盘呈请在即仍追小额存款 | 无担保债权人清盘后按比例分配，清盘令后针对户口的执行会被拒绝 | 收回很少，还可能白做程序 | 先核其他无担保债权的规模，以及呈请是否已经提出 | [5.5 债务人破产或清盘时](#55-债务人破产或清盘时) |
 
 ## 9. 课堂练习与 SG 衔接
 
-**本届 LG18 课堂练习**（讲师用例，不是本届 SG 事实）：讲师用一家公司债务人、一名个人债务人两题，演示 [3 选择手段](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) 的“从财产倒推”。答案要点已并入 [3 选择手段](#3.%20%E9%80%89%E6%8B%A9%E6%89%8B%E6%AE%B5%EF%BC%9A%E4%BB%8E%E8%B4%A2%E4%BA%A7%E5%80%92%E6%8E%A8) 的对照表。
+**本届 LG18 课堂练习**（讲师用例，不是本届 SG 事实）：讲师用一家公司债务人、一名个人债务人两题，演示 [3 选择手段](#3-选择手段从财产倒推) 的“从财产倒推”。答案要点已并入 [3 选择手段](#3-选择手段从财产倒推) 的对照表。
 
 | 练习 | 资产线索 | 讲师答案要点 |
 |---|---|---|
@@ -805,11 +805,11 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 
 讲义 PPT 第 3 页的例句用了 Milliontech 和 Collectors Corner，与 SG03 的当事人同名，是讲师刻意沿用的虚构当事人，不是 SG03 的事实。〔CAP-C18 L59 "Milan Tech Vending limited to pay collectors corner limited the sum of 5.5 million"〕
 
-**本届 SG09 Q6。** 题面是个人债务人持有公司全部股份、公司租用办事处、部分设备受租购约束、两辆公司车、与配偶共有的已按揭婚姻居所、余额不明的香港银行账户，以及公司可能另有资产。导师要求的顺序写在 [2.7 本届 SG09](#2.7%20%E6%9C%AC%E5%B1%8A%20SG09%EF%BC%9A%E5%85%88%E5%8F%96%E5%BE%97%E5%8F%AF%E9%9D%A0%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%B8%AA%E4%BA%BA%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E5%88%86%E5%BC%80%E9%97%AE)：先对个人做 O.49B 问询，再对作为董事的同一人做 O.48 问询，两次都完成才选手段。“asset deposits” 保持存疑，不补成确定的文件类别。租用处所、租购设备、新公司股份是否值得押记、婚姻居所的按揭余额，都按 [2.7 本届 SG09](#2.7%20%E6%9C%AC%E5%B1%8A%20SG09%EF%BC%9A%E5%85%88%E5%8F%96%E5%BE%97%E5%8F%AF%E9%9D%A0%E4%BF%A1%E6%81%AF%EF%BC%8C%E4%B8%AA%E4%BA%BA%E4%B8%8E%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E5%88%86%E5%BC%80%E9%97%AE) 的当场取舍处理，不另造一套优先次序。〔SG9REC L193 "which enforcement action to take"〕
+**本届 SG09 Q6。** 题面是个人债务人持有公司全部股份、公司租用办事处、部分设备受租购约束、两辆公司车、与配偶共有的已按揭婚姻居所、余额不明的香港银行账户，以及公司可能另有资产。导师要求的顺序写在 [2.7 本届 SG09](#27-本届-sg09先取得可靠信息个人与公司董事分开问)：先对个人做 O.49B 问询，再对作为董事的同一人做 O.48 问询，两次都完成才选手段。“asset deposits” 保持存疑，不补成确定的文件类别。租用处所、租购设备、新公司股份是否值得押记、婚姻居所的按揭余额，都按 [2.7 本届 SG09](#27-本届-sg09先取得可靠信息个人与公司董事分开问) 的当场取舍处理，不另造一套优先次序。〔SG9REC L193 "which enforcement action to take"〕
 
 往届评分模板与这组事实同型。股份要估价，新设私人公司可能不经济；租用处所不能执行，租购设备不能当作公司货物变卖；婚姻居所先看按揭优先和出售时的情况，屋内贵重动产可以 fi fa；个人走 O.49B，董事身份走 O.48 问公司财务；公司另有不明资产仍走 O.48。这是往届参考，不是本届已公布的评分。〔MKG L78 "NOT those subject to hire-purchase"·往届仅参考〕〔MKG L80 "HSBC ranks in priority"·往届仅参考〕〔MKG L82 "D2 might have other assets in HK"·往届仅参考〕
 
-完整英文答案仍在 Hogwarts Q6。本卡不把该答案再抄一遍。实战应交付：判决与余额表；资产的归属、地点、净值表；每种手段的文件、送达和 return day 日程；第三人申索与资不抵债的调查；实际回款记录。CO13 的 Mareva 不赋予优先受偿权；上诉与暂缓见 CO19。SG10 本届材料未设执行问答，2024-07 讲评里学生提到的 SG10 优先次序，只按 [3.1 顺序看事实](#3.1%20%E9%A1%BA%E5%BA%8F%E7%9C%8B%E4%BA%8B%E5%AE%9E%EF%BC%8C%E4%B8%8D%E6%8C%89%E4%B8%80%E5%BC%A0%E5%9B%BA%E5%AE%9A%E6%B8%85%E5%8D%95) 的“视事实而定”使用。
+完整英文答案仍在 Hogwarts Q6。本卡不把该答案再抄一遍。实战应交付：判决与余额表；资产的归属、地点、净值表；每种手段的文件、送达和 return day 日程；第三人申索与资不抵债的调查；实际回款记录。CO13 的 Mareva 不赋予优先受偿权；上诉与暂缓见 CO19。SG10 本届材料未设执行问答，2024-07 讲评里学生提到的 SG10 优先次序，只按 [3.1 顺序看事实](#31-顺序看事实不按一张固定清单) 的“视事实而定”使用。
 
 ## 10. 本届课表定位
 

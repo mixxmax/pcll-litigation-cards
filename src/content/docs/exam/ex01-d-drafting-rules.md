@@ -9,7 +9,7 @@ updated: "2026-12-13"
 
 # EX01-D · Drafting｜规则
 
-双卷总索引 · EX02-D 模板 · [往届口径冲突](#%E9%99%84%E3%80%80%E5%BE%80%E5%B1%8A%E4%B8%8E%E6%9C%AC%E5%B1%8A%E5%8F%A3%E5%BE%84%E5%86%B2%E7%AA%81%E3%80%81%E6%98%93%E9%94%99%E5%86%99%E6%B3%95%EF%BC%88%E8%B5%B7%E8%8D%89%E5%8D%B7%EF%BC%89)
+双卷总索引 · EX02-D 模板 · [往届口径冲突](#附往届与本届口径冲突易错写法起草卷)
 
 **本届起草卷**：两题，一题诉状，一题誓章或确认书。诉状一题肯定考 Statement of Claim，不考 Defence。<small style="opacity: 0.55">〔DR L54–L57 "one would be on pleadings and the other would be on affirmation or affidavit."〕</small>
 
@@ -17,15 +17,15 @@ updated: "2026-12-13"
 
 | 节 | 文书 | 依据卡 | 模板 |
 | --- | --- | --- | --- |
-| [一](#%E4%B8%80%E3%80%81%E5%90%88%E7%BA%A6%20Statement%20of%20Claim) | 合约 Statement of Claim | D01 | EX02-D 一 |
-| [二](#%E4%BA%8C%E3%80%81%E8%AA%93%E7%AB%A0%E4%B8%8E%E7%A1%AE%E8%AE%A4%E4%B9%A6%E7%9A%84%E5%85%B1%E5%90%8C%E6%A0%BC%E5%BC%8F) | 誓章与确认书的共同格式 | D02 | EX02-D 二 |
-| [三](#%E4%B8%89%E3%80%81%E9%80%81%E8%BE%BE%E7%A1%AE%E8%AE%A4%E4%B9%A6%EF%BC%88Affirmation%20of%20Service%EF%BC%89) | 送达确认书（Affirmation of Service） | D03 | EX02-D 三 |
-| [四](#%E5%9B%9B%E3%80%81%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E8%AA%93%E7%AB%A0%E5%8F%8A%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E4%BB%A4) | 替代送达誓章及替代送达令 | D04 | EX02-D 四 |
-| [五](#%E4%BA%94%E3%80%81%E5%A2%83%E5%A4%96%E9%80%81%E8%BE%BE%E8%AE%B8%E5%8F%AF%E8%AA%93%E7%AB%A0%EF%BC%88O.11%EF%BC%89) | 境外送达许可誓章（O.11） | D05 | EX02-D 五 |
-| [六](#%E5%85%AD%E3%80%81Mareva%20%E8%AA%93%E7%AB%A0%E5%8F%8A%E5%86%BB%E7%BB%93%E4%BB%A4) | Mareva 誓章及冻结令 | D06 | EX02-D 六 |
-| [七](#%E4%B8%83%E3%80%81%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3%E8%AA%93%E7%AB%A0) | 撤销缺席判决誓章 | D07 | EX02-D 七 |
-| [八](#%E5%85%AB%E3%80%81Garnishee%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) | Garnishee 确认书 | D08 | EX02-D 八 |
-| [九](#%E4%B9%9D%E3%80%81Charging%20Order%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) | Charging Order 确认书 | D09 | EX02-D 九 |
+| [一](#一合约-statement-of-claim) | 合约 Statement of Claim | D01 | EX02-D 一 |
+| [二](#二誓章与确认书的共同格式) | 誓章与确认书的共同格式 | D02 | EX02-D 二 |
+| [三](#三送达确认书affirmation-of-service) | 送达确认书（Affirmation of Service） | D03 | EX02-D 三 |
+| [四](#四替代送达誓章及替代送达令) | 替代送达誓章及替代送达令 | D04 | EX02-D 四 |
+| [五](#五境外送达许可誓章o11) | 境外送达许可誓章（O.11） | D05 | EX02-D 五 |
+| [六](#六mareva-誓章及冻结令) | Mareva 誓章及冻结令 | D06 | EX02-D 六 |
+| [七](#七撤销缺席判决誓章) | 撤销缺席判决誓章 | D07 | EX02-D 七 |
+| [八](#八garnishee-确认书) | Garnishee 确认书 | D08 | EX02-D 八 |
+| [九](#九charging-order-确认书) | Charging Order 确认书 | D09 | EX02-D 九 |
 
 ## 〇、读题与读材料（所有文书通用）
 
@@ -1632,14 +1632,14 @@ updated: "2026-12-13"
 
 | 对照 | 本届怎样写 | 对应 |
 | --- | --- | --- |
-| 明示条款与默示条款 | 往届艺术品案明示交付日期已足够。婚礼案按时安装，缺陷在货品及服务，因此才加入 merchantable quality、fitness 和 reasonable care and skill。 <small style="opacity: 0.55">往届对照 · 〔OLD-D25 L139–L175 "the material terms of the contract, breach of the contract, and then the recoverable loss."·往届仅参考〕〔DS L85–L101 "D to design and manufacture/produce a wedding backdrop (the “Wedding Backdrop”) to include a hanging"〕〔DS L119–L138 "D delivered and set-up the Wedding Backdrop at the Rosewood Grand Ballroom before 10am on"〕</small> | [一](#%E4%B8%80%E3%80%81%E5%90%88%E7%BA%A6%20Statement%20of%20Claim) |
-| 定额退款 | 先证付款、根本违约及接受，另列 consequential loss。往届学生损失表只借版式，不能把按金重复计算。 <small style="opacity: 0.55">往届对照 · 〔OLD-SOC L149–L166 "above, the Plaintiff has suffered loss and damage:"·往届仅参考〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕〔DS L141–L159 "how and when? check with client"〕</small> | [一](#%E4%B8%80%E3%80%81%E5%90%88%E7%BA%A6%20Statement%20of%20Claim) |
+| 明示条款与默示条款 | 往届艺术品案明示交付日期已足够。婚礼案按时安装，缺陷在货品及服务，因此才加入 merchantable quality、fitness 和 reasonable care and skill。 <small style="opacity: 0.55">往届对照 · 〔OLD-D25 L139–L175 "the material terms of the contract, breach of the contract, and then the recoverable loss."·往届仅参考〕〔DS L85–L101 "D to design and manufacture/produce a wedding backdrop (the “Wedding Backdrop”) to include a hanging"〕〔DS L119–L138 "D delivered and set-up the Wedding Backdrop at the Rosewood Grand Ballroom before 10am on"〕</small> | [一](#一合约-statement-of-claim) |
+| 定额退款 | 先证付款、根本违约及接受，另列 consequential loss。往届学生损失表只借版式，不能把按金重复计算。 <small style="opacity: 0.55">往届对照 · 〔OLD-SOC L149–L166 "above, the Plaintiff has suffered loss and damage:"·往届仅参考〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕〔DS L141–L159 "how and when? check with client"〕</small> | [一](#一合约-statement-of-claim) |
 | 既往三套疏忽作业 | 参考各稿怎样区别行为人、定罪和停业损失。Aurora 的事故日期、维修、权属及金额全部回本届题纸。亲批第 4 条把必须迁出或储存的事实放回损失之前。 <small style="opacity: 0.55">往届对照 · 〔OLD-ST1 L38–L54 "The Accident was caused by the negligence of the 1st Defendant (for with the 2nd"·往届仅参考〕〔OLD-ST2 L54–L64 "The Plaintiff relies on the said Conviction to establish particulars of negligence on the part"·往届仅参考〕〔OLD-ST3 L88–L108 "﻿The Plaintiff will adduce the abovementioned conviction as evidence as being relevant to the"·往届仅参考〕〔AP4 L226–L236 "The Gallery organised a book launch of “City of Lights” (the “Book”) to be held"〕〔S4 L34–L56 "Step 4: D's negligence or breach"〕〔FB4 L14–L20 "List of Common Errors (Drafting Statement of Claim) Max SUN.docx"〕</small> | （疏忽 SoC 已不列入，见 D10 文书卡） |
-| 谁能作证 | 往届讲评要求写出其他人传来的资料及相信理由。Andrew 证明实际尝试，Henry 证明账号和交易。不能把两人的经历写成一人亲见。 <small style="opacity: 0.55">往届对照 · 〔OLD-D23 L94–L115 "Okay, so I think not. Not the whole point about this is whilst Aaron Scheck"·往届仅参考〕〔📄SG7S1 p.2〕〔📄SG7S3 p.3〕</small> | [二](#%E4%BA%8C%E3%80%81%E8%AA%93%E7%AB%A0%E4%B8%8E%E7%A1%AE%E8%AE%A4%E4%B9%A6%E7%9A%84%E5%85%B1%E5%90%8C%E6%A0%BC%E5%BC%8F) · [四](#%E5%9B%9B%E3%80%81%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E8%AA%93%E7%AB%A0%E5%8F%8A%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%E4%BB%A4) |
-| O.11 案件连接点 | 往届注册处条款必须用查册支持。2025-08 书面协议另有法律选择，不能把 8 月 14 日建议写成合意。旧模板中的 forum 结论需要证人和争点支持。 <small style="opacity: 0.55">往届对照 · 〔OLD-D22 L274–L301 "Now, in relation to rule one de four, as I said earlier, clause ten of"·往届仅参考〕〔OLD-SO L130–L140 "Hong Kong is the most convenient forum"·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕〔DS L38–L40 "Written agreement signed by P and Mok of D (the “Agreement”) at Rosewood Hotel"〕〔O11 L22–L34 "the claim is brought against a person duly served within or out of the jurisdiction"〕</small> | [五](#%E4%BA%94%E3%80%81%E5%A2%83%E5%A4%96%E9%80%81%E8%BE%BE%E8%AE%B8%E5%8F%AF%E8%AA%93%E7%AB%A0%EF%BC%88O.11%EF%BC%89) |
-| 撤判与 jurat | 往届讲评先查第一手知识及失责时间线。LG16 范本结尾用了 Sworn，但开端是 affirmation。本届讲师明确混用扣分，故签署改为 Affirmed。 <small style="opacity: 0.55">往届对照 · 〔OLD-D24 L43–L100 "Question one A ask who should be the deponent? If you review the paper, I"·往届仅参考〕〔📄MKY16 p.1〕〔📄MKY16 p.8〕〔LG16 L99–L109 "00:11:43 The heading says that this is an affirmation, and then you start with a"〕</small> | [七](#%E4%B8%83%E3%80%81%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3%E8%AA%93%E7%AB%A0) · [二](#%E4%BA%8C%E3%80%81%E8%AA%93%E7%AB%A0%E4%B8%8E%E7%A1%AE%E8%AE%A4%E4%B9%A6%E7%9A%84%E5%85%B1%E5%90%8C%E6%A0%BC%E5%BC%8F) |
-| Mareva 资产与反证 | 往届模板可提示薪金账户。本届证据只支持账户关联，不能填入未知余额。客户亏损须同时解释可供履行承诺的资料和进一步安排。 <small style="opacity: 0.55">往届对照 · 〔OLD-MV L113–L123 "ASSETS OF THE INTENDED DEFENDANTS IN THE JURISICTION"·往届仅参考〕〔S8 L18–L23 "RHS Endorsement: 1st: Intended Plaintiff: RL:"〕〔DF L78–L106 "(2) Defendants' Assets within the Jurisdiction"〕〔DR L1611–L1650 "Ex-parte application, we have this requirement of full and frank disclosure F1 and frank disclosure."〕</small> | [六](#%E5%85%AD%E3%80%81Mareva%20%E8%AA%93%E7%AB%A0%E5%8F%8A%E5%86%BB%E7%BB%93%E4%BB%A4) |
-| 执行的两种权利 | 往届模板示范角色。题纸查册在 2025 年，2029 年申请须说明其时点。银行记录显示的是收款方账号，不能抄成判债人的付款账号。 <small style="opacity: 0.55">往届对照 · 〔OLD-EN L30–L43 "1st Defendant (Judgment Debtor)"·往届仅参考〕〔📄OLD-P26-01 p.5·往届仅参考〕〔📄OLD-P26-01 p.13·往届仅参考〕〔📄OLD-P26-01 p.14·往届仅参考〕〔OLD-DR26 L278–L308 "The judgment to be enforced was entered on 6th October 2028 (the “Judgment”) and it"·往届仅参考〕</small> | [八](#%E5%85%AB%E3%80%81Garnishee%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) · [九](#%E4%B9%9D%E3%80%81Charging%20Order%20%E7%A1%AE%E8%AE%A4%E4%B9%A6) |
+| 谁能作证 | 往届讲评要求写出其他人传来的资料及相信理由。Andrew 证明实际尝试，Henry 证明账号和交易。不能把两人的经历写成一人亲见。 <small style="opacity: 0.55">往届对照 · 〔OLD-D23 L94–L115 "Okay, so I think not. Not the whole point about this is whilst Aaron Scheck"·往届仅参考〕〔📄SG7S1 p.2〕〔📄SG7S3 p.3〕</small> | [二](#二誓章与确认书的共同格式) · [四](#四替代送达誓章及替代送达令) |
+| O.11 案件连接点 | 往届注册处条款必须用查册支持。2025-08 书面协议另有法律选择，不能把 8 月 14 日建议写成合意。旧模板中的 forum 结论需要证人和争点支持。 <small style="opacity: 0.55">往届对照 · 〔OLD-D22 L274–L301 "Now, in relation to rule one de four, as I said earlier, clause ten of"·往届仅参考〕〔OLD-SO L130–L140 "Hong Kong is the most convenient forum"·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕〔DS L38–L40 "Written agreement signed by P and Mok of D (the “Agreement”) at Rosewood Hotel"〕〔O11 L22–L34 "the claim is brought against a person duly served within or out of the jurisdiction"〕</small> | [五](#五境外送达许可誓章o11) |
+| 撤判与 jurat | 往届讲评先查第一手知识及失责时间线。LG16 范本结尾用了 Sworn，但开端是 affirmation。本届讲师明确混用扣分，故签署改为 Affirmed。 <small style="opacity: 0.55">往届对照 · 〔OLD-D24 L43–L100 "Question one A ask who should be the deponent? If you review the paper, I"·往届仅参考〕〔📄MKY16 p.1〕〔📄MKY16 p.8〕〔LG16 L99–L109 "00:11:43 The heading says that this is an affirmation, and then you start with a"〕</small> | [七](#七撤销缺席判决誓章) · [二](#二誓章与确认书的共同格式) |
+| Mareva 资产与反证 | 往届模板可提示薪金账户。本届证据只支持账户关联，不能填入未知余额。客户亏损须同时解释可供履行承诺的资料和进一步安排。 <small style="opacity: 0.55">往届对照 · 〔OLD-MV L113–L123 "ASSETS OF THE INTENDED DEFENDANTS IN THE JURISICTION"·往届仅参考〕〔S8 L18–L23 "RHS Endorsement: 1st: Intended Plaintiff: RL:"〕〔DF L78–L106 "(2) Defendants' Assets within the Jurisdiction"〕〔DR L1611–L1650 "Ex-parte application, we have this requirement of full and frank disclosure F1 and frank disclosure."〕</small> | [六](#六mareva-誓章及冻结令) |
+| 执行的两种权利 | 往届模板示范角色。题纸查册在 2025 年，2029 年申请须说明其时点。银行记录显示的是收款方账号，不能抄成判债人的付款账号。 <small style="opacity: 0.55">往届对照 · 〔OLD-EN L30–L43 "1st Defendant (Judgment Debtor)"·往届仅参考〕〔📄OLD-P26-01 p.5·往届仅参考〕〔📄OLD-P26-01 p.13·往届仅参考〕〔📄OLD-P26-01 p.14·往届仅参考〕〔OLD-DR26 L278–L308 "The judgment to be enforced was entered on 6th October 2028 (the “Judgment”) and it"·往届仅参考〕</small> | [八](#八garnishee-确认书) · [九](#九charging-order-确认书) |
 
 **答案出现以下现象时**
 

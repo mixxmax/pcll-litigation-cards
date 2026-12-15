@@ -15,16 +15,16 @@ updated: "2026-12-13"
 
 | 题目 | 对应 EX01-D 规则与 EX02-D 模板 |
 | --- | --- |
-| [01A · 合约 SoC｜Evelyn Chong](#01A%20%C2%B7%20%E5%90%88%E7%BA%A6%20SoC%EF%BD%9CEvelyn%20Chong) | EX02-D 第一节 合约 Statement of Claim |
-| [01B · 同案 O.11｜仅写 Step 4](#01B%20%C2%B7%20%E5%90%8C%E6%A1%88%20O.11%EF%BD%9C%E4%BB%85%E5%86%99%20Step%204) | EX02-D 第一节 合约 Statement of Claim · EX02-D 第五节 境外送达许可誓章（O.11） · EX02-D 第二节 誓章与确认书的共同格式 |
-| [02 · 疏忽 SoC｜Aurora Artworks](#02%20%C2%B7%20%E7%96%8F%E5%BF%BD%20SoC%EF%BD%9CAurora%20Artworks) | D10 疏忽 SoC 文书卡（起草卷模板只收违约类 SoC，本题作复习参照） |
-| [03A · 执行确认书｜Garnishee](#03A%20%C2%B7%20%E6%89%A7%E8%A1%8C%E7%A1%AE%E8%AE%A4%E4%B9%A6%EF%BD%9CGarnishee) | EX02-D 第二节 誓章与确认书的共同格式 · EX02-D 第八节 Garnishee 确认书 |
-| [03B · 同一判决｜Charging order 只写正文](#03B%20%C2%B7%20%E5%90%8C%E4%B8%80%E5%88%A4%E5%86%B3%EF%BD%9CCharging%20order%20%E5%8F%AA%E5%86%99%E6%AD%A3%E6%96%87) | EX02-D 第八节 Garnishee 确认书 · EX02-D 第九节 Charging Order 确认书 · EX02-D 第二节 誓章与确认书的共同格式 |
-| [04 · 送达员确认书｜Andrew Chan](#04%20%C2%B7%20%E9%80%81%E8%BE%BE%E5%91%98%E7%A1%AE%E8%AE%A4%E4%B9%A6%EF%BD%9CAndrew%20Chan) | EX02-D 第二节 誓章与确认书的共同格式 · EX02-D 第三节 送达确认书（Affirmation of Service） |
-| [05A · 替代送达｜Henry Wan](#05A%20%C2%B7%20%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%EF%BD%9CHenry%20Wan) | EX02-D 第三节 送达确认书（Affirmation of Service） · EX02-D 第四节 替代送达誓章及替代送达令 · EX02-D 第二节 誓章与确认书的共同格式 |
-| [05B · 替代送达｜配套拟令](#05B%20%C2%B7%20%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE%EF%BD%9C%E9%85%8D%E5%A5%97%E6%8B%9F%E4%BB%A4) | EX02-D 第四节 替代送达誓章及替代送达令 |
-| [06 · 冻结令｜Rachel Lee](#06%20%C2%B7%20%E5%86%BB%E7%BB%93%E4%BB%A4%EF%BD%9CRachel%20Lee) | EX02-D 第六节 Mareva 誓章及冻结令 · EX02-D 第二节 誓章与确认书的共同格式 |
-| [07 · 撤销缺席判决｜Mo Kwai Yung](#07%20%C2%B7%20%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3%EF%BD%9CMo%20Kwai%20Yung) | EX02-D 第七节 撤销缺席判决誓章 · EX02-D 第二节 誓章与确认书的共同格式 |
+| [01A · 合约 SoC｜Evelyn Chong](#01a--合约-socevelyn-chong) | EX02-D 第一节 合约 Statement of Claim |
+| [01B · 同案 O.11｜仅写 Step 4](#01b--同案-o11仅写-step-4) | EX02-D 第一节 合约 Statement of Claim · EX02-D 第五节 境外送达许可誓章（O.11） · EX02-D 第二节 誓章与确认书的共同格式 |
+| [02 · 疏忽 SoC｜Aurora Artworks](#02--疏忽-socaurora-artworks) | D10 疏忽 SoC 文书卡（起草卷模板只收违约类 SoC，本题作复习参照） |
+| [03A · 执行确认书｜Garnishee](#03a--执行确认书garnishee) | EX02-D 第二节 誓章与确认书的共同格式 · EX02-D 第八节 Garnishee 确认书 |
+| [03B · 同一判决｜Charging order 只写正文](#03b--同一判决charging-order-只写正文) | EX02-D 第八节 Garnishee 确认书 · EX02-D 第九节 Charging Order 确认书 · EX02-D 第二节 誓章与确认书的共同格式 |
+| [04 · 送达员确认书｜Andrew Chan](#04--送达员确认书andrew-chan) | EX02-D 第二节 誓章与确认书的共同格式 · EX02-D 第三节 送达确认书（Affirmation of Service） |
+| [05A · 替代送达｜Henry Wan](#05a--替代送达henry-wan) | EX02-D 第三节 送达确认书（Affirmation of Service） · EX02-D 第四节 替代送达誓章及替代送达令 · EX02-D 第二节 誓章与确认书的共同格式 |
+| [05B · 替代送达｜配套拟令](#05b--替代送达配套拟令) | EX02-D 第四节 替代送达誓章及替代送达令 |
+| [06 · 冻结令｜Rachel Lee](#06--冻结令rachel-lee) | EX02-D 第六节 Mareva 誓章及冻结令 · EX02-D 第二节 誓章与确认书的共同格式 |
+| [07 · 撤销缺席判决｜Mo Kwai Yung](#07--撤销缺席判决mo-kwai-yung) | EX02-D 第七节 撤销缺席判决誓章 · EX02-D 第二节 誓章与确认书的共同格式 |
 
 ## 01A · 合约 SoC｜Evelyn Chong
 

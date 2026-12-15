@@ -13,7 +13,7 @@ EX02-K 模板
 
 **说明**：按程序主题分节（A 至 M），共 102 个子题。每个子题下的内容由脚本从对应制度卡的「答题块」汇编而来（标有「勿在此处修改」），包括题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法和连带考点；修改时只改制度卡中的答题块，再运行 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py`。本文件手写的部分是目录、按客户目标查程序（逆向索引）、常见组合、各主题规则总览、各子题的情形区分和文末附录。一问多点时，先按 EX02-K「第一步　拆点」把小问拆成问点，再用本文件的「常见组合」表和各答题块的「连带考点」找齐所需子题。
 
-**目录**：[常见组合](#%E5%B8%B8%E8%A7%81%E7%BB%84%E5%90%88%EF%BC%88%E4%B8%80%E9%97%AE%E5%A4%9A%E7%82%B9%E6%97%B6%E6%8C%89%E6%AD%A4%E6%9F%A5%EF%BC%89) · [按客户目标查程序](#%E6%8C%89%E5%AE%A2%E6%88%B7%E7%9B%AE%E6%A0%87%E6%9F%A5%E7%A8%8B%E5%BA%8F%EF%BC%88%E9%80%86%E5%90%91%E7%B4%A2%E5%BC%95%EF%BC%89) · [A　接案、时效与诉前](#A%E3%80%80%E6%8E%A5%E6%A1%88%E3%80%81%E6%97%B6%E6%95%88%E4%B8%8E%E8%AF%89%E5%89%8D) · [B　令状、送达与管辖](#B%E3%80%80%E4%BB%A4%E7%8A%B6%E3%80%81%E9%80%81%E8%BE%BE%E4%B8%8E%E7%AE%A1%E8%BE%96) · [C　诉答、追加与修订](#C%E3%80%80%E8%AF%89%E7%AD%94%E3%80%81%E8%BF%BD%E5%8A%A0%E4%B8%8E%E4%BF%AE%E8%AE%A2) · [D　审前取判与临付](#D%E3%80%80%E5%AE%A1%E5%89%8D%E5%8F%96%E5%88%A4%E4%B8%8E%E4%B8%B4%E4%BB%98) · [E　中间申请及命令](#E%E3%80%80%E4%B8%AD%E9%97%B4%E7%94%B3%E8%AF%B7%E5%8F%8A%E5%91%BD%E4%BB%A4) · [F　披露与证据](#F%E3%80%80%E6%8A%AB%E9%9C%B2%E4%B8%8E%E8%AF%81%E6%8D%AE) · [G　案管、违令与审讯](#G%E3%80%80%E6%A1%88%E7%AE%A1%E3%80%81%E8%BF%9D%E4%BB%A4%E4%B8%8E%E5%AE%A1%E8%AE%AF) · [H　禁令与财产保全](#H%E3%80%80%E7%A6%81%E4%BB%A4%E4%B8%8E%E8%B4%A2%E4%BA%A7%E4%BF%9D%E5%85%A8) · [I　和解、付款与撤诉](#I%E3%80%80%E5%92%8C%E8%A7%A3%E3%80%81%E4%BB%98%E6%AC%BE%E4%B8%8E%E6%92%A4%E8%AF%89) · [J　讼费与评税](#J%E3%80%80%E8%AE%BC%E8%B4%B9%E4%B8%8E%E8%AF%84%E7%A8%8E) · [L　执行及回收](#L%E3%80%80%E6%89%A7%E8%A1%8C%E5%8F%8A%E5%9B%9E%E6%94%B6) · [M　上诉及暂缓](#M%E3%80%80%E4%B8%8A%E8%AF%89%E5%8F%8A%E6%9A%82%E7%BC%93) · [附　往届与本届口径冲突、易错](#%E9%99%84%E3%80%80%E5%BE%80%E5%B1%8A%E4%B8%8E%E6%9C%AC%E5%B1%8A%E5%8F%A3%E5%BE%84%E5%86%B2%E7%AA%81%E3%80%81%E6%98%93%E9%94%99%E9%80%89%E8%B7%AF%EF%BC%88%E7%9F%A5%E8%AF%86%E5%8D%B7%EF%BC%89)
+**目录**：[常见组合](#常见组合一问多点时按此查) · [按客户目标查程序](#按客户目标查程序逆向索引) · [A　接案、时效与诉前](#a接案时效与诉前) · [B　令状、送达与管辖](#b令状送达与管辖) · [C　诉答、追加与修订](#c诉答追加与修订) · [D　审前取判与临付](#d审前取判与临付) · [E　中间申请及命令](#e中间申请及命令) · [F　披露与证据](#f披露与证据) · [G　案管、违令与审讯](#g案管违令与审讯) · [H　禁令与财产保全](#h禁令与财产保全) · [I　和解、付款与撤诉](#i和解付款与撤诉) · [J　讼费与评税](#j讼费与评税) · [L　执行及回收](#l执行及回收) · [M　上诉及暂缓](#m上诉及暂缓) · [附　往届与本届口径冲突、易错](#附往届与本届口径冲突易错选路知识卷)
 
 ## 按客户目标查程序（逆向索引）
 
@@ -23,106 +23,106 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 尽快追回欠款、先给对方压力 | 先发诉前信并给合理期限；对方仍不付，按金额选法院发令状；有承认或无可争辩的抗辩时走缺席判决、承认或简易判决 <small style="opacity: 0.55">〔CO01 L57 "**LBA 起草与发出**"〕〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [A5](#A5%20%E8%AF%89%E5%89%8D%E4%BF%A1%E4%B8%8E%E8%B0%83%E8%A7%A3) · [A1](#A1%20%E8%AF%89%E6%9D%83%E4%B8%8E%E6%B3%95%E9%99%A2) · [D1](#D1%20%E6%9C%AA%E8%AE%A4%E6%94%B6%E4%B8%8E%E4%B8%8D%E6%8B%9F%E6%8A%97%E8%BE%A9) · [D4](#D4%20%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E4%B8%8E%E5%88%86%E6%9C%9F) · [D6](#D6%20%E7%AE%80%E6%98%93%E5%88%A4%E5%86%B3%E5%85%A5%E5%8F%A3) |
-| 时效快到期，来不及准备 | 先发保护性令状停止时效；令状 12 个月内送达，送达时钟独立起算 <small style="opacity: 0.55">〔CO01 L311 "**保护性令状 ↔ 送达时钟独立起算**"〕</small> | [A2](#A2%20%E6%97%B6%E6%95%88%E4%B8%8E%E4%BF%9D%E6%8A%A4%E6%80%A7%E4%BB%A4%E7%8A%B6) · [B1](#B1%20%E4%BB%A4%E7%8A%B6%E6%9C%89%E6%95%88%E6%9C%9F%E4%B8%8E%E7%BB%AD%E6%9C%9F) |
-| 担心发诉前信会让对方转移资产 | 不先发信，直接考虑单方 Mareva 或专有禁制令 <small style="opacity: 0.55">〔CO01 L319 "**LBA → 保全（LG13）**"〕</small> | [H6](#H6%20Mareva%20%E5%86%BB%E7%BB%93) · [H7](#H7%20%E8%B4%A2%E4%BA%A7%E6%9D%83%E3%80%81%E6%94%B6%E6%AC%BE%E5%85%AC%E5%8F%B8%E4%B8%8E%E9%93%B6%E8%A1%8C) · [A5](#A5%20%E8%AF%89%E5%89%8D%E4%BF%A1%E4%B8%8E%E8%B0%83%E8%A7%A3) |
-| 起诉前就要拿到对方或第三方的文件 | 依 HCO s.41／s.42 申请诉前披露；第三方参与了不法行为的，考虑 Norwich Pharmacal <small style="opacity: 0.55">〔CO08 L61 "**诉前／第三方披露**"〕</small> | [F5](#F5%20%E7%AC%AC%E4%B8%89%E6%96%B9%E8%B5%84%E6%96%99) |
+| 尽快追回欠款、先给对方压力 | 先发诉前信并给合理期限；对方仍不付，按金额选法院发令状；有承认或无可争辩的抗辩时走缺席判决、承认或简易判决 <small style="opacity: 0.55">〔CO01 L57 "**LBA 起草与发出**"〕〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [A5](#a5-诉前信与调解) · [A1](#a1-诉权与法院) · [D1](#d1-未认收与不拟抗辩) · [D4](#d4-正式承认与分期) · [D6](#d6-简易判决入口) |
+| 时效快到期，来不及准备 | 先发保护性令状停止时效；令状 12 个月内送达，送达时钟独立起算 <small style="opacity: 0.55">〔CO01 L311 "**保护性令状 ↔ 送达时钟独立起算**"〕</small> | [A2](#a2-时效与保护性令状) · [B1](#b1-令状有效期与续期) |
+| 担心发诉前信会让对方转移资产 | 不先发信，直接考虑单方 Mareva 或专有禁制令 <small style="opacity: 0.55">〔CO01 L319 "**LBA → 保全（LG13）**"〕</small> | [H6](#h6-mareva-冻结) · [H7](#h7-财产权收款公司与银行) · [A5](#a5-诉前信与调解) |
+| 起诉前就要拿到对方或第三方的文件 | 依 HCO s.41／s.42 申请诉前披露；第三方参与了不法行为的，考虑 Norwich Pharmacal <small style="opacity: 0.55">〔CO08 L61 "**诉前／第三方披露**"〕</small> | [F5](#f5-第三方资料) |
 
 ### 送达与管辖
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 找不到被告，令状送不出去 | 先查册、多次到访并记录；仍不可行，依 O.65 r.4 申请替代送达；令状将过期的申请续期 <small style="opacity: 0.55">〔CO06 L1594 "原告发现拟依赖的送达有瑕疵"〕</small> | [B2](#B2%20%E5%AF%B9%E4%B8%AA%E4%BA%BA%E9%80%81%E8%BE%BE%E7%9A%84%E6%96%B9%E5%BC%8F) · [B5](#B5%20%E6%9B%BF%E4%BB%A3%E9%80%81%E8%BE%BE) · [B1](#B1%20%E4%BB%A4%E7%8A%B6%E6%9C%89%E6%95%88%E6%9C%9F%E4%B8%8E%E7%BB%AD%E6%9C%9F) |
-| 被告在境外 | 依 O.11 申请许可在境外送达，按目的地选执行途径 <small style="opacity: 0.55">〔O11 L16 "service of a writ out of the jurisdiction is permissible with the leave of the Court"〕</small> | [B6](#B6%20%E5%A2%83%E5%A4%96%E9%80%81%E8%BE%BE) |
-| 作为被告，不想在香港应讼 | 认收时表明只就管辖权抗辩，在抗辩书期限内依 O.12 r.8 申请撤销送达或搁置 <small style="opacity: 0.55">〔O12 L77 "wishes to dispute the jurisdiction of the court"〕</small> | [B7](#B7%20%E8%AE%A4%E6%94%B6%E9%80%81%E8%BE%BE%E4%B8%8E%E7%AE%A1%E8%BE%96%E6%9D%83%E5%BC%82%E8%AE%AE) |
+| 找不到被告，令状送不出去 | 先查册、多次到访并记录；仍不可行，依 O.65 r.4 申请替代送达；令状将过期的申请续期 <small style="opacity: 0.55">〔CO06 L1594 "原告发现拟依赖的送达有瑕疵"〕</small> | [B2](#b2-对个人送达的方式) · [B5](#b5-替代送达) · [B1](#b1-令状有效期与续期) |
+| 被告在境外 | 依 O.11 申请许可在境外送达，按目的地选执行途径 <small style="opacity: 0.55">〔O11 L16 "service of a writ out of the jurisdiction is permissible with the leave of the Court"〕</small> | [B6](#b6-境外送达) |
+| 作为被告，不想在香港应讼 | 认收时表明只就管辖权抗辩，在抗辩书期限内依 O.12 r.8 申请撤销送达或搁置 <small style="opacity: 0.55">〔O12 L77 "wishes to dispute the jurisdiction of the court"〕</small> | [B7](#b7-认收送达与管辖权异议) |
 
 ### 取得判决
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 被告不应讼，想尽快入判 | 核实送达有效、期限已过，按 O.13 或 O.19 申请缺席判决 <small style="opacity: 0.55">〔CO06 L1593 "原告在 Defence 逾期后入判"〕</small> | [D1](#D1%20%E6%9C%AA%E8%AE%A4%E6%94%B6%E4%B8%8E%E4%B8%8D%E6%8B%9F%E6%8A%97%E8%BE%A9) · [D2](#D2%20%E6%9C%AA%E4%BA%A4%20Defence) |
-| 被告的抗辩明显站不住 | 依 O.14 申请简易判决；被告须以誓章显示有可争辩的抗辩 <small style="opacity: 0.55">〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [D6](#D6%20%E7%AE%80%E6%98%93%E5%88%A4%E5%86%B3%E5%85%A5%E5%8F%A3) · [D7](#D7%20%E6%8A%B5%E5%BE%A1%20O.14) |
-| 审讯前先拿到部分款项 | 依 O.29 r.11 申请中期付款 <small style="opacity: 0.55">〔CO06 L1595 "原告先取得部分款项"〕〔CO13 L1478 "在最终赔偿前取得可用资金"〕</small> | [D8](#D8%20%E4%B8%AD%E6%9C%9F%E4%BB%98%E6%AC%BE) |
-| 作为被告，承认欠款但想分期 | 在抗辩期限内以 Form 16／16C 承认并提出分期 <small style="opacity: 0.55">〔CO06 L1591 "被告承认欠款并请求分期"〕</small> | [D4](#D4%20%E6%AD%A3%E5%BC%8F%E6%89%BF%E8%AE%A4%E4%B8%8E%E5%88%86%E6%9C%9F) |
-| 作为被告，想撤销已入的缺席判决 | 先核送达：不规则的作为权利撤销；规则取得的，须解释未应诉并显示有理据的抗辩 <small style="opacity: 0.55">〔CO06 L1592 "被告撤销已入缺席判决"〕</small> | [D3](#D3%20%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3) · [B9](#B9%20%E9%80%81%E8%BE%BE%E4%B8%8D%E5%BD%93%E7%9A%84%E5%90%8E%E6%9E%9C) |
-| 作为被告，想保住审讯机会、反对简易判决 | 按排期提交反对誓章，以同期文件和具体争议显示真诚抗辩；条件过高时提出无力缴付的证据 <small style="opacity: 0.55">〔CO06 L1590 "被告保住实体审讯机会"〕〔CO06 L1596 "被告反对过高的 conditional leave 条件"〕</small> | [D7](#D7%20%E6%8A%B5%E5%BE%A1%20O.14) · [D10](#D10%20%E8%AF%89%E7%8A%B6%E6%9C%AC%E8%BA%AB%E6%AE%8B%E7%BC%BA%E4%B8%8E%E6%9C%89%E6%9D%A1%E4%BB%B6%E8%AE%B8%E5%8F%AF) |
+| 被告不应讼，想尽快入判 | 核实送达有效、期限已过，按 O.13 或 O.19 申请缺席判决 <small style="opacity: 0.55">〔CO06 L1593 "原告在 Defence 逾期后入判"〕</small> | [D1](#d1-未认收与不拟抗辩) · [D2](#d2-未交-defence) |
+| 被告的抗辩明显站不住 | 依 O.14 申请简易判决；被告须以誓章显示有可争辩的抗辩 <small style="opacity: 0.55">〔CO06 L1589 "原告尽快取得可执行判决"〕</small> | [D6](#d6-简易判决入口) · [D7](#d7-抵御-o14) |
+| 审讯前先拿到部分款项 | 依 O.29 r.11 申请中期付款 <small style="opacity: 0.55">〔CO06 L1595 "原告先取得部分款项"〕〔CO13 L1478 "在最终赔偿前取得可用资金"〕</small> | [D8](#d8-中期付款) |
+| 作为被告，承认欠款但想分期 | 在抗辩期限内以 Form 16／16C 承认并提出分期 <small style="opacity: 0.55">〔CO06 L1591 "被告承认欠款并请求分期"〕</small> | [D4](#d4-正式承认与分期) |
+| 作为被告，想撤销已入的缺席判决 | 先核送达：不规则的作为权利撤销；规则取得的，须解释未应诉并显示有理据的抗辩 <small style="opacity: 0.55">〔CO06 L1592 "被告撤销已入缺席判决"〕</small> | [D3](#d3-撤销缺席判决) · [B9](#b9-送达不当的后果) |
+| 作为被告，想保住审讯机会、反对简易判决 | 按排期提交反对誓章，以同期文件和具体争议显示真诚抗辩；条件过高时提出无力缴付的证据 <small style="opacity: 0.55">〔CO06 L1590 "被告保住实体审讯机会"〕〔CO06 L1596 "被告反对过高的 conditional leave 条件"〕</small> | [D7](#d7-抵御-o14) · [D10](#d10-诉状本身残缺与有条件许可) |
 
 ### 诉答阶段
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 被告要抵减原告的获判金额 | 以 set-off 抗辩（O.18 r.17） <small style="opacity: 0.55">〔CO04 L1640 "抵减P获判金额"〕</small> | [C3](#C3%20%E6%8A%B5%E9%94%80%E4%B8%8E%E5%8F%8D%E7%94%B3%E7%B4%A2) |
-| 被告要原告付回款项 | 在抗辩书中加入反申索（O.15 r.2） <small style="opacity: 0.55">〔CO04 L1641 "收回未付price"〕</small> | [C3](#C3%20%E6%8A%B5%E9%94%80%E4%B8%8E%E5%8F%8D%E7%94%B3%E7%B4%A2) |
-| 被告要第三人承担责任 | 发第三方通知（O.16 r.1），抗辩书送达后须许可 <small style="opacity: 0.55">〔CO04 L1642 "向supplier追偿"〕</small> | [C4](#C4%20%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%8E%E5%88%86%E6%8B%85) · [C10](#C10%20%E7%AC%AC%E4%B8%89%E6%96%B9%E9%80%9A%E7%9F%A5%E5%90%8E%E7%9A%84%E7%A8%8B%E5%BA%8F) |
-| 己方诉状要改 | 按 O.20 修改；涉及时效届满的新诉因另核条件 <small style="opacity: 0.55">〔O20 L17 "the plaintiff may, without the leave of the Court , amend the writ once"〕</small> | [C6](#C6%20%E4%BF%AE%E6%94%B9%E4%B8%8E%E8%BF%87%E6%97%B6%E6%95%88) · [C8](#C8%20%E6%94%B9%E4%BB%A4%E7%8A%B6%E4%B8%8E%E6%94%B9%E8%AE%A4%E6%94%B6) |
-| 对方诉状含糊或不成立 | 先要求详情；仍不成立的申请剔除（O.18 r.19） <small style="opacity: 0.55">〔O18 L240 "it discloses no reasonable cause of action or defence"〕</small> | [C5](#C5%20%E8%AF%A6%E6%83%85%E4%B8%8E%E5%89%94%E9%99%A4) · [C7](#C7%20%E5%89%94%E9%99%A4%E4%B8%8E%E6%BB%A5%E7%94%A8) |
+| 被告要抵减原告的获判金额 | 以 set-off 抗辩（O.18 r.17） <small style="opacity: 0.55">〔CO04 L1640 "抵减P获判金额"〕</small> | [C3](#c3-抵销与反申索) |
+| 被告要原告付回款项 | 在抗辩书中加入反申索（O.15 r.2） <small style="opacity: 0.55">〔CO04 L1641 "收回未付price"〕</small> | [C3](#c3-抵销与反申索) |
+| 被告要第三人承担责任 | 发第三方通知（O.16 r.1），抗辩书送达后须许可 <small style="opacity: 0.55">〔CO04 L1642 "向supplier追偿"〕</small> | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| 己方诉状要改 | 按 O.20 修改；涉及时效届满的新诉因另核条件 <small style="opacity: 0.55">〔O20 L17 "the plaintiff may, without the leave of the Court , amend the writ once"〕</small> | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
+| 对方诉状含糊或不成立 | 先要求详情；仍不成立的申请剔除（O.18 r.19） <small style="opacity: 0.55">〔O18 L240 "it discloses no reasonable cause of action or defence"〕</small> | [C5](#c5-详情与剔除) · [C7](#c7-剔除与滥用) |
 
 ### 证据与披露
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 拿到对方漏列的文件 | 先发函要求，再以传票及誓章依 O.24 r.7 申请特定披露 <small style="opacity: 0.55">〔CO08 L59 "**补强路径**"〕</small> | [F4](#F4%20%E7%89%B9%E5%AE%9A%E6%8A%AB%E9%9C%B2) · [F9](#F9%20%E6%B8%85%E5%8D%95%E4%B8%8D%E5%85%A8%E4%B8%8E%E5%AE%A3%E8%AA%93%E6%A0%B8%E5%AE%9E) |
-| 不让对方看到己方的某些文件 | 判断是否属法律意见特权、诉讼特权或 WP；保密本身不是特权 <small style="opacity: 0.55">〔CO08 L57 "**异议与特权**"〕</small> | [F0](#F0%20%E5%85%88%E8%AE%A4%E6%96%87%E4%BB%B6%E7%B1%BB%E5%9E%8B%EF%BC%88%E6%8A%AB%E9%9C%B2%E9%A2%98%E5%85%A5%E5%8F%A3%EF%BC%89) · [F2](#F2%20%E4%BF%9D%E5%AF%86%E4%B8%8E%E6%B3%95%E5%BE%8B%E7%89%B9%E6%9D%83) |
-| 对方一份关键文件可能是伪造的 | 查阅后 21 日内依 O.27 r.4 发通知要求证明真确性 <small style="opacity: 0.55">〔CO08 L58 "**查阅与真实性**"〕</small> | [F11](#F11%20%E4%BA%89%E8%AE%AE%E6%96%87%E4%BB%B6%E7%9C%9F%E4%BC%AA) |
-| 让不愿作证的证人出庭 | 先联络取证人陈述；不愿意的发 subpoena；地址不明的以质问或特定披露取得 <small style="opacity: 0.55">〔O38 L211 "Form and issue of writ of subpoena"〕</small> | [F10](#F10%20%E8%AF%81%E4%BA%BA%E4%B8%8D%E6%84%BF%E4%BD%9C%E8%AF%81) · [F6](#F6%20%E8%B4%A8%E9%97%AE%E4%B8%8E%E4%B8%8D%E9%81%B5%E4%BB%8E) |
-| 需要专家证据 | 先取得法院许可；考虑单一联合专家 <small style="opacity: 0.55">〔CO08 L64 "**专家证据（O.38 rr.35–38、r.4、r.4A）**"〕</small> | [F8](#F8%20%E4%B8%93%E5%AE%B6%E4%B8%8E%E7%AC%AC%E4%BA%8C%E6%84%8F%E8%A7%81) |
-| 想把对方披露的文件用于别的程序 | 受 implied undertaking 约束，须先取得许可 <small style="opacity: 0.55">〔CO08 L60 "**implied undertaking**"〕</small> | [F3](#F3%20%E6%A3%80%E8%A7%86%E3%80%81%E7%9C%9F%E5%AE%9E%E6%80%A7%E5%8F%8A%E4%BD%BF%E7%94%A8) |
+| 拿到对方漏列的文件 | 先发函要求，再以传票及誓章依 O.24 r.7 申请特定披露 <small style="opacity: 0.55">〔CO08 L59 "**补强路径**"〕</small> | [F4](#f4-特定披露) · [F9](#f9-清单不全与宣誓核实) |
+| 不让对方看到己方的某些文件 | 判断是否属法律意见特权、诉讼特权或 WP；保密本身不是特权 <small style="opacity: 0.55">〔CO08 L57 "**异议与特权**"〕</small> | [F0](#f0-先认文件类型披露题入口) · [F2](#f2-保密与法律特权) |
+| 对方一份关键文件可能是伪造的 | 查阅后 21 日内依 O.27 r.4 发通知要求证明真确性 <small style="opacity: 0.55">〔CO08 L58 "**查阅与真实性**"〕</small> | [F11](#f11-争议文件真伪) |
+| 让不愿作证的证人出庭 | 先联络取证人陈述；不愿意的发 subpoena；地址不明的以质问或特定披露取得 <small style="opacity: 0.55">〔O38 L211 "Form and issue of writ of subpoena"〕</small> | [F10](#f10-证人不愿作证) · [F6](#f6-质问与不遵从) |
+| 需要专家证据 | 先取得法院许可；考虑单一联合专家 <small style="opacity: 0.55">〔CO08 L64 "**专家证据（O.38 rr.35–38、r.4、r.4A）**"〕</small> | [F8](#f8-专家与第二意见) |
+| 想把对方披露的文件用于别的程序 | 受 implied undertaking 约束，须先取得许可 <small style="opacity: 0.55">〔CO08 L60 "**implied undertaking**"〕</small> | [F3](#f3-检视真实性及使用) |
 
 ### 案件管理与审讯
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 己方来不及在期限内完成某步骤 | 先协商书面延期（适用 O.3 r.5(3) 的）；里程碑日期须向法院申请 <small style="opacity: 0.55">〔CO11 L57 "**发现会迟延，先核延期路径。**"〕</small> | [G3](#G3%20%E6%99%AE%E9%80%9A%E5%BB%B6%E6%9C%9F%E4%B8%8E%E9%87%8C%E7%A8%8B%E7%A2%91) |
-| 对方一再拖延不遵从指示 | 申请 unless order；对方违反后制裁自动生效 <small style="opacity: 0.55">〔CO11 L58 "**违令后先核实际制裁。**"〕</small> | [G4](#G4%20Unless%20order%20%E4%B8%8E%E5%AE%BD%E5%85%8D) |
-| 己方违反了 unless order | 在 14 日内以传票及誓章申请宽免 <small style="opacity: 0.55">〔TLG11 L683 "be made within 14 days of the failure"〕</small> | [G4](#G4%20Unless%20order%20%E4%B8%8E%E5%AE%BD%E5%85%8D) |
-| 原告不推动案件 | 被告可自行申请案件管理指示 <small style="opacity: 0.55">〔CO11 L362 "**原告不推动，被告可申请。**"〕</small> | [G1](#G1%20%E8%AF%89%E7%AD%94%E5%85%B3%E9%97%AD%E8%87%B3%20CMS) |
+| 己方来不及在期限内完成某步骤 | 先协商书面延期（适用 O.3 r.5(3) 的）；里程碑日期须向法院申请 <small style="opacity: 0.55">〔CO11 L57 "**发现会迟延，先核延期路径。**"〕</small> | [G3](#g3-普通延期与里程碑) |
+| 对方一再拖延不遵从指示 | 申请 unless order；对方违反后制裁自动生效 <small style="opacity: 0.55">〔CO11 L58 "**违令后先核实际制裁。**"〕</small> | [G4](#g4-unless-order-与宽免) |
+| 己方违反了 unless order | 在 14 日内以传票及誓章申请宽免 <small style="opacity: 0.55">〔TLG11 L683 "be made within 14 days of the failure"〕</small> | [G4](#g4-unless-order-与宽免) |
+| 原告不推动案件 | 被告可自行申请案件管理指示 <small style="opacity: 0.55">〔CO11 L362 "**原告不推动，被告可申请。**"〕</small> | [G1](#g1-诉答关闭至-cms) |
 
 ### 临时救济
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 防止对方转移资产 | 单方申请 Mareva 冻结令；可追踪特定款项的另求专有禁制令；命令送达持有资产的银行 <small style="opacity: 0.55">〔CO13 L1474 "判后仍有资产可供执行"〕</small> | [H6](#H6%20Mareva%20%E5%86%BB%E7%BB%93) · [H7](#H7%20%E8%B4%A2%E4%BA%A7%E6%9D%83%E3%80%81%E6%94%B6%E6%AC%BE%E5%85%AC%E5%8F%B8%E4%B8%8E%E9%93%B6%E8%A1%8C) · [H8](#H8%20%E4%BB%A4%E5%90%8E%E8%BD%AC%E8%B4%A6%E4%B8%8E%E8%97%90%E8%A7%86) |
-| 防止对方销毁证据 | 申请 preservation、delivery up 或 search order <small style="opacity: 0.55">〔CO13 L1475 "关键证据在审讯前仍可取得"〕</small> | [H9](#H9%20Search%20order%20%E4%B8%8E%E4%BF%9D%E5%85%A8) |
-| 客户不想在誓章里提不利或难为情的事实 | 不可以：单方申请须全面坦白披露，隐瞒重要事实可致撤令 <small style="opacity: 0.55">〔CO13 L579 "**核心义务。**"〕</small> | [H4](#H4%20%E5%85%85%E5%88%86%E6%8A%AB%E9%9C%B2%E4%B8%8E%E6%92%A4%E4%BB%A4) |
-| 作为被告，被冻结后想在银行接获通知前动用款项 | 不可以：命令一经宣告即生效，协助违令者可构成藐视 <small style="opacity: 0.55">〔CO13 L762 "**命令何时生效：**"〕</small> | [H8](#H8%20%E4%BB%A4%E5%90%8E%E8%BD%AC%E8%B4%A6%E4%B8%8E%E8%97%90%E8%A7%86) |
-| 要求对方停止某行为 | 申请禁止性临时禁令；要求对方作出某行为的另核强制令门槛 <small style="opacity: 0.55">〔TLG13 L113 "The duration of an ex parte injunction is normally"〕</small> | [H1](#H1%20%E7%A6%81%E6%AD%A2%E6%80%A7%E4%B8%B4%E6%97%B6%E7%A6%81%E4%BB%A4) · [H2](#H2%20%E5%BC%BA%E5%88%B6%E4%BB%A4%E4%B8%8E%E5%AE%9E%E8%B4%A8%E7%BB%88%E5%B1%80) |
-| 作为被告，被冻结后要恢复必要开支 | 申请变更或撤销命令、放宽生活及营业费用例外，或要求加强担保 <small style="opacity: 0.55">〔CO13 L1477 "被告恢复必要支出或免受过宽限制"〕</small> | [H10](#H10%20%E5%86%BB%E7%BB%93%E8%A7%A3%E9%99%A4%E5%8F%8A%E5%88%A4%E5%90%8E%E8%BF%BD%E6%94%B6) · [H4](#H4%20%E5%85%85%E5%88%86%E6%8A%AB%E9%9C%B2%E4%B8%8E%E6%92%A4%E4%BB%A4) · [H5](#H5%20%E8%B5%94%E5%81%BF%E6%89%BF%E8%AF%BA%E4%B8%8E%E5%BC%BA%E5%8C%96) |
-| 作为被告，担心赢了也收不回讼费 | 申请讼费担保（O.23 r.1、Cap. 622 s.905） <small style="opacity: 0.55">〔CO07 L846 "讼费担保 O.23 / s.905"〕〔CO13 L1479 "保留可追回的讼费"〕</small> | [E2](#E2%20%E8%AE%BC%E8%B4%B9%E6%8B%85%E4%BF%9D) |
-| 作为原告，对方要求巨额讼费担保 | 以资金困难由被告行为造成、命令会扼杀真实申索等理由反对 <small style="opacity: 0.55">〔CO07 L847 "阻击讼费担保抗辩"〕</small> | [E2](#E2%20%E8%AE%BC%E8%B4%B9%E6%8B%85%E4%BF%9D) |
+| 防止对方转移资产 | 单方申请 Mareva 冻结令；可追踪特定款项的另求专有禁制令；命令送达持有资产的银行 <small style="opacity: 0.55">〔CO13 L1474 "判后仍有资产可供执行"〕</small> | [H6](#h6-mareva-冻结) · [H7](#h7-财产权收款公司与银行) · [H8](#h8-令后转账与藐视) |
+| 防止对方销毁证据 | 申请 preservation、delivery up 或 search order <small style="opacity: 0.55">〔CO13 L1475 "关键证据在审讯前仍可取得"〕</small> | [H9](#h9-search-order-与保全) |
+| 客户不想在誓章里提不利或难为情的事实 | 不可以：单方申请须全面坦白披露，隐瞒重要事实可致撤令 <small style="opacity: 0.55">〔CO13 L579 "**核心义务。**"〕</small> | [H4](#h4-充分披露与撤令) |
+| 作为被告，被冻结后想在银行接获通知前动用款项 | 不可以：命令一经宣告即生效，协助违令者可构成藐视 <small style="opacity: 0.55">〔CO13 L762 "**命令何时生效：**"〕</small> | [H8](#h8-令后转账与藐视) |
+| 要求对方停止某行为 | 申请禁止性临时禁令；要求对方作出某行为的另核强制令门槛 <small style="opacity: 0.55">〔TLG13 L113 "The duration of an ex parte injunction is normally"〕</small> | [H1](#h1-禁止性临时禁令) · [H2](#h2-强制令与实质终局) |
+| 作为被告，被冻结后要恢复必要开支 | 申请变更或撤销命令、放宽生活及营业费用例外，或要求加强担保 <small style="opacity: 0.55">〔CO13 L1477 "被告恢复必要支出或免受过宽限制"〕</small> | [H10](#h10-冻结解除及判后追收) · [H4](#h4-充分披露与撤令) · [H5](#h5-赔偿承诺与强化) |
+| 作为被告，担心赢了也收不回讼费 | 申请讼费担保（O.23 r.1、Cap. 622 s.905） <small style="opacity: 0.55">〔CO07 L846 "讼费担保 O.23 / s.905"〕〔CO13 L1479 "保留可追回的讼费"〕</small> | [E2](#e2-讼费担保) |
+| 作为原告，对方要求巨额讼费担保 | 以资金困难由被告行为造成、命令会扼杀真实申索等理由反对 <small style="opacity: 0.55">〔CO07 L847 "阻击讼费担保抗辩"〕</small> | [E2](#e2-讼费担保) |
 
 ### 和解
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 <small style="opacity: 0.55">〔CO14 L960 "**不愿和解时用 sanctioned payment。**"〕</small> | [I2](#I2%20%E6%AD%A3%E5%BC%8F%E8%A6%81%E7%BA%A6%E4%B8%8E%E4%BB%98%E6%AC%BE) · [I5](#I5%20%E5%8E%9F%E5%91%8A%E8%A6%81%E7%BA%A6%E4%B8%8E%E5%B9%B3%E5%B1%80) · [I8](#I8%20%E8%BF%9E%E7%BB%AD%E6%8A%A5%E4%BB%B7%E8%AE%A1%E7%AE%97) |
-| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 <small style="opacity: 0.55">〔CO14 L963 "**drop hands 只能用 Calderbank 信。**"〕</small> | [I6](#I6%20Calderbank%20%E4%B8%8E%E6%AD%A3%E5%BC%8F%E5%88%B6%E5%BA%A6) · [I7](#I7%20%E6%92%A4%E8%AF%89%E4%B8%8E%E9%87%8D%E8%AF%89) |
-| 和解分期付款，要保密且违约即可执行 | 以 Tomlin Order 结案，不用一般终止通知 <small style="opacity: 0.55">〔CO07 L849 "汤姆林命令（Tomlin Order）"〕</small> | [E3](#E3%20%E5%91%BD%E4%BB%A4%E3%80%81%E5%92%8C%E8%A7%A3%E5%8F%8A%E6%89%A7%E8%A1%8C%E6%8E%AA%E8%BE%9E) · [I1](#I1%20%E5%92%8C%E8%A7%A3%E9%80%9A%E4%BF%A1) |
-| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 <small style="opacity: 0.55">〔CO14 L959 "**接受付款后要取款。**"〕</small> | [I3](#I3%20%E6%8E%A5%E5%8F%97%E3%80%81%E6%92%A4%E5%9B%9E%E5%8F%8A%E6%8F%90%E6%AC%BE) |
+| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 <small style="opacity: 0.55">〔CO14 L960 "**不愿和解时用 sanctioned payment。**"〕</small> | [I2](#i2-正式要约与付款) · [I5](#i5-原告要约与平局) · [I8](#i8-连续报价计算) |
+| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 <small style="opacity: 0.55">〔CO14 L963 "**drop hands 只能用 Calderbank 信。**"〕</small> | [I6](#i6-calderbank-与正式制度) · [I7](#i7-撤诉与重诉) |
+| 和解分期付款，要保密且违约即可执行 | 以 Tomlin Order 结案，不用一般终止通知 <small style="opacity: 0.55">〔CO07 L849 "汤姆林命令（Tomlin Order）"〕</small> | [E3](#e3-命令和解及执行措辞) · [I1](#i1-和解通信) |
+| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 <small style="opacity: 0.55">〔CO14 L959 "**接受付款后要取款。**"〕</small> | [I3](#i3-接受撤回及提款) |
 
 ### 讼费
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 中间申请胜诉后尽快拿到讼费 | 当庭申请即时评估并限期支付 <small style="opacity: 0.55">〔CO17 L410 "**取代旧总额评估**"〕〔CO17 L416 "**往届讲评：不当庭申请就要等到整案结束。**"〕</small> | [J3](#J3%20%E8%AE%BC%E8%B4%B9%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%8D%B3%E6%97%B6%E8%AF%84%E5%AE%9A) · [J7](#J7%20%E8%B4%B9%E7%94%A8%E8%8E%B7%E5%88%A4%E3%80%81%E8%AF%84%E5%AE%9A%E4%B8%8E%E6%94%AF%E4%BB%98) |
-| 对讼费单金额有异议 | 正式评税并按期提出反对；可作评税要约 <small style="opacity: 0.55">〔CO17 L118 "4. 金额怎样定"〕</small> | [J4](#J4%20%E6%AD%A3%E5%BC%8F%E8%AF%84%E7%A8%8E%E4%B8%8E%E5%A4%8D%E6%A0%B8) · [J5](#J5%20%E8%AF%84%E7%A8%8E%E8%A6%81%E7%BA%A6%E4%B8%8E%E5%87%80%E9%A2%9D) |
+| 中间申请胜诉后尽快拿到讼费 | 当庭申请即时评估并限期支付 <small style="opacity: 0.55">〔CO17 L410 "**取代旧总额评估**"〕〔CO17 L416 "**往届讲评：不当庭申请就要等到整案结束。**"〕</small> | [J3](#j3-讼费基础及即时评定) · [J7](#j7-费用获判评定与支付) |
+| 对讼费单金额有异议 | 正式评税并按期提出反对；可作评税要约 <small style="opacity: 0.55">〔CO17 L118 "4. 金额怎样定"〕</small> | [J4](#j4-正式评税与复核) · [J5](#j5-评税要约与净额) |
 
 ### 执行
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 不知道债务人有什么财产 | 先依 O.48／O.49B 问询 <small style="opacity: 0.55">〔O48 L16 "the judgment debtor"〕</small> | [L1](#L1%20%E5%88%A4%E5%90%8E%E8%B5%84%E4%BA%A7%E4%B8%8E%E9%97%AE%E8%AF%A2) |
-| 债务人有银行存款 | garnishee 命令（透支、联名户口不可） <small style="opacity: 0.55">〔CO18 L310 "债务人在香港的储蓄或往来户口"〕</small> | [L3](#L3%20%E9%93%B6%E8%A1%8C%E6%89%A3%E5%80%BA) |
-| 债务人有物业或股份 | charging order，再申请出售 <small style="opacity: 0.55">〔CO18 L313 "债务人的物业、证券、法院存款"〕</small> | [L4](#L4%20%E6%8A%BC%E8%AE%B0%E4%B8%8E%E5%87%BA%E5%94%AE) |
-| 债务人有货物或车辆 | fi fa 扣押 <small style="opacity: 0.55">〔CO18 L309 "债务人办公室、仓库内的货物"〕〔CO18 L314 "车辆等动产"〕</small> | [L2](#L2%20%E6%89%A3%E6%8A%BC%E5%8A%A8%E4%BA%A7) |
-| 想执行公司董事或债务人配偶的财产 | 不可以执行他人名下的财产，判决只针对债务人本人；但债务人与配偶联权共有的物业，可就债务人的权益申请押记令（先查净值、是否已签出售协议、配偶是否已申请附属济助） <small style="opacity: 0.55">〔CO18 L315 "公司董事或股东个人的财产"〕〔CO18 L316 "债务人配偶的财产"〕</small> | [L5](#L5%20%E6%94%B6%E6%AC%BE%E7%AD%96%E7%95%A5%E4%B8%8E%E7%AB%9E%E5%90%88) · [L4](#L4%20%E6%8A%BC%E8%AE%B0%E4%B8%8E%E5%87%BA%E5%94%AE) |
+| 不知道债务人有什么财产 | 先依 O.48／O.49B 问询 <small style="opacity: 0.55">〔O48 L16 "the judgment debtor"〕</small> | [L1](#l1-判后资产与问询) |
+| 债务人有银行存款 | garnishee 命令（透支、联名户口不可） <small style="opacity: 0.55">〔CO18 L310 "债务人在香港的储蓄或往来户口"〕</small> | [L3](#l3-银行扣债) |
+| 债务人有物业或股份 | charging order，再申请出售 <small style="opacity: 0.55">〔CO18 L313 "债务人的物业、证券、法院存款"〕</small> | [L4](#l4-押记与出售) |
+| 债务人有货物或车辆 | fi fa 扣押 <small style="opacity: 0.55">〔CO18 L309 "债务人办公室、仓库内的货物"〕〔CO18 L314 "车辆等动产"〕</small> | [L2](#l2-扣押动产) |
+| 想执行公司董事或债务人配偶的财产 | 不可以执行他人名下的财产，判决只针对债务人本人；但债务人与配偶联权共有的物业，可就债务人的权益申请押记令（先查净值、是否已签出售协议、配偶是否已申请附属济助） <small style="opacity: 0.55">〔CO18 L315 "公司董事或股东个人的财产"〕〔CO18 L316 "债务人配偶的财产"〕</small> | [L5](#l5-收款策略与竞合) · [L4](#l4-押记与出售) |
 
 ### 上诉
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 推翻聆案官的决定 | 向法官上诉；注意期限与新证据限制 <small style="opacity: 0.55">〔RDC58 L20 "the notice must be issued within 14 days after the judgment, order or decision"〕</small> | [M1](#M1%20%E8%81%86%E6%A1%88%E5%AE%98%E4%B8%8A%E8%AF%89) · [M4](#M4%20%E6%96%B0%E8%AF%81%E6%8D%AE%E4%B8%8E%E6%96%B0%E8%AE%BA%E7%82%B9) |
-| 上诉期间暂停执行判决 | 申请 stay，须证明有特别理由 <small style="opacity: 0.55">〔CO19 L105 "5. 暂缓执行"〕</small> | [M5](#M5%20Stay%20%E4%B8%8E%E9%80%BE%E6%9C%9F) |
-| 上诉已逾期 | 申请延期并交代延误理由 <small style="opacity: 0.55">〔CO19 L807 "**逾期上诉要交代延误理由。**"〕</small> | [M5](#M5%20Stay%20%E4%B8%8E%E9%80%BE%E6%9C%9F) |
+| 推翻聆案官的决定 | 向法官上诉；注意期限与新证据限制 <small style="opacity: 0.55">〔RDC58 L20 "the notice must be issued within 14 days after the judgment, order or decision"〕</small> | [M1](#m1-聆案官上诉) · [M4](#m4-新证据与新论点) |
+| 上诉期间暂停执行判决 | 申请 stay，须证明有特别理由 <small style="opacity: 0.55">〔CO19 L105 "5. 暂缓执行"〕</small> | [M5](#m5-stay-与逾期) |
+| 上诉已逾期 | 申请延期并交代延误理由 <small style="opacity: 0.55">〔CO19 L807 "**逾期上诉要交代延误理由。**"〕</small> | [M5](#m5-stay-与逾期) |
 
 ## 常见组合（一问多点时按此查）
 
@@ -130,14 +130,14 @@ EX02-K 模板
 
 | 组合 | 查阅次序 | 子题 | 往届例 |
 | --- | --- | --- | --- |
-| 制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词 | H10 → B8；Master 算日方法第 2、4、5 步 | [H10](#H10%20%E5%86%BB%E7%BB%93%E8%A7%A3%E9%99%A4%E5%8F%8A%E5%88%A4%E5%90%8E%E8%BF%BD%E6%94%B6) · [B8](#B8%20%E6%9C%9F%E9%99%90%E8%AE%A1%E7%AE%97) | 2024-01 Q3(b) |
-| 制度＋期限：送达是否有效，再算认收与缺席判决日期 | B2／B3／B4 → B8 → D1 | [B4](#B4%20%E6%8E%A8%E5%AE%9A%E9%80%81%E8%BE%BE%E6%97%A5%E4%B8%8E%E5%8F%8D%E8%AF%81) · [B8](#B8%20%E6%9C%9F%E9%99%90%E8%AE%A1%E7%AE%97) · [D1](#D1%20%E6%9C%AA%E8%AE%A4%E6%94%B6%E4%B8%8E%E4%B8%8D%E6%8B%9F%E6%8A%97%E8%BE%A9) | 2025-08 Q1(b) |
-| 制度＋期限：诉答各期限与诉答关闭 | C1 → B8；Master「Defence」「诉答关闭」行 | [C1](#C1%20%E8%AF%89%E7%AD%94%E6%9C%9F%E9%99%90%E4%B8%8E%E5%85%B3%E9%97%AD) · [B8](#B8%20%E6%9C%9F%E9%99%90%E8%AE%A1%E7%AE%97) | 2023-07 Q4(a) |
-| 先后程序：误认责任、unless 已过、想争责任又想和解 | D9 → G4 → I2 | [D9](#D9%20%E8%AE%A4%E8%B4%A3%E3%80%81%E5%A4%B1%E6%9D%83%E4%B8%8E%E9%87%8D%E6%96%B0%E6%8A%A5%E4%BB%B7) · [G4](#G4%20Unless%20order%20%E4%B8%8E%E5%AE%BD%E5%85%8D) · [I2](#I2%20%E6%AD%A3%E5%BC%8F%E8%A6%81%E7%BA%A6%E4%B8%8E%E4%BB%98%E6%AC%BE) | 2023-07 Q5(b) |
-| 制度＋讼费：逾期接受付款后的讼费与利息命令 | I3 → I4 → J3 | [I3](#I3%20%E6%8E%A5%E5%8F%97%E3%80%81%E6%92%A4%E5%9B%9E%E5%8F%8A%E6%8F%90%E6%AC%BE) · [I4](#I4%20%E8%A2%AB%E5%91%8A%E4%BB%98%E6%AC%BE%E4%B8%8E%E5%88%A4%E5%86%B3) · [J3](#J3%20%E8%AE%BC%E8%B4%B9%E5%9F%BA%E7%A1%80%E5%8F%8A%E5%8D%B3%E6%97%B6%E8%AF%84%E5%AE%9A) | 2023-07 Q4(c) |
-| 制度＋补充资料：能否执行联权共有、已按揭的物业 | L4（题型 4 第 5 段） | [L4](#L4%20%E6%8A%BC%E8%AE%B0%E4%B8%8E%E5%87%BA%E5%94%AE) | 2024-01 Q4(d) |
-| 制度＋文件：Mareva 申请须披露什么、命令送达谁 | H4 → H6 → H8 | [H4](#H4%20%E5%85%85%E5%88%86%E6%8A%AB%E9%9C%B2%E4%B8%8E%E6%92%A4%E4%BB%A4) · [H6](#H6%20Mareva%20%E5%86%BB%E7%BB%93) · [H8](#H8%20%E4%BB%A4%E5%90%8E%E8%BD%AC%E8%B4%A6%E4%B8%8E%E8%97%90%E8%A7%86) | 2025-08 Q3 |
-| 制度＋期限：上诉许可与上诉通知的各个时钟 | M1／M2 → M9 → B8 | [M1](#M1%20%E8%81%86%E6%A1%88%E5%AE%98%E4%B8%8A%E8%AF%89) · [M9](#M9%20%E8%AE%B8%E5%8F%AF%E4%B9%8B%E5%90%8E%E7%9A%84%E4%B8%8A%E8%AF%89%E7%A8%8B%E5%BA%8F) · [B8](#B8%20%E6%9C%9F%E9%99%90%E8%AE%A1%E7%AE%97) | 2025-08 Q4 |
+| 制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词 | H10 → B8；Master 算日方法第 2、4、5 步 | [H10](#h10-冻结解除及判后追收) · [B8](#b8-期限计算) | 2024-01 Q3(b) |
+| 制度＋期限：送达是否有效，再算认收与缺席判决日期 | B2／B3／B4 → B8 → D1 | [B4](#b4-推定送达日与反证) · [B8](#b8-期限计算) · [D1](#d1-未认收与不拟抗辩) | 2025-08 Q1(b) |
+| 制度＋期限：诉答各期限与诉答关闭 | C1 → B8；Master「Defence」「诉答关闭」行 | [C1](#c1-诉答期限与关闭) · [B8](#b8-期限计算) | 2023-07 Q4(a) |
+| 先后程序：误认责任、unless 已过、想争责任又想和解 | D9 → G4 → I2 | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [I2](#i2-正式要约与付款) | 2023-07 Q5(b) |
+| 制度＋讼费：逾期接受付款后的讼费与利息命令 | I3 → I4 → J3 | [I3](#i3-接受撤回及提款) · [I4](#i4-被告付款与判决) · [J3](#j3-讼费基础及即时评定) | 2023-07 Q4(c) |
+| 制度＋补充资料：能否执行联权共有、已按揭的物业 | L4（题型 4 第 5 段） | [L4](#l4-押记与出售) | 2024-01 Q4(d) |
+| 制度＋文件：Mareva 申请须披露什么、命令送达谁 | H4 → H6 → H8 | [H4](#h4-充分披露与撤令) · [H6](#h6-mareva-冻结) · [H8](#h8-令后转账与藐视) | 2025-08 Q3 |
+| 制度＋期限：上诉许可与上诉通知的各个时钟 | M1／M2 → M9 → B8 | [M1](#m1-聆案官上诉) · [M9](#m9-许可之后的上诉程序) · [B8](#b8-期限计算) | 2025-08 Q4 |
 
 ## A　接案、时效与诉前
 
@@ -5541,20 +5541,20 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 
 | 对照 | 本届怎样写 | 对应 |
 | --- | --- | --- |
-| 押后聆讯指示中的日期规则号 | 往届 2024-01 Q3(b) 评分表把「from today 起 21 日」的依据写作 O.3 r.2(3)，「5 clear days」写作 O.3 r.2(4)。现行 RHC O.3 r.2(2) 才是「after or from a specified date」，r.2(3) 是「before a specified date」。写 O.3 r.2(2)，并说明 5 clear days 依 r.2(4)、r.2(5) 排除周六及公众假期。日期结论与评分表一致：26 January 2024、18 March 2024。 <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified period after or from"〕往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕</small> | [H10](#H10%20%E5%86%BB%E7%BB%93%E8%A7%A3%E9%99%A4%E5%8F%8A%E5%88%A4%E5%90%8E%E8%BF%BD%E6%94%B6) · [B8](#B8%20%E6%9C%9F%E9%99%90%E8%AE%A1%E7%AE%97) |
-| 自然人邮寄和公司注册处 | 往届 2025-08 Q1(b) 给 6 月 20 日。按本届自然人挂号送达规则由 6 月 2 日加七日，AOS 期末为周日。登记处次日重开，确认未认收后最早 24 日入判。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔O12 L60–L65 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O3 L45–L56 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L1597–L1601 "「2025 Aug Q1b：挂号信寄给自然人后，推定送达日与最早可申"〕</small> | [B9](#B9%20%E9%80%81%E8%BE%BE%E4%B8%8D%E5%BD%93%E7%9A%84%E5%90%8E%E6%9E%9C) · [B3](#B3%20%E5%AF%B9%E5%85%AC%E5%8F%B8%E3%80%81%E5%90%88%E4%BC%99%E3%80%81%E6%B5%B7%E5%A4%96%E5%85%AC%E5%8F%B8%E4%B8%8E%E6%97%A0%E8%A1%8C%E4%B8%BA%E8%83%BD%E5%8A%9B%E4%BA%BA%E9%80%81%E8%BE%BE) |
-| 改地址与加诉因 | 先查何时送达，再看改令状还是改 pleading。修订 SoC 后的 Defence 比较原期限及修订送达后 14 日。不要照着幻灯的简写直接减掉剩余时间。 <small style="opacity: 0.55">〔K2 L196–L203 "Slide 30 — Question 2(g) (10 marks)"〕〔O20 L15–L27 "Amendment of writ without leave (O. 20, r. 1)"〕〔O20 L44–L48 "(2) Where an amended statement of claim is served on a defendant—"〕</small> | [C6](#C6%20%E4%BF%AE%E6%94%B9%E4%B8%8E%E8%BF%87%E6%97%B6%E6%95%88) · [C8](#C8%20%E6%94%B9%E4%BB%A4%E7%8A%B6%E4%B8%8E%E6%94%B9%E8%AE%A4%E6%94%B6) |
-| O.19 入判警告 | r.8A(2) 明文为法院已指定或延长有关期限，或无记录律师兼无境内送达地址。不能仅因为 AOS 一栏空白就套这个例外。 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔CO06 L542–L545 "致命合规步骤：发送 2 Clear Days 书面通知（O.19 r"〕</small> | [D2](#D2%20%E6%9C%AA%E4%BA%A4%20Defence) · [D3](#D3%20%E6%92%A4%E9%94%80%E7%BC%BA%E5%B8%AD%E5%88%A4%E5%86%B3) |
-| Dotcon 三次换工具 | 往届 2023-07 Q5 先认责，后有 unless。先解除已触发的制裁，再求撤判。对方伪造副本的质疑还须另保 O.27 r.4 权利。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-07 p.3·往届仅参考〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL11M L673–L690 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small> | [D9](#D9%20%E8%AE%A4%E8%B4%A3%E3%80%81%E5%A4%B1%E6%9D%83%E4%B8%8E%E9%87%8D%E6%96%B0%E6%8A%A5%E4%BB%B7) · [G4](#G4%20Unless%20order%20%E4%B8%8E%E5%AE%BD%E5%85%8D) · [F11](#F11%20%E4%BA%89%E8%AE%AE%E6%96%87%E4%BB%B6%E7%9C%9F%E4%BC%AA) |
-| 两次 O.14 阻断 | 往届 2023-01 的诽谤先卡适用范围。2025-01 的瑕疵是原告诉状不完整。后者可以补正后重发传票。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔📄OLD-M25-01 p.4·往届仅参考〕〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕</small> | [D6](#D6%20%E7%AE%80%E6%98%93%E5%88%A4%E5%86%B3%E5%85%A5%E5%8F%A3) · [D10](#D10%20%E8%AF%89%E7%8A%B6%E6%9C%AC%E8%BA%AB%E6%AE%8B%E7%BC%BA%E4%B8%8E%E6%9C%89%E6%9D%A1%E4%BB%B6%E8%AE%B8%E5%8F%AF) |
-| 文件不是同一件事 | 表列文件不等于交付全部副本。往届 Rainbow 的法律意见请求与附上的检测报告分开列。对方要求整类往来时另论必要性及范围。 <small style="opacity: 0.55">往届对照 · 〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕</small> | [F1](#F1%20%E8%87%AA%E5%8A%A8%E6%8A%AB%E9%9C%B2%E4%B8%8E%E9%81%97%E5%A4%B1) · [F2](#F2%20%E4%BF%9D%E5%AF%86%E4%B8%8E%E6%B3%95%E5%BE%8B%E7%89%B9%E6%9D%83) · [F4](#F4%20%E7%89%B9%E5%AE%9A%E6%8A%AB%E9%9C%B2) |
-| Eton 的五分与十分 | 往届讲师明示失分来自绕开题末疑点。先说明风险证据不足，再说明售股后金钱仍可执行。程序、undertaking、送令和复讯留给下一问。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔OLD-K23 L736–L773 "Okay, so, uh, this should have given you sufficient hint that we are focusing on"·往届仅参考〕〔K2 L126–L137 "Slide 19 — Question 2(c) (10 marks)"〕</small> | [H6](#H6%20Mareva%20%E5%86%BB%E7%BB%93) · [H3](#H3%20%E9%80%9A%E7%9F%A5%E3%80%81%E6%B3%95%E9%99%A2%E4%B8%8E%E8%81%86%E8%AE%AF) |
-| 撤销与重新批出 | 往届 2024-01 先处理单方欠披露，再独立判断双方到庭后能否重批。问对原令如何处置，不去列无关的附带救济。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.3·往届仅参考〕〔OLD-K24 L649–L677 "apart from the Moravian Junction, the court can also order specific discovery or can also"·往届仅参考〕〔CO13 L598–L612 "若申请人请求法院行使自由裁量权延续或重新批令，则法院仅在具备极其充分"〕</small> | [H4](#H4%20%E5%85%85%E5%88%86%E6%8A%AB%E9%9C%B2%E4%B8%8E%E6%92%A4%E4%BB%A4) · [H8](#H8%20%E4%BB%A4%E5%90%8E%E8%BD%AC%E8%B4%A6%E4%B8%8E%E8%97%90%E8%A7%86) |
-| 承诺数额 | 本届实录按净利润，不按营业额。10 万乘 12 个月为 120 万。28 日取自示例命令，并非每一案的强制期限。 <small style="opacity: 0.55">〔CAP-C13A L1410–L1444 "Sometimes the court might take the extra step after the application by the defendant or"〕〔CO13 L432–L469 "法院批出 interlocutory injunction 时，通常"〕</small> | [H5](#H5%20%E8%B5%94%E5%81%BF%E6%89%BF%E8%AF%BA%E4%B8%8E%E5%BC%BA%E5%8C%96) |
-| 连续提议 | 往届 2025-08 评分用各个接受期末的名义本息逐次比较。初次被告付款未触发，不妨碍原告稍后的有效要约触发 r.24。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕</small> | [I8](#I8%20%E8%BF%9E%E7%BB%AD%E6%8A%A5%E4%BB%B7%E8%AE%A1%E7%AE%97) · [I5](#I5%20%E5%8E%9F%E5%91%8A%E8%A6%81%E7%BA%A6%E4%B8%8E%E5%B9%B3%E5%B1%80) |
-| 未成年人及清盘 | 往届 common fund 批注用于未成年人的和解。另一问清盘传闻只提示风险，须继续查集体程序是否已开始或迫在眉睫。 <small style="opacity: 0.55">往届对照 · 〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕〔OLD-K24J L1387–L1417 "Usually you need to have the cost tax on a common fund basis."·往届仅参考〕〔📄OLD-M24-07 p.26·往届仅参考〕〔CO18 L548–L563 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small> | [A7](#A7%20%E6%9C%AA%E6%88%90%E5%B9%B4%E4%BA%BA%E5%92%8C%E8%A7%A3) · [L6](#L6%20%E5%A2%83%E5%A4%96%E5%AD%98%E6%AC%BE%E4%B8%8E%E9%9B%86%E4%BD%93%E6%B8%85%E5%81%BF) |
-| 同一 Rainbow 案改变法院 | 往届原题由 Judge 作决定，向 CA 上诉先求 leave。本届改编由 Master 作决定，普通上诉转 Judge in Chambers。不能同时写两个结论。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-JAN p.4·往届仅参考〕〔📄OLD-M25-01 p.2·往届仅参考〕〔K1 L46–L54 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕</small> | [M1](#M1%20%E8%81%86%E6%A1%88%E5%AE%98%E4%B8%8A%E8%AF%89) · [M2](#M2%20CFI%20%E6%B3%95%E5%AE%98%E4%B8%8E%E5%8C%BA%E9%99%A2%E4%B8%8A%E8%AF%89) · [M9](#M9%20%E8%AE%B8%E5%8F%AF%E4%B9%8B%E5%90%8E%E7%9A%84%E4%B8%8A%E8%AF%89%E7%A8%8B%E5%BA%8F) |
-| 上诉层级 | 往届 2024-01 的区院 Master 上诉不能借用 CA 的 O.59 r.10(5) 请求担保。2025-08 两级均拒绝向 CA 上诉许可，不能改向 CFA 复争该项拒绝。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕</small> | [M7](#M7%20%E4%B8%8A%E8%AF%89%E8%AE%BC%E8%B4%B9%E6%8B%85%E4%BF%9D) · [M6](#M6%20%E8%A2%AB%E4%B8%8A%E8%AF%89%E4%BA%BA%E4%B8%8E%E7%BB%88%E5%AE%A1%E6%B3%95%E9%99%A2) |
+| 押后聆讯指示中的日期规则号 | 往届 2024-01 Q3(b) 评分表把「from today 起 21 日」的依据写作 O.3 r.2(3)，「5 clear days」写作 O.3 r.2(4)。现行 RHC O.3 r.2(2) 才是「after or from a specified date」，r.2(3) 是「before a specified date」。写 O.3 r.2(2)，并说明 5 clear days 依 r.2(4)、r.2(5) 排除周六及公众假期。日期结论与评分表一致：26 January 2024、18 March 2024。 <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified period after or from"〕往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕</small> | [H10](#h10-冻结解除及判后追收) · [B8](#b8-期限计算) |
+| 自然人邮寄和公司注册处 | 往届 2025-08 Q1(b) 给 6 月 20 日。按本届自然人挂号送达规则由 6 月 2 日加七日，AOS 期末为周日。登记处次日重开，确认未认收后最早 24 日入判。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "s.32 District Court Ordinance (Cap.336)"·往届仅参考〕〔LG3V L287 "Deemed to be the 7th day after the day the Writ is sent to or"〕〔O12 L60–L65 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O3 L45–L56 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L1597–L1601 "「2025 Aug Q1b：挂号信寄给自然人后，推定送达日与最早可申"〕</small> | [B9](#b9-送达不当的后果) · [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
+| 改地址与加诉因 | 先查何时送达，再看改令状还是改 pleading。修订 SoC 后的 Defence 比较原期限及修订送达后 14 日。不要照着幻灯的简写直接减掉剩余时间。 <small style="opacity: 0.55">〔K2 L196–L203 "Slide 30 — Question 2(g) (10 marks)"〕〔O20 L15–L27 "Amendment of writ without leave (O. 20, r. 1)"〕〔O20 L44–L48 "(2) Where an amended statement of claim is served on a defendant—"〕</small> | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
+| O.19 入判警告 | r.8A(2) 明文为法院已指定或延长有关期限，或无记录律师兼无境内送达地址。不能仅因为 AOS 一栏空白就套这个例外。 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔CO06 L542–L545 "致命合规步骤：发送 2 Clear Days 书面通知（O.19 r"〕</small> | [D2](#d2-未交-defence) · [D3](#d3-撤销缺席判决) |
+| Dotcon 三次换工具 | 往届 2023-07 Q5 先认责，后有 unless。先解除已触发的制裁，再求撤判。对方伪造副本的质疑还须另保 O.27 r.4 权利。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-07 p.3·往届仅参考〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL11M L673–L690 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small> | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [F11](#f11-争议文件真伪) |
+| 两次 O.14 阻断 | 往届 2023-01 的诽谤先卡适用范围。2025-01 的瑕疵是原告诉状不完整。后者可以补正后重发传票。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔📄OLD-M25-01 p.4·往届仅参考〕〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕</small> | [D6](#d6-简易判决入口) · [D10](#d10-诉状本身残缺与有条件许可) |
+| 文件不是同一件事 | 表列文件不等于交付全部副本。往届 Rainbow 的法律意见请求与附上的检测报告分开列。对方要求整类往来时另论必要性及范围。 <small style="opacity: 0.55">往届对照 · 〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕</small> | [F1](#f1-自动披露与遗失) · [F2](#f2-保密与法律特权) · [F4](#f4-特定披露) |
+| Eton 的五分与十分 | 往届讲师明示失分来自绕开题末疑点。先说明风险证据不足，再说明售股后金钱仍可执行。程序、undertaking、送令和复讯留给下一问。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔OLD-K23 L736–L773 "Okay, so, uh, this should have given you sufficient hint that we are focusing on"·往届仅参考〕〔K2 L126–L137 "Slide 19 — Question 2(c) (10 marks)"〕</small> | [H6](#h6-mareva-冻结) · [H3](#h3-通知法院与聆讯) |
+| 撤销与重新批出 | 往届 2024-01 先处理单方欠披露，再独立判断双方到庭后能否重批。问对原令如何处置，不去列无关的附带救济。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.3·往届仅参考〕〔OLD-K24 L649–L677 "apart from the Moravian Junction, the court can also order specific discovery or can also"·往届仅参考〕〔CO13 L598–L612 "若申请人请求法院行使自由裁量权延续或重新批令，则法院仅在具备极其充分"〕</small> | [H4](#h4-充分披露与撤令) · [H8](#h8-令后转账与藐视) |
+| 承诺数额 | 本届实录按净利润，不按营业额。10 万乘 12 个月为 120 万。28 日取自示例命令，并非每一案的强制期限。 <small style="opacity: 0.55">〔CAP-C13A L1410–L1444 "Sometimes the court might take the extra step after the application by the defendant or"〕〔CO13 L432–L469 "法院批出 interlocutory injunction 时，通常"〕</small> | [H5](#h5-赔偿承诺与强化) |
+| 连续提议 | 往届 2025-08 评分用各个接受期末的名义本息逐次比较。初次被告付款未触发，不妨碍原告稍后的有效要约触发 r.24。 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕</small> | [I8](#i8-连续报价计算) · [I5](#i5-原告要约与平局) |
+| 未成年人及清盘 | 往届 common fund 批注用于未成年人的和解。另一问清盘传闻只提示风险，须继续查集体程序是否已开始或迫在眉睫。 <small style="opacity: 0.55">往届对照 · 〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕〔OLD-K24J L1387–L1417 "Usually you need to have the cost tax on a common fund basis."·往届仅参考〕〔📄OLD-M24-07 p.26·往届仅参考〕〔CO18 L548–L563 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small> | [A7](#a7-未成年人和解) · [L6](#l6-境外存款与集体清偿) |
+| 同一 Rainbow 案改变法院 | 往届原题由 Judge 作决定，向 CA 上诉先求 leave。本届改编由 Master 作决定，普通上诉转 Judge in Chambers。不能同时写两个结论。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-JAN p.4·往届仅参考〕〔📄OLD-M25-01 p.2·往届仅参考〕〔K1 L46–L54 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕</small> | [M1](#m1-聆案官上诉) · [M2](#m2-cfi-法官与区院上诉) · [M9](#m9-许可之后的上诉程序) |
+| 上诉层级 | 往届 2024-01 的区院 Master 上诉不能借用 CA 的 O.59 r.10(5) 请求担保。2025-08 两级均拒绝向 CA 上诉许可，不能改向 CFA 复争该项拒绝。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.2·往届仅参考〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕</small> | [M7](#m7-上诉讼费担保) · [M6](#m6-被上诉人与终审法院) |
 
 **答案出现以下现象时**
 
