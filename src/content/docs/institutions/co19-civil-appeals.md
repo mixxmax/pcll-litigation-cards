@@ -953,3 +953,4 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 > - 复查后修改（2026-12-13）：本卡地图后新增「考试用法」节（本卡章节 → EX01-K 子题；起草相关卡另列 EX01-D／EX02-D 文书节）；「核心参数」等原标「待核」的规则行补上 RHC 原文或本届讲义出处，库内无出处者改标「待外部核实」。
 > - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 9 个答题块（M2–M6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
+> - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。

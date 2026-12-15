@@ -33,7 +33,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | 7 | 高等法院、跨 8 月的诉答期限 | 除非法院另有指示，8 月 1 日至 31 日不计入送达、存档或修改诉答文书的期间；区域法院不适用；认收期限不因 8 月暂停 | <small style="opacity: 0.55">〔O3 L43 "the period of the Summer Vacation shall be excluded"〕〔CO03 L1346 "暑期对附 SOC 令状的 AOS 不暂停"〕</small> |
 | 8 | 届满日办事处是否开门 | 须在法院办事处做的事，届满日为周六、公众假期、八号风球日、黑雨日或办事处关闭日的，顺延至下一个开门日 | <small style="opacity: 0.55">〔O3 L45 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small> |
 
-算完后再写第 9 步：期限届满后对方未做，己方最早何日可以采取什么行动（例如认收期限届满后的翌日才可申请缺席判决）。
+算完后再写第 9 步：期限届满后对方未做，己方最早何日可以采取什么行动（例如认收期限届满后的翌日才可申请缺席判决）。 **补充说明（三项边缘情形）**：①公众假期：周日属公众假期；材料不附年度假期表，答题时写一句「Assuming none of these days is a public holiday」，并列明须核对法院日历 <small style="opacity: 0.55">〔R3 L34 "a general holiday;"〕</small>。②「包括送达当日」只适用于在香港境内送达的令状（O.12 r.5(a)）；境外送达的认收期限以许可命令所定为准，不要自动套用 14 日或「包括送达日」<small style="opacity: 0.55">〔R12 L63 "in the case of a writ served within the jurisdiction, to fourteen days after service"〕</small>。③ O.3 r.4 的顺延只解决「须在办事处完成的行为」能否在下一开门日完成；顺延后的日期是否成为下一期限的起算点，材料未见明文，答题时写明所采算法 <small style="opacity: 0.55">〔R3 L48 "the act shall be in time if done on the ne"〕</small>。
 
 ### 算日与诉前
 

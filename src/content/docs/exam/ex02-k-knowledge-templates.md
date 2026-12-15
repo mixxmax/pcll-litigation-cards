@@ -36,12 +36,12 @@ EX01-K 规则
 | can / whether / is it valid / advise whether | 能否 | 题型 4 | 给分句、后果句 |
 | explain the meaning / effect of the order | 解释效果 | 题型 5 | 给分句、后果句 |
 | client wants to … / what can be done | 目的反推 | 题型 6 | 先查 EX01-K 逆向索引，再抄所列各答题块 |
-| what evidence / documents | 证据文件 | 题型 7 | 范文、规则要点 |
+| what evidence / documents | 证据文件 | 题型 7 | 范文；需要中文规则时翻制度卡答题块的规则要点 |
 | what order as to costs / interest / compare offer | 金额与讼费 | 题型 8 | 给分句、期限句 |
-| state any further information required | 补充资料 | 所属题型加写「取决于哪些事实、需补充哪些资料」一段（题型 4 第 5 段） | 常见错误、往届考法 |
+| state any further information required | 补充资料 | 所属题型加写「取决于哪些事实、需补充哪些资料」一段（题型 4 第 5 段） | 常见错误 |
 | with authorities / support with references | 依据要求 | 不单独成段 | 每个问点的给分句都要带条文或判例 |
 
-拆点时再看答题块的**连带考点**一栏：往届与本子题一起考的子题和 Master 行都列在那里，检查有没有漏掉的问点。EX01-K 的「常见组合」表列出往届常见的问点组合。
+读题时先用 EX01-K 开头的「题面关键词索引」按事实词找子题。拆点时再看答题块的**连带考点**一栏：往届与本子题一起考的子题和 Master 行都列在那里，检查有没有漏掉的问点。EX01-K 的「常见组合」表列出往届常见的问点组合。
 
 ## 第二步　多点题的写法
 
@@ -343,7 +343,7 @@ EX01-K 规则
 
 **适用**：问「誓章须附哪些证据」「申请须提交什么文件」「怎样证明某事实」。
 
-**抄写来源**：规则要点与范文中的证据和文件清单。
+**抄写来源**：范文中的证据和文件清单；需要中文规则时翻制度卡答题块的规则要点。
 
 **第 1 段　总述**
 
