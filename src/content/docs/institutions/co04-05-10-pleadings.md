@@ -119,7 +119,7 @@ flowchart TD
 - **诉状送达时限（Statement of Claim - O.18 r.1）**：若令状仅附一般认可背书，原告须在被告送达 AOS 后 **14 天内**存档并送达 SoC；若已附完整 SoC 则随令状一并送达。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO18 L16 "the plaintiff must serve a statement of claim"〕</small></small>
 - **抗辩书送达时限（Defence - O.18 r.2）**：被告必须在收到 SoC 或存档 AOS 期限届满后（以较迟者为准）**28 天内**存档并送达 Defence。适用 O.3 r.5(3) 时，当事人可书面同意延长文件期限；先核特别规则及个案命令。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO18 L20 "a defendant who gives notice of intention to defend an action must"〕</small></small>
 - **Reply 与 Defence to Counterclaim（O.18 r.3(4)）**：原告如拟送达 Reply，须在 Defence 送达后 28 天内送达；如要抗辩 Counterclaim，须在 Counterclaim 送达后 28 天内送达 Defence to Counterclaim。未抗辩反申索时，反申索人可依 O.19 适用规则取得判决。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO18 L35 "A reply to any defence must be served by the plaintiff before the expiration of 28 days"〕</small></small>
-- **Close of pleadings（O.18 r.20）**：原告送达 Reply 的，从送达后算 14 天；没有 Reply 但送达 Defence to Counterclaim 的，从该抗辩送达后算 14 天；两者均未送达的，从 Defence 送达后算 28 天。诉答终结后，各方另算 28 日排期问卷期。见 [RHC O.18 与 O.25](https://www.elegislation.gov.hk/hk/cap4A)。
+- **Close of pleadings（O.18 r.20）**：原告送达 Reply 的，从送达后算 14 天；没有 Reply 但送达 Defence to Counterclaim 的，从该抗辩送达后算 14 天；两者均未送达的，从 Defence 送达后算 28 天。诉答终结后，各方另算 28 日排期问卷期。见 [RHC O.18 与 O.25](https://www.elegislation.gov.hk/hk/cap4A)。〔D-AMENDCLOSE〕
 - **诉答剔除四大法定事由（Striking Out Pleadings - O.18 r.19(1)）**： <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO18 L240 "it discloses no reasonable cause of action or defence"〕</small></small>
  ① (a) 无合理诉因或抗辩（No reasonable cause of action or defence - 严禁引入任何宣誓证据，仅作纯法律审查）；
  ② (b) 属轻佻、烦扰（Scandalous, frivolous or vexatious）；
@@ -343,6 +343,21 @@ Set 1 Question Bank 的时间表示例把没有 Reply 时的 close of pleadings 
 <!-- BEGIN:answer-block C1 -->
 **答题块 C1｜诉答期限与关闭**（本卡 2.6 诉答生命周期；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 现在算的是哪一份诉状的期限？
+ - 申索陈述书：令状是一般背书的 → 被告送达拟抗辩通知后 14 日内送达，除非已随令状送达（抄 C1-1）；内容可包括令状所提或同一事实产生的诉因（抄 C1-7）
+ - 抗辩书：认收期限届满后 28 日，或申索陈述书送达后 28 日，取较迟者（抄 C1-2）；有反申索的随抗辩书一并送达（抄 C1-3）
+ - 反申索抗辩书：反申索送达后 28 日（抄 C1-4）
+- 诉答什么时候关闭？
+ - 有 Reply，或只有反申索抗辩书 → 送达后 14 日关闭（抄 C1-5）；整段答案见下方范文「有回应」
+ - 两者都没有 → 抗辩书送达后 28 日关闭（抄 C1-6）；整段答案见下方范文「无 Reply 亦无反申索抗辩」
+ - 抗辩书后来修订过 → 原告可在修订送达后 14 日内送达或修订 Reply；28 日是否重新起算没有明文，按较早的日期安排并写明另一种算法（抄 C1-9）
+ - 一般背书又有反申索的综合情形，整段答案见下方范文「一般背书并反诉」
+- 诉状的其他要求
+ - 要有真实性陈述：没有的，法院可命令补上或剔除（抄 C1-10、C1-11）；虚假陈述可构成藐视法庭（抄 C1-12）
+ - 法律推定的事实、由对方举证的事实不必陈述（抄 C1-8）；没有申索的济助，法院不能判给（抄 C1-13）
+- 日期怎么数看 B8
+
 **题面信号**：一般背书令状，实际认收早于最后期限，后来又有反申索。
 
 **规则要点**
@@ -363,14 +378,16 @@ Set 1 Question Bank 的时间表示例把没有 Reply 时的 close of pleadings 
 *例外*
 - C1-8　A fact presumed by law, or a fact which the opponent bears the burden of proving, need not be pleaded (O.18 r.7(3)). <small style="opacity: 0.55">〔TLG4 L329 "no need to plead facts presumed by law"〕</small> <small style="opacity: 0.55">〔TLG4 L333 "no need to plead a fact if the onus of"〕</small>
 *后果*
-- C1-9　If a document is not verified, the court may order it to be verified by a statement of truth (O.41A r.8). <small style="opacity: 0.55">〔TLG4 L275 "Court order to verify document by"〕</small>
-- C1-10　A pleading may be struck out if it is not verified by a statement of truth (O.41A r.6). <small style="opacity: 0.55">〔TLG4 L277 "struck out (O.41A r.6)"〕</small>
-- C1-11　A false statement of truth may constitute contempt of court, including where signed by the legal representative (O.41A r.9(1)). <small style="opacity: 0.55">〔TLG4 L279 "contempt of court (O.41A r.9(1))"〕</small>
-- C1-12　The court cannot grant relief which has not been claimed at all (Belmont Finance Corp Ltd v Williams Furniture Ltd). <small style="opacity: 0.55">〔TLG4 L489 "the Court cannot grant relief which has"〕</small>
+- C1-9　Where an amended defence is served, the plaintiff may serve or amend its reply within 14 days after service of the amended defence (O.20 r.3(3)); the rules do not say whether the 28-day period in O.18 r.20(1)(b) restarts, so compute your own deadlines from the original defence and state the alternative. <small style="opacity: 0.55">〔R20 L49 "Where an amended defence is served on the plaintiff by a defendant"〕</small><small style="opacity: 0.55">〔CFR L35 "r.20(1)(b) 的 28 日是否"〕</small>
+- C1-10　If a document is not verified, the court may order it to be verified by a statement of truth (O.41A r.8). <small style="opacity: 0.55">〔TLG4 L275 "Court order to verify document by"〕</small>
+- C1-11　A pleading may be struck out if it is not verified by a statement of truth (O.41A r.6). <small style="opacity: 0.55">〔TLG4 L277 "struck out (O.41A r.6)"〕</small>
+- C1-12　A false statement of truth may constitute contempt of court, including where signed by the legal representative (O.41A r.9(1)). <small style="opacity: 0.55">〔TLG4 L279 "contempt of court (O.41A r.9(1))"〕</small>
+- C1-13　The court cannot grant relief which has not been claimed at all (Belmont Finance Corp Ltd v Williams Furniture Ltd). <small style="opacity: 0.55">〔TLG4 L489 "the Court cannot grant relief which has"〕</small>
 
 **期限句**
 - C1-T1　Unless the Court gives leave to the contrary or a statement of claim is indorsed on the writ , the plaintiff must serve a statement of claim on the defendant or, if there are two or more defendants, on each defendant, and must do so either when the writ is served on that defendant or at any time after service of the writ but before the expiration of 14 days after that defendant gives notice of int <small style="opacity: 0.55">〔R18 L16 "Unless the Court gives leave to the contrary or a statement"〕</small>　Master 期限表「SoC」行（期限表；算日按 Master「算日方法」八步）
-- C1-T2　at the expiration of 14 days after service of the reply or, if there is no reply but only a defence to counterclaim, after service of the defence to counterclaim, or <small style="opacity: 0.55">〔R18 L256 "at the expiration of 14 days after service of the reply or,"〕</small>　Master 期限表「Close of pleadings」行（期限表；算日按 Master「算日方法」八步）
+- C1-T2　the period for service of his defence or amended defence, as the case may be, shall be either the period fixed by or under these rules for service of his defence or a period of 14 days after the amended statement of claim is served on him, whichever expires later. <small style="opacity: 0.55">〔R20 L48 "the period for service of his defence or amended defence, as"〕</small>　Master 期限表「Amendment」行（期限表；算日按 Master「算日方法」八步）
+- C1-T3　at the expiration of 14 days after service of the reply or, if there is no reply but only a defence to counterclaim, after service of the defence to counterclaim, or <small style="opacity: 0.55">〔R18 L256 "at the expiration of 14 days after service of the reply or,"〕</small>　Master 期限表「Close of pleadings」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - O.18 r.20 有 Reply 由其送达加 14 日，只有反申索抗辩则由其送达加 14 日，两者皆无则为 Defence 送达后 28 日。
@@ -576,6 +593,16 @@ flowchart LR
 <!-- BEGIN:answer-block C2 -->
 **答题块 C2｜逐段回应与 Reply**（本卡 4.4 Reply的必要性；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告的抗辩书只是否认原告的说法吗？
+ - 是 → 原告不必回复（抄 C2-1）；没有 Reply 时，抗辩书的每项重要主张都视为有争议（抄 C2-2）；整段答案见下方范文「仅不承认」
+ - 抗辩书提出了新的积极事实（例如免责条款）→ 原告要靠另一新事实反驳的，在 Reply 中明确陈述，并与申索一致（抄 C2-3）；与申索矛盾的，要修订申索（抄 C2-4）；整段答案见下方范文「另有积极版本」
+ - 有反申索 → 另行送达反申索抗辩书，或与 Reply 合并（抄 C2-5）；整段答案见下方范文「附有反申索」
+- 被告写抗辩书时要注意什么？
+ - 每项主张都要明确否认并给出理由和另一版本，或明确不承认，否则视为承认（抄 C2-6）
+ - 要陈述自己的正面案情，否则审讯时不能提出相反的事实证据（抄 C2-7）
+ - 否认或不承认的主张，原告在审讯时要证明（抄 C2-8）
+
 **题面信号**：被告的 Defence 只否认原告的说法，或提出新的积极事实、免责条款或其他抗辩理由，原告问是否须 Reply。
 
 **规则要点**
@@ -595,7 +622,7 @@ flowchart LR
 
 **常见错误**
 - 想引入新的积极事实反驳免责条款须 Reply，不能与原诉状矛盾。
-- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L507–L561 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+- 反申索须独立抗辩，默示争点不能替代。<small style="opacity: 0.55">〔CO04 L524–L578 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
 **范文**
 
@@ -614,7 +641,7 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 <small style="opacity: 0.55">〔K2 L158–L182 "Slide 26 — Question 2(f) (5 marks)"〕〔O18 L184–L211 "Subject to paragraph (6), an allegation of fact made by a party in his pleading"〕</small>
 
 
-> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L507–L561 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
+> **事实改变时**　If D has also counterclaimed, implied joinder on the Defence leaves that separate claim unanswered. Plead a Defence to Counterclaim by its own deadline. <small style="opacity: 0.55">〔CO04 L524–L578 "该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，"〕</small>
 
 **往届考法**
 - 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
@@ -658,6 +685,13 @@ O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的�
 <!-- BEGIN:answer-block C3 -->
 **答题块 C3｜抵销与反申索**（本卡 5.1 Set-off与counterclaim；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告对原告有反向的金钱申索吗？
+ - 双方是同一身份、互相到期的定额债务 → 法律上的抵销（抄 C3-2）；整段答案见下方范文「同身份相互到期定额债」
+ - 反申索与原告的申索出自同一履约、关系密切 → 衡平法上的抵销，要说明不考虑它就执行原告的申索会明显不公（抄 C3-3）；整段答案见下方范文「同一履约紧密关联」
+ - 反申索与原告的申索无关 → 只能作独立的反申索，它本身不能阻止简易判决（抄 C3-4）；有具体风险时可申请暂缓执行（抄 C3-R1）；整段答案见下方范文「独立余额或无关联债」
+- 怎样陈述？以抵销减少原告的获偿，超出的部分另作反申索（抄 C3-1）；抗辩书和反申索写在同一份文件里（抄 C3-5）
+
 **题面信号**：同一交易有损失，客户还要追回超过原告申索的差额。
 
 **规则要点**
@@ -679,7 +713,7 @@ O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的�
 
 **常见错误**
 - 单纯反申索未必阻却 O.14。
-- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L639–L671 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1391–L1406 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1506–L1521 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **范文**
 
@@ -698,7 +732,7 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 <small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
 
 
-> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L639–L671 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1391–L1406 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1506–L1521 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **往届考法**
 - 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
@@ -729,6 +763,12 @@ O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与�
 <!-- BEGIN:answer-block C9 -->
 **答题块 C9｜直接被告与第三方**（本卡 6. 第三方通知、送达；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 原告想直接向第三人取得判决吗？
+ - 是 → 把第三人加为被告（抄 C9-1），陈述其责任、违反和损失，并处理 O.15 的合并条件（抄 C9-2）；法院可在任何阶段加入必要的当事人（抄 C9-5）；整段答案见下方范文「原告要直接赔偿」
+ - 否，只是被告想分担 → 被告的第三方通知只保障被告自己的追索（抄 C9-3）；整段答案见下方范文「只为被告分担」
+- 为什么不能只靠第三方通知？第三方程序只在被告与第三方之间，法院不能判第三方向原告赔偿（抄 C9-6）；被告胜诉时，分担申索对原告也没有用（抄 C9-4）
+
 **题面信号**：产品由一方出售、另一方检验或制造；原告想直接向被告所指的第三方追偿。
 
 **规则要点**
@@ -750,7 +790,7 @@ O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与�
 **常见错误**
 - 第三方程序没有替原告提出请求。
 - 若甲不负责任，原告可能一无所获。
-- 分担与全额弥偿分开证明。<small style="opacity: 0.55">〔CO04 L725–L781 "被告已在 Defence 中摆出己方案件"〕</small>
+- 分担与全额弥偿分开证明。<small style="opacity: 0.55">〔CO04 L759–L815 "被告已在 Defence 中摆出己方案件"〕</small>
 
 **范文**
 
@@ -765,7 +805,7 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 <small style="opacity: 0.55">往届对照 · 〔O15 L56–L76 "Joinder of parties (O. 15, r. 4)"〕〔O16 L15–L36 "Third party notice (O. 16, r. 1)"〕〔📄OLD-M25-01 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　If P has no independent right against T, do not plead D’s contractual right to indemnity as if it belonged to P. <small style="opacity: 0.55">〔CO04 L725–L781 "被告已在 Defence 中摆出己方案件"〕</small>
+> **事实改变时**　If P has no independent right against T, do not plead D’s contractual right to indemnity as if it belonged to P. <small style="opacity: 0.55">〔CO04 L759–L815 "被告已在 Defence 中摆出己方案件"〕</small>
 
 **往届考法**
 - 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
@@ -812,6 +852,23 @@ flowchart TD
 <!-- BEGIN:answer-block C4 -->
 **答题块 C4｜第三方与分担**（本卡 6.1 O.16入口；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告想把责任转给谁？
+ - 已经是本案当事人、且可以用反申索追究 → 必须用反申索，不能发分担通知（抄 C4-7、C4-11）
+ - 本案以外的人 → 发第三方通知
+ - 依据是什么：合同的明示弥偿，或者《民事责任（分担）条例》第 3 条的分担（抄 C4-1）；双方要对同一损害负责（抄 C4-2）；分担源于公平原则，不是合同（抄 C4-6）
+ - 整段答案见下方范文「有明示弥偿」「共同造成同一损害」或「只是不同损害」
+- 什么时候发、要不要许可？
+ - 令状起诉、在送达抗辩书之前发出 → 不需要许可（抄 C4-12）
+ - 否则 → 申请许可，附证据说明申索和时间（抄 C4-3）
+ - 送达通知和所需诉状，需要境外送达的另取许可（抄 C4-4）；已在主诉讼认收的，不必再认收（抄 C4-14）
+- 第三方回应以后
+ - 第三方拟抗辩 → 申请指示，决定共同争点和分摊（抄 C4-5）；原告不是第三方程序的当事人，但法院可命令双方之间的披露（抄 C4-8）
+ - 第三方不拟抗辩 → 视为承认通知中的申索，受判决约束（抄 C4-16）；被告只可就分担申请判决，弥偿判决另依 O.16 r.7（抄 C4-13）
+- 结果
+ - 原告的申索失败 → 只为转嫁责任的第三方申索可能失去意义（抄 C4-15）
+ - 执行：被告先清偿原告的判决，才能对第三方执行，法院许可的除外（抄 C4-10）；讼费由法院酌情（抄 C4-9）
+
 **题面信号**：被告承认可能有责，制造商、分包商或共同侵权人也有责任。
 
 **规则要点**
@@ -847,7 +904,7 @@ flowchart TD
 **常见错误**
 - 核对原告是否已起诉该人、送达地和独立时效。
 - 送达通知及诉讼材料后申请 directions。
-- 原告不会因此自动取得对第三方的判决。<small style="opacity: 0.55">〔CO04 L725–L781 "被告已在 Defence 中摆出己方案件"〕〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕</small>
+- 原告不会因此自动取得对第三方的判决。<small style="opacity: 0.55">〔CO04 L759–L815 "被告已在 Defence 中摆出己方案件"〕〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕</small>
 
 **范文**
 
@@ -866,7 +923,7 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 <small style="opacity: 0.55">〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕〔O16 L15–L73 "Third party notice (O. 16, r. 1)"〕</small>
 
 
-> **事实改变时**　Contribution reallocates the same damage between responsible parties. Indemnity requires a basis for shifting the specified liability in full. <small style="opacity: 0.55">〔CO04 L725–L781 "被告已在 Defence 中摆出己方案件"〕〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕</small>
+> **事实改变时**　Contribution reallocates the same damage between responsible parties. Indemnity requires a basis for shifting the specified liability in full. <small style="opacity: 0.55">〔CO04 L759–L815 "被告已在 Defence 中摆出己方案件"〕〔J3 L77–L112 "Q3(a) Grandivities如何减少责任及程序（10分）"〕</small>
 
 **往届考法**
 - 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
@@ -891,6 +948,15 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 
 <!-- BEGIN:answer-block C10 -->
 **答题块 C10｜第三方通知后的程序**（本卡 6.2 通知、送达、AOS与directions；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 被告已经送达抗辩书了吗？
+ - 已送达 → 发第三方通知要申请许可，附主诉讼、进度、被告申索的依据与范围、第三方名称和地址的证据（抄 C10-1）；整段答案见下方范文「Defence 已送」
+ - 未送达 → 令状起诉的不需要许可（看 C4）；整段答案见下方范文「尚未送 Defence」
+- 送达给第三方：通知、令状、已送达的诉状和认收表格（抄 C10-2）
+- 第三方回应以后
+ - 拟抗辩 → 被告以传票申请指示，送达所有其他当事人（抄 C10-3）；整段答案见下方范文「第三方已拟抗辩」
+ - 被告不申请指示 → 第三方可在 7 日后申请指示或撤销通知（抄 C10-4）
 
 **题面信号**：被告已送 Defence，第三方是否须出庭，谁负责取得指示？
 
@@ -950,7 +1016,7 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
  ① 补偿或分担（Contribution or Indemnity，如保证人追偿或侵权连带责任人分担）；
  ② 相同或实质关联救济（Relief substantially the same as that claimed by plaintiff）；
  ③ 共同问题需一并裁决（Question or issue should be determined between all parties）。
-- **发出令状前置（O.16 r.1(2)）**：被告必须在送达 Defence 之前或同时向法庭发出第三方通知（Third Party Notice），逾期须向法庭申请许可。第三方在被送达后享有与被告完全相同的认收和答辩权利。
+- **发出令状前置（O.16 r.1(2)）**：被告必须在送达 Defence 之前向法庭发出第三方通知（O.16 r.1(2) 原文 before serving his defence；2026-12-16 更正，原写「之前或同时」）（Third Party Notice），逾期须向法庭申请许可。第三方在被送达后享有与被告完全相同的认收和答辩权利。〔D-TPBEFORE〕
 
 > **Exam / Drafting Formulation:** "The Defendant counterclaims against the Plaintiff for [relief] arising from [material facts]."
 
@@ -1085,6 +1151,15 @@ flowchart TD
 <!-- BEGIN:answer-block C5 -->
 **答题块 C5｜详情与剔除**（本卡 7.4 进一步及更详细详情；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 对方诉状缺少细节（例如欺诈没写何时何地谁说了什么）吗？
+ - 是 → 先依 O.18 r.12(6) 去信，指明段落并要求说明谁、对谁、何时、何地、说了什么（抄 C5-1）；理由是缺少这些事实就无法答辩（抄 C5-R1）；整段答案见下方范文「缺少 particulars」
+ - 对方拒绝 → 依 r.12(3A) 申请命令，说明对公正处理或节省讼费有必要（抄 C5-R2）；整段答案见下方范文「拒绝后接写」
+ - 抗辩书送达前，除非答辩所必需，一般不会命令提供详情（抄 C5-3）
+ - 只是想知道对方会怎样证明 → 不能要求提供证据（抄 C5-2）；整段答案见下方范文「只想知道对方如何证明」
+- 对方不遵从详情命令 → 可再作附带后果的命令（抄 C5-5）；没有详情的诉状，法院可拒绝在审讯中接纳相关证据（抄 C5-6）
+- 依赖刑事定罪 → 定罪经证明后，推定被告犯了该罪，除非他证明相反（抄 C5-4）
+
 **题面信号**：诉状只说欺诈，不说何时何地、谁对谁说什么。
 
 **规则要点**
@@ -1105,7 +1180,7 @@ flowchart TD
 
 **常见错误**
 - 详情澄清已有申索，不能索取证据或替对手补造诉因。
-- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L1009–L1044 "0G. F&BP、amendment 与 strike-out"〕</small>
+- 若即使全真仍无可诉基础才转剔除。<small style="opacity: 0.55">〔CO04 L1075–L1110 "0G. F&BP、amendment 与 strike-out"〕</small>
 
 **范文**
 
@@ -1124,7 +1199,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 <small style="opacity: 0.55">〔K2 L145–L154 "Slide 24 — Question 2(e) (5 marks)"〕〔O18 L135–L164 "Particulars of pleading (O. 18, r. 12)"〕</small>
 
 
-> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L1009–L1044 "0G. F&BP、amendment 与 strike-out"〕</small>
+> **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage. <small style="opacity: 0.55">〔CO04 L1075–L1110 "0G. F&BP、amendment 与 strike-out"〕</small>
 
 **连带考点**：C7 剔除与滥用（对方诉状含糊或不成立）
 <!-- END:answer-block C5 -->
@@ -1187,6 +1262,19 @@ flowchart TD
 <!-- BEGIN:answer-block C6 -->
 **答题块 C6｜修改与过时效**（本卡 7.5 诉答修改；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 诉答关闭了吗？
+ - 未关闭、第一次修改 → 不需要许可，修订并送达（看 C8 与 O.20 r.3）；整段答案见下方范文「尚未关闭，首次修改」
+ - 已关闭 → 以传票申请许可，附修订稿和解释迟延的证据（抄 C6-1）；整段答案见下方范文「已关闭」
+ - 法院一般准许，让真正的争议得到审理，除非对方的损害不能用讼费或指示弥补（抄 C6-R1）
+ - 太迟、要对方重新准备或要撤销审讯日期的，可被拒绝（抄 C6-9）
+- 修改的内容是否与之前的诉状不一致？
+ - 不得提出与先前诉状不一致的事实或新理由（抄 C6-5）；「不一致」指新的或不同的事实，不必互相排斥，可以作择一陈述（抄 C6-7）
+- 新加的诉因已过时效吗？
+ - 是 → 要说明与原有事实重叠（抄 C6-2、C6-3）；整段答案见下方范文「另加已过时效诉因」
+ - 更改身份（抄 C6-6）或更正当事人名称（抄 C6-8）另有条件
+- 讼费和手续：提出承担修改引起的讼费，送达标明修改的版本，并附真实性陈述（抄 C6-4）；通常的讼费命令见 C6-10
+
 **题面信号**：加诉欺诈、改当事人、临近审讯才发现新版本。
 
 **规则要点**
@@ -1216,7 +1304,7 @@ flowchart TD
 **常见错误**
 - 时效后新诉因须来自相同或实质相同已诉事实。
 - 更名误称与加入全新被告另核。
-- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1064–L1114 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+- 首次红、二绿、三紫并补 truth。<small style="opacity: 0.55">〔CO04 L1130–L1180 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
 **范文**
 
@@ -1235,7 +1323,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 <small style="opacity: 0.55">〔K2 L194–L218 "Slide 29 — Question 2(g) (10 marks)"〕〔O20 L41–L80 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small>
 
 
-> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1064–L1114 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
+> **事实改变时**　If the new claim depends on a different conversation and a new loss, list those additional issues. Mere identity of parties will not supply the required factual overlap. <small style="opacity: 0.55">〔CO04 L1130–L1180 "Master 聆案官听审与自由裁量 (Sunny Tadjudin)"〕</small>
 
 **往届考法**
 - 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
@@ -1245,6 +1333,13 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 
 <!-- BEGIN:answer-block C7 -->
 **答题块 C7｜剔除与滥用**（本卡 7.5 诉答修改；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 要剔除对方的诉状，用哪一项理由？
+ - 即使所述事实全部属实也不成立 → 依 O.18 r.19(1)(a)（抄 C7-R1）；这一项不接纳证据（抄 C7-1）；整段答案见下方范文「即使属实也不成立」
+ - 重复诉讼或压迫性的诉状 → 依 (b) 至 (d) 项，附证据（抄 C7-2）；指出先前的裁决和实际的滥用（抄 C7-3）；整段答案见下方范文「重复诉讼」
+ - 补充详情或修订就能补救 → 申请较窄的命令，不要以简易方式裁决有争议的事实（抄 C7-4）；整段答案见下方范文「可修补」
+- 程序：聆讯前至少 5 个完整工作日，书面告知对方申请的大致理由（抄 C7-5）
 
 **题面信号**：即使所述属实仍无权利，或改头换面重复诉讼。
 
@@ -1269,7 +1364,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 **常见错误**
 - 有可信事实争议须审讯。
 - 可补救时要求限期修订。
-- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1168–L1260 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+- 与 O.14 对证据进行有限审查区分。<small style="opacity: 0.55">〔CO04 L1243–L1335 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
 **范文**
 
@@ -1288,13 +1383,19 @@ Seek particulars or a properly limited amendment. The court should not decide th
 <small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
 
 
-> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1168–L1260 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
+> **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application. <small style="opacity: 0.55">〔CO04 L1243–L1335 "费用通常由修改方自行承担（O.62 r.3(3)）。对方可在 14 "〕〔M0 L87–L95 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；C5 详情与剔除（对方诉状含糊或不成立）；Master「算日方法」
 <!-- END:answer-block C7 -->
 
 <!-- BEGIN:answer-block C8 -->
 **答题块 C8｜改令状与改认收**（本卡 7.5 诉答修改；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 要改的是什么？
+ - 令状上的地址 → 一次无须许可的修订仍可用时，依 O.20 r.1 修改（抄 C8-1）；已送达的，修订后的令状要再送达每名被告（抄 C8-2）；整段答案见下方范文「只改地址」
+ - 替换当事人或更改身份 → 送达后要走另一程序（抄 C8-3），看 C6；整段答案见下方范文「实际替换当事人」
+ - 认收书勾错了 → 依 r.2 重新提交认收书（抄 C8-4）；由「不抗辩」改为「抗辩」，必须在判决前（抄 C8-5）；整段答案见下方范文「改认收意向」
 
 **题面信号**：原告地址写错、被告名称写错或认收时误勾不抗辩。
 
@@ -1312,7 +1413,7 @@ Seek particulars or a properly limited amendment. The court should not decide th
 **常见错误**
 - r.2 可免许可改勾相反抗辩意向，但原勾不抗辩者必须赶在入判前。
 - 其他认收修改先求许可。
-- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1052–L1095 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+- 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1118–L1161 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
 **范文**
 
@@ -1331,7 +1432,7 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 <small style="opacity: 0.55">〔O20 L15–L39 "Amendment of writ without leave (O. 20, r. 1)"〕</small>
 
 
-> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1052–L1095 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
+> **事实改变时**　If D has already suffered judgment, filing an amended acknowledgment will not itself remove that judgment. Seek an order first. <small style="opacity: 0.55">〔CO04 L1118–L1161 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
 **往届考法**
 - 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
@@ -2141,6 +2242,7 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 > | R18 | RHC O18.md | 库外法源 | 2026-27 |
 > | R15 | RHC O15.md | 库外法源 | 2026-27 |
 > | R16 | RHC O16.md | 库外法源 | 2026-27 |
+> | CFR | Civil Litigation 口径冲突核查记录（2026-12-16·判例与法例原文摘录） | 库外法源 | 2026-27 |
 <!-- END:cite-legend -->
 
 <!-- BEGIN:open -->
@@ -2149,6 +2251,18 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 
 ### ⚠️ 未裁决冲突
 
+
+
+
+
+
+
+- **D-AMENDCLOSE**「修订抗辩书送达后诉答关闭是否重新起算」
+
+ - 现状：**2026-12-16 联网核查后已解决**。条文与检得资料均无明文（保守处理，未裁决部分保留）：原告在修订抗辩书送达后 14 日内送达 Reply 的，诉答于该 Reply 送达后 14 日关闭（O.20 r.3(3)；O.18 r.20(1)(a)）；否则己方期限按原抗辩书起算的较早日期，并写明另一种算法。C1 答题块已加句，见 核查记录第 4 项。
+- **D-TPBEFORE**「第三方通知须在抗辩书「之前」还是「之前或同时」发出」
+
+ - 现状：**2026-12-16 联网核查后已解决**。以 O.16 r.1(2) 原文「before serving his defence」为准；本卡写作「之前或同时」之处按「之前」理解，见 核查记录第 3 项。
 - **D-R20**「O.18 r.20(1) 的 (a)/(b) 标号」
  - 一说（本届 LG4 讲义表格）：28 日（无 Reply）一行标 r.20(1(a))，14 日（有 Reply）一行只标 r.20(1)〔LG4V L691 "No reply and/or defence to counterclaim; 28 days after service of the defence"；LG4V L697 "close of pleadings (O.18 r.20(1))"〕
  - 另一说（本卡 §2／§3.1）：(a) = 无 Reply 28 日、(b) = 有 Reply 14 日；第三说（SG03 Classroom 旧稿，称外部核实）：(a) = Reply 后 14 日、(b) = 无 Reply 28 日〔❓ 外部核实无库内出处〕

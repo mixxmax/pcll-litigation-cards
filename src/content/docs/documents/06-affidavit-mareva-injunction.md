@@ -45,7 +45,7 @@ updated: "2026-12-09"
 | M11 | **在港资产**：写出已知的账户（第一被告的工资账户、第二被告的东亚银行账户）；其他资产写方括号建议的查询（如土地查册） | 〔📄SG8SA p.9〕〔📄SG8SA p.10〕〔📄CEAFF p.2〕 | A8、A14 |
 | M12 | **消散风险**：列出理由（说谎、以欺诈手段取得款项、下落不明），再推出若不禁制被告会令判决落空；其他找人途径写方括号 | 〔📄SG8SA p.10〕〔📄CEAFF p.2〕〔S8T L105 "You set up all the facts and then you draw the inference at the end"〕 | A11、A14 |
 | M13 | **便利平衡**：禁制令以申索额为限、不影响正常业务与生活费，被告另受承诺保障（写成律师意见） | 〔📄SG8SA p.10〕〔📄SG8SA p.11〕 | A10 |
-| M14 | **损害赔偿承诺要切实，并由原告作出**（不是宣誓人个人）：原告愿意给，但亏损严重时要设法令承诺可信（如大股东个人担保），写成待取指示 | 〔📄SG8SA p.11〕〔S8T L93 "if the plaintiff is not willing to give an undertaking, okay, the application will likely fail."〕〔S8T L130 "You need to give a practical undertaking"〕 | A15 |
+| M14 | **损害赔偿承诺要切实，并由原告作出**（不是宣誓人个人）：原告愿意给，但亏损严重时要设法令承诺可信（如大股东个人担保），写成待取指示；起诉前申请另承诺随即发出令状（本人批改，见五（五）） | 〔📄SG8SA p.11〕〔S8T L93 "if the plaintiff is not willing to give an undertaking, okay, the application will likely fail."〕〔S8T L130 "You need to give a practical undertaking"〕 | A15 |
 | M15 | **全面坦白披露并补救**：原告的财务困难必须披露，并说明补救 | 〔📄CEAFF p.3〕〔📄CEAFF p.4〕〔DRC L1617 "although this is our client's weakness, we will still have to, um, disclose it to the court."〕〔DRC L1647 "So under full and frank disclosure, you find ways as the legal representatives to remedy that situation."〕 | A15 |
 | M16 | **小结、结论与形式**：每节以律师意见小结；结论请求命令并指出须送达命令的第三方（如银行）；不写法律陈词、不称 "my solicitors" | 〔DRC L1602 "Under each section, try to do a mini conclusion."〕〔📄SG8BS p.1〕〔📄CEAFF p.3〕 | A10、A16、A18 |
 
@@ -74,7 +74,7 @@ updated: "2026-12-09"
 
 ### （一）材料说明
 
-- **本人 SG8 交件的书面批改未入库**（已查 SG08 文件夹，2026-12-09）。本节只能依全班 Common Errors、复习课和 SG8 课堂讲评，不写本人的得失。
+- **本人 SG8 交件的书面批改已于 2026-12-15 收到**（三项均为 Competent），逐项分析见本节（五）。（一）至（四）依全班 Common Errors、复习课和 SG8 课堂讲评。
 - **全班 Common Errors 25 条**的分类见 D02 第六节（三）；与 Mareva 专门相关的是第 7、10–16、18–19、24–25 条，已拆入 M5–M15。
 
 ### （二）复习课对 SG8 作业的点评（2026-12-02）
@@ -102,13 +102,34 @@ updated: "2026-12-09"
 
 ---
 
+### （五）本人交件的书面批改（2026-12-15）
+
+**评分**：Presentation、Contents、Overall 均为 Competent，没有数字分数〔FBMARK L55 "Need to ensure you draft from the deponent’s perspective"〕。下表按导师的批注、修订和高亮整理，每项对应本卡 M 项或 D02 的 A 项；「改法」一栏是复习时应采用的写法。
+
+| 问题 | 导师意见与修订 | 改法 | 对应 |
+|---|---|---|---|
+| 叙事没有始终从宣誓人的角度与回忆写 | 评分页批注；Common Errors 该条被高亮〔FBMARK L55 "Need to ensure you draft from the deponent’s perspective and recollection of events"〕〔FBCE L31 "Not telling the story from the deponent’s own point of view"〕 | 每件事写成宣誓人怎样得知：亲见亲历的直接写，别人告诉她的写明由谁告知 | A9、M5 |
+| 事件顺序不顺 | 评分页批注；核数师来电与函件一段被批示移到第 3 段，并要求展开年度审计与 2026 年 1 月 6 日来电如何引起宣誓人的调查〔FBMARK L57 "Sequence of events can be improved"〕〔FBDOCX L51 "tel con on 6 Jan 2026 alerting deponent to suspicious payments"〕〔FBDOCX L66 "To improve the flow this should be moved to para. 3"〕 | 背景之后先写事情怎样被发现（年度审计、核数师来电），再写宣誓人翻查供应商档案、询问同事、联络供应商，按她得知的先后排列 | M5、M9 |
+| 传闻没有写成标准句式 | Common Errors 该条被高亮；Cherry、供应商负责人告知的事被逐处加上 "and I verily believe"，冗长的「我相信他，因为……」被删去〔FBCE L61 "Not dealing with hearsay/beliefs correctly"〕〔FBDOCX L53 "and I verily believe"〕 | 一律写 "[姓名及身份] informed me, and I verily believe, that …"；来源写清即可，不必另写相信的理由 | A10 |
+| 证物用语形式不对 | Common Errors 该条被高亮；本人稿写作 "A copy of … is now produced and shown to me marked Exhibit …"〔FBCE L35 "failing to use the correct form of exhibit wording"〕 | 写 "There is now produced and shown to me marked exhibit “RL-1” a copy of [具体描述]"，同一方向的往来电邮合成一个证物 | A12、M10 |
+| 事实交代不够具体 | 三封假电邮处被加上 "[set out dates and details]"；注明 Cherry 是该账户的负责人；日期补上年份，账号写 "account number"〔FBDOCX L53 "[set out dates and details]"〕〔FBDOCX L54 "Note Cherry was in charge of the Moel account"〕 | 每封电邮写日期、发件地址、金额、发票号和收款账户；人物写明其职责；日期写全年份 | M7、M8 |
+| 没有提出其他资产查询和找人途径 | 批注要求讨论或建议其他查询；Common Errors 两条被高亮〔FBDOCX L83 "Discuss or propose any other searches to identify assets of D1 and D2."〕〔FBCE L49 "What investigations can be made to identify whether D1 and D2 have other assets"〕〔FBCE L50 "Are there any other ways to locate D1?"〕 | 在港资产一节后用方括号建议查询（如对第一被告作土地查册、对两名被告的其他银行账户作查询）；消散风险一节用方括号建议其他找人途径 | M11、M12 |
+| 写入与申请无关的事实 | Common Errors 该条被高亮；预付讼费 HK$300,000、大股东身在英国等句被删〔FBCE L64 "Including irrelevant material"〕〔FBDOCX L102 "I agreed at the meeting to provide HK$300,000 on account of costs"〕 | 只写与四项要件、披露和承诺有关的事实 | A9 |
+| 写入不必要的自我否定句 | 「不知账户现有余额」「员工记录不能证明余额」「未见银行记录」「没有直接证据显示他已离港」等句被删〔FBDOCX L78 "I do not know its current balance or whether any of the funds remain there."〕〔FBDOCX L93 "I have no direct evidence that he has left Hong Kong"〕 | 全面披露针对的是重要的不利事实（原告财务困难、被告可能的无辜解释），不必逐项声明证据尚未齐备（本层归纳）；未取得的证据改用方括号向客户索取 | M15 |
+| 便利平衡写成宣誓人自己的判断 | 被改为 "I have been advised by the Intended Plaintiff’s solicitors and verily believe that"〔FBDOCX L108 "have been advised by the Intended Plaintiff’s solicitors and verily"〕 | 法律结论一律写成律师意见 | M13、A10 |
+| 起诉前申请漏了随即发出令状的承诺 | 批注〔FBDOCX L111 "Need to provide undertaking to file the Writ of Summons forthwith."〕 | 以 MP 案号、Intended 当事人申请的，承诺一节加写 "The Plaintiff also undertakes to issue the Writ of Summons forthwith." | M14 |
+| 损害赔偿承诺与便利平衡不足 | 评分页批注要求对照范本；方括号请示被补上 "for the cross-undertaking as to damages"〔FBMARK L81 "See Sample Affirmation in relation to the cross-undertaking as to damages and balance of convenience"〕〔FBDOCX L102 "for the cross-undertaking"〕 | 按范本写：原告愿意承诺；披露亏损；方括号请示大股东是否为该承诺提供担保 | M14、M15 |
+| 宣誓人段、「其他要件」一节和单方理由的写法 | 第 1 段批注「见范本措辞」；第 24 段整段被改为「见范本」〔FBDOCX L46 "See wording in Sample Affirmation"〕〔FBDOCX L104 "See Sample Affirmation"〕 | 宣誓人段按范本写职位、获授权和知识来源；单方与紧急的理由放在开头一句；报警情况按范本以方括号处理 | M3、M4 |
+
+**复习重点**：上表前四项都属于格式和用语问题，规则在 D02 已有，但本人交件没有落实，考场上最容易失分；「随即发出令状的承诺」在本届全班 Common Errors 中没有列出，此次由导师批改确认（见下文五A（一）第一行）。
+
 ## 五A、往届官方材料与学长模板的经验（只作参照）
 
 **（一）2024-25 届全班 Common Errors 中本届清单没有的条目**
 
 | 条目 | 出处 | 与本届的关系 |
 |---|---|---|
-| 没有承诺"随即发出令状"并出示令状草稿：法庭要确信原告会尽快推进主诉讼，避免禁制令拖得太久 | 〔OLD-CE8 L118 "Failing to undertake to issue the Writ forthwith, and exhibiting a copy."·往届仅参考〕 | 本届清单未列，但起诉前申请时这项承诺仍有意义；起诉前写法见下（二）的往届范本 ¶29 |
+| 没有承诺"随即发出令状"并出示令状草稿：法庭要确信原告会尽快推进主诉讼，避免禁制令拖得太久 | 〔OLD-CE8 L118 "Failing to undertake to issue the Writ forthwith, and exhibiting a copy."·往届仅参考〕 | 本届全班清单未列；本届导师对本人起诉前申请的批改已要求这项承诺（见五（五）），起诉前写法见下（二）的往届范本 ¶29；出示令状草稿一项本届未见要求 |
 | 由宣誓人而不是原告作出损害赔偿承诺 | （往届）〔OLD-CE8 L130 "Referring to Rachel Lee (rather than P) as giving the cross-undertaking."·往届仅参考〕 | 本届范本由原告承诺〔📄SG8SA p.11〕；补入 M14 |
 | 没写 "Intended" 当事人；以区院一般诉讼开立而不是杂项程序 | 〔OLD-CE8 L22 "Not referring to ‘Intended’ parties"·往届仅参考〕〔OLD-CE8 L26 "Commencing as District Court general list action rather than Miscellaneous Proceedings."·往届仅参考〕 | 往届口径是起诉前申请（MP＋Intended）；本届复习课范本假设与令状同时存档（DCCJ），见 O-D06-1 |
 | 法律陈词的两个例子："I respectfully submit that I have established a good arguable case"、"there appears to be a real risk … I accordingly submit" | （往届）〔OLD-CE8 L122 "In light of the above facts, I respectfully submit that I have established a good arguable case"·往届仅参考〕〔OLD-CE8 L124 "there appears to be a real risk of removal or dissipation of assets and I accordingly submit"·往届仅参考〕 | 与本届清单第 21 条同类 |
@@ -140,12 +161,16 @@ updated: "2026-12-09"
 - [ ] 切实的损害赔偿承诺与担保安排，由原告作出（M14）
 - [ ] 起诉前申请：承诺随即发出令状并出示草稿（五A（一））
 - [ ] 财务困难已披露并补救（M15）
+- [ ] 全文从宣誓人的角度写她怎样得知；先写事情怎样被发现，再按得知先后排列（五（五））
+- [ ] 传闻写 "informed me, and I verily believe"；证物写 "There is now produced and shown to me marked exhibit … a copy of …"（五（五））
+- [ ] 日期写全年份；电邮写日期、地址、金额、发票号、账户；不写与要件无关的事实和不必要的自我否定句（五（五））
 - [ ] 各节小结；结论请求命令并列出须送达的第三方；无法律陈词，不写 "my solicitors"（M16）
 
 ---
 
 ## 七、处理说明
 
+- **2026-12-16（本人批改）**：吸收 2026-12-15 导师对本人 SG8 交件的批改（评分页、批注与修订、Common Errors 高亮），新增五（五），修改五（一）、M14 与第六节自检清单；为引注另建两份 Markdown 转录，放在 SG08 反馈文件夹内。
 - **2026-12-09（独立审核修正）**：按 `output/reviews/Civil Litigation D02-D09 Affidavit Cards - Grok Independent Audit - 2026-12-09.md` 逐项回查后修改本卡相关条目（编号见该报告 C-01 至 C-26）；修改前版本见 `_workspace/backup-2026-12-09-documents-cards/` 之后的工作副本说明（STATE.md）。
 
 - **2026-12-09（补充）**：按用户追加要求补入第五A节（2024-25 Common Errors 与 Mark Sheet、2025-26 官方范本、06 Set 2 学长模板）；05 层 Set 1、Set 3 学生稿检索未见批注，未引用。
@@ -168,6 +193,9 @@ updated: "2026-12-09"
 > | OLD-SG8SA | 往届 SG8 Sample Draft Affidavit（2025-26） | 往届官方 | 2025-26 |
 > | OLD-T2MAR | 06 Set 2 学长 Mareva 誓章模板 | 往届学生稿 | 往届未标 |
 > | LG16O | LG16 Drafting Afidavits Lecture Outline.docx | 本届讲义 | 2026-27 |
+> | FBMARK | 本人 SG8 Marking Cover Sheet 转录（2026-12-15） | 本届官方 | 2026-27 |
+> | FBDOCX | 本人 SG8 誓章：导师批注与修订转录（2026-12-15） | 本届官方 | 2026-27 |
+> | FBCE | 本人 SG8 Common Errors 高亮版转录（2026-12-15） | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->
 
 <!-- BEGIN:open -->

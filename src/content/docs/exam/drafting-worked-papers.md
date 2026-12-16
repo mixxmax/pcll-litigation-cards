@@ -410,7 +410,7 @@ Solicitors for the Plaintiff
 
 ## 05B · 替代送达｜配套拟令
 
-本库建议的累积方式。24 小时和传输状态均为拟议条件，须按获批命令执行，不是通用法定期限。 <small style="opacity: 0.55">〔DA7 L275–L347 "Members: Sun Yanlong; insert confirmed co-authors"〕〔📄SG7S3 p.5〕〔CO03 L1198–L1235 "0K.2 SG07：Substituted Service（替代送达"〕</small>
+本库建议的累积方式。24 小时和传输状态均为拟议条件，须按获批命令执行，不是通用法定期限。 <small style="opacity: 0.55">〔DA7 L275–L347 "Members: Sun Yanlong; insert confirmed co-authors"〕〔📄SG7S3 p.5〕〔CO03 L1294–L1331 "0K.2 SG07：Substituted Service（替代送达"〕</small>
 
 **DRAFT ORDER**
 

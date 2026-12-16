@@ -407,7 +407,7 @@ updated: "2026-12-13"
 **从材料里找**：合约有没有利息条款及利率。
 
 **规则和知识**
-- 区域法院依 s.49 DCO，原讼法庭依 s.48 HCO，属须具体陈述的事项（O.18 r.8(4)）；可在正文和祈求都写，也可只写祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕〔CO04 L490 "**利息主张的规则（O.18 r.8(4) & HCO s.48）**"〕</small>
+- 区域法院依 s.49 DCO，原讼法庭依 s.48 HCO，属须具体陈述的事项（O.18 r.8(4)）；可在正文和祈求都写，也可只写祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕〔CO04 L509 "**利息主张的规则（O.18 r.8(4) & HCO s.48）**"〕</small>
 - 约定利息必须在正文写出依据（条款与利率），不能只写在祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕</small>
 
 **常见问题**：区院案件写了 s.48 HCO；约定利息只写在祈求。
@@ -1194,9 +1194,10 @@ updated: "2026-12-13"
 - 细读文件：指出假电邮与真电邮的地址差异、措辞相似以误导收件人，写出具体差异。<small style="opacity: 0.55">〔D06 L41 "**细读文件**"〕</small>
 - 关键证据：被告负责付款（有机会挪用）、指示同事付款入收款公司账户、所给离职理由与事实不符。<small style="opacity: 0.55">〔D06 L42 "**关键证据**"〕</small>
 - 推论：由离职理由不实、设立公司、多次付款、随即辞职，推出欺诈。<small style="opacity: 0.55">〔D06 L43 "**推论**"〕</small>
+- 叙事顺序：先写事情怎样被发现（年度审计、核数师来电），再写宣誓人翻查档案、询问同事、联络供应商，按她得知的先后排列；每件事写成宣誓人怎样得知。<small style="opacity: 0.55">〔FBDOCX L66 "To improve the flow this should be moved to para. 3"〕</small><small style="opacity: 0.55">〔FBMARK L55 "Need to ensure you draft from the deponent’s perspective"〕</small>
 - 证物：员工记录、注册文件、辞职信、核数师函件、假电邮成组出示；不确定是否存在的写方括号。<small style="opacity: 0.55">〔D06 L44 "**证物**"〕</small>
 
-**常见问题**：只写「电邮很相似」；没有写出推论；没有说明诉因。
+**常见问题**：只写「电邮很相似」；没有写出推论；没有说明诉因；叙事顺序零乱、没有从宣誓人的角度写（本人 SG8 批改）。
 
 **范文**（本届 SG8 官方 Sample Affirmation – Mareva Injunction）
 
@@ -1212,6 +1213,7 @@ updated: "2026-12-13"
 
 **规则和知识**
 - 写出已知的账户；其他资产写方括号建议的查询（如土地查册）。<small style="opacity: 0.55">〔D06 L45 "**在港资产**"〕</small>
+- 已知账户之外，用方括号建议对两名被告的其他资产作查询（如土地查册、其他银行账户）。<small style="opacity: 0.55">〔FBDOCX L83 "Discuss or propose any other searches to identify assets of D1 and D2."〕</small>
 
 **常见问题**：只写「被告在港有资产」而不写具体账户。
 
@@ -1260,6 +1262,7 @@ updated: "2026-12-13"
 **规则和知识**
 - 全面坦白披露并补救：原告的财务困难必须披露，并说明补救。<small style="opacity: 0.55">〔D06 L49 "**全面坦白披露并补救**"〕</small>
 - 损害赔偿承诺要切实，并由原告作出；亏损严重时要设法令承诺可信（如大股东个人担保），写成待取指示。<small style="opacity: 0.55">〔D06 L48 "**损害赔偿承诺要切实"〕</small>
+- 起诉前申请（MP 案号、Intended 当事人）另承诺随即发出令状。<small style="opacity: 0.55">〔FBDOCX L111 "Need to provide undertaking to file the Writ of Summons forthwith."〕</small>
 
 **常见问题**：隐去原告亏损；承诺由宣誓人个人作出；把股东担保写成已同意。
 
@@ -1730,4 +1733,6 @@ updated: "2026-12-13"
 > | OLD-ST1 | SG4 SOC - Attempt - SET 1.md | 往届学生稿 | 往届 |
 > | OLD-ST2 | SG4 SOC - Attempt - SET 2.md | 往届学生稿 | 往届 |
 > | OLD-ST3 | SG4 SOC_Assignment.md | 往届学生稿 | 往届 |
+> | FBMARK | 本人 SG8 Marking Cover Sheet 转录（2026-12-15） | 本届官方 | 2026-27 |
+> | FBDOCX | 本人 SG8 誓章：导师批注与修订转录（2026-12-15） | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->

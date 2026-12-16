@@ -498,6 +498,18 @@ flowchart TD
 <!-- BEGIN:answer-block E1 -->
 **答题块 E1｜普通传票与排期**（本卡 0C. Summons 起草；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 要提出中间申请吗？以双方传票提出，写明所求命令，连同支持证据一并送达（抄 E1-1）
+- 传票要提前多久送达？
+ - 一般 → 至少两个完整日（抄 E1-2）；整段答案见下方范文「普通争议申请」
+ - O.14 或中期付款 → 至少 10 个完整日（看 D6、D8）；整段答案见下方范文「O.14 或中期付款」
+ - 来不及按规定时间通知 → 明确申请缩短期限（抄 E1-R1）；整段答案见下方范文「已经不够时间」
+- 一般有争议的内庭聆讯要准备什么？依 PD 5.4 倒数：申请人 72 小时前交陈词纲要，答辩人 48 小时前（抄 E1-3）；准备聆讯文件册、命令草稿和讼费清单（抄 E1-4）
+- 其他问题
+ - 传票没有正确的旁注 → 登记处可拒绝存档或盖印（抄 E1-7）
+ - 对方缺席 → 法院可先要求证明已妥为送达（抄 E1-5）；缺席下作出的命令未完成前，法院可重新聆讯（抄 E1-6）
+ - 传票已被驳回 → 不能再发新传票重提，只能上诉（抄 E1-8）
+
 **题面信号**：客户要中间命令，法院已定聆讯日。
 
 **规则要点**
@@ -618,6 +630,16 @@ sequenceDiagram
 <!-- BEGIN:answer-block E3 -->
 **答题块 E3｜命令、和解及执行措辞**（本卡 0E. Court Order 起草；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 和解条款都在申索范围之内吗？
+ - 是，只是简单付款 → 可用同意命令，但须属 O.42 r.5A(2) 所列情形（抄 E3-3）；整段答案见下方范文「简单给付」
+ - 有超出申索范围的商业条款 → 用 Tomlin order（抄 E3-1），把数量、检验、交付、付款、相互免责和违约后果写进附表（抄 E3-2）；整段答案见下方范文「超出争议的交易」
+ - 命令写明：除执行附表条款外暂缓诉讼、保留申请许可、明确处理讼费（抄 E3-R1）
+- 提交同意传票以后：法院可照准、提出要求或要求出席聆讯（抄 E3-4）；草稿需要大幅修改的，会被退回重拟（抄 E3-6）
+- 一方违反和解条款怎么办？
+ - 违反 Tomlin order 附表 → 申请执行该条款，不要把附表当作有罚则的命令（抄 E3-R2）；整段答案见下方范文「违反附表」
+ - 同意命令驳回了申索 → 原告不能就同一诉因再起诉，但可按合同执行和解条款（抄 E3-5）
+
 **题面信号**：要交换货物、互免、保密及履行后撤诉。
 
 **规则要点**
@@ -641,7 +663,7 @@ sequenceDiagram
 
 **常见错误**
 - 附表不是自动可强制的禁令。
-- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L211–L248 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L562–L628 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L219–L256 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **范文**
 
@@ -660,7 +682,7 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 
 
-> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L211–L248 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L562–L628 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L219–L256 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **往届考法**
 - 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
@@ -757,6 +779,21 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 <!-- BEGIN:answer-block E2 -->
 **答题块 E2｜讼费担保**（本卡 0F.1 Security for costs；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告能不能申请讼费担保？用哪一项理由？
+ - 原告通常居于香港以外 → O.23 r.1(1)(a)，举证责任在被告（抄 E2-7）；整段答案见下方范文「通常居外」
+ - 原告是香港有限公司 → 有可信证据显示公司败诉时付不起讼费的，依《公司条例》s.905（抄 E2-5、E2-R1）；整段答案见下方范文「香港有限公司」
+ - 其他理由：名义原告、令状地址缺漏或错误、为逃避后果而改地址（抄 E2-11）
+ - 不适用的情形：被告只是抗辩；有通常居港的共同原告就同一诉因起诉；原告获法援（抄 E2-6）
+- 即使有理由，法院也会酌情决定
+ - 考虑迟延、申索的强弱、行为等（抄 E2-8）；原告申索的强弱（抄 E2-9）；在原告所在地执行讼费命令的难度（抄 E2-10）
+ - 原告在港有足够资产 → 一般不会命令担保（抄 E2-12）
+ - 原告说担保会扼杀真实的申索 → 原告要说明现有资产、筹资努力和为何该金额会扼杀申索（抄 E2-3）；整段答案见下方范文「真实申索将被扼杀」
+- 怎样申请？
+ - 尽快申请（抄 E2-1）；说明执行困难并提供分阶段的讼费估算（抄 E2-2）
+ - 要求以某种形式、在某日前提供担保，并明确要求在提供前暂缓诉讼（抄 E2-R2）；申请本身不会停止时间的计算（抄 E2-4）
+ - 不提供担保的后果：极端情况下，命令可规定不付即驳回诉讼（抄 E2-13）
+
 **题面信号**：原告常居海外、空壳、地址虚假或靠他人出资。
 
 **规则要点**
@@ -790,7 +827,7 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 **常见错误**
 - 门槛后说明跨境追索成本、申请时机、是否压制真实申索及困境是否由被告造成。
 - 主张 stifling 的原告要交本人及支持者财力证据。
-- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L672–L715 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L744–L796 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L694–L737 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L766–L818 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **范文**
 
@@ -809,7 +846,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
 
-> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L672–L715 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L744–L796 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L694–L737 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L766–L818 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **往届考法**
 - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>

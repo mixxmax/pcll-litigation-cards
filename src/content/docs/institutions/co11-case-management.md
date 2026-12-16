@@ -248,6 +248,11 @@ flowchart TD
 <!-- BEGIN:answer-block G9 -->
 **答题块 G9｜认收之后到审讯的全部步骤**（本卡 0B.1 全流程一览；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 题目要你列出认收之后到审讯的全部步骤吗？
+ - 是 → 按时间顺序写：抗辩书（抄 G9-1）→ 交换文件清单与查阅（抄 G9-2）→ 排期问卷与调解证明书（抄 G9-3）→ 案件管理会议前的排期问卷与文件册（抄 G9-4）→ 证人陈述与专家报告、排期、审前覆核、审讯（各步看 F7、F8、G5、G6）；整段答案见下方范文「按时间顺序列出（10 分题全写）」
+ - 只问其中某一段 → 只写那一段，并看对应的子题；整段答案见下方范文「题目只问某一段」
+
 **题面信号**：题目只说「被告已认收，请列出到审讯为止的所有步骤」，或问案件现处哪一阶段、下一步做什么。
 
 **规则要点**
@@ -310,6 +315,15 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 
 <!-- BEGIN:answer-block G1 -->
 **答题块 G1｜诉答关闭至 CMS**（本卡 0B.2 每一步交什么文书；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 诉答关闭后第一步：28 日内提交并送达排期问卷，适用时连同调解证明书（抄 G1-1）；提交前各方先就指示和时间表商议，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
+- 各方对指示都同意吗？
+ - 都同意 → 在 PD 5.2 第 13 段所定的较早期限前提交同意传票（抄 G1-2）；整段答案见下方范文「全同意」
+ - 有分歧或有人没交问卷 → 原告在收到所有问卷或期限届满（取较早者）后 14 日内发出案件管理传票（抄 G1-3），回讯日至少隔 14 日（抄 G1-4）；传票列明已同意的指示和各方对未同意事项的建议（抄 G1-7）；整段答案见下方范文「有分歧或缺答」
+ - 没有交问卷的，法院可拒绝聆讯案件管理传票（抄 G1-10）
+- 原告不推动案件 → 被告可发出案件管理传票或申请驳回诉讼（抄 G1-9）；法院可按公正条件驳回，或把申请当作案件管理传票处理（抄 G1-8）
+- 不合适的暂准命令 → 在作出后 14 日内申请更改（抄 G1-5）
 
 **题面信号**：对方未交问卷或双方只同意一部分指示。
 
@@ -406,6 +420,15 @@ CMC（案件管理会议）是法院把各方叫来当面核数的会议：核�
 <!-- BEGIN:answer-block G5 -->
 **答题块 G5｜CMC 与缺席**（本卡 0B.4 CMC 聆讯实务；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 案件管理会议之前要做什么？至少 7 日前提交排期问卷，至少 3 个完整日前提交案件管理文件册（抄 G5-1）；出席者要有授权并给出实际的审讯估时（抄 G5-2）；整段答案见下方范文「会前」
+ - 要求不同于传票的指示 → 至少 7 日前送达通知列明（抄 G5-7）
+- 有人缺席会议吗？
+ - 原告缺席，诉讼被暂时剔除 → 在 O.25 所定的 3 个月内尽快申请恢复，解释缺席并说明已准备好（抄 G5-3）；否则可能被驳回并付讼费（抄 G5-R1）；整段答案见下方范文「原告缺席被暂时剔除」
+ - 被告缺席 → 可能受缺席时作出的指示约束（抄 G5-4）；整段答案见下方范文「被告缺席」
+- 会议之后的中间申请：在案件管理传票下提出，给两个完整日通知并写明理由（抄 G5-8）；越接近审讯越难获受理（抄 G5-5）
+- 因法律代表准备不足而押后 → 可作浪费讼费命令（抄 G5-6）
+
 **题面信号**：法院排 CMC，律师没出庭或没有和解和程序指示权限。
 
 **规则要点**
@@ -433,7 +456,7 @@ CMC（案件管理会议）是法院把各方叫来当面核数的会议：核�
 **常见错误**
 - 原告或反申索人不到时核 O.25 暂时剔除和 3 个月恢复机制。
 - 被告缺席可在其缺席下作指示。
-- 与 O.35 审讯缺席区分。<small style="opacity: 0.55">〔CO11 L301–L336 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+- 与 O.35 审讯缺席区分。<small style="opacity: 0.55">〔CO11 L306–L341 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
 **范文**
 
@@ -452,7 +475,7 @@ Directions may be made in D’s absence. Obtain the order immediately and addres
 <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
 
 
-> **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L301–L336 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L306–L341 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block G5 -->
@@ -532,6 +555,17 @@ CJR 要求法院按 O.1A r.1 的 underlying objectives 管理案件。法院须�
 <!-- BEGIN:answer-block G2 -->
 **答题块 G2｜调解与早期和解**（本卡 0B.8 调解与和解；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 收到对方的调解通知了吗？14 日内回复（抄 G2-1）
+ - 愿意调解 → 确定争议、调解员、费用和时间，记入调解纪要（抄 G2-2），签署后 3 日内存档（抄 G2-8）；整段答案见下方范文「愿意调解」
+ - 暂时拒绝 → 说明与具体障碍有关的理由，并提出何时可再考虑（抄 G2-3）；整段答案见下方范文「暂时拒绝」
+ - 不合理地拒绝调解，即使胜诉也可能影响讼费（抄 G2-R1）；保留公开的步骤记录，但不披露和解内容（抄 G2-4）
+ - 调解或谈判没有结果 → 整段答案见下方范文「谈判未果」
+- 案件和解会议
+ - 认为不适合 → 出示调解报告，说明曾合理调解、情况没有重大改变、没有合理的和解机会（抄 G2-5）
+ - 没有和解 → 主持会议的聆案官或法官不再参与本案（抄 G2-6）；不遵从准备指示或在会上行为不合理的，可受讼费制裁（抄 G2-7）
+- 注意：调解证明书随排期问卷在诉答关闭后 28 日内存档，看 G1，不是这里的 14 日
+
 **题面信号**：当事人拒绝回复调解要求，或问调解通知、调解回应与调解纪要的期限（注意：调解证明书随排期问卷在诉答完结后 28 日内存档，见 G1，不是 G2 的 14 日）。
 
 **规则要点**
@@ -555,7 +589,7 @@ CJR 要求法院按 O.1A r.1 的 underlying objectives 管理案件。法院须�
 **常见错误**
 - 说明拒绝是否有实质理由、争议是否可分、可否短时调解。
 - 保留公开程序记录，不能泄露 WP 内容。
-- 无理拒绝可影响费用。<small style="opacity: 0.55">〔CO11 L507–L523 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+- 无理拒绝可影响费用。<small style="opacity: 0.55">〔CO11 L530–L546 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
 **范文**
 
@@ -574,7 +608,9 @@ Keep the open record of participation separate from protected negotiations. Cont
 <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
 
 
-> **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L507–L523 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+> **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L530–L546 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+
+**连带考点**：J1 谁是真正胜方（不合理拒绝调解）
 <!-- END:answer-block G2 -->
 
 ### 制度原理与个案核验
@@ -651,6 +687,17 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 <!-- BEGIN:answer-block G3 -->
 **答题块 G3｜普通延期与里程碑**（本卡 0D.1 延长或缩短普通时限；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 要延期的是不是里程碑日期（例如案件管理会议、审前覆核、审讯日期）？
+ - 不是，只是普通短期延期 → 能在某日前完成、又不影响审讯的，依 O.3 r.5 可获准（抄 G3-1）；整段答案见下方范文「普通短延」
+ - 说明是否及时申请、以往遵从情况、对方受到的损害和整体时间表（抄 G3-3）；提出分阶段遵从并承担讼费（抄 G3-4）
+ - 会改变审讯日期或审期的，法院不会更改（抄 G3-9）；获准的通常附即时生效的 unless order（抄 G3-12）
+ - 是里程碑 → 须有特殊情况（抄 G3-5），并说明为何没有更短的延期或其他安排可保住该日期（抄 G3-6）；双方不能协议更改（抄 G3-R1）；整段答案见下方范文「会移动里程碑」
+ - 客户迟给指示，不构成特殊情况（抄 G3-7）；因证人不能出庭而改审讯日期的考虑因素见 G3-8
+- 代表反对的一方：只说很忙解释不了什么（抄 G3-2）；整段答案见下方范文「反对空泛理由」
+- 讼费：申请延期的一方通常付对方的讼费，即使对方反对失败（抄 G3-13）；对方不合理地拒绝同意的，可被剥夺讼费或要付讼费（抄 G3-14）
+- 其他：令状有效期的延长只在特殊情况下（抄 G3-10）；含 unless order 的命令要尽快拟定（抄 G3-11）
+
 **题面信号**：对方请求延期，或己方来不及在期限内完成，审期已定。
 
 **规则要点**
@@ -693,7 +740,7 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 **常见错误**
 - CMC、PTR、trial 或固定审期只能由法院按 exceptional circumstances 改动。
 - 便利或同意不足。
-- 对方可要求短延、分阶段交件及费用。<small style="opacity: 0.55">〔CO11 L694–L757 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
+- 对方可要求短延、分阶段交件及费用。<small style="opacity: 0.55">〔CO11 L741–L804 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
 
 **范文**
 
@@ -712,7 +759,7 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 <small style="opacity: 0.55">〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
 
 
-> **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L694–L757 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
+> **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L741–L804 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
 
 **往届考法**
 - 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
@@ -824,6 +871,17 @@ relief from sanctions（制裁宽免）不是自动恢复——补交文件不�
 <!-- BEGIN:answer-block G4 -->
 **答题块 G4｜Unless order 与宽免**（本卡 0E.3 relief from sanctions；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- unless order 的期限已经过了吗？
+ - 过了，命令有自动的制裁 → 制裁在违反当日依 O.2 r.4 自动生效（抄 G4-1）；事后补做不能恢复已被剔除的诉状（抄 G4-R1）；整段答案见下方范文「自动制裁」
+ - 要申请宽免 → 违反后 14 日内依 r.5 以传票加誓章申请，逾期的另申请延期（抄 G4-R2）；整段答案见下方范文「求宽免」
+ - 附上已完成的步骤，解释责任和每段迟延，说明以往的遵从情况和怎样保住审讯（抄 G4-2）；提出承担讼费和短时间表（抄 G4-3）
+ - 法院考虑所有情况，包括 O.2 r.5 的十项因素（抄 G4-6）；把实际损害与终止一宗可行的申索或抗辩相比较（抄 G4-4）
+ - 命令没有自动后果 → 整段答案见下方范文「无自动后果」
+- 命令本身有没有问题？
+ - 要求做某事的命令须写明送达后的期限（抄 G4-5）；不符合的，依该命令入的判决可被撤销（抄 G4-8）
+ - 制裁须恰当并合乎比例（抄 G4-7）
+
 **题面信号**：命令写明逾期即剔除，律师晚了一天才交。
 
 **规则要点**
@@ -850,7 +908,7 @@ relief from sanctions（制裁宽免）不是自动恢复——补交文件不�
 
 **常见错误**
 - 立即补办，交代迅速性、故意、原因、过往、责任人、自诉能力、审期、违令和恢复对双方及司法公正的影响。
-- 对手证明无法补救的证据或排期损害。<small style="opacity: 0.55">〔CO11 L798–L833 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
+- 对手证明无法补救的证据或排期损害。<small style="opacity: 0.55">〔CO11 L845–L880 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
 
 **范文**
 
@@ -869,7 +927,7 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
 
 
-> **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L798–L833 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
+> **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L845–L880 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
 
 **往届考法**
 - 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
@@ -1002,6 +1060,14 @@ setting down（排期开审）是把案件从「准备中」正式登记为「�
 <!-- BEGIN:answer-block G6 -->
 **答题块 G6｜PTR 与审讯文件**（本卡 0F.4 Trial bundles；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 审前覆核要处理什么？未完成的证据、同意的事实、传译和证人档期（抄 G6-1）；整段答案见下方范文「审前覆核」
+ - 按时提交更新的文件册，遵从排期命令，确认是定期审讯还是轮候（抄 G6-2）
+ - 原告没有在限期内排期 → 被告可排期或申请以不积极检控为由驳回（抄 G6-7）
+- 审讯文件册：同意编页、标出有争议的文件，依 PD 5.6 通常在审讯前至少 72 小时提交（抄 G6-3）；整段答案见下方范文「交册」
+ - 放入文件册不等于证明文件内容属实（抄 G6-4）；文件册不当的，法院可押后审讯（抄 G6-8）
+- 有先决争点吗？尽早提出（抄 G6-6）；单独审理的争点已大致决定案件的，法院可驳回诉讼或作判决（抄 G6-5）
+
 **题面信号**：证人档期冲突、场次未定、文件堆积。
 
 **规则要点**
@@ -1026,7 +1092,7 @@ setting down（排期开审）是把案件从「准备中」正式登记为「�
 
 **常见错误**
 - PD 5.6 通常开审前至少 72 小时交审讯册，核排除日及个别方向。
-- 争议文件标清，入册不自动证明内容。<small style="opacity: 0.55">〔CO11 L929–L999 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+- 争议文件标清，入册不自动证明内容。<small style="opacity: 0.55">〔CO11 L987–L1057 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
 **范文**
 
@@ -1041,7 +1107,7 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
 
 
-> **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L929–L999 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L987–L1057 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block G6 -->
@@ -1079,6 +1145,17 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 <!-- BEGIN:answer-block G7 -->
 **答题块 G7｜正审与缺席**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 对方证人的说法与己方不同吗？
+ - 还可以盘问 → 在盘问中把己方的相反版本明确向证人提出，让他回应（抄 G7-1）；整段答案见下方范文「尚可盘问」
+ - 已经漏问了 → 在结案陈词依赖严重指控之前，申请再传召该证人（抄 G7-2）；整段答案见下方范文「已漏问」
+- 证人想补充证人陈述以外的内容 → 只有在有充分理由时才获准（抄 G7-5）
+- 审讯时有人没出庭吗？
+ - 双方都没出庭 → 案件可被剔出审讯表，日后经法官指示可恢复（抄 G7-7）
+ - 原告缺席 → 法院可驳回申索，被告再证明其反申索（抄 G7-8）
+ - 己方缺席而对方取得判决 → 审讯后 7 日内依 O.35 r.2 申请撤销（抄 G7-3）；解释缺席、提出能改变结果的证据、说明及时申请，以及怎样以讼费或指示弥补重审对对方的影响（抄 G7-4）；整段答案见下方范文「缺席判决」
+- 被命令出庭接受盘问的宣誓人没有出庭 → 未经许可不能使用其誓章（抄 G7-6）
+
 **题面信号**：对方证人说谎、关键版本未在盘问提出，或一方没有出庭。
 
 **规则要点**
@@ -1099,7 +1176,7 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 
 **常见错误**
 - 缺席一方应按 O.35 r.2 一般审后 7 日内求撤销。
-- 说明原因、发现后行动、可争案件及重审损害，不能套用 O.13。<small style="opacity: 0.55">〔CO11 L1049–L1084 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
+- 说明原因、发现后行动、可争案件及重审损害，不能套用 O.13。<small style="opacity: 0.55">〔CO11 L1115–L1150 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
 
 **范文**
 
@@ -1118,13 +1195,23 @@ The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7�
 <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
 
 
-> **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L1049–L1084 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
+> **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L1115–L1150 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；F7 新证人与传闻（证人陈述未签署、没有 statement of truth；）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block G7 -->
 
 <!-- BEGIN:answer-block G8 -->
 **答题块 G8｜把审讯控制在估时内**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 审讯会超出估时吗？
+ - 是 → 依 O.35 r.3A 提出有时间限制的审讯安排（抄 G8-1）：每个争点分配给一名证人、删去重复、限制盘问和陈词时间，为真正的新事项预留时间（抄 G8-2）；整段答案见下方范文「审期不足」
+ - 法院可自行限制盘问和口头陈词的时间（抄 G8-5）；要加审讯日的，须由同一名法官续审（抄 G8-6）
+- 证人或当事人临时患病，一方申请押后审讯吗？
+ - 是 → 提供不能出庭的证据，说明他的证言为何重要（抄 G8-3）；先考虑调换证人次序，保住审讯日期（抄 G8-4）；整段答案见下方范文「患病要求延期」
+ - 真的不能出庭、证据重要、押后造成的不公可用讼费弥补的，法官应在适当条件下押后（抄 G8-8）；指出讼费不能弥补的损害（抄 G8-R1）
+ - 因迟交实质申请而须押后的一方，通常要承担讼费后果，可能按弥偿基准（抄 G8-9）
+- 审讯临近才申请修订 → 须解释并证明迟延合理，法院衡量损害与修订的重要性（抄 G8-7）
 
 **题面信号**：审讯将超时、多人重复作证，或证人、当事人临时患病，一方申请押后审讯。
 
@@ -1148,7 +1235,7 @@ The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7�
 
 **常见错误**
 - 延期须证不能出庭属实、证言重要和替代安排为何不行。
-- 对方说明证人流失等不能以费用补偿的损害。<small style="opacity: 0.55">〔CO11 L1049–L1078 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+- 对方说明证人流失等不能以费用补偿的损害。<small style="opacity: 0.55">〔CO11 L1115–L1144 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
 
 **范文**
 
@@ -1163,7 +1250,7 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
 
 
-> **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L1049–L1078 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+> **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L1115–L1144 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
 
 **往届考法**
 - 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>

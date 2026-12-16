@@ -138,6 +138,20 @@ flowchart TD
 <!-- BEGIN:answer-block M2 -->
 **答题块 M2｜CFI 法官与区院上诉**（本卡 1. 先画法院路线；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 先确定是哪个法院、终局还是中间的决定（抄 M2-1）
+ - 原讼法庭法官的终局决定 → 不需许可，28 日内依 O.59 送达上诉通知（抄 M2-2、M2-10）；整段答案见下方范文「CFI 普通终局」
+ - 原讼法庭法官的中间决定 → 一般需要许可，期限通常 14 日（抄 M2-4）；整段答案见下方范文「须许可的中间裁决」
+ - 区域法院法官的决定 → 终局的 28 日、中间的 14 日内申请许可；被拒后 14 日内向上诉庭再申请（抄 M2-5）；整段答案见下方范文「区院法官终局」
+- 需要许可时怎样申请？
+ - 先向原审法官附上诉理由草稿申请（抄 M2-3）；被拒后 14 日内向上诉庭再申请（抄 M2-R1）
+ - 直接向上诉庭申请 → 只在特殊情况下准许（抄 M2-12、M2-13）；不先向原审申请的，会不经考虑案情就被拒绝（抄 M2-14）
+ - 对方反对 → 送达后 14 日内存档并送达反对陈述（抄 M2-15）；书面决定的，受屈一方可在 7 日内要求口头聆讯（抄 M2-16）；上诉庭认为完全没有理据的，可命令不得要求口头复议（抄 M2-11）
+ - 获准后通常 7 日内送达上诉通知（抄 M2-6）
+- 已过申请许可的期限 → 原审法院或上诉庭可在届满前后延长（抄 M2-7）；逾期上诉看 M5
+- 谁可以上诉？对诉讼没有法律利益的人不能只因受影响而成为上诉方（抄 M2-8）；第三方只有在被命令受原告与被告之间的诉讼约束时才可上诉（抄 M2-9）
+- 聆案官的决定看 M1
+
 **题面信号**：原审由原讼法庭法官或区域法院法官作出，问上诉的路径、许可与期限。
 
 **规则要点**
@@ -152,21 +166,23 @@ flowchart TD
 - M2-2　For an ordinary final CFI decision serve notice under O.59 within 28 days. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 - M2-3　Where leave is needed, apply first below with draft grounds by [date]. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 - M2-4　The usual CFI interlocutory period is 14 days. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
-- M2-5　Under RDC O.58 r.2 a District Judge’s final decision normally requires leave within 28 days, an interlocutory decision within 14. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
+- M2-5　Under RDC O.58 r.2(4)(b)–(c) a District Judge’s final decision normally requires leave within 28 days, an interlocutory decision within 14; if refused, renew to the Court of Appeal within 14 days (r.2(4A)). <small style="opacity: 0.55">〔RDC58 L46 "a further application for leave may be made to the Court of Appeal within 14 days"〕</small> <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 - M2-6　Once granted, normally serve notice within seven days. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
+*规则与依据*
+- M2-7　The court below or the Court of Appeal may extend the period for applying for leave to appeal before or after its expiry (O.59 r.2B(6)). <small style="opacity: 0.55">〔R59 L74 "may extend the period for making an application for leave to appeal before or after the expiry"〕</small>
 *条件与测试*
-- M2-7　A person without a legal interest in the proceedings cannot be a party to an appeal merely because commercially or otherwise affected by the decision. <small style="opacity: 0.55">〔LG19MD L369 "Any of the parties below may appeal as"〕</small>
-- M2-8　A third party may appeal only if an order was made that it should be bound by the proceedings between the plaintiff and defendant. <small style="opacity: 0.55">〔LG19MD L369 "Any of the parties below may appeal as"〕</small>
+- M2-8　A person without a legal interest in the proceedings cannot be a party to an appeal merely because commercially or otherwise affected by the decision. <small style="opacity: 0.55">〔LG19MD L369 "Any of the parties below may appeal as"〕</small>
+- M2-9　A third party may appeal only if an order was made that it should be bound by the proceedings between the plaintiff and defendant. <small style="opacity: 0.55">〔LG19MD L369 "Any of the parties below may appeal as"〕</small>
 *例外*
-- M2-9　Except as otherwise provided, a notice of appeal from a final judgment of the Court of First Instance must be served within 28 days from the date of the judgment (O.59 r.4(1)(c)). <small style="opacity: 0.55">〔R59 L114 "in any other case, 28 days from the date of the judgment, or"〕</small>
-- M2-10　If the Court of Appeal considers a leave application totally without merit, it may order that no party may request oral reconsideration (O.59 r.2A(8)). <small style="opacity: 0.55">〔LG19MD L269 "the application is totally without"〕</small>
-- M2-11　The Court of Appeal may allow a direct application for leave without an initial application to the judge or master below (O.59 r.2B(4)). <small style="opacity: 0.55">〔LG19MD L335 "of Appeal allows, the application may"〕</small>
-- M2-12　A direct application to the Court of Appeal without first applying to the judge or master below is available only in exceptional circumstances. <small style="opacity: 0.55">〔LG19MD L347 "However, O.59, r.2B(4) allows for"〕</small>
+- M2-10　Except as otherwise provided, a notice of appeal from a final judgment of the Court of First Instance must be served within 28 days from the date of the judgment (O.59 r.4(1)(c)). <small style="opacity: 0.55">〔R59 L114 "in any other case, 28 days from the date of the judgment, or"〕</small>
+- M2-11　If the Court of Appeal considers a leave application totally without merit, it may order that no party may request oral reconsideration (O.59 r.2A(8)). <small style="opacity: 0.55">〔LG19MD L269 "the application is totally without"〕</small>
+- M2-12　The Court of Appeal may allow a direct application for leave without an initial application to the judge or master below (O.59 r.2B(4)). <small style="opacity: 0.55">〔LG19MD L335 "of Appeal allows, the application may"〕</small>
+- M2-13　A direct application to the Court of Appeal without first applying to the judge or master below is available only in exceptional circumstances. <small style="opacity: 0.55">〔LG19MD L347 "However, O.59, r.2B(4) allows for"〕</small>
 *后果*
-- M2-13　A direct application to the Court of Appeal contrary to the requirement first to apply below will be refused without consideration of the merits (PD 4.1 para.18). <small style="opacity: 0.55">〔LG19MD L665 "Where an application for leave to"〕</small>
+- M2-14　A direct application to the Court of Appeal contrary to the requirement first to apply below will be refused without consideration of the merits (PD 4.1 para.18). <small style="opacity: 0.55">〔LG19MD L665 "Where an application for leave to"〕</small>
 *期限与程序*
-- M2-14　A party resisting an inter partes leave application must file and serve a statement of opposition within 14 days after service (O.59 r.2A(4)). <small style="opacity: 0.55">〔LG19MD L253 "of Appeal and serve on the applicant a"〕</small>
-- M2-15　Where leave is determined on paper, an aggrieved party may within seven days request reconsideration at an inter partes oral hearing (O.59 r.2A(7)). <small style="opacity: 0.55">〔LG19MD L267 "of Appeal to reconsider the"〕</small>
+- M2-15　A party resisting an inter partes leave application must file and serve a statement of opposition within 14 days after service (O.59 r.2A(4)). <small style="opacity: 0.55">〔LG19MD L253 "of Appeal and serve on the applicant a"〕</small>
+- M2-16　Where leave is determined on paper, an aggrieved party may within seven days request reconsideration at an inter partes oral hearing (O.59 r.2A(7)). <small style="opacity: 0.55">〔LG19MD L267 "of Appeal to reconsider the"〕</small>
 
 **后果句**
 - M2-R1　If refused renew in the Court of Appeal within 14 days. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
@@ -176,7 +192,7 @@ flowchart TD
 
 **常见错误**
 - 一般拒后 14 日向 CA 再求，获准后 7 日送 notice。
-- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L177 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+- 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L176–L191 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L193 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
 **范文**
 
@@ -195,13 +211,13 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 
 
-> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L162–L177 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L177 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
+> **事实改变时**　If leave is refused on paper, check the right and time to request oral reconsideration before treating the application as finally disposed of. <small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L176–L191 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L193 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
 - 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；D6 简易判决入口（2022-01 Q3）；D7 抵御 O.14（2022-01 Q3）；F2 保密与法律特权（2025-01 Q2）；I3 接受、撤回及提款（2025-01 Q2）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；D6 简易判决入口（2022-01 Q3）；D7 抵御 O.14（2022-01 Q3）；F2 保密与法律特权（2025-01 Q2）；I3 接受、撤回及提款（2025-01 Q2）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M5 Stay 与逾期（上诉许可申请期限的延长）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
 <!-- END:answer-block M2 -->
 
 ## 2. 时钟：issue、serve、许可各自计算
@@ -247,6 +263,14 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 <!-- BEGIN:answer-block M1 -->
 **答题块 M1｜聆案官上诉**（本卡 2. 时钟；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 聆案官作的是哪一类决定？
+ - O.58 r.2 列明的几类（如 O.14 r.6(2) 或 O.36 r.1 下的审讯、评估损害赔偿、O.49B、清盘或破产呈请）→ 上诉到上诉庭，不是内庭法官（抄 M1-6），接着看 M2；整段答案见下方范文「特殊事项」
+ - 其他决定 → 不需要许可，直接上诉到内庭法官（抄 M1-1）；整段答案见下方范文「普通 CFI Master」
+ - 期限：决定后 14 日内发出通知，发出后 5 日内送达（抄 M1-2）；送达后至少隔两个完整日才聆讯（抄 M1-3）；日期怎么数看 B8
+ - 聆讯怎样进行：重新审理，法官可以参考但不受聆案官的意见约束（抄 M1-4、M1-5）；一般不接受新证据（抄 M1-7）；整段答案见下方范文「接聆讯效果」
+- 上诉不会自动暂停原来的命令，要另外申请（抄 M1-R1）
+
 **题面信号**：原讼法庭 Master 作出特定披露等普通中间命令。
 
 **规则要点**
@@ -259,7 +283,8 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 - M1-3　Allow at least two clear days after service. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-4　The appellant opens a rehearing. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-5　The Judge may consider but is not bound by the Master’s view. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
-- M1-6　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (O.58 r.1(5)). <small style="opacity: 0.55">〔LG19MD L73 "No further evidence (other than"〕</small>
+- M1-6　An appeal from a Master lies to the Court of Appeal, not a judge in chambers, only for the non-interlocutory decisions listed in O.58 r.2: trials under O.14 r.6(2) or O.36 r.1, assessments of damages, O.84A r.3, O.49B, winding-up or bankruptcy petitions and O.17 r.11(2) issues. <small style="opacity: 0.55">〔R58 L28 "An appeal shall lie to the Court of Appeal from any judgment, order or decision (other than an interlocutory"〕</small>
+- M1-7　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (O.58 r.1(5)). <small style="opacity: 0.55">〔LG19MD L73 "No further evidence (other than"〕</small>
 
 **后果句**
 - M1-R1　Seek a separate stay and ask expressly for the costs of both hearings. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
@@ -272,7 +297,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 **常见错误**
 - 由上诉人先陈词，重新聆讯。
 - 没有自动 stay。
-- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L210–L217 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 先查特别事项及区院是否走独立路线，不把所有 Master 等同。<small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L226–L233 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -291,7 +316,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 
 
-> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L210–L217 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the decision falls within a special route under O.58 r.2, do not issue the ordinary notice to a Judge in Chambers. <small style="opacity: 0.55">〔CO19 L108–L124 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L226–L233 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **往届考法**
 - 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
@@ -301,6 +326,13 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 
 <!-- BEGIN:answer-block M8 -->
 **答题块 M8｜宣判后未盖印**（本卡 2. 时钟；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 法官宣判时漏判了已申请的救济（例如利息），书面命令盖印了吗？
+ - 尚未盖印 → 尽快请审讯法官在命令盖印前重新考虑（抄 M8-1）；指出已陈述的权利、已在证据中的协议、期间和建议的措辞（抄 M8-2），并说明为何现在更正是合理的（抄 M8-3）；整段答案见下方范文「尚未盖印」
+ - 已经盖印 → 整段答案见下方范文「已经盖印」
+- 命令什么时候生效？依 O.42 r.3，通常在宣告时生效（抄 M8-5）；不要以为盖印前判决无效（抄 M8-4）
+- 同时保住上诉期限：终局判决 28 日内送达上诉通知（抄 M8-6）；需要的话另行申请暂缓（抄 M8-R1）
 
 **题面信号**：法官宣判后发现漏判已请求的救济（如利息）或有明显错误，书面命令尚未盖印。
 
@@ -321,7 +353,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 
 **常见错误**
 - O.42 r.3 通常从宣告日生效，尚未盖印不等于未生效。
-- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L210–L219 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 另记上诉限期，申请重开本身不替代 appeal 或 stay。<small style="opacity: 0.55">〔CO19 L226–L235 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -336,7 +368,7 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 <small style="opacity: 0.55">往届对照 · 〔O42 L32–L42 "Date from which judgment or order takes effect (O. 42, r. 3)"〕〔📄OLD-M23-07 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L210–L219 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　If the order has been sealed, do not rely on the pre-sealing jurisdiction alone. Identify the appropriate challenge and its deadline. <small style="opacity: 0.55">〔CO19 L226–L235 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **往届考法**
 - 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
@@ -362,6 +394,15 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 
 <!-- BEGIN:answer-block M3 -->
 **答题块 M3｜许可、事实与裁量**（本卡 3.1 许可门槛；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 能不能取得上诉许可？要有合理的胜诉机会，或其他符合公正利益的理由（抄 M3-1）；合理机会指不只是空想，但不必证明很可能胜诉（抄 M3-8）
+ - 区域法院的决定 → 合理机会指有基于法律适用或事实认定错误的可争辩理由（抄 M3-7）
+- 要质疑的是什么？
+ - 只是不同意法官相信哪位证人或判多少 → 上诉庭不会推翻可信性的认定，除非明显错误（抄 M3-3、M3-6）；单纯不同意不太可能获许可（抄 M3-R1）；整段答案见下方范文「只有不同看法」
+ - 纯粹基于推论、与证人神态无关的认定 → 不适用「明显错误」标准（抄 M3-9）
+ - 有客观矛盾（例如文件与认定不符）→ 指出矛盾及其影响（抄 M3-4）；上诉庭按卷宗重新审理（抄 M3-2）；整段答案见下方范文「客观矛盾」
+ - 质疑法官的酌情决定 → 要显示原则错误、遗漏重要因素、考虑无关因素或结果明显站不住（抄 M3-5）；整段答案见下方范文「裁量争议」
 
 **题面信号**：客户只是不同意法官相信哪位证人或金额高低。
 
@@ -389,7 +430,7 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 
 **常见错误**
 - rehearing 并非重新听所有证人。
-- 指出记录页和该错怎样改变结果，不能只说另一结论更好。<small style="opacity: 0.55">〔CO19 L347–L388 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
+- 指出记录页和该错怎样改变结果，不能只说另一结论更好。<small style="opacity: 0.55">〔CO19 L379–L420 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
 
 **范文**
 
@@ -408,7 +449,7 @@ Identify a wrong principle or material omission, not simply a preferable result.
 <small style="opacity: 0.55">〔K1 L28–L36 "Final DC judgement, leave is required (RDC O.58 r.2). Apply for leave to apply by"〕〔📄CL19 p.13〕〔📄CL19 p.14〕</small>
 
 
-> **事实改变时**　Identify the passage of the judgment and the objective record said to contradict it. An alternative view of credibility is not enough by itself. <small style="opacity: 0.55">〔CO19 L347–L388 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
+> **事实改变时**　Identify the passage of the judgment and the objective record said to contradict it. An alternative view of credibility is not enough by itself. <small style="opacity: 0.55">〔CO19 L379–L420 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
 <!-- END:answer-block M3 -->
@@ -473,6 +514,16 @@ Identify a wrong principle or material omission, not simply a preferable result.
 <!-- BEGIN:answer-block M4 -->
 **答题块 M4｜新证据与新论点**（本卡 4.1 审讯前已存在的新证据；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 上诉时想提出新证据吗？
+ - 按 Ladd v Marshall 三项条件：原审时尽合理努力也取得不到、很可能对结果有重要影响、表面上可信（抄 M4-2）；以誓章申请准许，说明搜寻和发现经过（抄 M4-1）
+ - 原审时尽力仍拿不到 → 整段答案见下方范文「原审尽力仍拿不到」
+ - 原审时一直可以搜到 → 不符合第一项条件（抄 M4-3）；整段答案见下方范文「一直可搜到」
+ - 判决后才发生的事 → 另行区分（抄 M4-4）
+ - 不符合三项条件 → 法院在特殊情况下仍有剩余酌情权（抄 M4-6）
+ - 聆案官上诉中的新证据 → 看 M1；整段答案见下方范文「聆案官上诉中的新证据」
+- 上诉时才提出新论点吗？若原审时提出、对方本会传召其他证据的，依 Flywin 反对（抄 M4-5）；整段答案见下方范文「上诉才提的新论点」
+
 **题面信号**：上诉才找到旧邮件、判后发生新事件，或想换论点。
 
 **规则要点**
@@ -490,7 +541,7 @@ Identify a wrong principle or material omission, not simply a preferable result.
 **常见错误**
 - 判后事实单独处理。
 - Flywin 下新法律点若需对方本可提出的其他事实，反对不公平。
-- 上诉不得补做本可完成的举证。<small style="opacity: 0.55">〔CO19 L441–L495 "4. 新证据与新论点：Ladd v Marshall 与 Flywi"〕</small>
+- 上诉不得补做本可完成的举证。<small style="opacity: 0.55">〔CO19 L482–L536 "4. 新证据与新论点：Ladd v Marshall 与 Flywi"〕</small>
 
 **范文**
 
@@ -514,7 +565,7 @@ On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no fur
 <small style="opacity: 0.55">〔📄CL19 p.3〕〔📄CL19 p.15〕〔O59 L228–L242 "At any time after an appeal has been set down in accordance with rule 5"〕</small>
 
 
-> **事实改变时**　If the email remained searchable in the appellant’s own records throughout, explain why reasonable diligence was nevertheless insufficient. <small style="opacity: 0.55">〔CO19 L441–L495 "4. 新证据与新论点：Ladd v Marshall 与 Flywi"〕</small>
+> **事实改变时**　If the email remained searchable in the appellant’s own records throughout, explain why reasonable diligence was nevertheless insufficient. <small style="opacity: 0.55">〔CO19 L482–L536 "4. 新证据与新论点：Ladd v Marshall 与 Flywi"〕</small>
 
 **往届考法**
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
@@ -581,6 +632,14 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
 <!-- BEGIN:answer-block M5 -->
 **答题块 M5｜Stay 与逾期**（本卡 5. 暂缓执行；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 已经上诉，胜方要执行判决吗？提出上诉本身不暂停执行（抄 M5-1）；要另外尽快申请暂缓（抄 M5-R1）
+ - 代表申请暂缓的一方 → 至少要有可争辩的上诉（抄 M5-7）；出示财务或资产处置的证据，说明不暂缓的话上诉胜诉也会落空（抄 M5-2）；整段答案见下方范文「要求暂缓」
+ - 代表反对的一方 → 把这种损害与胜方享有判决成果的权利相衡量，并要求付款入法院或提供担保（抄 M5-3）；整段答案见下方范文「反对暂缓」
+- 已经过了上诉期限吗？
+ - 是 → 另行申请延期，指出延期的权力，解释迟延的长短和原因、上诉理据和对对方的影响（抄 M5-4）；终局判决的上诉期已过的，向上诉庭申请延期（抄 M5-6）；整段答案见下方范文「已过期限」
+ - 迟延是因为新发现的证据 → 在同一申请中一并依 Ladd v Marshall 申请提出该证据（抄 M5-5）；看 M4
+
 **题面信号**：已上诉，胜方要执行，败方错过期限。
 
 **规则要点**
@@ -602,7 +661,7 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
 
 **常见错误**
 - 延时另写逾期长短、每段原因、胜算和损害。
-- 先确认该项期限有无延长权限，不能把一般规则无条件套入。<small style="opacity: 0.55">〔CO19 L549–L581 "O.58 r.1(4)、RDC O.58 r.3、O.59 r.13"〕〔CO19 L219–L230 "判例：*Wynn Resorts (Macau) S.A. v Mo"〕</small>
+- 先确认该项期限有无延长权限，不能把一般规则无条件套入。<small style="opacity: 0.55">〔CO19 L600–L632 "O.58 r.1(4)、RDC O.58 r.3、O.59 r.13"〕〔CO19 L235–L246 "判例：*Wynn Resorts (Macau) S.A. v Mo"〕</small>
 
 **范文**
 
@@ -621,16 +680,24 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
 
 
-> **事实改变时**　If repayment is demonstrably secure, consider payment of the undisputed part instead of seeking a blanket stay. <small style="opacity: 0.55">〔CO19 L549–L581 "O.58 r.1(4)、RDC O.58 r.3、O.59 r.13"〕〔CO19 L219–L230 "判例：*Wynn Resorts (Macau) S.A. v Mo"〕</small>
+> **事实改变时**　If repayment is demonstrably secure, consider payment of the undisputed part instead of seeking a blanket stay. <small style="opacity: 0.55">〔CO19 L600–L632 "O.58 r.1(4)、RDC O.58 r.3、O.59 r.13"〕〔CO19 L235–L246 "判例：*Wynn Resorts (Macau) S.A. v Mo"〕</small>
 
 **往届考法**
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
 
-**连带考点**：D3 撤销缺席判决（2023-01 Q5）；L6 境外存款与集体清偿（2023-01 Q5）；M4 新证据与新论点（2023-01 Q5）
+**连带考点**：D3 撤销缺席判决（2023-01 Q5）；L6 境外存款与集体清偿（2023-01 Q5）；M2 CFI 法官与区院上诉（上诉许可申请期限的延长）；M4 新证据与新论点（2023-01 Q5）
 <!-- END:answer-block M5 -->
 
 <!-- BEGIN:answer-block M7 -->
 **答题块 M7｜上诉讼费担保**（本卡 5. 暂缓执行；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 上诉到哪里？
+ - 上诉庭 → 先去信要求对方提供上诉讼费担保（抄 M7-1）；对方拒绝的，依 O.59 r.10(5) 证明特殊情况，附上实际无力支付的证据和上诉讼费估算（抄 M7-R1）；整段答案见下方范文「CA」
+ - 担保条件三个月内未满足 → 许可撤销，申请视为驳回（抄 M7-2）
+ - 区域法院聆案官的决定上诉到内庭法官 → 不适用这项权力（抄 M7-R2）；整段答案见下方范文「区院 Master 至 Judge」
+ - 终审法院 → 标准许可命令要求 14 日内为每名答辩人付 HK$400,000 入法院作担保（抄 M7-3）
+- 对方只是未付判决债务 → 这与上诉讼费担保不同；暂缓执行所附的条件针对的是另一种风险（抄 M7-R3）；整段答案见下方范文「仅判债未付」
 
 **题面信号**：区院聆案官裁决后对方向法官上诉，或案件已进入 CA。
 
@@ -651,7 +718,7 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 
 **常见错误**
 - 区院 Master 至 Judge in Chambers 的普通上诉不能直接引用 CA 权力。
-- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1117 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L551 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+- 区分保障上诉讼费与暂缓执行原判所需的担保。<small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1154 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L602 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
 **范文**
 
@@ -670,7 +737,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 <small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
 
 
-> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1117 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L551 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
+> **事实改变时**　An inability to satisfy the judgment is not automatically proof that the appellant cannot meet the estimated costs of the appeal. <small style="opacity: 0.55">〔CO07 L47 "答辩人应先致函上诉人索取担保再向上诉庭申请，否则申请的讼费可能不获判"〕〔CO07 L1154 "往届 2022-08 Q2(b)：上诉人现金周转紧张时，答辩人可按 "〕〔CO19 L602 "至少要有 arguable appeal；执行会否令上诉失去意义；若"〕</small>
 
 **往届考法**
 - 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
@@ -700,6 +767,17 @@ Inability to satisfy the entire judgment does not without more establish inabili
 <!-- BEGIN:answer-block M9 -->
 **答题块 M9｜许可之后的上诉程序**（本卡 6. 上诉庭的程序与结果；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 获准上诉以后要做什么？
+ - 上诉通知要写明质疑的具体部分、理由和所求济助，送达所有直接受影响的人（抄 M9-1）；整段答案见下方范文「通知正文」
+ - 送达后 7 日内，向司法常务官提交盖印命令、判决理由（如有）和两份上诉通知（抄 M9-2）；一份附缴费，一份附送达证明（抄 M9-3）
+ - 排期后 4 日内通知所有已送达的人（抄 M9-4）；整段答案见下方范文「送达后」
+ - 通知以外的上诉理由 → 要先取得许可（抄 M9-5）
+- 程序出问题
+ - 上诉人送达通知后不排期 → 被上诉人可以传票申请剔除，并要求讼费（抄 M9-6）
+ - 上诉通知无效或无理 → 上诉庭可剔除（抄 M9-7）
+ - 上诉人不想继续 → 上诉通常被驳回并判讼费（抄 M9-8）
+
 **题面信号**：已准 leave，客户问下一步直至 hearing，或被上诉人另争理由。
 
 **规则要点**
@@ -720,7 +798,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 - 两份通知分别加费用及送达日证明。
 - setting down 后 4 日内通知先前受送达人。
 - 新理由另求许可。
-- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L210–L219 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+- 被上诉人变更结果或增理由接 M6。<small style="opacity: 0.55">〔CO19 L226–L235 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **范文**
 
@@ -735,7 +813,7 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 <small style="opacity: 0.55">〔O59 L95–L105 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔O59 L138–L148 "Setting down appeal (O. 59, r. 5)"〕</small>
 
 
-> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L210–L219 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
+> **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L226–L235 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
 **连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、制度＋期限：上诉许可与上诉通知的各个时）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M6 被上诉人与终审法院（子题内引用）
 <!-- END:answer-block M9 -->
@@ -754,6 +832,14 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 
 <!-- BEGIN:answer-block M6 -->
 **答题块 M6｜被上诉人与终审法院**（本卡 7. 终审法院；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 代表上诉中的哪一方、要做什么？
+ - 被上诉人想更改判决，或想以其他理由维持判决 → 依 O.59 r.6 送达被上诉人通知（抄 M6-1）；中间上诉 14 日、其他上诉 21 日（抄 M6-2）；送达后 2 日内交两份给司法常务官（抄 M6-3）；整段答案见下方范文「被上诉人」
+ - 要上诉到终审法院 → 先在 28 日内、给 7 日通知向上诉庭申请许可，被拒后再向终审法院申请（抄 M6-R1）
+ - 要指出具有重大广泛或公众重要性的具体问题，或其他应予考虑的理由（抄 M6-4）；首先要有合理可争辩的案（抄 M6-5）；整段答案见下方范文「实体判决赴 CFA」
+ - 特殊情况下可由原讼法庭直接上诉到终审法院（抄 M6-6）
+ - 上诉庭拒绝给予向上诉庭上诉的许可 → 该拒绝是终局的，不能再到终审法院争议（抄 M6-R2）；整段答案见下方范文「只是拒绝赴 CA」
 
 **题面信号**：希望维持判决但采用其他理由、改变命令或挑战 CA 判决。
 
@@ -778,7 +864,7 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 
 **常见错误**
 - 一般 CA 判后 28 日内 motion，给 7 日通知，被拒再核 28 日。
-- CA 拒绝向 CA 上诉的许可与实体上诉败诉不同。<small style="opacity: 0.55">〔CO19 L126–L145 "的终审法院路线，针对的是上诉庭已经作出的判决。另一条路在许可阶"〕〔CO19 L743–L754 "上诉庭的判决（终局或中间）可上诉至终审法院，须上诉庭或终审法院认为所"〕〔M1 L107 "查 respondent 是否求改变命令；CFA 被拒后再核 28 "〕</small>
+- CA 拒绝向 CA 上诉的许可与实体上诉败诉不同。<small style="opacity: 0.55">〔CO19 L126–L145 "的终审法院路线，针对的是上诉庭已经作出的判决。另一条路在许可阶"〕〔CO19 L821–L832 "上诉庭的判决（终局或中间）可上诉至终审法院，须上诉庭或终审法院认为所"〕〔M1 L107 "查 respondent 是否求改变命令；CFA 被拒后再核 28 "〕</small>
 
 **范文**
 
@@ -797,7 +883,7 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 <small style="opacity: 0.55">往届对照 · 〔O59 L150–L168 "Respondent’s notice (O. 59, r. 6)"〕〔📄CL19 p.16〕〔📄CL19 p.18〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　Separate an appeal from a substantive judgment of the Court of Appeal from an attempt to reopen that court’s refusal of leave to appeal to it. <small style="opacity: 0.55">〔CO19 L126–L145 "的终审法院路线，针对的是上诉庭已经作出的判决。另一条路在许可阶"〕〔CO19 L743–L754 "上诉庭的判决（终局或中间）可上诉至终审法院，须上诉庭或终审法院认为所"〕〔M1 L107 "查 respondent 是否求改变命令；CFA 被拒后再核 28 "〕</small>
+> **事实改变时**　Separate an appeal from a substantive judgment of the Court of Appeal from an attempt to reopen that court’s refusal of leave to appeal to it. <small style="opacity: 0.55">〔CO19 L126–L145 "的终审法院路线，针对的是上诉庭已经作出的判决。另一条路在许可阶"〕〔CO19 L821–L832 "上诉庭的判决（终局或中间）可上诉至终审法院，须上诉庭或终审法院认为所"〕〔M1 L107 "查 respondent 是否求改变命令；CFA 被拒后再核 28 "〕</small>
 
 **往届考法**
 - 2025-08 Q4：找证人、算提议、核向 CA 求许可被拒后的终局性。 <small style="opacity: 0.55">〔PPC L55 "2025-08 Q4"·往届仅参考〕</small>
@@ -951,6 +1037,8 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 > | OLD-R25 | 14.1 Aug 2025 Answer Scoresheet_01.md | 往届官方 | 2024-25 |
 > | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
 > | R3 | RHC O3.md | 库外法源 | 2026-27 |
+> | CFR | Civil Litigation 口径冲突核查记录（2026-12-16·判例与法例原文摘录） | 库外法源 | 2026-27 |
+> | RDC58 | RDC O58.md | 库外法源 | 2026-27 |
 <!-- END:cite-legend -->
 
 <!-- BEGIN:open -->
@@ -958,16 +1046,16 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 - 需按未来具体题补PD2.1／2.3／4.1原文、上诉登记文件、完整setdown／bundle期限及特别jurisdiction；不能把本卡普通路线当所有appeal全集。
 - **O-19-1｜本届讲义是沿用文本**：课程页 PDF 页眉印“CIVIL LITIGATION 2025-2026”、日期 17／18 Nov 2025、末署“Norman Hui, November 2024”，与往届 md 同源；本届新增内容见两份 PPT（Grade One、Pang Kam Chuen 及上诉表）。按“本届正式沿用旧年份文件”使用。
 - **O-19-2｜讲义第2段“14日内通知所有当事人”**：O.58 r.1(3) 实为14日内 issue、issue 后5日内 serve；讲师课堂已讲两步（字幕L365–371）。本卡按规则写。
-- **O-19-3｜讲义第14段的分流口径**：讲义及讲师说“审讯中／后的中间命令上诉至上诉庭、审讯前的至内庭法官”；O.58 r.1／r.2 按列明类别及终局／中间划分。两说并列，本卡按规则写，待课堂确认。
+- **O-19-3｜讲义第14段的分流口径**：讲义及讲师说“审讯中／后的中间命令上诉至上诉庭、审讯前的至内庭法官”；O.58 r.1／r.2 按列明类别及终局／中间划分。两说并列，本卡按规则写，待课堂确认。 **2026-12-16 已核**：按 O.58 r.1(1)、r.2 所列类别分流，讲义概括不采用，见 核查记录第 15 项。
 - **O-19-4｜区院上诉表的栏位**：PPT19A Slide 30 文字抽取后栏位对应须以原 slide 为准；聆案官决定一栏写“依 RDC O.58 r.3 在14日内发出通知”，规则条号待核。
-- **O-19-5｜*Wynn Resorts*、讲义第29段与现行规则文本**：判词认定原审无权延长 O.59 r.2B(1) 的14日；决定日 2009-08-10。讲义第29段写逾期可直接向上诉庭申请延期许可（条件四项）。库内 2026-10-23 核读的 O.59 r.2B(6)（标注 L.N. 122 of 2017）写原审或上诉庭可在届满前或届满后延长。本届课堂仍讲错过 14 日即没有。三套并列，不选边。上诉庭延期的权限与条件，本卡只写到 O.59 r.2A(3)。
+- **O-19-5｜*Wynn Resorts*、讲义第29段与现行规则文本**：判词认定原审无权延长 O.59 r.2B(1) 的14日；决定日 2009-08-10。讲义第29段写逾期可直接向上诉庭申请延期许可（条件四项）。库内 2026-10-23 核读的 O.59 r.2B(6)（标注 L.N. 122 of 2017）写原审或上诉庭可在届满前或届满后延长。本届课堂仍讲错过 14 日即没有。三套并列，不选边。上诉庭延期的权限与条件，本卡只写到 O.59 r.2A(3)。 **2026-12-16 已核**：以现行 O.59 r.2B(6)（L.N. 122 of 2017）为准，原审或上诉庭均可在期限届满前后延长；Wynn Resorts（2009）不再采用，见 核查记录第 14 项。
 - **O-19-6｜*A Solicitor* 的结果**：讲义（CL19 p.3）与字幕（L674–791）只讲到“第一条件不符”及剩余裁量门槛，判词结果是以剩余裁量准许加入新证据（§24）。〔CV19-AS L20 "讲义（CL19 p.3）与字幕（CAP-C19 L674–791）只讲到"〕
 - **O-19-7｜*Flywin* 判决日期**：讲义写 27 May 2002，BabelCite 记 7 May 2002，待核。
 - **O-19-8｜部分判例全文未读**：*Source View*（经本届 PPT 转引）、*Keen Lloyd*（§1＋PPT 转引 §§31–33）、*Ageas* 主判决（讲义转引 §§29–32）、*Pang Kam Chuen*（摘要与 PPT 转引 §64）、*Ladd v Marshall*（BAILII 事实摘录＋摘要）；*Xiamen Xinjingdi*、*楊嬡* 只按讲义及 PPT 转引写命题。*Harlock v Ashberry* 只在往届笔记里作为案名出现，全文未读。
 - **O-19-9｜往届汇编稿写聆案官上诉须许可**：该行不在 2025-08 给分项，且与 O.58 r.1（除 r.2 列明者外无需许可）冲突。不采用。
 - **O-19-10｜复习幻灯与讲评字幕**：幻灯把 rehearing 写成 O.59 r.3 RDC，模型答案写 RHC，本卡按 RHC。2025-01 字幕把目的地听成 Court of Final Appeal、把条文听成 “rule to be”。2024-07 字幕把 r.2(4) 听成 “rule 24”，把口头聆讯听成 rehearing，把 Calderbank 听成 code bank／quarter bank。均不采用。
 - **O-19-11｜s.14AB 与本届讲义**：英文句已于 2026-12-09 按 e-legislation 经核证文本写入 §1.1（页眉最后更新日期 1.4.2023）。收尾时该页未能再次打开，中文标题不另写入正文。本届 LG19 正文未讲授该条。汇编稿学生附注称不会考，不是官方排除。不预测下一次考试。
-- **O-19-12｜2022-01 讲评的区院条号**：讲评写 RDC O.58 r.2(2A)，被拒后再申请写 O.59 r.2B(1)。现行规则文本与 2024-07 讲评写 r.2(4)(c)、r.2(4A)。并列，不选边。
+- **O-19-12｜2022-01 讲评的区院条号**：讲评写 RDC O.58 r.2(2A)，被拒后再申请写 O.59 r.2B(1)。现行规则文本与 2024-07 讲评写 r.2(4)(c)、r.2(4A)。并列，不选边。 **2026-12-16 已核**：以现行 RDC O.58 r.2(4)(c)、(4A) 为准；现行 r.2(2A) 是 O.49B 监禁令可作为权利上诉，见 核查记录第 16 项。
 - **O-19-13｜2023-01 逾期上诉的文书形式**：评分表给分是向上诉庭发出 originating summons，并把 Ladd v Marshall 放在同一申请。本届课堂与 *Wynn Resorts* 讨论的是期限与延期权限，不是这一种文书。并列，不把 originating summons 写成本届步骤。
 <!-- END:open -->
 

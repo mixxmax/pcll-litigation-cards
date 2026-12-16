@@ -176,6 +176,7 @@ flowchart TD
 > | CO16 | CO16 | 凝结层 | 2026-27 |
 > | OLD-M24-01 | 7. Knowledge Exam Mark Sheet (Jan 2024).pdf | 往届官方 | 2023-24 |
 > | R12 | RHC O12.md | 库外法源 | 2026-27 |
+> | CFR | Civil Litigation 口径冲突核查记录（2026-12-16·判例与法例原文摘录） | 库外法源 | 2026-27 |
 <!-- END:cite-legend -->
 
 本卡将相关程序按功能合为一个主要论述；独有规则、课堂例子、来源及未决保留，重复总览不另设竞争版本。SG答案本身不随本次结构迁移改写。旧CO编号在原案例／修订记录中仍表示教学来源坐标，不代表另有独立活动主卡。
@@ -469,6 +470,20 @@ stateDiagram-v2
 <!-- BEGIN:answer-block D1 -->
 **答题块 D1｜未认收与不拟抗辩**（本卡 2.1 原告依 O.13；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告在认收期限内做了什么？
+ - 没有认收 → 期限届满后，申索属 O.13 范围的，原告可作为权利入判（抄 D1-13）
+ - 先查登记处确认没有拟抗辩通知，并证明已妥为送达（抄 D1-1）；写明期限在哪天届满（抄 D1-2）；订明期限的含义见 D1-14
+ - 入判范围：定额申索、未定额损害赔偿、交还货物、收回土地或这些的组合（抄 D1-9）；定额部分作最终判决，未定额部分作待评估的中间判决（抄 D1-3）；其他济助送达诉状后依 r.6 处理（抄 D1-4）
+ - 送达后一年未采取任何步骤 → 入判前要先给一个月的通知（抄 D1-15）
+ - 整段答案见下方范文「无人认收且查档仍无抗辩通知」
+ - 认收并表明不打算抗辩 → 原告可以入判（看 D1-14 的订明期限）
+ - 被告承认责任、只想省讼费 → 应认收并表明不抗辩（抄 D1-11）；只有需要分期付款时才用 O.13A 的 Form 16（抄 D1-10，详见 D4）
+ - 整段答案见下方范文「及时明示不抗辩」
+- 证明送达：可以用被告的认收书、送达誓章，或被告律师在令状上的背书（抄 D1-8）
+ - 邮寄或投信箱送达的，誓章要说明原告认为令状会在 7 日内送到被告手上（抄 D1-6），邮件没有被退回（抄 D1-7）；这个看法不合理的，法院可拒绝入判（抄 D1-12）
+- 入判前核对：承认表格和利息计算（抄 D1-5）；选用哪一句救济，见下方范文「选适用的救济句」
+
 **题面信号**：被告收到令状后沉默，或交回不拟抗辩的 AOS。
 
 **规则要点**
@@ -575,6 +590,16 @@ sequenceDiagram
 <!-- BEGIN:answer-block D2 -->
 **答题块 D2｜未交 Defence**（本卡 2.2 原告依 O.19；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告已认收并表明拟抗辩，但逾期没有交抗辩书吗？
+ - 是 → 依 O.19 入判（抄 D2-R1）；入判前再确认抗辩书仍未送达（抄 D2-3）
+- 入判前要不要先发两个完整日的书面通知？
+ - 一般要 → 送达给被告的记录律师或被告，至少隔两个完整日，并提交送达誓章（抄 D2-1）；整段答案见下方范文「通常须预告」
+ - 不要的情形：法院已定出或延长抗辩期限，或者被告没有律师、也没有香港送达地址（抄 D2-2、D2-8）；整段答案见下方范文「法院已定或已延抗辩期限」或「既无律师也无本地送达地址」
+- 申索属于哪一类？
+ - 属 O.19 rr.2–5 所列 → 每项申索可入相应的判决（抄 D2-4）
+ - 不属 → 要以传票加誓章向法院申请判决（抄 D2-5）；还要证明已妥为送达令状（抄 D2-6）；实务上可用一份誓章交代送达至聆讯的每一步（抄 D2-7）
+
 **题面信号**：有拟抗辩 AOS，后来逾期，或原告没有回应反申索。
 
 **规则要点**
@@ -599,7 +624,7 @@ sequenceDiagram
 
 **常见错误**
 - r.8A(2) 明文例外是法院已命令指定或延长有关抗辩期限，或无记录律师且没有提供境内送达地址。
-- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L544–L569 "participant P as 原告 (Plaintiff)"〕</small>
+- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L559–L584 "participant P as 原告 (Plaintiff)"〕</small>
 
 **范文**
 
@@ -618,7 +643,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 
-> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L544–L569 "participant P as 原告 (Plaintiff)"〕</small>
+> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L559–L584 "participant P as 原告 (Plaintiff)"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；D1 未认收与不拟抗辩（被告不应讼，想尽快入判）；D3 撤销缺席判决（O.19 入判警告）；Master「算日方法」
 <!-- END:answer-block D2 -->
@@ -657,6 +682,20 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <!-- BEGIN:answer-block D4 -->
 **答题块 D4｜正式承认与分期**（本卡 3.1 被告依 O.13A；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告用哪一种表格承认？
+ - 定额申索 → Form 16；未定额申索 → Form 16C，可只承认责任，也可承认责任并提出赔偿金额（抄 D4-5、D4-6）
+ - 表格要列出财务状况；要求分期的，写明时间、金额和理由（抄 D4-7）
+ - 什么时候承认：在抗辩期限前；逾期但原告还没有取得缺席判决的，仍可承认（抄 D4-8）
+- 原告收到承认后怎样回应？14 日内回应，否则诉讼暂停（抄 D4-R1）
+ - 先写结论：被告已承认什么（抄 D4-1）；按情形选表格：全部债务 16A、部分 16B、只认责任 16D、接受报价 16E（抄 D4-2）
+ - 全部或部分承认定额申索 → 接受部分承认作全数清偿的，诉讼结束；不接受的，诉讼作为有抗辩的案件继续（抄 D4-10）；不同意金额的，明确说明并保留余额（抄 D4-4）；整段答案见下方范文「定额全认或部分」
+ - 只承认未定额申索的责任 → 入责任判决，损害赔偿另行评估（抄 D4-11）；整段答案见下方范文「仅认未定额责任」
+ - 承认责任并报价或要求分期 → 原告接受报价的，按承认或报价的金额入判（抄 D4-12）；只争付款条件的，由法院按财务证据决定（抄 D4-3）；整段答案见下方范文「认责兼报价或分期」
+- 判决后
+ - 没有定付款日期或分期 → 判决债务和讼费须即时支付（抄 D4-9）
+ - 命令或同意分期 → 被告遵守期间暂缓执行（抄 D4-13）
+
 **题面信号**：纯金钱案：被告承认欠款但需分期（被告以 Form 16 或 16C 承认），或原告收到 Form 16、16C 后要回应。
 
 **规则要点**
@@ -692,7 +731,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 - 逾期会 stay 至回应。
 - 部分款是否作全案清偿与是否接受还款期是两个问题。
 - 要求入息负债资料。
-- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L628–L655 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L653–L680 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **范文**
 
@@ -711,7 +750,7 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 
 
-> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L628–L655 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L653–L680 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
@@ -721,6 +760,12 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 
 <!-- BEGIN:answer-block D5 -->
 **答题块 D5｜承认事实直接入判**（本卡 0D. O.13A admission；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 被告在哪里、用什么方式承认了事实？
+ - 公开的函件、诉状或会议中明确承认欠款 → 依 O.27 r.3 申请就承认部分入判（抄 D5-1）；引用原话并说明它无保留地确立了关键事实（抄 D5-2）；不必等其他争议决定（抄 D5-3）；整段答案见下方范文「明确认债」
+ - 只承认部分事实（例如只承认收货）→ 不等于承认价款，也不放弃已陈述的抵销（抄 D5-4）；整段答案见下方范文「仅认事实」
+ - 在保密的和解谈判中承认 → 不能作为公开承认使用（抄 D5-R1）；整段答案见下方范文「仅属保密议和」
 
 **题面信号**：电邮、诉状或公开会议中承认决定性事实，未填 O.13A。
 
@@ -766,6 +811,13 @@ This was a conditional concession during genuine compromise negotiations. It can
 <!-- BEGIN:answer-block D9 -->
 **答题块 D9｜认责、失权与重新报价**（本卡 3.1 被告依 O.13A；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告用 Form 16C 提出了一个金额，这算不算承认责任？算（抄 D9-1、D9-5）
+ - 原告可以拒绝该金额，同时以 Form 16E 请求责任判决（抄 D9-2）
+- 判决和 unless order 的制裁是否都已生效？
+ - 还没有入判 → 被告要报价又保留抗辩的，改用正式付款（sanctioned payment）（抄 D9-4）；整段答案见下方范文「尚未入判」
+ - 都已生效 → 先在违反后 14 日内依 O.2 rr.4–5 申请宽免（抄 D9-3）；获准后再申请撤销中间判决，并解释错误的承认（抄 D9-R1）；整段答案见下方范文「判决及制裁均生效」
+
 **题面信号**：被告误用 O.13A 表格（例如以 Form 16C 报价却未保留责任）而被入判，或判决与 unless order 制裁同时生效，需要依次解除后再改用正式要约或付款。
 
 **规则要点**
@@ -788,7 +840,7 @@ This was a conditional concession during genuine compromise negotiations. It can
 
 **常见错误**
 - 不能以正式承认代替不承认责任的报价。
-- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L640–L657 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L808–L818 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L665–L682 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L855–L865 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **范文**
 
@@ -803,7 +855,7 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 
 
-> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L640–L657 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L808–L818 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L665–L682 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L855–L865 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
@@ -818,6 +870,8 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 **本节内容**： O.13 r.9／O.19 r.9 是被告的撤销通道，门槛取决于入判程序是否合规，两条轨差一整个举证级别：**irregular**（原告未有效送达、未满期入判、漏发 2 日通知等程序违法）——被告享有当然撤销权（ex debito justitiae），无须证明实体抗辩；**regular**（程序全合规，输在被告自己迟误）——撤销属法院裁量，被告须同时解释迟延原因并证明抗辩具有真实胜诉前景（real prospect of success）。**为什么不能跳步：** 不先定性，整套证据准备就无从安排——irregular 只攻程序，regular 才需要 Draft Defence、迟延时间线与资财披露。 <small style="opacity: 0.55">〔LG6R L832 "the Court may, on such terms as it thinks just, set aside or vary any judgment entered in pursuance of this Order"〕〔LG6V L390 "D can set aside an irregular judgment ex debito justitiae, i.e. as of right without considering the merits"〕〔LG6V L410 "The Court has discretion to decide whether to set aside a regular judgment"〕〔LG6V L416 "The Court has to form a provisional view that the defence has a real prospect of success, or carrying with it some degree of conviction"〕</small>
 
 **本届口头更正（与上段讲义并列，不删讲义原句）**：SG06 Q2 导师称上段 LG 表述 slightly out of date。as of right、无须先审实体抗辩，仍是讲义起点；导师补充这并不表示法庭对送达情节视而不见，法庭保留 residual discretion，情节要求时可以拒绝撤销。向客户和考卷写 may，不写必然撤销。案名与日期存疑：黄色块写作 Po Quan Marble Factory、2025 年 11 月；转录把案名听成 this serious property is case，并把拒绝撤销听成 in a regular judgment。讲义与往届评分模板写作 Po Kwong Marble，往届模板另写 subject to residual discretion。库内未见该 2025 年 11 月判决原文。三套表述并列，本卡不选边，也不把这一口头更正写成凡不规则判决法院都应拒绝撤销。同题英文答案稿仍写胜算 very good，与黄色块不一致，答案文件不在本卡改写。 <small style="opacity: 0.55">〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔SG6TR L181 "this serious property is case"〕〔SG6TR L181 "decline to set aside in a regular judgment"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕〔SG6Q2 L270 "Sam's prospects are very good"〕</small>
+
+**2026-12-16 联网核查**：两说可以合并。不规则判决按权利撤销，无须审查抗辩理由；法院保留剩余裁量权，情节需要时可以拒绝撤销或附加条件（Po Kwong Marble；Russell Peter Brown v Lehman [2017] 4 HKC 6, CA, §28）。导师所说 2025 年 11 月的判决应即 *Seres Properties B.V. v Lee Hock Pun* [2025] HKCFI 5750（HCA 1287/2022，26 November 2025）；该案法官认为没有理由行使剩余裁量权，仍作为权利撤销判决。见核查记录第 5 项。
 
 **易混淆的程序**： 只提交撤销申请不会自动冻结执行——暂缓执行（stay of execution）须另行请求并写进 draft order（[0H 实务操作清单](#0h-实务操作清单文书送达与时限倒排) 文书包）；regular 撤销常见的缴款入法院（payment into court）条件与 O.22 的 sanctioned payment 是两套不同机制，不混用。 <small style="opacity: 0.55">〔LG6V L350 "solution for D = setting aside the default judgment + perhaps applying for stay of execution"〕</small>
 
@@ -876,6 +930,28 @@ graph TD
 <!-- BEGIN:answer-block D3 -->
 **答题块 D3｜撤销缺席判决**（本卡 4.2 被告申请撤销默认判决；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 这个缺席判决的程序有没有问题？以下任何一项成立，就是有问题（不规则判决）：
+ - 入判时，被告认收或交抗辩书的期限其实还没到（认收期限看 B7，抗辩期限看 C1）
+ - 令状没有有效送达（判断标准抄 D3-10、D3-11）
+ - 原告入判前，没有按 O.19 提前两个完整日书面通知被告（规则看 D2）
+ - 入判申请虽在认收期限后提出，但盖印前被告已经认收（抄 D3-8）
+- 程序有问题（不规则判决）
+ - 先下结论：抄 D3-1，把方括号换成上面缺的那一项
+ - 再写那一项的规则（见上一层括号内的句号）
+ - 后果：法院按权利撤销，不审查被告有没有抗辩理由（抄 D3-6）
+ - 但法院保留少量裁量权，情况特殊时可以拒绝撤销或附加条件（抄 D3-7）
+ - 整段答案见下方范文「判决早于截止日」或「O.19 漏必要预告」
+- 程序没有问题（规则判决）
+ - 先下结论：被告有真实的抗辩，抄 D3-2，把方括号换成支持抗辩的文件和争点
+ - 规则：法院自行决定，主要看有没有真实抗辩，也看迟延原因（抄 D3-13、D3-12）
+ - 被告要做的：附上抗辩书草稿、解释迟延（抄 D3-3），并愿意付讼费（抄 D3-4）
+ - 整段答案见下方范文「规则入判」
+- 两种情况都要写
+ - 马上申请暂停执行判决（抄 D3-R1）
+ - 讼费由谁付：不规则判决通常原告付，规则判决通常被告付（抄 D3-14）
+ - 附加条件：原告可以要求（抄 D3-5），法院可以施加（抄 D3-9）
+
 **题面信号**：法院已入判，被告称从未收件、时间未到或有真实抗辩。
 
 **规则要点**
@@ -892,9 +968,9 @@ graph TD
 - D3-5　P may seek conditions to address demonstrated prejudice. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 *规则与依据*
 - D3-6　An irregular judgment may be set aside ex debito justitiae (as of right) without considering the merits of the defence (Po Kwong Marble Factory v Wah Yee Decoration). <small style="opacity: 0.55">〔LG6S L310 "D can set aside irregular judgment ex debito justitiae (as of right) without considering merits of defence"〕</small>
-- D3-7　A default judgment applied for after expiry of the acknowledgment period but sealed after the defendant had actually acknowledged service may be set aside (Kwan Tat Chung v Ho Cheuk Kwan). <small style="opacity: 0.55">〔LG6S L304 "- Kwan Tat Chung v. Ho Cheuk Kwan (HCPI"〕</small>
-- D3-8　The court may set aside a default judgment on such terms as it thinks just (O.13 r.9; O.19 r.9). <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕</small>
-- D3-9　The SG06 tutor and a prior-year marking note indicate that the court retains a residual discretion, so write that the court will ordinarily set the judgment aside, and add the merits route in the alternative. <small style="opacity: 0.55">往届对照 · 〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕</small>
+- D3-7　The court nevertheless retains a residual discretion to decline to set aside an irregular judgment, or to impose terms, where the circumstances call for it (Po Kwong Marble; Russell Peter Brown v Lehman; Seres Properties v Lee Hock Pun [2025] HKCFI 5750). <small style="opacity: 0.55">〔CFR L40 "retains a residual discretion to decline to set aside an irregular default judgment"〕</small> <small style="opacity: 0.55">往届对照 · 〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕</small>
+- D3-8　A default judgment applied for after expiry of the acknowledgment period but sealed after the defendant had actually acknowledged service may be set aside (Kwan Tat Chung v Ho Cheuk Kwan). <small style="opacity: 0.55">〔LG6S L304 "- Kwan Tat Chung v. Ho Cheuk Kwan (HCPI"〕</small>
+- D3-9　The court may set aside a default judgment on such terms as it thinks just (O.13 r.9; O.19 r.9). <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕</small>
 *条件与测试*
 - D3-10　The test for regularity of service is whether the writ was brought to the defendant’s notice, not merely whether it was delivered to the usual or last known address (Chu Kam Lun v Yap Lisa Susanto). <small style="opacity: 0.55">〔LG6V L382 "The test for regularity of service is th"〕</small>
 - D3-11　The court will usually accept a defendant’s convincing evidence that it did not know of the writ unless that assertion is not credible (BOC(HK) Ltd v Cheung King Fung). <small style="opacity: 0.55">〔LG6V L384 "D can assert that he did not know the ex"〕</small>
@@ -909,7 +985,7 @@ graph TD
 **常见错误**
 - 立即求 stay。
 - 交原始信件、拟抗辩及宣誓时间表，解释违约和知情至申请两个期间。
-- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L814–L858 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L866–L910 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **范文**
 
@@ -928,7 +1004,7 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 
-> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L814–L858 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L866–L910 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **往届考法**
 - 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
@@ -993,6 +1069,22 @@ Summons须附支持affidavit/affirmation，核实请求事实并说明相信没�
 <!-- BEGIN:answer-block D6 -->
 **答题块 D6｜简易判决入口**（本卡 5.5 准入：两个前提；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 能不能用 O.14 申请简易判决？
+ - 前提：已送达申索陈述书，被告已发出拟抗辩通知（抄 D6-1）；认收书表明不抗辩的，不能用 O.14（抄 D6-R2）
+ - 诽谤、恶意检控、非法禁锢等申索不能用 O.14（抄 D6-9）；整段答案见下方范文「诽谤」；只陈述了欺诈，本身不排除这个程序（抄 D6-R1）
+ - 原告明知被告有可争辩的抗辩、应获无条件许可，就不能诚实地说相信没有抗辩（抄 D6-7）；只为逼被告披露抗辩而申请，属滥用程序（抄 D6-14）
+ - 整段答案见下方范文「符合 O.14」；被告没有发出拟抗辩通知的，见下方范文「无拟抗辩通知」
+- 怎样申请？
+ - 传票加誓章：核实交易、履约和欠款，并声明相信没有抗辩（抄 D6-2）；誓章由原告或获授权的人作出，并写明获授权（抄 D6-6）；写明信息来源和相信的依据，否则申请可能有缺陷（抄 D6-11）
+ - 传票、誓章和证物在回讯日前至少 10 个完整日送达（抄 D6-3）
+ - 只有责任清楚的 → 申请责任判决，损害赔偿另行评估（抄 D6-4）；就反申索申请简易判决，要先送达反申索（抄 D6-8）
+- 结果
+ - 被告到聆讯时仍未提交证据 → 聆案官可以入判，除非原告的案有缺陷（抄 D6-10）；被告迟交誓章，通常会被反对（抄 D6-12）
+ - 原告不符合 O.14 的范围或程序 → 传票会被驳回（抄 D6-13）；明知被告应获无条件许可仍申请的，可被即时判付讼费（抄 D6-15）
+ - 讼费：入判的，判原告讼费；驳回的，判被告讼费（抄 D6-5）
+- 被告怎样反对，看 D7
+
 **题面信号**：已经认收，欠款有签收记录，对方只称稍后再解释。
 
 **规则要点**
@@ -1031,7 +1123,7 @@ Summons须附支持affidavit/affirmation，核实请求事实并说明相信没�
 
 **常见错误**
 - 原告先以有权作证者核实申索及无抗辩信念。
-- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L953–L1010 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L1029–L1086 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **范文**
 
@@ -1050,7 +1142,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 
-> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L953–L1010 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L1029–L1086 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -1168,6 +1260,21 @@ stateDiagram-v2
 <!-- BEGIN:answer-block D7 -->
 **答题块 D7｜抵御 O.14**（本卡 5.15 Triable Issue；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告能不能取得许可抗辩？举证责任在被告：要显示有须审讯的争议，有真实的抗辩和合理的成立可能（抄 D7-9、D7-12、D7-11）
+ - 证据有实质冲突、要靠盘问解决 → 无条件许可抗辩（抄 D7-1、D7-2、D7-3）；整段答案见下方范文「须审讯」
+ - 看的是抗辩可不可信，不是最终会不会被相信（抄 D7-13）；可信与否以无争议的背景事实衡量（抄 D7-14）；对原告案的怀疑必须是实质的（抄 D7-15）
+ - 抗辩含糊、证据薄弱 → 法院可附加被告能做到的条件（抄 D7-4）；不能做到的条件，看 D10
+ - 只争部分金额 → 就清楚的部分入判；整段答案见下方范文「只争部分」
+ - 只有独立的反申索、没有抗辩 → 就清楚的部分入判，考虑暂缓执行至反申索决定（抄 D7-R1）；整段答案见下方范文「只有独立反诉」
+- 抗辩的类型
+ - 口头附带协议改变书面合同 → 被告要严格证明（抄 D7-5）；条款太含糊的可不予执行（抄 D7-6）
+ - 以欺诈作抗辩 → 要提出足够明确的欺诈事实（抄 D7-10）
+- 被告的誓章要怎样写？
+ - 要就整个申索或部分申索提出具体细节，笼统否认不够（抄 D7-7）；传闻可以，但要写明来源和依据（抄 D7-8）
+ - 依赖的文件要作为证物出示（抄 D7-16）；证据在重要方面不可信的，就没有真实抗辩（抄 D7-17）
+- 讼费：给予有条件或无条件许可的，通常是 costs in the cause（抄 D7-18）
+
 **题面信号**：被告提出口头变更、证人矛盾、可疑抗辩或独立反申索。
 
 **规则要点**
@@ -1204,7 +1311,7 @@ stateDiagram-v2
 **常见错误**
 - 真正争点给 unconditional leave。
 - 可疑但尚非虚假才考虑 conditional leave，金额须可履行。
-- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1207–L1235 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1207–L1249 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1314–L1342 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1314–L1356 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1223,7 +1330,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 
-> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1207–L1235 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1207–L1249 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1314–L1342 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1314–L1356 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -1317,6 +1424,14 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <!-- BEGIN:answer-block D10 -->
 **答题块 D10｜诉状本身残缺与有条件许可**（本卡 5.23 Conditional leave；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 代表哪一方？
+ - 代表原告：诉状本身漏了必要事实 → 撤回传票（抄 D10-1），修订诉状、送达后再申请（抄 D10-2）；誓章不能补救诉状的遗漏（抄 D10-R1）；整段答案见下方范文「代表原告」
+ - 代表被告：出示支持抗辩的文件，不要只是断言（抄 D10-3）；整段答案见下方范文「代表被告」
+- 法院要求付款入法院作为许可抗辩的条件，被告付不出吗？
+ - 是 → 说明被告和可能协助的人都无法满足这个条件（抄 D10-4）；须全面坦白披露财力，证明是做不到而不只是困难（抄 D10-6）
+ - 做不到的条件等于判决（抄 D10-5）；证明后应给无条件许可，即使抗辩含糊（抄 D10-7）；整段答案见下方范文「反对无法履行的条件」
+
 **题面信号**：原告在 O.14 誓章中补充诉状没有写的要件或新增损失；被告反对誓章只有空泛否认、没有证物；或法院拟以付款入法院作为许可抗辩的条件而被告无力缴付。
 
 **规则要点**
@@ -1338,7 +1453,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 
 **常见错误**
 - 若拟命付款担保，证明被告本人及实际可用资助来源均无力履行。
-- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1207–L1234 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1314–L1341 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1357,7 +1472,7 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 
-> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1207–L1234 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1314–L1341 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
@@ -1529,6 +1644,15 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 <!-- BEGIN:answer-block D8 -->
 **答题块 D8｜中期付款**（本卡 6.4 准入：r.11(1)；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 中期付款的门槛满足了吗？
+ - 被告已承认责任、已有待评估的判决，或原告在审讯时会取得相当的赔偿（抄 D8-3）；整段答案见下方范文「已认责或判待评」
+ - 申索的是欠款而非损害赔偿 → 原告在审讯时会取得相当数额的判决即可（抄 D8-7）
+ - 人身伤害案 → 另要满足 r.11(2) 的条件（抄 D8-4）：被告须有保险、属公共机构等（抄 D8-9）
+ - 被告未承认责任、原告只是急需资金 → 不足以取得中期付款；整段答案见下方范文「未认责且只有资金需要」
+- 怎样申请？认收期限届满后，以传票申请（抄 D8-1）；誓章核实金额和理由，并出示文件证据（抄 D8-8）；传票和誓章在回讯日前至少 10 个完整日送达（抄 D8-2）
+- 金额多少？扣除共同疏忽、抵销和反申索后，取可能净赔偿额的合理比例（抄 D8-5）；审讯时可再调整（抄 D8-6）；整段答案见下方范文「已越过门槛后核额」
+
 **题面信号**：责任已认、已判待评、欠款大部分无争议，或庭审前急需现金（损害赔偿或债务）。
 
 **规则要点**
@@ -1553,7 +1677,7 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 **常见错误**
 - 估最终净额，扣共同疏忽、抵销反申索，取合理比例。
 - 其他款按 r.12 查算账、占用或实质款项。
-- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1523–L1556 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1638–L1671 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **范文**
 
@@ -1572,7 +1696,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 
 
-> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1523–L1556 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1638–L1671 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；D5 承认事实直接入判（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；D6 简易判决入口（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block D8 -->

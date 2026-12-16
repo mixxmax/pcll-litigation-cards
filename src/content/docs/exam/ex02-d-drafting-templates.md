@@ -1114,6 +1114,8 @@ updated: "2026-12-13"
 
 **第 12 段　如何发现**
 
+写法提示：按宣誓人得知的先后写，先写事情怎样被发现。<small style="opacity: 0.55">〔FBDOCX L51 "tel con on 6 Jan 2026 alerting deponent to suspicious payments"〕</small>
+
 写什么：审计、对账或供应商追讨等发现经过。
 
 > 12. [发现经过，例如 On (日期), I received a call from (姓名及职位) of the Plaintiff’s auditors, who informed me that they had discovered certain apparent irregularities relating to the Plaintiff’s payments to suppliers.]
@@ -1188,7 +1190,9 @@ updated: "2026-12-13"
 > 22. I verily believe that both the 1st and 2nd Defendants have assets in Hong Kong for the following reasons:
 > 22.1. the 1st Defendant’s salary was paid into his account no. [账号] at [银行], as shown in exhibit “[首字母]-1”;
 > 22.2. the payments were made into the 2nd Defendant’s Bank Account at [银行]; and
-> 22.3. [a land search against the 1st Defendant is to be conducted].
+> 22.3. [a land search against the 1st Defendant, and searches for other bank accounts and property of the 1st and 2nd Defendants, are to be conducted].
+
+变化：已知资产之外的查询都写成方括号建议。<small style="opacity: 0.55">〔FBDOCX L83 "Discuss or propose any other searches to identify assets of D1 and D2."〕</small>
 
 **小标题**
 
@@ -1203,6 +1207,8 @@ updated: "2026-12-13"
 > 23.2. [理由二，例如 he gave a false reason for his resignation and cannot now be contacted]; and
 > 23.3. [理由三，例如 the 2nd Defendant was set up shortly before the first payment and appears to exist only to receive the money].
 > Any judgment obtained by the Plaintiff would then be rendered nugatory.
+>
+> [Seek instructions on other enquiries that may locate the 1st Defendant.]
 
 **小标题**
 
@@ -1239,6 +1245,13 @@ updated: "2026-12-13"
 写什么：承诺由原告作出，不是宣誓人个人。
 
 > 27. I verily believe that the injunctive relief sought would not cause any loss or damage to the Defendants. However, the Plaintiff’s solicitors have advised me that the Plaintiff is required to give an undertaking as to damages, and I confirm on behalf of the Plaintiff that the Plaintiff undertakes to abide by any order the Court may make as to damages if it later appears that the injunction has caused loss to the Defendants or any third party.
+
+
+变化：起诉前申请（MP 案号、Intended 当事人）的，在本段末加写：
+
+> The Plaintiff also undertakes to issue the Writ of Summons forthwith.
+
+依据：<small style="opacity: 0.55">〔FBDOCX L111 "Need to provide undertaking to file the Writ of Summons forthwith."〕</small>
 
 **第 28 段　原告财力与加强承诺**
 
@@ -1828,4 +1841,6 @@ updated: "2026-12-13"
 > | S7AS | SG7 Pink Sheet - Sample Affirmation of Service.md | 本届官方 | 2026-27 |
 > | S7SS | SG7 Pink Sheet - Sample Affidavit for Substituted Service and Draft Order.md | 本届官方 | 2026-27 |
 > | WPD | Drafting - Worked Papers.md | 凝结层 | 2026-27 |
+> | FBMARK | 本人 SG8 Marking Cover Sheet 转录（2026-12-15） | 本届官方 | 2026-27 |
+> | FBDOCX | 本人 SG8 誓章：导师批注与修订转录（2026-12-15） | 本届官方 | 2026-27 |
 <!-- END:cite-legend -->

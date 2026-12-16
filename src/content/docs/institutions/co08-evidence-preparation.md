@@ -296,18 +296,27 @@ flowchart TD
 <!-- BEGIN:answer-block F0 -->
 **答题块 F0｜先认文件类型（披露题入口）**（本卡 0C.1 什么是文件；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 题目列出几份文件，问应否披露、列在哪一栏、能否拒绝查阅？逐份文件分开判断，每份只问一个问题：
+ - 这份文件与诉状中的争议有关吗？应否列入清单 → 看 F1
+ - 这份文件有没有特权、特权有没有丢掉 → 看 F2
+ - 对方要求查阅，或想把披露的文件用于别处 → 看 F3
+ - 对方漏列某类文件 → 看 F4；整份清单不可靠 → 看 F9
+ - 文件在第三方手上 → 看 F5
+ - 案件属商业案件表、涉及大量电子文件 → 适用电子文件披露的实务指示（抄 F0-1）
+
 **题面信号**：题面列出几份文件，问应否披露、列在清单哪一栏或可否反对查阅。先按下表逐份定性，再进入对应模块取英文段。每份文件分开写：文件本身与其附件、事实与附件要分别判断。
 
 **规则要点**
 | 题面出现的文件 | 法律定性 | 结论与清单位置 | 英文段 |
 | --- | --- | --- | --- |
-| 客户为取得法律意见写给律师的电邮或律师回复 | 法律意见特权 | Sch 1 Pt 2：列出、反对查阅 <small style="opacity: 0.55">〔CO08 L318 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small> | F2 · A |
-| 该电邮所附、诉讼前已存在的商业报告、检测报告 | 不因附于特权电邮而取得特权（pre-existing document） | Sch 1 Pt 1：须披露、可查阅 <small style="opacity: 0.55">〔CO08 L546 "先有文件（pre-existing document）"〕</small> | F2 · B |
-| 合理预期诉讼后，为诉讼目的委托第三方制作的报告（理算师、调查员） | 诉讼特权：现有或可预期诉讼、dominant purpose | Sch 1 Pt 2；预期诉讼没有时间上限，但须说明当时已预期诉讼 <small style="opacity: 0.55">〔CO08 L531 "为 dominant purpose 的沟通"〕</small> | F2 · D |
-| 主要为日常商业目的制作的内部报告、品检报告 | 无特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L508 "保密不是拒绝披露的理由"〕</small> | F2 · C |
-| 标明 Confidential 的文件 | 保密本身不是特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L508 "保密不是拒绝披露的理由"〕</small> | F2 · C |
-| 对客户不利的文件 | 有利不利都要披露；律师须提醒客户 | 按性质列 Sch 1 Pt 1 或 Pt 2，不能漏列 <small style="opacity: 0.55">〔CO08 L308 "均须披露；课堂强调要提醒客户"〕</small> | F2 · C |
-| 曾经持有、现已销毁或遗失的文件 | 仍要列出并说明下落 | Sch 2（写明何时不再持有及去向） <small style="opacity: 0.55">〔CO08 L309 "已毁文件入 Schedule II"〕</small> | F1 · B |
+| 客户为取得法律意见写给律师的电邮或律师回复 | 法律意见特权 | Sch 1 Pt 2：列出、反对查阅 <small style="opacity: 0.55">〔CO08 L327 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small> | F2 · A |
+| 该电邮所附、诉讼前已存在的商业报告、检测报告 | 不因附于特权电邮而取得特权（pre-existing document） | Sch 1 Pt 1：须披露、可查阅 <small style="opacity: 0.55">〔CO08 L566 "先有文件（pre-existing document）"〕</small> | F2 · B |
+| 合理预期诉讼后，为诉讼目的委托第三方制作的报告（理算师、调查员） | 诉讼特权：现有或可预期诉讼、dominant purpose | Sch 1 Pt 2；预期诉讼没有时间上限，但须说明当时已预期诉讼 <small style="opacity: 0.55">〔CO08 L551 "为 dominant purpose 的沟通"〕</small> | F2 · D |
+| 主要为日常商业目的制作的内部报告、品检报告 | 无特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L528 "保密不是拒绝披露的理由"〕</small> | F2 · C |
+| 标明 Confidential 的文件 | 保密本身不是特权 | Sch 1 Pt 1 <small style="opacity: 0.55">〔CO08 L528 "保密不是拒绝披露的理由"〕</small> | F2 · C |
+| 对客户不利的文件 | 有利不利都要披露；律师须提醒客户 | 按性质列 Sch 1 Pt 1 或 Pt 2，不能漏列 <small style="opacity: 0.55">〔CO08 L317 "均须披露；课堂强调要提醒客户"〕</small> | F2 · C |
+| 曾经持有、现已销毁或遗失的文件 | 仍要列出并说明下落 | Sch 2（写明何时不再持有及去向） <small style="opacity: 0.55">〔CO08 L318 "已毁文件入 Schedule II"〕</small> | F1 · B |
 | 原件已失但仍有副本 | 副本本身是文件 | 按性质列入 Sch 1；原件下落写入 Sch 2 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F1 · B |
 | 由第三方保管但客户有权索取的文件（代理人、会计师、银行） | 属客户的 power | 须列出；不在客户控制内的才考虑第三方披露 <small style="opacity: 0.55">〔CO08 L77 "持有／保管／权力内（或曾持有）相关文件"〕</small> | F5 · A |
 | Without prejudice 和解函 | 和解谈判特权 | Sch 1 Pt 2；不得在实体审讯出示 <small style="opacity: 0.55">〔CO08 L86 "和解谈判特权保护"〕</small> | I1 · A |
@@ -316,7 +325,7 @@ flowchart TD
 | 承认文件真实但争议内容是否属实 | 内容真伪是证据问题，不是 O.27 r.4 | 以证人或专家证据反驳，不必发真确性通知 <small style="opacity: 0.55">〔CO08 L110 "O.27 r.4 视为承认，21 日内可争议"〕</small> | F11 · D |
 | 想把对方披露的文件用于另一宗诉讼或报警 | implied undertaking | 须先取得法庭许可或对方同意，否则属藐视 <small style="opacity: 0.55">〔CO08 L60 "披露文件只限本诉讼使用、违反即 contempt"〕</small> | F3 · C |
 
-**写法提醒**　每份文件一段：先写结论（列哪一栏），再写一至两句理由，理由须具体到本案争点（例如「与约定交货日期的争议相关」），不能只写「相关」。<small style="opacity: 0.55">〔CO08 L318 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small>
+**写法提醒**　每份文件一段：先写结论（列哪一栏），再写一至两句理由，理由须具体到本案争点（例如「与约定交货日期的争议相关」），不能只写「相关」。<small style="opacity: 0.55">〔CO08 L327 "客户与律师为取得法律意见的电邮入 Schedule 1 Part 2"〕</small>
 
 **给分句**
 - F0-1　The practice direction applies to discovery of electronic documents in Commercial List cases where the claim or counterclaim exceeds HK$8 million and at least 10,000 documents are to be searched, or where the parties agree or the court so directs; it may also apply to non-Commercial List actions on application or on the court's own motion (PDSL 1.2). <small style="opacity: 0.55">〔CL8 L25 "exceeds HK$8 million and there are at least"〕</small>
@@ -369,6 +378,17 @@ flowchart TD
 
 <!-- BEGIN:answer-block F1 -->
 **答题块 F1｜自动披露与遗失**（本卡 0C.4 List of Documents 结构逐栏；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 这份文件要不要列入清单？
+ - 与诉状中的争议有关，或可能帮助一方推进己方或打击对方 → 要列（抄 F1-1、F1-7、F1-12）
+ - 法院可限制披露范围，只限直接相关的文件（抄 F1-8）；争议较窄或较次要时常会限制（抄 F1-13）
+ - 文件在客户实际掌控之下（不论法律上是否有权）→ 也算（抄 F1-6）
+- 什么时候交换清单？诉答关闭后 14 日内（抄 F1-2、F1-9）
+- 列在哪一栏？
+ - 现在持有、不反对出示 → 附表一第一部分；反对出示的（例如有特权）→ 附表一第二部分（抄 F1-10）；整段答案见下方范文「现仍持有」
+ - 曾经持有、现已不在（例如原件已销毁）→ 附表二，写明何时、怎样失去和现在可能在哪里（抄 F1-3、F1-11）；找副本，查能否取得银行记录（抄 F1-4）；有副本的，副本另列在附表一第一部分（抄 F1-5）；整段答案见下方范文「原件已失」
+- 第一次漏列了 → 整段答案见下方范文「首次漏列」
 
 **题面信号**：诉答已关闭，有已销毁凭证、私人手机或不利报告。
 
@@ -551,6 +571,21 @@ Serve a supplemental list now. Destruction of the original did not remove the du
 <!-- BEGIN:answer-block F2 -->
 **答题块 F2｜保密与法律特权**（本卡 0D.3 LPP 的四个细分规则；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 第一步：每份文件分别问「它有没有特权」
+ - 客户为了问法律意见而与律师的沟通 → 有特权（抄 F2-1）；整段答案见下方范文「客户为索取法律意见」
+ - 本来就存在的商业文件，只是后来转给了律师 → 没有特权（抄 F2-2）；副本的规则抄 F2-7；整段答案见下方范文「原有商业附件」
+ - 第三方为打官司写的报告 → 看写的时候官司是否已可预见、主要目的是否为了官司（抄 F2-3）；整段答案见下方范文「主要目的为已预期诉讼」
+ - 只是机密，或者对己方不利 → 没有特权（抄 F2-4）；整段答案见下方范文「内部不利文件」
+ - 商业上敏感但没有特权 → 可要求有限制的查阅安排（抄 F2-5）
+- 第二步：有特权的文件，再问「特权有没有丢掉」
+ - 在法庭上主动使用了 → 丢掉（抄 F2-10）
+ - 起诉自己的律师 → 丢掉（抄 F2-11）
+ - 已经不再保密，或者文件落到了对方手里 → 可能丢掉（抄 F2-12、F2-13）
+ - 把内容告诉了法援署 → 丢掉（抄 F2-6）
+ - 只同意用于某一用途 → 其他用途仍有特权（抄 F2-9）
+- 例外：不能用特权掩盖伪证、勒索等明显不当的行为（抄 F2-8）
+
 **题面信号**：文件是否享有特权：律师意见、内部律师、诉讼准备文件、without prejudice；特权是否因使用、起诉律师或误发而丧失。
 
 **规则要点**
@@ -581,7 +616,7 @@ Serve a supplemental list now. Destruction of the original did not remove the du
 **常见错误**
 - 区分每个附件及原件。
 - 仅盖 Confidential 不够。
-- 表列时说明拒绝理由，不泄露法律意见。<small style="opacity: 0.55">〔CO08 L495–L547 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
+- 表列时说明拒绝理由，不泄露法律意见。<small style="opacity: 0.55">〔CO08 L515–L567 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
 
 **范文**
 
@@ -604,7 +639,7 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 <small style="opacity: 0.55">往届对照 · 〔K1 L38–L44 "The Email: Schedule 1, Part 2 — client–solicitor communication made to obtain legal advice; legal"〕〔CL8 L30–L45 "WLR 2436; Libertarian Investments Ltd v Hall (2013) 16 HKCFAR 681. 15. Legal professional privilege"〕〔OLD-K25C L298–L334 "The first is a copy of an email from the CEO of Rainbow to David"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the report was commissioned later, identify its dominant purpose at creation. Its date alone will not establish litigation privilege. <small style="opacity: 0.55">〔CO08 L495–L547 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
+> **事实改变时**　If the report was commissioned later, identify its dominant purpose at creation. Its date alone will not establish litigation privilege. <small style="opacity: 0.55">〔CO08 L515–L567 "往届 2025-01 知识卷 Q2(a)（9 分）按栏给分：客户与律"〕</small>
 
 **往届考法**
 - 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
@@ -684,6 +719,17 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 <!-- BEGIN:answer-block F3 -->
 **答题块 F3｜检视、真实性及使用**（本卡 0E.1 披露 ≠ 查阅；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 对方要求查阅哪一类文件？
+ - 清单所列 → 随清单送达查阅通知（抄 F3-1）；有特权反对的指明（抄 F3-3）；整段答案见下方范文「清单所列」
+ - 诉状中特别提及的文件 → 依 r.10 要求查阅，对方须在 4 日内回复（抄 F3-2）；整段答案见下方范文「在诉状中提及」
+ - 对方拒绝查阅 → 可向法院申请（抄 F3-7）
+- 对文件真伪有争议吗？查阅后或查阅期届满后（取较迟者）21 日内，依 O.27 r.4 发出通知（抄 F3-4）；详细看 F11
+- 想把对方披露的文件用在别处吗？
+ - 只能用于本案，其他用途须法院解除承诺（抄 F3-10、F3-5）；整段答案见下方范文「想用在另一宗案」
+ - 文件已在公开聆讯中宣读或引用 → 承诺不再适用（抄 F3-6）
+ - 申请解除 → 只在特殊情况下，须有充分理由（抄 F3-8）；准许过的例子见 F3-9
+
 **题面信号**：收到清单、诉状提及信件，客户想外传披露文件。
 
 **规则要点**
@@ -709,7 +755,7 @@ Claim litigation privilege in Part 2. Proceedings were reasonably contemplated b
 **常见错误**
 - O.27 r.4 真实性异议一般在实际检视与期满较迟日起 21 日内提出。
 - 真实性不等于内容属实。
-- 另案使用须查 implied undertaking 及解除。<small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L673–L695 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L711–L742 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+- 另案使用须查 implied undertaking 及解除。<small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L708–L730 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L757–L788 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
 
 **范文**
 
@@ -728,7 +774,7 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 <small style="opacity: 0.55">〔O24 L110–L125 "Inspection of documents referred to in list (O. 24, r. 9)"〕〔O27 L27–L40 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔CL8 L55–L61 "do file an affidavit stating whether he is and/or has been in possession of the"〕</small>
 
 
-> **事实改变时**　Production for inspection does not release the recipient from the implied undertaking. Seek permission before using the document for collateral publicity. <small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L673–L695 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L711–L742 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
+> **事实改变时**　Production for inspection does not release the recipient from the implied undertaking. Seek permission before using the document for collateral publicity. <small style="opacity: 0.55">〔M1 L86–L87 "r.10 指诉答、誓章、证人陈述或报告明确提及文件；短期按 O.3，"〕〔CO08 L708–L730 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕〔CO08 L757–L788 "0G. Implied Undertaking：披露文件的使用边界与"〕</small>
 
 **往届考法**
 - 2022-01 Q5：每件文件先问关联及控制，再填 Schedule 与查阅立场。 <small style="opacity: 0.55">〔PPC L22 "2022-01 Q5"·往届仅参考〕</small>
@@ -752,6 +798,14 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 <!-- BEGIN:answer-block F11 -->
 **答题块 F11｜争议文件真伪**（本卡 0E.2 真实性；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 有争议的文件是哪一份？诉状中有没有否认其真伪？（抄 F11-1）
+ - 清单所列的文件，未在诉状中或 21 日内以通知否认真伪 → 视为真实（抄 F11-6）
+ - 诉状中没有否认 → 依 O.27 r.4 发出通知，指明文件、不承认其真伪、要求在审讯中证明（抄 F11-2）；期限从查阅或查阅期届满（取较迟者）起 21 日（抄 F11-3）；整段答案见下方范文「清单中已有，诉状未否认」
+ - 诉状中已否认 → 整段答案见下方范文「诉状已否认真伪」
+ - 收到对方依 r.5 发出的通知 → 送达后 21 日内回应，否则视为承认（抄 F11-4）；整段答案见下方范文「收到 r.5 通知」
+- 承认文件是真的，只争内容是否属实 → 内容能否证明主张另行判断（抄 F11-5）；整段答案见下方范文「承认文件是真的，只争内容是否属实」
+
 **题面信号**：对方持有的文件（招股书、签名、合约副本）被指伪造或被改动，客户想在审讯中争议真伪。
 
 **规则要点**
@@ -772,7 +826,7 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 **常见错误**
 - r.4 未覆盖的文件，r.5 可于 setting down 后 21 日内要求承认真伪。
 - 受通知者另有 21 日回应。
-- 承认真伪不等于承认内容属实。<small style="opacity: 0.55">〔CO08 L673–L696 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
+- 承认真伪不等于承认内容属实。<small style="opacity: 0.55">〔CO08 L708–L731 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
 
 **范文**
 
@@ -796,7 +850,7 @@ For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] 
 <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 
 
-> **事实改变时**　Even if authenticity is admitted, reserve the separate contention that the figures are inaccurate or the document does not bear the meaning alleged. <small style="opacity: 0.55">〔CO08 L673–L696 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
+> **事实改变时**　Even if authenticity is admitted, reserve the separate contention that the figures are inaccurate or the document does not bear the meaning alleged. <small style="opacity: 0.55">〔CO08 L708–L731 "披露（列清单）与查阅（看文件）是两个独立程序——只在清单上见过名字、"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
@@ -821,6 +875,13 @@ For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] 
 <!-- BEGIN:answer-block F9 -->
 **答题块 F9｜清单不全与宣誓核实**（本卡 0F.1 对方清单不足；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 对方的清单整份不可靠，但说不出漏了哪一项吗？
+ - 是 → 要求对方以誓章核实清单（抄 F9-1）；对方须在通知送达后 14 日内作出、存档并送达核实誓章（抄 F9-2），以 Form 27 核实 Form 26 的清单（抄 F9-3）
+ - 要在发出案件管理传票之前提出；整段答案见下方范文「尚未发 CMS」；已发出的，见下方范文「已经发 CMS」；非一般案件见下方范文「非一般案件」
+ - 能指出漏了某一类 → 说明相信对方持有的理由，依 r.7 申请较窄的命令（抄 F9-4），详见 F4
+ - 清单、诉状或清单内文件显示对方必有未列的文件 → 可申请补充清单（抄 F9-5）
+
 **题面信号**：对方收到 list 后认为整份清单不可靠，没有指定单项遗漏。
 
 **规则要点**
@@ -840,7 +901,7 @@ For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] 
 
 **常见错误**
 - 第三方程序、道路车辆碰撞诉讼中的被告及法定罚款案先核例外。
-- 若已经宣誓及有反证，指明具体缺口再用 F4。<small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L813–L840 "Further and Better List of Documents"〕</small>
+- 若已经宣誓及有反证，指明具体缺口再用 F4。<small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L867–L894 "Further and Better List of Documents"〕</small>
 
 **范文**
 
@@ -859,7 +920,7 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 <small style="opacity: 0.55">〔O24 L21–L39 "Discovery by parties without order (O. 24, r. 2)"〕〔O24 L54–L60 "Form of list and affidavit (O. 24, r. 5)"〕</small>
 
 
-> **事实改变时**　If the summons has already been taken out, explain why this notice procedure is no longer available and seek appropriate discovery directions. <small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L813–L840 "Further and Better List of Documents"〕</small>
+> **事实改变时**　If the summons has already been taken out, explain why this notice procedure is no longer available and seek appropriate discovery directions. <small style="opacity: 0.55">〔CO08 L280–L328 "0C. O.24 自动披露：范围、Peruvian Guano 说法"〕〔CO08 L867–L894 "Further and Better List of Documents"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；F4 特定披露（拿到对方漏列的文件、子题内引用）；Master「算日方法」
 <!-- END:answer-block F9 -->
@@ -882,6 +943,18 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 
 <!-- BEGIN:answer-block F4 -->
 **答题块 F4｜特定披露**（本卡 0F.2 Specific discovery；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 要求对方披露漏列的文件吗？
+ - 先书面提出具体要求，再依 O.24 r.7 申请特定披露（抄 F4-1）；要求对方以誓章说明持有或曾持有什么、缺失的文件去了哪里（抄 F4-4）
+- 申请要满足什么？
+ - 文件与诉状已有的争议有关，不能用来看看能否提出新指控（抄 F4-7、F4-13）；申请人要满足 Peruvian Guano 的相关性标准（抄 F4-8）
+ - 有理由相信文件存在或曾存在于对方手中（抄 F4-2）；可从情况或商业惯例推断（抄 F4-9）
+ - 命令是公正处理案件或节省讼费所必需的，并合乎比例（抄 F4-3、F4-10）
+ - 至少按类别指明所要的文件（抄 F4-12）；整段答案见下方范文「有根据的缺漏」
+- 对方的要求太宽（例如所有往来信件）→ 以不合比例、与争议无关为由反对（抄 F4-5）；法院可拒绝压迫性的大量文件申请，也会考虑保密性（抄 F4-11）；整段答案见下方范文「过宽」
+- 已有披露命令太宽、难以遵从 → 可申请收窄（抄 F4-6）
+- 对方同意要求 → 整段答案见下方范文「同意要求」
 
 **题面信号**：对方漏列销售账簿，客户要求过去十年所有通信。
 
@@ -912,7 +985,7 @@ Check O.24 r.2 exceptions before asserting automatic discovery, particularly in 
 **常见错误**
 - 用已见附件、账项或法定义务证明。
 - 若已宣誓否认，要指出客观矛盾。
-- 不能笼统搜证。<small style="opacity: 0.55">〔CO08 L807–L863 "0F. 补充清单、Further & Better List 与 S"〕</small>
+- 不能笼统搜证。<small style="opacity: 0.55">〔CO08 L861–L917 "0F. 补充清单、Further & Better List 与 S"〕</small>
 
 **范文**
 
@@ -931,7 +1004,7 @@ Identify on affidavit what was held and what became of missing documents. Discov
 <small style="opacity: 0.55">往届对照 · 〔📄OLD-K25 p.3·往届仅参考〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕〔O24 L97–L109 "in the case of a summons under paragraph (1), if the subsequent proceedings had already"〕</small>
 
 
-> **事实改变时**　If no responsive document was ever held, say so on oath and explain the search. Discovery of a class is distinct from immediate delivery of copies. <small style="opacity: 0.55">〔CO08 L807–L863 "0F. 补充清单、Further & Better List 与 S"〕</small>
+> **事实改变时**　If no responsive document was ever held, say so on oath and explain the search. Discovery of a class is distinct from immediate delivery of copies. <small style="opacity: 0.55">〔CO08 L861–L917 "0F. 补充清单、Further & Better List 与 S"〕</small>
 
 **往届考法**
 - 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
@@ -1018,6 +1091,16 @@ Interrogatories要求对方而非潜在证人宣誓回答；围绕争点、公�
 <!-- BEGIN:answer-block F5 -->
 **答题块 F5｜第三方资料**（本卡 0F.7 诉前与第三方披露；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 资料在谁手上？
+ - 参与了不法交易的中介（例如银行）→ 申请 Norwich Pharmacal 命令，取得识别不法者的资料（抄 F5-1、F5-2、F5-3）；整段答案见下方范文「参与交易的中介」
+ - 这个命令只取得资料，不冻结账户，也不确定实益拥有权（抄 F5-4、F5-5）；常见例子见 F5-6
+ - 说明其他查询为何失败，只要求必要的资料，并提出支付合理的遵从费用（抄 F5-R1、F5-10）
+ - 只是独立证人 → 不适用 Norwich Pharmacal；整段答案见下方范文「只是独立证人」
+- 起诉前要取得将来对方或第三方的文件吗？
+ - 依法例第 41 条以原诉传票申请，第 42 条以传票申请，都要附誓章（抄 F5-7）；只限与可能的申索直接相关、可能作为证据使用的文件（抄 F5-9）
+ - 第三方依法定机制披露，不违反个人资料私隐条例（抄 F5-8）
+
 **题面信号**：银行知道收款户身份，未能识别被告，或诉前需文件。
 
 **规则要点**
@@ -1042,7 +1125,7 @@ Interrogatories要求对方而非潜在证人宣誓回答；围绕争点、公�
 **常见错误**
 - 单纯证人不够。
 - 诉前或非当事人另核 HCO ss.41–42 的适用要求。
-- 仅需审讯出示考虑 subpoena。<small style="opacity: 0.55">〔CO08 L971–L1016 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+- 仅需审讯出示考虑 subpoena。<small style="opacity: 0.55">〔CO08 L1044–L1089 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 
 **范文**
 
@@ -1057,7 +1140,7 @@ Seek a Norwich Pharmacal order against [交易中介姓名]. By processing [收�
 <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
 
 
-> **事实改变时**　If the bank is merely a witness, identify a proper production route. Do not turn the request for information into a restraint on the bank’s own property. <small style="opacity: 0.55">〔CO08 L971–L1016 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+> **事实改变时**　If the bank is merely a witness, identify a proper production route. Do not turn the request for information into a restraint on the bank’s own property. <small style="opacity: 0.55">〔CO08 L1044–L1089 "0F.7 诉前与第三方披露：HCO ss.41/42、Norwich"〕〔M0 L106–L113 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 <!-- END:answer-block F5 -->
 
 ### 0F.8 Interrogatories（O.26）：质问书的取得、反对与执行
@@ -1100,6 +1183,17 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 <!-- BEGIN:answer-block F6 -->
 **答题块 F6｜质问与不遵从**（本卡 0F.8 Interrogatories；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 想要对方回答什么？
+ - 要对方承认某项重要事实 → 发出针对性的质问（抄 F6-1）；对方承认后可省去证人或其他证明（抄 F6-2）；整段答案见下方范文「索事实」
+ - 其实是要对方的文件 → 用披露程序（看 F4）；整段答案见下方范文「其实索文件」
+- 质问的规则
+ - 可就双方之间的任何争议发出（抄 F6-9）；须与诉状中的争议有关，符合与披露相同的相关性标准（抄 F6-5）
+ - 不能用来问对方怎样证明其案、盘问对方，或范围不清的问题（抄 F6-6）
+- 代表收到质问的一方 → 在 14 日内对压迫性或无关的问题提出反对（抄 F6-3）；须以誓章在质问所定的时间内回答（抄 F6-10）；整段答案见下方范文「答辩方」
+- 对方不回答 → 未经法院命令的质问，可申请剔除或入判等制裁（抄 F6-7）；已有命令的，可控以藐视法庭（抄 F6-8）
+- 对方另外违反披露指示 → 依 O.24 r.16 申请遵从，定明期限和适当制裁（抄 F6-4）
+
 **题面信号**：证明某项事实可以省去证人，对方却拒答或拒交文件。
 
 **规则要点**
@@ -1123,7 +1217,7 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 
 **常见错误**
 - 不得借 interrogatories 打探证据、特权或盘问。
-- 已触发 unless 后改走 relief，不重复申请普通延期。<small style="opacity: 0.55">〔CO08 L1062–L1093 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1125–L1151 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+- 已触发 unless 后改走 relief，不重复申请普通延期。<small style="opacity: 0.55">〔CO08 L1145–L1176 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1219–L1245 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
 
 **范文**
 
@@ -1142,7 +1236,7 @@ Use discovery for the underlying records. For failure to comply with an existing
 <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 
 
-> **事实改变时**　If the answer sought is a transaction date, ask for the fact. If what matters is the supporting ledger, seek discovery of that record. <small style="opacity: 0.55">〔CO08 L1062–L1093 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1125–L1151 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
+> **事实改变时**　If the answer sought is a transaction date, ask for the fact. If what matters is the supporting ledger, seek discovery of that record. <small style="opacity: 0.55">〔CO08 L1145–L1176 "0F.8 Interrogatories（O.26）：质问书的取得、"〕〔M1 L87 "O.27 r.4：较迟日后 21 日；O.26 rr.2–3：答复至"〕〔CO08 L1219–L1245 "unless order 的形式要件、自动生效与 relief 十因"〕</small>
 
 **往届考法**
 - 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
@@ -1257,6 +1351,16 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 <!-- BEGIN:answer-block F7 -->
 **答题块 F7｜新证人与传闻**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 新证人知道的是什么？
+ - 自己亲眼看见的 → 现在取得他签署的证人陈述（抄 F7-1），陈述须有证人签署的真实性陈述（抄 F7-6）；整段答案见下方范文「自己看见」
+ - 转述别人说的话 → 分清他看见的和听见的，写明说话人、原话和情况（抄 F7-2）；要用来证明内容属实的，处理传闻通知和证据分量，尽量传召说话人本人（抄 F7-3）；整段答案见下方范文「转述他人」
+- 证人陈述的交换期已过吗？
+ - 是 → 依 O.38 r.2A 申请许可，附陈述并解释时间（抄 F7-4）；提出让对方回应和盘问，又不影响审讯日期（抄 F7-5）；整段答案见下方范文「已过交换期」
+ - 法院在「所有相关证据都应摆在法庭前」与对方受到的损害之间衡量（抄 F7-9、F7-10）；临近审讯才提出的，须有很强的理由（抄 F7-11）
+ - 不按指示提交证人陈述 → 可能不准传召证人、要付讼费，甚至申索或抗辩被剔除（抄 F7-12）
+- 审讯时：事实须由证人出庭口头证明（抄 F7-7）；证人要出庭采纳陈述并接受盘问（抄 F7-8）；最终没有传召的证人，其陈述不予考虑（抄 F7-13）
+
 **题面信号**：证人陈述交换后出现新证人，转述他人说过的话（传闻）。
 
 **规则要点**
@@ -1287,7 +1391,7 @@ SJE适合争点较窄、金额较低或知识领域较成熟等情形，仍由�
 
 **常见错误**
 - 若用原话证明内容，处理 hearsay 通知、来源、无法传召理由及权重。
-- 提议让对方补证及盘问。<small style="opacity: 0.55">〔CO08 L1187–L1254 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+- 提议让对方补证及盘问。<small style="opacity: 0.55">〔CO08 L1281–L1348 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
 
 **范文**
 
@@ -1306,7 +1410,7 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 <small style="opacity: 0.55">〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕〔CL12 L52–L100 "Sections 47-55 and 58, Evidence Ordinance (Cap. 8)"〕〔O38 L27–L68 "Exchange of witness statements (O. 38, r. 2A)"〕</small>
 
 
-> **事实改变时**　The witness can prove what he personally heard. If the statement is used to establish the truth of the words, address the hearsay route separately. <small style="opacity: 0.55">〔CO08 L1187–L1254 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
+> **事实改变时**　The witness can prove what he personally heard. If the statement is used to establish the truth of the words, address the hearsay route separately. <small style="opacity: 0.55">〔CO08 L1281–L1348 "0G.4 事实证人陈述（Witness Statements und"〕〔J3 L165–L201 "结论：不是收集资料、到CMC再报告，而是马上把Ronald的说法变成"〕</small>
 
 **往届考法**
 - 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
@@ -1318,6 +1422,15 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 
 <!-- BEGIN:answer-block F10 -->
 **答题块 F10｜证人不愿作证**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 证人在哪里、配不配合？
+ - 下落不明 → 透过针对性的披露或质问取得他最后为人所知的地址，并请他签署陈述（抄 F10-1）；整段答案见下方范文「下落未明」
+ - 找到了但不肯作证 → 指出他能证明的重要事实，申请发出传召出庭的传票（subpoena ad testificandum）（抄 F10-R1、F10-6）
+ - 取不到书面陈述的，法院可指示提供证人姓名和预计证言的摘要（抄 F10-8）
+ - 要他带来文件 → 用要求出示文件的传票（subpoena duces tecum）（抄 F10-7）；要求比特定披露严格，须说明要取得的具体文件（抄 F10-9）；整段答案见下方范文「需携文件」
+- 怎样发出传票？提交 praecipe 和授权文件，缴付费用和按金（抄 F10-2）；签发后 12 周内、出庭前至少 4 日亲自送达（抄 F10-3）；申请迟了的，法院会衡量迟延与证据的重要性（抄 F10-10）
+- 交换过但没有使用的证人陈述 → 不自动成为证据（抄 F10-4）；不按指示交换证人陈述的，未经许可不能提出该证据（抄 F10-5）
 
 **题面信号**：离职职员地址不明、对方交换 WS 后决定不叫该人。
 
@@ -1346,7 +1459,7 @@ The witness only came forward on [获悉证人的日期], after exchange on [原
 
 **常见错误**
 - 按高院 O.38 r.14(5) 交 praecipe、授权便条、500 元证人开支按金和费用。
-- 对方不传唤不使其 WS 自动成为己方证据。<small style="opacity: 0.55">〔CO08 L1226–L1242 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1348–L1354 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+- 对方不传唤不使其 WS 自动成为己方证据。<small style="opacity: 0.55">〔CO08 L1320–L1336 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1461–L1467 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
 
 **范文**
 
@@ -1363,7 +1476,7 @@ Specify the required records in a subpoena duces tecum. Compelling attendance do
 <small style="opacity: 0.55">往届对照 · 〔O38 L209–L239 "Form and issue of writ of subpoena (O. 38, r. 14)"〕〔O38 L255–L270 "Application and interpretation (O. 38, r. 20)"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　A subpoena compels attendance. It does not compel a witness to adopt our account or remove the need to explain a late witness. <small style="opacity: 0.55">〔CO08 L1226–L1242 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1348–L1354 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
+> **事实改变时**　A subpoena compels attendance. It does not compel a witness to adopt our account or remove the need to explain a late witness. <small style="opacity: 0.55">〔CO08 L1320–L1336 "他案不得挪用本案 WS，除非书面同意／法院许可／已放为证据（r.2A"〕〔CO08 L1461–L1467 "通常证人宣誓后确认签名及更正、申请WS作为EIC，再作必要top-u"〕</small>
 
 **往届考法**
 - 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>
@@ -1376,6 +1489,14 @@ Specify the required records in a subpoena duces tecum. Compelling attendance do
 
 <!-- BEGIN:answer-block F12 -->
 **答题块 F12｜证人在境外**（本卡 0G.4 事实证人陈述；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 证人要离开香港吗？先在他离开前取得陈述，保全证据（抄 F12-1）
+- 他的证据需要口头作证吗？
+ - 只涉及文件 → 整段答案见下方范文「只须处理文书」
+ - 需要到庭作证 → 找出需要口头证据的争议（抄 F12-2）；整段答案见下方范文「须到庭作证」
+ - 用视像在香港的聆讯中作证 → 向法庭书记查询设施，征询各方意见，依 PD 29 尽快申请（抄 F12-3）；说明证人所在地、设施、节省的费用和盘问的保障（抄 F12-4）
+ - 可信性是关键 → 处理远程作证对盘问的不利影响，提出他能亲自出庭的实际日期（抄 F12-5）；整段答案见下方范文「可信性关键」
 
 **题面信号**：证人远行、只在假期回港，客户与证人是不同主体。
 
@@ -1469,6 +1590,21 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 <!-- BEGIN:answer-block F8 -->
 **答题块 F8｜专家与第二意见**（本卡 0G.5 专家证据；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 能不能用专家证据？
+ - 须经法院许可或各方同意（抄 F8-14）；要证明专家证据对解决诉状中的争议是必需、相关并有证明价值的（抄 F8-6、F8-8）；范围要公平合乎比例（抄 F8-7）
+ - 专家要有相关专长；没有正式资格不一定致命，但只是从事某行业不等于有专长（抄 F8-9）；法院可在审讯前裁定报告是否可接纳（抄 F8-17）
+ - 专家对法院负首要责任，须声明受行为守则约束，报告要有真实性陈述（抄 F8-18）
+- 单一共同专家
+ - 法院在符合公正利益时可以委任，即使一方不同意（抄 F8-10）；适用于争议窄、金额低、属已确立的知识领域等情况（抄 F8-11）
+ - 对单一共同专家的报告不满意吗？
+ - 先要求他澄清，并提供所依据的假设（抄 F8-1）；整段答案见下方范文「先要求澄清」
+ - 澄清后仍有实质的方法缺陷 → 依 O.38 申请许可另聘专家，说明利益、迟延和费用（抄 F8-2）；披露拟聘专家过往的关系，并证明其专长和独立性（抄 F8-3）；整段答案见下方范文「缺陷仍未消除」
+ - 法院会考虑争议性质、专家问题的数目等（抄 F8-12、F8-13）；只是结果不理想，不足以另聘（抄 F8-4）
+ - 只想私下咨询专家 → 整段答案见下方范文「只是私下咨询」
+ - 安排交换报告、专家会议和同意或不同意事项的陈述（抄 F8-5）
+- 后果：报告超出法院认为适当的范围，可被剔除（抄 F8-15）；专家严重失职的，可被判付对方讼费（抄 F8-16）
+
 **题面信号**：对方拟依赖专家报告，或客户想另聘专家；拟用的专家是否真有相关专长（如名人评论员只作目视检查）、是否独立，或对单一共同专家的意见不满。
 
 **规则要点**
@@ -1503,7 +1639,7 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 **常见错误**
 - 不满数字不足。
 - 核独立性、过往交易、专长、Code of Conduct、报告交换与会议。
-- 私聘咨询不等于可呈堂。<small style="opacity: 0.55">〔CO08 L1423–L1468 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+- 私聘咨询不等于可呈堂。<small style="opacity: 0.55">〔CO08 L1544–L1589 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
 
 **范文**
 
@@ -1522,7 +1658,7 @@ Private advice from [拟聘专家姓名] may help frame questions. It does not b
 <small style="opacity: 0.55">〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕〔CL12 L163–L224 "Subject/issue on which expert is to give evidence (preferably in the form of Yes/No or"〕〔O38 L107–L120 "Limitation of expert evidence (O. 38, r. 4)"〕</small>
 
 
-> **事实改变时**　State which technical issue the second expert can resolve and how much delay the new report would cause. A different figure alone does not demonstrate a defect. <small style="opacity: 0.55">〔CO08 L1423–L1468 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
+> **事实改变时**　State which technical issue the second expert can resolve and how much delay the new report would cause. A different figure alone does not demonstrate a defect. <small style="opacity: 0.55">〔CO08 L1544–L1589 "0G.5 专家证据（Expert Evidence under O."〕〔J3 L116–L163 "题目要回应两件事：Mandy对报告的疑虑，以及她请Chan的建议；如"〕</small>
 
 **往届考法**
 - 2022-01 Q4：只用保留的 Q4(b)，每项信息都指定引证方法。 <small style="opacity: 0.55">〔PPC L21 "2022-01 Q4"·往届仅参考〕</small>

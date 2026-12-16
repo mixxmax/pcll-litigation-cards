@@ -188,6 +188,7 @@ flowchart TD
 > | OLD-R25 | 14.1 Aug 2025 Answer Scoresheet_01.md | 往届官方 | 2024-25 |
 > | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
 > | TINT2 | 2025-2026 Civil Litigation LG Outline - Introductory Video Lecture 2.md | 本届官方 | 2026-27 |
+> | CFR | Civil Litigation 口径冲突核查记录（2026-12-16·判例与法例原文摘录） | 库外法源 | 2026-27 |
 
 
 > | SG3DESK | SG03 Classroom & Desk（课前 SG01 LBA 讲评黄色块） | 本届官方 | 2026-27 |
@@ -457,6 +458,16 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 <!-- BEGIN:answer-block A1 -->
 **答题块 A1｜诉权与法院**（本卡 1. 法院职能管辖权矩阵；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 谁做原告或被告？
+ - 合同由公司订立、损失由公司承受 → 公司以自己名义起诉（抄 A1-1、A1-2）
+ - 董事没有个人担保 → 不告董事个人（抄 A1-4）
+ - 起诉前取得签署的合同和商业登记资料（抄 A1-3）；整段答案见下方范文「公司以自己名义交易」
+ - 对方只以商号经营 → 写成「公司全名 trading as 商号」（抄 A1-6）；整段答案见下方范文「对方只以商号经营」
+- 在哪个法院起诉？先算申索总额：本金、损失加已累积的约定利息；整段答案见下方范文「算总额（本金、损失、已累积约定利息）」
+ - 不超过区域法院的金额上限 → 在区域法院起诉（抄 A1-5）；整段答案见下方范文「一般债项在区院权限内」
+ - 超过上限 → 在原讼法庭起诉，或放弃超出部分留在区域法院；整段答案见下方范文「超过区院上限」
+
 **题面信号**：商号、集团、董事、合伙人混在一起，客户想以自己名字追款。
 
 **规则要点**
@@ -475,7 +486,7 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 **常见错误**
 - 单一董事没有当然个人责任。
 - 先找个人保证、独立侵权或实际订约，再列他为被告。
-- 低额案贸然上高院会招致移送和讼费风险。<small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L477–L485 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+- 低额案贸然上高院会招致移送和讼费风险。<small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L488–L496 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
 **范文**
 
@@ -503,7 +514,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 
 
-> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L477–L485 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L488–L496 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
 **往届考法**
 - 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
@@ -534,6 +545,13 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 <!-- BEGIN:answer-block A2 -->
 **答题块 A2｜时效与保护性令状**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 简单合同的 6 年时效从哪天起算？从违约日起算，不是从发现损失之日（抄 A2-2）
+- 时效是否已快届满？
+ - 有符合 s.23 的书面确认或部分付款 → 时效重新起算（抄 A2-3）；整段答案见下方范文「有符合条件的债项确认」
+ - 只有来往信件 → 不能停止时效（抄 A2-4）；整段答案见下方范文「简单合同，无新确认」
+ - 快到期又没有有效确认 → 马上发出保护性令状（抄 A2-1）；发出后可继续谈判，另行安排送达（抄 A2-5）；整段答案见下方范文「临界且未能确认」
+
 **题面信号**：客户仍在谈判，违约、发现损失、收到发票不是同一天。
 
 **规则要点**
@@ -551,7 +569,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 **常见错误**
 - 不要把催款信当作中止时效。
 - 若期限将届，先发 protective writ，记录独立的送达期限。
-- 抗辩方应明示时效及起算事实。<small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L572–L582 "Client interview、conflict check、re"〕</small>
+- 抗辩方应明示时效及起算事实。<small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L590–L600 "Client interview、conflict check、re"〕</small>
 
 **范文**
 
@@ -570,7 +588,7 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
 
 
-> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L572–L582 "Client interview、conflict check、re"〕</small>
+> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L590–L600 "Client interview、conflict check、re"〕</small>
 
 **往届考法**
 - 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
@@ -580,6 +598,13 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 
 <!-- BEGIN:answer-block A3 -->
 **答题块 A3｜潜在损害与迟知**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 合同诉因已过时效？疏忽诉因可能仍未过（抄 A3-1）
+- 疏忽诉因比较两个日期，取较后者：损害发生日加 6 年；得知相关事实及有权起诉之日加 3 年（抄 A3-2）
+ - 较早时已有警告，把损害与被告联系起来 → 得知日从警告时起算（抄 A3-4）；等待正式法律意见不会推迟得知日（抄 A3-5）；整段答案见下方范文「已有早期警告」
+ - 没有早期警告 → 迟知规则对客户有利；整段答案见下方范文「迟知有帮助」
+- 最后检查 15 年的长停期，从疏忽的作为或不作为起算（抄 A3-3）；已过的就不能起诉；整段答案见下方范文「长停期已过」
 
 **题面信号**：设计、审计或楼宇缺陷数年后才显现，合同已过期。
 
@@ -596,7 +621,7 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 
 **常见错误**
 - 区分知道损害重要、可归因及责任人身份与取得完整专家意见。
-- 被告可用早年警告证明合理查询早应发现。<small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+- 被告可用早年警告证明合理查询早应发现。<small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
 **范文**
 
@@ -615,13 +640,21 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
 **连带考点**：A2 时效与保护性令状（时效、违约日与发现损失日不同）；M1 聆案官上诉（子题内引用）
 <!-- END:answer-block A3 -->
 
 <!-- BEGIN:answer-block A4 -->
 **答题块 A4｜人伤、死亡与未成年**（本卡 2. 法定时效与保全机制矩阵；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 先查谁有资格起诉（抄 A4-1）
+- 属于哪一类申索？
+ - 人身伤害 → 从诉因产生或伤者较后得知之日起 3 年（抄 A4-2）；整段答案见下方范文「人伤」
+ - 有人死亡 → 看死者死亡时的情况和每名受养人何时得知（抄 A4-3）；整段答案见下方范文「死亡」
+ - 诉因产生时申索人未成年或精神上无行为能力 → 成年或恢复能力前时效不起算（抄 A4-7、A4-4）；未成年人由 next friend 起诉，和解须法院批准（抄 A4-6）；整段答案见下方范文「起算时未成年或无能力」
+- 已过时效、要请法院酌情准许 → 解释迟延，说明记录和证人仍在（抄 A4-5）
 
 **题面信号**：受伤后才知病因，伤者年幼或已死亡，家属代办；伤者在诉因发生时未成年或为精神上无行为能力人，且该状态持续至今。
 
@@ -642,7 +675,7 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 **常见错误**
 - 诉因发生时已有 disability 才走相应延后规则。
 - 逾期说明证据保存及双方损害，申请 s.30。
-- 未成年人由 next friend 起诉，和解须法院批准。<small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+- 未成年人由 next friend 起诉，和解须法院批准。<small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
 **范文**
 
@@ -661,7 +694,7 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L527–L561 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
 **往届考法**
 - 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
@@ -693,6 +726,12 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 <!-- BEGIN:answer-block A7 -->
 **答题块 A7｜未成年人和解**（本卡 3. 当事人适格与代理权矩阵；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 父母签的和解协议对未成年人有约束力吗？没有（抄 A7-1）
+- 已经起诉 → 依 O.80 r.10 申请法院批准（抄 A7-2）；整段答案见下方范文「已起诉」
+- 还没起诉就达成和解 → 依 r.11 以原诉传票申请批准，并依 r.12 申请款项处理的指示（抄 A7-3）；整段答案见下方范文「诉前达成」
+- 讼费条款：写明按 common fund 基础评定（抄 A7-R1）；只写 taxed if not agreed 不够（抄 A7-R2）；整段答案见下方范文「只写 taxed if not agreed」
+
 **题面信号**：未成年人或无行为能力人的申索达成和解，监护人已签署文件。
 
 **规则要点**
@@ -714,7 +753,7 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 **常见错误**
 - 往届 Janet 讲评不接受只约定“不一致才评税”，因未写基准。
 - 要求 common fund basis。
-- 批准和怎样保管赔款是两项独立请求。<small style="opacity: 0.55">〔CO17 L756 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+- 批准和怎样保管赔款是两项独立请求。<small style="opacity: 0.55">〔CO17 L824 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
 **范文**
 
@@ -733,7 +772,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
 
 
-> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L756 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L824 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
 **往届考法**
 - 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
@@ -883,6 +922,14 @@ LBA须说明代表谁、有关背景、诉因、损失及金额、符合客户�
 <!-- BEGIN:answer-block A5 -->
 **答题块 A5｜诉前信与调解**（本卡 0E.2 LBA 如何选择；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 应不应该发诉前信？
+ - 一般追款 → 应该发：写明错误、损失金额和计算方法（抄 A5-1），限期回复并建议调解（抄 A5-2），和解建议另函发出（抄 A5-3）；整段答案见下方范文「普通追款」
+ - 人身伤害 → 依 PD 18.1 预留诉前期间，除非时效迫近（抄 A5-4）；整段答案见下方范文「人伤」
+ - 发信会让对方转移有文件证明的资产，或时效迫近 → 可以先申请紧急保全，并向法院说明为何没有先发信（抄 A5-5）；整段答案见下方范文「时效或预警危险」
+- 不发信的后果：法院在讼费上可考虑诉前行为（抄 A5-7），行为不合理的可判弥偿讼费（抄 A5-8）
+- 其他：任何人都可以发、没有固定格式（抄 A5-6）；回复期限一般 14 至 28 日（抄 A5-10）；对方不回复本身没有法律后果（抄 A5-9）
+
 **题面信号**：客户要求即日发信威胁、拒绝调解或担心走漏风声。
 
 **规则要点**
@@ -907,7 +954,7 @@ LBA须说明代表谁、有关背景、诉因、损失及金额、符合客户�
 **常见错误**
 - 即将届满先保时效。
 - 若通知会导致移资，先评估不通知申请。
-- 和解条件另发 WP 函，保留可用于证明诉前行为的公开信。<small style="opacity: 0.55">〔CO01 L820–L856 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L909–L963 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L909–L918 "PD 18.1：Letter of Claim、constructi"〕</small>
+- 和解条件另发 WP 函，保留可用于证明诉前行为的公开信。<small style="opacity: 0.55">〔CO01 L859–L895 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L956–L1010 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L956–L965 "PD 18.1：Letter of Claim、constructi"〕</small>
 
 **范文**
 
@@ -926,7 +973,7 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
 
 
-> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L820–L856 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L909–L963 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L909–L918 "PD 18.1：Letter of Claim、constructi"〕</small>
+> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L859–L895 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L956–L1010 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L956–L965 "PD 18.1：Letter of Claim、constructi"〕</small>
 
 **往届考法**
 - 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
@@ -1145,6 +1192,13 @@ Solicitors for the Claimant
 <!-- BEGIN:answer-block A6 -->
 **答题块 A6｜费用与诉讼资格**（本卡 3. 客户财务预期管理；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 申索人是未成年人吗？
+ - 是 → 由成年人作为 next friend 起诉（抄 A6-1）；法援看未成年人本人的经济状况（抄 A6-2）；和解须法院批准（抄 A6-6）；整段答案见下方范文「未成年人」
+- 涉及公司和个人吗？
+ - 公司不能申请一般法援（抄 A6-4）；个人可以自己申请（抄 A6-5）；整段答案见下方范文「公司及个人共同被告」
+- 法援怎样审查：范围、经济状况、案情三项分开看（抄 A6-3）；个人被持牌放债人追债而作抗辩的，不在排除之列（抄 A6-7）
+
 **题面信号**：受伤者未成年、出钱者是父母、共同被告有个人和公司。
 
 **规则要点**
@@ -1163,7 +1217,7 @@ Solicitors for the Claimant
 **常见错误**
 - 未成年人自己申请，纯属代表的成年人不因此成为原告。
 - 和解先取得批准。
-- 问费用时另交代自付开支和败诉费用，不展开无关诉前事项。<small style="opacity: 0.55">〔CO01 L1165 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+- 问费用时另交代自付开支和败诉费用，不展开无关诉前事项。<small style="opacity: 0.55">〔CO01 L1219 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
 
 **范文**
 
@@ -1178,7 +1232,7 @@ Solicitors for the Claimant
 <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1165 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1219 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
 
 **往届考法**
 - 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
@@ -1643,6 +1697,7 @@ SG03 正课前约 15 分钟，导师讲评各组不计分的 SG01 letter before 
 > - 一说（本届导修影片 Intro 2）：**60-70%**〔INTRO2 L170 "even if a party wins a case, it is usually impossible to recover all legal costs in commencing an action. Normal figure is 60-70%"〕
 > - 另一说（本届案卷 A11／A15 BGW 致客户函）：**60 to 80%**〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕
 > - 现状：**未裁决**；用户 2026-09-29「有冲突用本年讲义」的口径**对本条不适用**——两说同出本届材料（导修影片与案卷信件），不存在「本年 vs 往年」之争。两说也可能是不同层面（一般说明 vs 该所对本案的估计），强行合并会造出一个库内不存在的区间。本卡 §五 3 与 §六 红线 7 均按两口径并列书写。
+> - **2026-12-16 联网核查**：两说都出自本届材料，无法判断先后，且不是规则；保留并列，答题写「约六至八成，视评定而定」并说明是估计，见 核查记录第 18 项。
 > 
 > ### ❓ 待核实
 > 

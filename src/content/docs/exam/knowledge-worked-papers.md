@@ -147,7 +147,7 @@ Unless Fitz shows injustice, George should pay Fitz’s costs to 29 September. F
 
 ## Set 2 Q2(a) · Richard｜为何证据不足 5 分
 
-往届评分将 2 分给缺失门槛，3 分给出售股票与执行落空的区别。此问集中回答大律师为何说证据不足。 <small style="opacity: 0.55">往届对照 · 〔P2 L55–L66 "In this question, ignore all relevant provisions of the Securities and Futures Ordinance (Cap.571),"〕〔CL13 L696–L744 "(g) There must be the risk of dissipation of those assets so that refusal of"〕〔CO13 L705–L730 "在 *Mareva Cia Naviera SA v Interna"〕〔📄OLD-M23-01 p.2·往届仅参考〕〔OLD-K23 L736–L773 "Okay, so, uh, this should have given you sufficient hint that we are focusing on"·往届仅参考〕</small>
+往届评分将 2 分给缺失门槛，3 分给出售股票与执行落空的区别。此问集中回答大律师为何说证据不足。 <small style="opacity: 0.55">往届对照 · 〔P2 L55–L66 "In this question, ignore all relevant provisions of the Securities and Futures Ordinance (Cap.571),"〕〔CL13 L696–L744 "(g) There must be the risk of dissipation of those assets so that refusal of"〕〔CO13 L761–L786 "在 *Mareva Cia Naviera SA v Interna"〕〔📄OLD-M23-01 p.2·往届仅参考〕〔OLD-K23 L736–L773 "Okay, so, uh, this should have given you sufficient hint that we are focusing on"·往届仅参考〕</small>
 
 The immediate weakness is the lack of evidence of a real risk of dissipation. Eton’s sale of shares may simply replace securities with cash, especially in a falling market. It does not show that a judgment would go unsatisfied. A Mareva injunction cannot be used merely to obtain security. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕〔P2 L64 "Richard Wong’s solicitors were keen to preserve Eton Chong’s assets pending trial, such that any"〕</small>
 
@@ -169,11 +169,11 @@ Investigate Eton’s business and personal connections with Hong Kong, any steps
 
 按题面假定已补证。谁到庭、准备什么、法官面前要说什么、批令后做什么均要回答。 <small style="opacity: 0.55">〔P2 L70 "Assume that Richard Wong has obtained the further evidence identified in (b) above, and decides"〕〔K2 L126–L137 "Slide 19 — Question 2(c) (10 marks)"〕〔CL13 L394–L432 "Where the cause of action is based upon defamation the Court will consider public interest"〕</small>
 
-Richard should apply urgently to a Judge without notice if the new evidence shows that warning Eton would enable him to move the proceeds. Eton would then not attend the initial hearing. If short notice would not defeat protection, give it and explain the proposed timetable. <small style="opacity: 0.55">〔K2 L126–L137 "Slide 19 — Question 2(c) (10 marks)"〕〔CO13 L532–L542 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕</small>
+Richard should apply urgently to a Judge without notice if the new evidence shows that warning Eton would enable him to move the proceeds. Eton would then not attend the initial hearing. If short notice would not defeat protection, give it and explain the proposed timetable. <small style="opacity: 0.55">〔K2 L126–L137 "Slide 19 — Question 2(c) (10 marks)"〕〔CO13 L567–L577 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕</small>
 
 Issue the writ or, in extreme urgency, produce a draft writ and undertake to issue promptly. Lodge an affidavit exhibiting the evidence of the underlying claim, local assets and dissipation, a skeleton argument, a PD 11.2 draft order identifying departures and a draft summons for the return hearing. At the hearing disclose material adverse facts, including the market fall and innocent explanations. Offer an undertaking to compensate loss caused by a wrongly granted injunction and demonstrate ability to honour it. <small style="opacity: 0.55">〔K2 L130–L136 "issue the Writ (or if extremely urgent- undertaking to issue Writ with draft Writ) and"〕</small>
 
-Seek a proportionate cap and allowances. On grant serve Eton and notify the banks holding affected assets without delay. Supply the papers, comply with undertakings and return inter partes so that Eton can oppose continuation or seek variation. <small style="opacity: 0.55">〔K2 L137 "After grant: serve the order immediately on the defendant and on third parties holding his"〕〔CO13 L1289–L1304 "依 ¶39，法院通常在命令中写明被告可在通知后申请 discharg"〕</small>
+Seek a proportionate cap and allowances. On grant serve Eton and notify the banks holding affected assets without delay. Supply the papers, comply with undertakings and return inter partes so that Eton can oppose continuation or seek variation. <small style="opacity: 0.55">〔K2 L137 "After grant: serve the order immediately on the defendant and on third parties holding his"〕〔CO13 L1399–L1414 "依 ¶39，法院通常在命令中写明被告可在通知后申请 discharg"〕</small>
 
 对应 EX01-K 子题：H3 通知、法院与聆讯 · H4 充分披露与撤令 · H5 赔偿承诺与强化 · H6 Mareva 冻结
 

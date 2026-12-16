@@ -298,6 +298,24 @@ Injunction 是衡平救济，申请人须有支持救济的权利基础。法院
 <!-- BEGIN:answer-block H1 -->
 **答题块 H1｜禁止性临时禁令**（本卡 0B.4；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 想在审讯前禁止对方做某件事吗？按 American Cyanamid 依次问三个问题（抄 H1-1）：
+ - ① 有没有须审讯的严肃争议？门槛很低，只要申索不是无理取闹（抄 H1-2）
+ - 要防止的侵害还没发生 → 要有违反的可能和需要即时济助的未来损害风险（抄 H1-8）
+ - 以滥用机密资料为诉因 → 要有机密资料、在保密情况下传达、未经授权使用三项（抄 H1-12）
+ - ② 损害赔偿足够吗？
+ - 申请人的损失能准确计算、对方付得起 → 损害赔偿足够，一般拒绝禁令，不必再看便利平衡（抄 H1-3、H1-R1）；整段答案见下方范文「金钱足够」
+ - 损害无法挽回 → 继续看第 ③ 步；整段答案见下方范文「无可挽回损害」
+ - ③ 便利平衡：比较两种可能的错误后果，可维持现状（抄 H1-4）；整段答案见下方范文「双方损害均难估」
+ - 对方明显没有可争辩的抗辩 → 不必考虑便利平衡（抄 H1-15）
+ - 涉及言论自由等公众利益 → 要一并衡量（抄 H1-11）；禁令会造成无法挽回的损害的，要有较高的把握（抄 H1-10）
+- 申请拖延了吗？无合理解释拖延约六星期或以上，可能对申请不利（抄 H1-9）
+- 离职员工的不招揽、不竞争条款
+ - 明示的消极承诺：确立严肃争议后，讲义的说法是不再看便利平衡（抄 H1-13）
+ - 营业限制条款：等到审讯的时间长短会影响是否批出禁令（抄 H1-5）；仍适用 American Cyanamid（抄 H1-7）；雇主不能用来防止竞争本身（抄 H1-6）
+- 诉讼在香港以外 → 法院可协助外地诉讼批出临时禁令（抄 H1-14）
+- 要求对方做某事（强制性）或禁令会实际终结争议 → 看 H2
+
 **题面信号**：持续侵害，要求在审前停止销售或披露。
 
 **规则要点**
@@ -377,6 +395,13 @@ Mandatory injunction 命被告积极改变现状；一旦执行，后来胜诉�
 
 <!-- BEGIN:answer-block H2 -->
 **答题块 H2｜强制令与实质终局**（本卡 0B.5；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 申请的禁令是要求对方做某事，还是禁止他做某事？
+ - 要求对方做某事（例如拆除、恢复原状）→ 须有很高的把握或强的表面证据，因为对方即使胜诉也可能无法复原（抄 H2-3）；强制性临时济助属例外（抄 H2-R1）；整段答案见下方范文「实质强制」
+ - 只是禁止将来的行为 → 一般只问有没有须审讯的严肃争议，不在中间阶段裁决是非（抄 H2-1），看 H1；整段答案见下方范文「仅阻止未来行为」
+- 临时命令会实际终结整个争议吗？
+ - 会 → 法院可要求申请人证明在审讯中至少可能胜诉（抄 H2-2）；整段答案见下方范文「会实际终结争议」
 
 **题面信号**：已完成交付，原告要拆除或恢复。另有商品尚未推出。
 
@@ -474,6 +499,16 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 <!-- BEGIN:answer-block H5 -->
 **答题块 H5｜赔偿承诺与强化**（本卡 0C.3；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 申请人通常要给损害赔偿承诺，由法院执行，不是双方之间的合同（抄 H5-1）
+- 申请人有能力兑现承诺吗？
+ - 没有证据显示有能力 → 法院可要求更多证据或加强担保，或拒绝批令（抄 H5-2）
+ - 财力薄弱又对批令有重要影响 → 单方聆讯时必须披露，隐瞒可导致撤销（抄 H5-R1）
+- 要不要加强担保（fortification）？
+ - 禁令可能造成重大损失，承诺有不能执行的实际风险 → 可命令加强（抄 H5-3）
+ - 有资料支持 → 按净利润计算，例如每月 10 万、到审讯 12 个月，加强 120 万（抄 H5-4）；整段答案见下方范文「有资料支持补强」
+ - 只有营业额 → 不能直接用营业额计算；整段答案见下方范文「只有营业额」
+
 **题面信号**：原告在誓章承诺赔偿，未说明财力，被告面临长期停业。
 
 **规则要点**
@@ -493,7 +528,7 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 **常见错误**
 - 课堂每月净损失 10 万乘 12 月为 120 万，28 日是拟令所定履行期。
 - 核命令有无逾期解除条款。
-- 不得用营业额替代净损失。<small style="opacity: 0.55">〔CO13 L447–L484 "法院批出 interlocutory injunction 时，通常"〕〔J2 L236–L247 "Bottom Mart will likely argue that Top Mart cannot honour its cross-undertaking as to damages,"〕</small>
+- 不得用营业额替代净损失。<small style="opacity: 0.55">〔CO13 L472–L509 "法院批出 interlocutory injunction 时，通常"〕〔J2 L236–L247 "Bottom Mart will likely argue that Top Mart cannot honour its cross-undertaking as to damages,"〕</small>
 
 **范文**
 
@@ -510,7 +545,7 @@ Turnover does not measure the loss caused by the injunction. Obtain accounts and
 > **长题需要展开时**
 > D should seek fortification of P’s undertaking as to damages. Produce accounts showing the probable loss caused by the restraint and evidence that P may not honour its undertaking. On net loss of HK$100,000 per month for twelve months, seek HK$1.2 million by payment into court or bond within 28 days, with express provision for discharge on default. Turnover overstates the exposure because avoided expenses must be deducted. <small style="opacity: 0.55">〔CL13 L250–L265 "A cross-undertaking / undertaking as to damages –"〕〔CAP-C13A L1410–L1444 "Sometimes the court might take the extra step after the application by the defendant or"〕</small>
 
-> **事实改变时**　If the alleged loss would have occurred without the restraint, remove it from the estimate and explain why the remaining figure is attributable to the order. <small style="opacity: 0.55">〔CO13 L447–L484 "法院批出 interlocutory injunction 时，通常"〕〔J2 L236–L247 "Bottom Mart will likely argue that Top Mart cannot honour its cross-undertaking as to damages,"〕</small>
+> **事实改变时**　If the alleged loss would have occurred without the restraint, remove it from the estimate and explain why the remaining figure is attributable to the order. <small style="opacity: 0.55">〔CO13 L472–L509 "法院批出 interlocutory injunction 时，通常"〕〔J2 L236–L247 "Bottom Mart will likely argue that Top Mart cannot honour its cross-undertaking as to damages,"〕</small>
 
 **往届考法**
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
@@ -540,6 +575,17 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
 <!-- BEGIN:answer-block H3 -->
 **答题块 H3｜通知、法院与聆讯**（本卡 0D.1；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 要不要通知对方？
+ - 一般做法 → 以双方传票申请（抄 H3-1）
+ - 紧急 → 可凭誓章单方申请；按 PD 11.1 回答两个问题：是否等不及一般聆讯，通知会不会让对方转移资产或销毁证据（抄 H3-1、H3-2）
+ - 短时间通知仍能保护标的 → 给对方实际的通知，法院可以「有通知的单方」方式聆讯（抄 H3-3）；整段答案见下方范文「短通知可行」
+ - 通知会使济助落空 → 不通知；整段答案见下方范文「通知会使救济落空」
+- 还没有起诉吗？
+ - 紧急时可在起诉前批出禁令，条件是承诺随即发出令状或原诉传票（抄 H3-5）
+ - 原诉文件没有申索禁令的，任何一方在审讯前后仍可申请（抄 H3-4）
+- 后续程序（送达、复讯）→ 整段答案见下方范文「接程序段」
+
 **题面信号**：情况紧急但对方可在短时间内出庭，或预告会使救济落空。
 
 **规则要点**
@@ -563,7 +609,7 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
 **常见错误**
 - 普通申请至少 2 clear days。
 - PD 5.3 专项通常周五 10 时，bundle 至少 24 小时并争取 48。
-- 获令后交文件、安排 return date。<small style="opacity: 0.55">〔CO13 L532–L592 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔CO13 L585–L659 "命令送达满 2 clear days 后的首个 Summons Da"〕〔M1 L73–L75 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
+- 获令后交文件、安排 return date。<small style="opacity: 0.55">〔CO13 L567–L627 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔CO13 L631–L705 "命令送达满 2 clear days 后的首个 Summons Da"〕〔M1 L73–L75 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
 **范文**
 
@@ -584,7 +630,7 @@ File the writ or give the urgent undertaking to issue, supporting affidavit, ske
 > **长题需要展开时**
 > Apply to a Judge inter partes if time permits. Here [immediate event] justifies an urgent hearing. Give short notice if D can be heard without defeating the purpose. Proceed without notice only because [specific risk on warning]. Lodge the originating process or an undertaking to issue urgently, sworn evidence, skeleton, draft order and return-date summons. Serve the order and supporting material promptly after grant. Seek an early inter partes return date and directions for responsive evidence. <small style="opacity: 0.55">〔CL13 L380–L426 "With regard to the issue of disclosure by the plaintiff of alleged confidential information, I"〕〔K2 L130–L137 "issue the Writ (or if extremely urgent- undertaking to issue Writ with draft Writ) and"〕</small>
 
-> **事实改变时**　If warning poses no real risk, explain why short notice and a prompt return hearing protect both sides. Urgency alone does not explain complete secrecy. <small style="opacity: 0.55">〔CO13 L532–L592 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔CO13 L585–L659 "命令送达满 2 clear days 后的首个 Summons Da"〕〔M1 L73–L75 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
+> **事实改变时**　If warning poses no real risk, explain why short notice and a prompt return hearing protect both sides. Urgency alone does not explain complete secrecy. <small style="opacity: 0.55">〔CO13 L567–L627 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔CO13 L631–L705 "命令送达满 2 clear days 后的首个 Summons Da"〕〔M1 L73–L75 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
 **往届考法**
 - 2023-01 Q4：变现仍可在本地执行，五分问不应重写整个实体案。 <small style="opacity: 0.55">〔PPC L31 "2023-01 Q4"·往届仅参考〕</small>
@@ -628,6 +674,16 @@ RHC O.32 r.3（summons 的送达时限）通常要求在聆讯前留足 2 clear 
 <!-- BEGIN:answer-block H4 -->
 **答题块 H4｜充分披露与撤令**（本卡 0D.4；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 单方申请时，申请人要披露什么？
+ - 所有重要事实，尤其是不利事实和可预见的抗辩（抄 H4-1）；包括经适当查询就会知道的事实，是否重要由法院判断（抄 H4-2）
+ - 会影响法官判断的事实，即使申请人认为不重要也要披露（抄 H4-3）；要把法院引到相关段落，只附证物不够（抄 H4-5）
+ - 单方阶段情况有重大改变 → 要通知法院（抄 H4-4）
+- 代表哪一方？
+ - 代表申请人：客户想略去不利或难为情的事实 → 必须披露；漏报可导致拒绝批出 Mareva（抄 H4-R3）；整段答案见下方范文「代表申请人」
+ - 代表被申请人：要以有力证据指出被隐瞒的重要事实（抄 H4-R2）；重大漏报一般导致撤销单方命令，不考虑案情（抄 H4-R1）；整段答案见下方范文「代表被申请人」
+- 命令撤销后申请人想重新申请 → 整段答案见下方范文「重新批令」
+
 **题面信号**：申请人漏写许可、抵销、失败申请、拖延或无辜解释；或申请人一方的客户想在誓章中略去不利或难为情的事实。
 
 **规则要点**
@@ -648,7 +704,7 @@ RHC O.32 r.3（summons 的送达时限）通常要求在聆讯前留足 2 clear 
 
 **常见错误**
 - material non-disclosure 可导致撤令及不利讼费，即使本来有实体案。
-- 另问重新批令是否适当，考虑重要性、意图、补救及双方损害。<small style="opacity: 0.55">〔CO13 L532–L573 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔D02 L92–L94 "只披露不处理，申请仍可能失败；本届 LG16 建议在题面允许时单列 "〕</small>
+- 另问重新批令是否适当，考虑重要性、意图、补救及双方损害。<small style="opacity: 0.55">〔CO13 L567–L608 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔D02 L92–L94 "只披露不处理，申请仍可能失败；本届 LG16 建议在题面允许时单列 "〕</small>
 
 **范文**
 
@@ -669,7 +725,7 @@ Even if the original order is discharged, assess afresh on the complete evidence
 > **长题需要展开时**
 > D should apply under O.32 r.6 to discharge or vary the order. The omitted [document] mattered because it supported [defence] and could have altered [scope or decision]. Under Brink’s-MAT the applicant had to make reasonable inquiries and present material adverse facts fairly. Seek discharge and costs. On any request for a fresh order, address the seriousness and cause of the omission, its prompt correction and whether narrower protection is still justified. <small style="opacity: 0.55">〔CL13 L432–L472 "In addition to the interlocutory injunction, a party will typically also seek ancillary relief,"〕〔O32 L45–L47 "Order made ex parte may be set aside (O. 32, r. 6)"〕</small>
 
-> **事实改变时**　A discharge for non-disclosure does not conclude the underlying claim. Decide afresh whether the now-complete evidence justifies inter partes relief. <small style="opacity: 0.55">〔CO13 L532–L573 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔D02 L92–L94 "只披露不处理，申请仍可能失败；本届 LG16 建议在题面允许时单列 "〕</small>
+> **事实改变时**　A discharge for non-disclosure does not conclude the underlying claim. Decide afresh whether the now-complete evidence justifies inter partes relief. <small style="opacity: 0.55">〔CO13 L567–L608 "RHC O.29 rr.1(2)–(3)（紧急 ex parte 申"〕〔D02 L92–L94 "只披露不处理，申请仍可能失败；本届 LG16 建议在题面允许时单列 "〕</small>
 
 **往届考法**
 - 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
@@ -728,6 +784,17 @@ Derby & Co. v Weldon 容许法院限制足以令判决落空的资产处置；�
 <!-- BEGIN:answer-block H6 -->
 **答题块 H6｜Mareva 冻结**（本卡 0E.2；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- Mareva 要证明四项：
+ - ① 有良好的可争辩案情（抄 H6-1）
+ - ② 被告在香港有资产；申请全球冻结的，要证明本地资产不足、境外有足够资产（抄 H6-2）
+ - ③ 有资产被转移以致判决落空的实际风险（抄 H6-3）
+ - 只是正常变卖资产 → 不足以证明风险；整段答案见下方范文「只有变现」
+ - 有具体、不寻常的资产转移 → 可以证明风险；整段答案见下方范文「有具体异常转移」
+ - ④ 便利平衡，并全面坦白披露、给出有财力支持的损害赔偿承诺（抄 H6-4）；披露看 H4，承诺看 H5
+- 任何一项不成立 → 必须拒绝；即使都成立，漏报、冻结上限过高等也可导致拒绝或撤销（抄 H6-R1）
+- 命令批出后：被告可申请更改，以支付有客观理由的一般业务开支（抄 H6-5）；送达和银行看 H8
+
 **题面信号**：债权人发现变卖股票或清空账户，主张金钱赔偿。
 
 **规则要点**
@@ -747,7 +814,7 @@ Derby & Co. v Weldon 容许法院限制足以令判决落空的资产处置；�
 **常见错误**
 - 单纯套现、贫穷或外居不足。
 - 限额包含有依据的本金利息费用，保留生活、法律及正常营业例外。
-- 冻结不赋予物权优先。<small style="opacity: 0.55">〔CO13 L705–L755 "在 *Mareva Cia Naviera SA v Interna"〕</small>
+- 冻结不赋予物权优先。<small style="opacity: 0.55">〔CO13 L761–L811 "在 *Mareva Cia Naviera SA v Interna"〕</small>
 
 **范文**
 
@@ -764,7 +831,7 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 > **长题需要展开时**
 > A freezing order is premature on the present evidence. [Records] support a good arguable case and identify assets in Hong Kong, but selling shares may simply convert one local asset into another. Obtain transfer instructions, destination accounts, concealment evidence and an explanation of past evasive conduct. If these show a real risk that enforcement will be frustrated, seek a capped Mareva order with ordinary living, legal and business allowances. Explain why the order is just and convenient. <small style="opacity: 0.55">〔K2 L118–L137 "Slide 17 — Question 2(b) (5 marks)"〕〔CL13 L696–L744 "(g) There must be the risk of dissipation of those assets so that refusal of"〕</small>
 
-> **事实改变时**　If the securities remain traceable as cash in Hong Kong, identify an additional fact linking the sale to frustration of enforcement before seeking a freeze. <small style="opacity: 0.55">〔CO13 L705–L755 "在 *Mareva Cia Naviera SA v Interna"〕</small>
+> **事实改变时**　If the securities remain traceable as cash in Hong Kong, identify an additional fact linking the sale to frustration of enforcement before seeking a freeze. <small style="opacity: 0.55">〔CO13 L761–L811 "在 *Mareva Cia Naviera SA v Interna"〕</small>
 
 **往届考法**
 - 2023-01 Q4：变现仍可在本地执行，五分问不应重写整个实体案。 <small style="opacity: 0.55">〔PPC L31 "2023-01 Q4"·往届仅参考〕</small>
@@ -798,6 +865,12 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 <!-- BEGIN:answer-block H11 -->
 **答题块 H11｜境外冻结与资产披露**（本卡 0E.5；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 被告把资产转到境外了吗？
+ - 申请全球冻结令：要证明本地资产不足、境外有可供执行的资产、转移会危及执行（抄 H11-1）；整段答案见下方范文「本地明显不足」
+ - 只知道被告有海外亲属，不清楚账户和余额 → 可申请命令被告以誓章列出超过某一价值的资产（抄 H11-3）；整段答案见下方范文「只知海外亲属」
+- 通知外国银行就够了吗？不够，香港的命令在外地不能直接执行，须在当地申请承认或保全（抄 H11-2）
+
 **题面信号**：被告把财产转往海外亲友，原告还不清楚账号及余额。
 
 **规则要点**
@@ -807,13 +880,13 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 
 **给分句**
 - H11-1　For a worldwide freezing order the applicant must show that local assets are insufficient, that assets abroad are available for execution, and that dissipation would endanger enforcement (International Connex); delay must be explained. <small style="opacity: 0.55">〔CL13 L690 "(d) The defendant must have assets within the jurisdiction (or in the case of a"；CL13 L712 "that a respondent has insufficient assets in the jurisdiction to satisfy"〕〔CL13 L712 "particularly sensitive towards the issue of delay"〕〔CL13 L744 "a real risk of asset dissipation based on substantial transfers of assets to family members"〕〔CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕〔CL13 L726 "sought before trial, be continued after judgment"；CL13 L744 "+ Hou Hsiao Bing v Ren Baogen, HCA 1657/2019, [2025] HKCFI 5024, [2026] 1 HKLRD"〕</small>
-- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). <small style="opacity: 0.55">〔CO13 L786 "(1) **针对受令被告：**"〕</small>
+- H11-2　Notifying a foreign bank of a Hong Kong order does not make it enforceable there; local recognition or protective proceedings are required (Agritrade Resources). <small style="opacity: 0.55">〔CO13 L853 "(1) **针对受令被告：**"〕</small>
 - H11-3　Where the applicant needs to identify the assets covered, the court may order the defendant to list by affidavit assets above a specified value (China Metal Recycling). <small style="opacity: 0.55">〔CL13 L716 "discovery, cross-examination of deponents"；CL13S3 L141 "The object of an order for cross-examination is to enable a Mareva injunction to be made more effective"〕〔CAP-C13C L219-L230 "one of the main forms of ancillary relief, if not the key one, is disclosure of information"〕〔CAP-C13C L465-L486 "Note here from the Yellow Couloir case 13."〕〔CL13 L716 "discovery, cross-examination of deponents"；CL13 L434 "- As Rogers VP observed in CSAV Group (Hong Kong) Ltd v Jamshed Safdar [2006]"〕</small>
 
 **常见错误**
 - 命令约束被告不等于香港令已在外国执行。
 - 说明当地保全途径及避免冲突的限制。
-- 誓章遗漏要指出为何具体妨碍执行，不当然盘问。<small style="opacity: 0.55">〔CO13 L784–L798 "若申请全球冻结令，原告应证明本地资产不足及域外有可供执行的资产，并以"〕</small>
+- 誓章遗漏要指出为何具体妨碍执行，不当然盘问。<small style="opacity: 0.55">〔CO13 L851–L865 "若申请全球冻结令，原告应证明本地资产不足及域外有可供执行的资产，并以"〕</small>
 
 **范文**
 
@@ -830,7 +903,7 @@ A family connection abroad identifies neither an asset nor an imminent transfer.
 > **长题需要展开时**
 > Seek worldwide relief only on evidence of insufficient local assets, identifiable assets overseas and a real threat to enforcement (International Connex). Request sworn disclosure of the locations and values needed to police the order. Distinguish the personal restraint on D from steps required to bind a foreign bank locally. Coordinate any parallel orders and explain why narrower disclosure would not suffice. <small style="opacity: 0.55">〔CL13 L692–L746 "(e) That the balance of convenience is in favour of grant;"〕</small>
 
-> **事实改变时**　If the only material is a family relationship overseas, identify the missing transfer or asset evidence before asking for worldwide relief. <small style="opacity: 0.55">〔CO13 L784–L798 "若申请全球冻结令，原告应证明本地资产不足及域外有可供执行的资产，并以"〕</small>
+> **事实改变时**　If the only material is a family relationship overseas, identify the missing transfer or asset evidence before asking for worldwide relief. <small style="opacity: 0.55">〔CO13 L851–L865 "若申请全球冻结令，原告应证明本地资产不足及域外有可供执行的资产，并以"〕</small>
 <!-- END:answer-block H11 -->
 
 ### 0E.6 标准命令、银行通知及费用例外
@@ -847,6 +920,15 @@ Draft order 须为被告保留具体数额的合理生活费用、正常且正�
 
 <!-- BEGIN:answer-block H8 -->
 **答题块 H8｜令后转账与藐视**（本卡 0E.6；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 冻结令什么时候生效？法官宣告时即生效，约束其后的交易，没有追溯力（抄 H8-1）
+ - 在命令作出前已做的交易 → 不受约束；整段答案见下方范文「行为先于命令」
+- 命令批出后要做什么？立即送达被告，并通知持有资产的银行，写明账户、上限、例外和期限（抄 H8-2）；整段答案见下方范文「命令要送达谁」
+ - 银行未收到通知前不会停止提款（抄 H8-3）
+- 银行收到通知前，被告或其亲友想把钱取走吗？
+ - 被告本人已知道命令 → 安排他人在银行接获通知前取款，仍属违反命令，可构成藐视（抄 H8-R1）；整段答案见下方范文「本人已知，银行未知」
+ - 第三人知道命令而故意协助违反 → 可构成藐视，可被监禁、罚款或扣押财产（抄 H8-4）；整段答案见下方范文「第三人」
 
 **题面信号**：冻结令已宣告但银行尚未接获通知，被告或其亲友想在此之前取款或转移资产。
 
@@ -867,7 +949,7 @@ Draft order 须为被告保留具体数额的合理生活费用、正常且正�
 **常见错误**
 - 被告如需支付费用先求 variation。
 - 第三人明知而协助违反有 contempt 风险。
-- 分别核 penal notice、送达或获豁免及证明要求。<small style="opacity: 0.55">〔CO13 L794–L829 "若原告需要监察被冻结业务是否在正常经营，可请求被告定期提交经审计账目"〕</small>
+- 分别核 penal notice、送达或获豁免及证明要求。<small style="opacity: 0.55">〔CO13 L861–L896 "若原告需要监察被冻结业务是否在正常经营，可请求被告定期提交经审计账目"〕</small>
 
 **范文**
 
@@ -893,7 +975,7 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 > **长题需要展开时**
 > D must not instruct his sister to sell the restrained shares and transfer the proceeds. The order took effect when pronounced and D knows of it. The bank’s ignorance does not postpone D’s obligation. A knowing assistant may also face contempt proceedings. Check the precise cap and exceptions, seek variation before dealing and notify the relevant banks immediately. An earlier completed disposition is a different issue from a dealing after the order. <small style="opacity: 0.55">〔KR L2388–L2427 "As far as Eaton, Chong knew his banks did not know the existence of the"〕〔CL13 L538–L558 "30. Affidavits should not contain submissions and argument."〕</small>
 
-> **事实改变时**　If a bank is notified after D has dealt, establish separately what each actor knew and when. Do not infer knowing assistance from processing alone. <small style="opacity: 0.55">〔CO13 L794–L829 "若原告需要监察被冻结业务是否在正常经营，可请求被告定期提交经审计账目"〕</small>
+> **事实改变时**　If a bank is notified after D has dealt, establish separately what each actor knew and when. Do not infer knowing assistance from processing alone. <small style="opacity: 0.55">〔CO13 L861–L896 "若原告需要监察被冻结业务是否在正常经营，可请求被告定期提交经审计账目"〕</small>
 
 **往届考法**
 - 2024-01 Q3：银行未收令不解除责任。分清撤令与双方聆讯重批。 <small style="opacity: 0.55">〔PPC L40 "2024-01 Q3"·往届仅参考〕</small>
@@ -914,6 +996,15 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 
 <!-- BEGIN:answer-block H10 -->
 **答题块 H10｜冻结解除及判后追收**（本卡 0E.7；考试时在 EX01-K 同号子题下抄写）
+
+**判断次序**
+- 冻结令在什么阶段？可在审讯前申请、判决后延续，或判决后执行前申请；标准命令通常维持到复讯日（抄 H10-1）
+- 想更改或解除冻结令吗？
+ - 理由：情况有重大改变、原命令有错误，或被告提供足够的承诺（抄 H10-2）；整段答案见下方范文「申请变更」
+ - 被告要动用款项 → 以预算、账单或薪金记录支持，不要笼统要求「正常开支」（抄 H10-4）；法院客观判断释放资金是否公正，或被告是否证明属一般业务开支（抄 H10-3）
+- 判决后原告想取得被冻结的款项吗？
+ - 冻结令本身不会把钱交给原告，要另行执行（看 L 主题）；整段答案见下方范文「个人判债」或「声称直接取得被冻结款项」
+- 指控对方藐视 → 要指出命令中清楚的条款，按适用程序证明违反（抄 H10-R1）
 
 **题面信号**：被告提出可替代担保，或原告已经取得缺席判决想直接领钱；复讯时法院押后聆讯，并定下存档誓章、书面陈词的期限，问各项最后日期。
 
@@ -938,7 +1029,7 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 **常见错误**
 - 冻结并无转移所有权。
 - 要求 vesting 另证法律基础与可识别权益。
-- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L790–L844 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L939 "Wismettac Asian Foods v United Top Properties"〕</small>
+- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **范文**
 
@@ -959,7 +1050,7 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 > **长题需要展开时**
 > A freezing order does not transfer the balance to P. Maintain protection only so far as needed pending enforcement and consider equivalent security on variation. After judgment identify whether the order declares a proprietary entitlement or merely directs payment. For a money judgment investigate attachment of the bank’s debt under O.49. For a vesting order identify an independent statutory basis and the property to which it applies. Do not infer either from default alone. <small style="opacity: 0.55">〔CL13 L746–L760 "Proprietary injunction(s), differences and compatibility"〕〔O49 L15–L35 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
-> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L790–L844 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L939 "Wismettac Asian Foods v United Top Properties"〕</small>
+> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **连带考点**：B8 期限计算（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；H4 充分披露与撤令（作为被告，被冻结后要恢复必要开支）；H5 赔偿承诺与强化（作为被告，被冻结后要恢复必要开支）；Master「算日方法」
 <!-- END:answer-block H10 -->
@@ -992,6 +1083,13 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 <!-- BEGIN:answer-block H7 -->
 **答题块 H7｜财产权、收款公司与银行**（本卡 0F；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 款项进了谁的账户？申请人能不能追踪自己的财产？
+ - 能追踪到特定资产或其收益 → 申请专有禁令，在权益决定前保全该资产（抄 H7-1）；要指明资产及其与申请人财产的联系，并满足 American Cyanamid（抄 H7-2）；整段答案见下方范文「有可追踪权利」
+ - 电邮诈骗 → 可同时申请专有禁令和 Mareva（抄 H7-3）
+ - 只能证明收款公司与被告个人有关联 → 不能单凭关联冻结该公司的资产；整段答案见下方范文「公司仅与个人关联」
+ - 有证据显示第三方持有的资产实益属于被告 → 可纳入 Mareva（抄 H7-4）；整段答案见下方范文「另有代持证据」
+
 **题面信号**：被骗款进入另一公司账户，原告想冻结所有相关主体。
 
 **规则要点**
@@ -1008,7 +1106,7 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 **常见错误**
 - 亲属或控股关系本身不足。
 - 普通银行收令须遵守已涵盖范围，通知不会自动扩大命令或令银行承担实体责任。
-- 资料另走 F5。<small style="opacity: 0.55">〔CO13 L724–L794 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
+- 资料另走 F5。<small style="opacity: 0.55">〔CO13 L780–L850 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
 
 **范文**
 
@@ -1029,7 +1127,7 @@ The statement “[代持或归属原文]” gives good reason to suppose that th
 > **长题需要展开时**
 > Trace [transfer] into [identified asset] and seek proprietary protection if P can show a serious issue as to title. For a personal claim against the recipient identify the independent cause and evidence. If none exists, seek Chabra relief only on evidence giving good reason to suppose the nominee holds assets available to satisfy judgment against the principal defendant. Common ownership alone is insufficient. Giving the bank notice cannot extend the order to assets outside its scope. <small style="opacity: 0.55">往届对照 · 〔CL13 L746–L770 "Proprietary injunction(s), differences and compatibility"〕〔G81 L312–L319 "If Chanton HK is not joined, an order against Pang alone will not freeze the"〕〔OLD-L13 L558 "Mareva injunction may cover assets which, though appear on their face to belong to TP,"·往届仅参考〕</small>
 
-> **事实改变时**　If D2 received the funds for its own benefit, examine the substantive claim against D2 first. Separate incorporation still matters even where D1 directs D2. <small style="opacity: 0.55">〔CO13 L724–L794 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
+> **事实改变时**　If D2 received the funds for its own benefit, examine the substantive claim against D2 first. Separate incorporation still matters even where D1 directs D2. <small style="opacity: 0.55">〔CO13 L780–L850 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
 
 **连带考点**：A5 诉前信与调解（担心发诉前信会让对方转移资产）；F5 第三方资料（子题内引用）；H6 Mareva 冻结（担心发诉前信会让对方转移资产、防止对方转移资产）；H8 令后转账与藐视（防止对方转移资产）
 <!-- END:answer-block H7 -->
@@ -1068,6 +1166,18 @@ Search order 在被告尚未陈词时便容许他人进入处所、接触商业�
 <!-- BEGIN:answer-block H9 -->
 **答题块 H9｜Search order 与保全**（本卡 0G.3；考试时在 EX01-K 同号子题下抄写）
 
+**判断次序**
+- 要申请搜查令（Anton Piller）吗？门槛很高，要同时证明：
+ - 每项诉因都有很强的表面证据（抄 H9-1）
+ - 对申请人实际或可能的损害非常严重（抄 H9-2）
+ - 证据重要，且给予通知就有被销毁或转移的实际可能（抄 H9-3）
+ - 执行造成的损害合乎比例；先考虑交出物件或保全令是否足够（抄 H9-4）
+ - 四项都成立 → 整段答案见下方范文「高门槛成立」；较窄的命令已足够 → 依 O.29 r.2 申请扣留、保管、保全或查验争议财产（抄 H9-5）；整段答案见下方范文「较窄保全足够」
+- 代表被告：执行时有什么权利？
+ - 标准命令所定时间以外可拒绝进入（抄 H9-7）；可寻求法律意见并立即申请更改或撤销，期间要让对方律师进入但不得开始搜查（抄 H9-8）；整段答案见下方范文「执行限制」
+ - 可紧急申请撤销或更改，通常要有通知并附誓章（抄 H9-6）
+- 申请人只显示一般的保全需要又隐瞒重要事实 → 复讯时命令可被撤销，取得的材料限制使用（抄 H9-R1）
+
 **题面信号**：担心电脑记录被毁，客户要求直接进入取走全部设备。
 
 **规则要点**
@@ -1090,7 +1200,7 @@ Search order 在被告尚未陈词时便容许他人进入处所、接触商业�
 
 **常见错误**
 - PD 11.2 由独立 supervising solicitor 解释，限已列物品、团队、时间，保护特权及取法律意见机会。
-- 不得强行进入，拒绝则回庭。<small style="opacity: 0.55">〔CO13 L1039–L1112 "在盗版证据有重大危险会于通知后被移走或销毁时，法院可运用 inher"〕〔M0 L106–L114 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+- 不得强行进入，拒绝则回庭。<small style="opacity: 0.55">〔CO13 L1137–L1210 "在盗版证据有重大危险会于通知后被移走或销毁时，法院可运用 inher"〕〔M0 L106–L114 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 
 **范文**
 
@@ -1111,7 +1221,7 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 > **长题需要展开时**
 > Seek a search order only if [evidence] establishes a strong prima facie case, serious actual or potential damage, clear possession of incriminating material and a real possibility of destruction. Show that execution would be proportionate and why delivery up or preservation under O.29 r.2 would fail (Lock International). Make full and frank disclosure. Use the PD 11.2 safeguards, an independent supervising solicitor, a defined team and listed items. Allow advice and isolate privileged material. No forcible entry is authorised. Record refusal and return to court. <small style="opacity: 0.55">〔CL13 L810–L821 "(a) The existence of a strong prima facie case in a civil cause of action"〕〔O29 L24–L37 "Detention, preservation etc., of subject-matter of cause or matter (O. 29, r. 2)"〕</small>
 
-> **事实改变时**　A search order preserves identified evidence. It is not permission to enter by force or to search generally for a cause of action. <small style="opacity: 0.55">〔CO13 L1039–L1112 "在盗版证据有重大危险会于通知后被移走或销毁时，法院可运用 inher"〕〔M0 L106–L114 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
+> **事实改变时**　A search order preserves identified evidence. It is not permission to enter by force or to search generally for a cause of action. <small style="opacity: 0.55">〔CO13 L1137–L1210 "在盗版证据有重大危险会于通知后被移走或销毁时，法院可运用 inher"〕〔M0 L106–L114 "通常 close 后 14 日交换；特定披露用 summons 及支"〕</small>
 <!-- END:answer-block H9 -->
 
 ### 0G.4 PD 11.2：标准通知与命令条款
