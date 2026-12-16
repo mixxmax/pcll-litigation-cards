@@ -350,17 +350,21 @@ flowchart TD
 - 挂号或投信箱的，除非有相反证据，推定在寄出或投入后的第 7 日送达；这 7 日不排除周末与公众假期。<small style="opacity: 0.55">〔O10 L25 "the date of service shall, unless the contrary is shown, be deemed to be the seventh day"〕</small>
 - 推定日由所采用的送达方法决定：留置公司注册办事处是留置当日；向本地公司注册办事处邮寄的，按 PD 19.2 挂号为第 4 个工作日、平邮为第 2 个工作日；O.10 r.1(3) 是第 7 日；境外送达按当地法律及命令。<small style="opacity: 0.55">〔CO03 L224 "原告按具体送达方式确定日期"〕</small>
 - 邮件被退回可推翻推定；被告较早实际知悉的，以知悉日为准；被告在寄发时身在香港以外，不能用本地方式（Barclays Bank v Hahn）。<small style="opacity: 0.55">〔CO03 L46 "退件推翻、提前知悉取代推定日"〕〔CO03 L46 "*Barclays Bank v Hahn* 属地规则"〕</small>
-- 证明挂号或投信箱送达的誓章，须陈述宣誓人认为副本会送达被告，以及（邮寄的）邮件没有被退回；明知被告已搬迁的，不能作此陈述。<small style="opacity: 0.55">〔O10 L26 "any affidavit proving due service of the writ must contain a statement"〕〔CO03 L1336 "明知被告搬迁不得作知悉陈述"〕</small>
+- 证明挂号或投信箱送达的誓章，须陈述宣誓人认为副本会送达被告，以及（邮寄的）邮件没有被退回；明知被告已搬迁的，不能作此陈述。<small style="opacity: 0.55">〔O10 L26 "any affidavit proving due service of the writ must contain a statement"〕〔CO03 L1378 "明知被告搬迁不得作知悉陈述"〕</small>
 
 **常见问题与往届**：把寄出日当送达日；对个人用 PD 19.2「第 4 个工作日」计算（本届讲义按 O.10 r.1(3)；2025-08 评分表另用 PD 19.2，答题可加脚注）。
 
 **给分句**
-- B4-1　Where a writ is sent by registered post or inserted through the letter box, the date of service is, unless the contrary is shown, deemed to be the seventh day after posting or insertion, ignoring O.3 r.2(5) (O.10 r.1(3)). <small style="opacity: 0.55">〔R10 L25 "be deemed to be the seventh day"〕</small>
+- B4-1　If a writ was not duly served but the defendant acknowledges service, it is deemed served on the acknowledgment date unless the contrary is shown (O.10 r.1(5)). <small style="opacity: 0.55">〔LG3V L269 "If a writ is not duly served on D but"〕</small>
+- B4-2　Where a writ is sent by registered post or inserted through the letter box, the date of service is, unless the contrary is shown, deemed to be the seventh day after posting or insertion, ignoring O.3 r.2(5) (O.10 r.1(3)). <small style="opacity: 0.55">〔R10 L25 "be deemed to be the seventh day"〕</small>
+- B4-3　Service by posting or letterbox insertion is not valid if the defendant was outside the jurisdiction at the time of posting or insertion (Barclays Bank of Swaziland v Hahn). <small style="opacity: 0.55">〔LG3V L263 "NOTE: service is not valid if at the"〕</small>
+- B4-4　The plaintiff may show that the writ was actually served earlier than the date of acknowledgment. <small style="opacity: 0.55">〔LG3V L275 "re deemed acknowledgement date cf. if P"〕</small>
+- B4-5　Evidence that the defendant received the writ before the deemed seventh day replaces the deemed date with the actual date. <small style="opacity: 0.55">〔LG3V L301 "office to inquire about the date, then"〕</small>
 
 **期限句**
-- B4-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
-- B4-T2　Master 期限表「公司 s.827」行（期限表；算日按 Master「算日方法」八步）：Cap.622 s.827／PD 19.2；挂号第 4、平邮第 2 工作日的推定 合规留置通常按当日；邮寄按具体路径；别套 O.10 的 7 日 <small style="opacity: 0.55">〔M1 L54 "公司 s.827"〕</small>
-- B4-T3　Master 期限表「替代或域外送达」行（期限表；算日按 Master「算日方法」八步）：O.65 r.4／O.11；按 leave 和 order 的实际条款 先核 gateway、实体门槛、适当法院及当地法；替代方式的 deemed date 按命令 <small style="opacity: 0.55">〔M1 L55 "替代或域外送达"〕</small>
+- B4-T1　Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. ( 35 of 1998 s. 5 ; 18 of 2016 s. 5 ) <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>　Master 期限表「O.3 r.2／Cap.1 s.71」行（期限表；算日按 Master「算日方法」八步）
+- B4-T2　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
+- B4-T3　Master 期限表「公司 s.827」行（期限表；算日按 Master「算日方法」八步）：Cap.622 s.827／PD 19.2；挂号第 4、平邮第 2 工作日的推定 合规留置通常按当日；邮寄按具体路径；别套 O.10 的 7 日 <small style="opacity: 0.55">〔M1 L54 "公司 s.827"〕</small>
 
 **范文**
 
@@ -385,7 +389,7 @@ flowchart TD
 **规则要点**
 - 期间在 7 日或以下的，排除其间的指明日子（周六、周日、公众假期等）；超过 7 日的照常连续计算。<small style="opacity: 0.55">〔O3 L29 "being a period of 7 days or less"〕</small>
 - 须在法院办事处做的事，期限届满日办事处不开门的，可在下一个开门日做（O.3 r.4；Cap. 1 s.71(1A)）。<small style="opacity: 0.55">〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small>
-- 高等法院诉答文书的送达、存档与修改期间不计 8 月 1 日至 31 日；认收期限不因 8 月暂停。<small style="opacity: 0.55">〔CO03 L286 "暑期休庭（Summer Vacation）"〕〔CO03 L1346 "暑期对附 SOC 令状的 AOS 不暂停"〕</small>
+- 高等法院诉答文书的送达、存档与修改期间不计 8 月 1 日至 31 日；认收期限不因 8 月暂停。<small style="opacity: 0.55">〔CO03 L286 "暑期休庭（Summer Vacation）"〕〔CO03 L1388 "暑期对附 SOC 令状的 AOS 不暂停"〕</small>
 - 认收期限届满而被告未认收的，原告先核送达是否有效、案卷状态和 O.13 的条件，再于届满后申请缺席判决。<small style="opacity: 0.55">〔CO03 L230 "被告逾期未交 AOS 时，原告先核送达"〕</small>
 
 **常见问题与往届**：对 14 日认收期限也排除周末；把 8 月休庭期套用到认收期限。
@@ -395,7 +399,10 @@ flowchart TD
 - B8-2　For a period of seven days or less omit specified days, including Saturdays, Sundays and public holidays. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
 - B8-3　If a registry act falls due when the registry is closed, apply O.3 r.4. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
 - B8-4　For service before a hearing, work backwards and serve earlier if necessary. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
-- B8-5　Check the High Court vacation rule separately. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
+- B8-5　Any day throughout or for part of which a black rainstorm or gale warning is in force is a specified day (IGCO s.71(2)). <small style="opacity: 0.55">〔LG3A L46 "Therefore, if a black rainstorm is"〕</small>
+- B8-6　A document other than an originating process served on a specified day or after 4 p.m. on a business day is deemed served on the next day that is not a specified day (O.65 r.7). <small style="opacity: 0.55">〔LG3V L523 "A document (besides a writ or other"〕</small>
+- B8-7　The summer vacation rule applies only to the High Court and not to the District Court. <small style="opacity: 0.55">〔LG3V L229 "Summer Vacation only applies to the"〕</small>
+- B8-8　The court may direct that time run during the summer vacation under O.3 r.3 and HCO s.31(1). <small style="opacity: 0.55">〔LG3V L231 "Court may direct time to run during"〕</small>
 
 **后果句**
 - B8-R1　Exclude that day under O.3 r.2 unless the applicable rule includes it. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
@@ -403,11 +410,12 @@ flowchart TD
 
 **期限句**
 - B8-T1　Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. ( 35 of 1998 s. 5 ; 18 of 2016 s. 5 ) <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>　Master 期限表「O.3 r.2／Cap.1 s.71」行（期限表；算日按 Master「算日方法」八步）
-- B8-T2　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
-- B8-T3　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
-- B8-T4　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
-- B8-T5　O.3 r.2(4): Where the act is required to be done a specified number of clear days before or after a specified date, at least that number of days must intervene between the day on which the act is done and that date. <small style="opacity: 0.55">〔R3 L27 "Where the act is required to be done a specified number of c"〕</small>
-- B8-T6　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
+- B8-T2　Master 期限表「高院暑期」行（期限表；算日按 Master「算日方法」八步）：RHC O.3 r.3、HCO s.31；诉答及不超过一月的相关期间分别核 DC 不套高院暑期；高院可命照跑；AOS 等先核适用规则及是否附 SoC <small style="opacity: 0.55">〔M1 L41 "高院暑期"〕</small>
+- B8-T3　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
+- B8-T4　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
+- B8-T5　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
+- B8-T6　O.3 r.2(4): Where the act is required to be done a specified number of clear days before or after a specified date, at least that number of days must intervene between the day on which the act is done and that date. <small style="opacity: 0.55">〔R3 L27 "Where the act is required to be done a specified number of c"〕</small>
+- B8-T7　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
 
 **范文**
 
@@ -516,16 +524,27 @@ flowchart TD
 - 在香港境内也可以挂号寄往被告通常或最后已知的地址，或把装在密封信封内的副本投入该地址的信箱。<small style="opacity: 0.55">〔O10 L20 "by sending a copy of the writ by registered post"〕〔O10 L22 "through the letter box"〕</small>
 - 被告的律师在令状上背书表示代为接收的，视为已妥为送达（O.10 r.1(4)）；被告提交认收书也可补正送达（O.10 r.1(5)）。<small style="opacity: 0.55">〔CO03 L42 "律师背书代收（O.10 r.1(4)）"〕</small>
 - 把副本贴在门上不是规则所列的方式，不能据此取得缺席判决（2025-08 卷，评分表给 2 分）。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "Posting up the Writ is not a proper method of service"·往届仅参考〕</small>
-- 答题时要把 O.10 下各种方式逐一对照事实，不能只写一种。<small style="opacity: 0.55">〔CO03 L1254 "答题要把 O.10 下各方式逐一对照事实，不能只写一种"〕</small>
+- 答题时要把 O.10 下各种方式逐一对照事实，不能只写一种。<small style="opacity: 0.55">〔CO03 L1296 "答题要把 O.10 下各方式逐一对照事实，不能只写一种"〕</small>
 
 **常见问题与往届**：只写「亲自送达」而不对照其他方式；把贴门当作有效送达。
 
 **给分句**
+*答题主线*
 - B2-1　Serve [D] personally if practicable. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
 - B2-2　Alternatively, use registered post or insert the writ through the letter box at the usual or last known address under O.10 r.1. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
 - B2-3　The presumptive date is the seventh day after posting or insertion unless the contrary is shown. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
 - B2-4　Here [delivery evidence] establishes [date]. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
 - B2-5　Before seeking default judgment, exhibit the records and explain why the writ should have come to D’s knowledge within seven days. <small style="opacity: 0.55">〔O10 L15–L36 "General provisions (O. 10, r. 1)"〕〔R6 L776–L802 "7. Proof of service of writ (O. 13, r. 7)"〕</small>
+*规则与依据*
+- B2-6　An address is not confined to a residence and may be any location where written contact with the person can be established. <small style="opacity: 0.55">〔LG3V L259 "s residence and may be any location"〕</small>
+- B2-7　A contractually agreed method of serving originating process is valid even if it does not comply with O.10 r.1 (O.10 r.3). <small style="opacity: 0.55">〔LG3V L335 "Contractually agreed method of service"〕</small>
+- B2-8　Personal service is required only where the rules expressly require it or the court orders it (O.65 r.1(1)). <small style="opacity: 0.55">〔LG3V L353 "Only when the document is one which by"〕</small>
+- B2-9　Personal service may be effected by informing the person of the nature of the document and leaving it in the person’s presence; actual corporeal possession is unnecessary (Cheung Ping v Cheung Wai Kit). <small style="opacity: 0.55">〔LG3V L381 "Inform the person of the nature of the"〕</small>
+*条件与测试*
+- B2-10　If the plaintiff knows that the defendant is no longer at the address, the deponent cannot state the required belief that the writ will have come to the defendant’s knowledge. <small style="opacity: 0.55">〔LG3V L293 "If P knows that D is no longer at the"〕</small>
+- B2-11　It is sufficient to describe the documents as court documents, but not sufficient merely to hand them over without saying what they are (Cheung Ping v Cheung Wai Kit). <small style="opacity: 0.55">〔LG3V L383 "Sufficient to say that the documents are"〕</small>
+*例外*
+- B2-12　The general originating-process service rules do not apply to ex parte originating summonses or summary proceedings for possession of land. <small style="opacity: 0.55">〔LG3V L247 "except ex parte originating summonses"〕</small>
 
 **期限句**
 - B2-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -614,7 +633,7 @@ flowchart TD
 **题面信号**：被告是有限公司、合伙商号、海外注册公司、未成年人；令状交给了保安、店员或走廊上的人。
 
 **规则要点**
-- 个人与公司的送达规则不同，答题要分别展开：个人依 O.10，公司依 Companies Ordinance (Cap. 622) s.827。<small style="opacity: 0.55">〔CO03 L1254 "个人与公司的送达规则不同"〕</small>
+- 个人与公司的送达规则不同，答题要分别展开：个人依 O.10，公司依 Companies Ordinance (Cap. 622) s.827。<small style="opacity: 0.55">〔CO03 L635 "个人与公司的送达规则不同"〕</small>
 - 本地有限公司有两条路径：依 s.827 把令状留置于或邮寄至注册办事处；或依 O.10 r.1(2) 配合 O.65 r.3(2)（Stevenson Wong）。海外注册公司依 s.803 按先后次序送达；合伙商号依 O.81 r.3 三种方式选一；无行为能力人依 O.80 r.2。<small style="opacity: 0.55">〔CO03 L43 "本地有限公司（s.827 CO 路径甲"〕〔CO03 L43 "合伙商号（O.81 r.3 三选一）"〕〔CO03 L43 "无行为能力人（O.80 r.2）"〕</small>
 - 把令状交给大厦走廊上自称员工的人，既不是留置于注册办事处，也不是 O.10 r.1 的方式（2023-01 Q5a，与 Po Kwong Marble 相似）。
 
@@ -626,6 +645,10 @@ flowchart TD
 - B3-3　If posted instead, apply the relevant corporate service presumption in PD 19.2 and check contrary evidence. <small style="opacity: 0.55">〔LG3V L395–L416 "S827 Companies Ordinance (Cap.622) s.827"〕〔O10 L40–L53 "Service of writ on agent of overseas principal (O. 10, r. 2)"〕</small>
 - B3-4　Delivery to a shareholder at home does not by itself establish service on the company. <small style="opacity: 0.55">〔LG3V L395–L416 "S827 Companies Ordinance (Cap.622) s.827"〕〔O10 L40–L53 "Service of writ on agent of overseas principal (O. 10, r. 2)"〕</small>
 - B3-5　Verify any agent’s authority before relying on it. <small style="opacity: 0.55">〔LG3V L395–L416 "S827 Companies Ordinance (Cap.622) s.827"〕〔O10 L40–L53 "Service of writ on agent of overseas principal (O. 10, r. 2)"〕</small>
+- B3-6　Personal service on a body corporate may be effected by leaving a copy with its chairman, president, clerk, secretary, treasurer or similar officer where no written law otherwise provides (O.65 r.3(1)). <small style="opacity: 0.55">〔LG3V L387 "Personal service of a document on a"〕</small>
+- B3-7　An overseas company may be served by addressing the document to its authorized representative and leaving it at or posting it to the representative’s last known Hong Kong address (CO s.803(1)). <small style="opacity: 0.55">〔LG3V L425 "Overseas companies are served by"〕</small>
+- B3-8　Leaving a writ at the ground-floor reception is not service under s.827 where the process server could have requested access to the registered office floor; email is also not s.827 service (China Medical Technologies Inc v Bank of China (Hong Kong) Ltd). <small style="opacity: 0.55">〔LG3V L417 "It does not satisfy s.827 by leaving"〕</small>
+- B3-9　Service on a partnership is ineffective unless one of the methods in O.81 r.3 is used (3D-Gold v PwC). <small style="opacity: 0.55">〔LG3V L453 "One of the above methods must be used"〕</small>
 
 **期限句**
 - B3-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -659,7 +682,10 @@ flowchart TD
 - B5-4　Seek an order specifying the documents, address, exact steps and deemed date. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
 - B5-5　Preserve proof of each step. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
 - B5-6　If D is known to be abroad, first establish the jurisdictional basis for service out. <small style="opacity: 0.55">往届对照 · 〔O65 L30–L37 "Substituted service (O. 65, r. 4)"〕〔LG3V L467–L477 "If a document is required to be served personally and it is impracticable to serve"〕〔OLD-K25C L76–L94 "What Barry Solicitors did was that he then made an application for substituted service under"·往届仅参考〕</small>
-- B5-7　Where the defendant’s place of business is in the Mainland, substituted service is generally not ordered unless the defendant left the jurisdiction to evade service (Wilding v Bean). <small style="opacity: 0.55">往届对照 · 〔OLD-MK L30 "left the jurisdiction solely for the express purpose of evading service" ·往届仅参考；OLD-MK L28 "is not intended to apply to service on limited CO" ·往届仅参考；OLD-MK L28 "applies to service on limited CO" ·往届仅参考；OLD-MK L22 "DDL for ack. of service per Court Order" ·往届仅参考〕</small>
+- B5-7　For recovery of premises or land where nobody appears in possession, the plaintiff may seek leave to serve by affixing the writ conspicuously on the premises (O.10 r.4). <small style="opacity: 0.55">〔LG3V L343 "P can apply to the Court (ex parte) for"〕</small>
+- B5-8　The proposed substituted method must be likely to bring the document to the notice of the person to be served (Chan Yeuk Mui v Ng Shu Chi). <small style="opacity: 0.55">〔LG3V L479 "Propose the appropriate method for"〕</small>
+- B5-9　Where the defendant’s place of business is in the Mainland, substituted service is generally not ordered unless the defendant left the jurisdiction to evade service (Wilding v Bean). <small style="opacity: 0.55">往届对照 · 〔OLD-MK L30 "left the jurisdiction solely for the express purpose of evading service" ·往届仅参考；OLD-MK L28 "is not intended to apply to service on limited CO" ·往届仅参考；OLD-MK L28 "applies to service on limited CO" ·往届仅参考；OLD-MK L22 "DDL for ack. of service per Court Order" ·往届仅参考〕</small>
+- B5-10　The court may dispense with a requirement for personal service (O.65 r.1(2)). <small style="opacity: 0.55">〔LG3V L359 "Court may dispense with the requirement"〕</small>
 
 **期限句**
 - B5-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
@@ -762,20 +788,30 @@ flowchart TD
 - 在香港以外送达令状须先取得许可。许可有三关：属 O.11 r.1(1) 的事由之一（有良好可争辩的理据）、有严重争议、香港是最合适的审讯地；部分情况依 O.11 r.1(2) 免许可。合约约定境外送达也仍须许可（O.10 r.3(2)）。<small style="opacity: 0.55">〔CO03 L45 "许可三关"〕〔CO03 L45 "合同约定域外送达仍须许可（O.10 r.3(2)）"〕</small>
 - 常用事由：合约在香港订立 r.1(1)(d)(i)；合约受香港法律管辖 r.1(1)(d)(iii)；合约有香港法院管辖条款 r.1(1)(d)(iv)；违约在香港发生 r.1(1)(e)。<small style="opacity: 0.55">〔CO03 L62 "O.11 r.1(1) 所列连接点事由"〕</small>
 - 取得许可后按目的地选执行途径：内地依 O.11 r.5A；海牙公约国依 r.6；领事途径；私人送达。<small style="opacity: 0.55">〔CO03 L45 "执行途径（内地 r.5A"〕</small>
-- 海牙公约国是否接受邮寄要逐国查；内地虽是公约成员，但不接受邮寄。<small style="opacity: 0.55">〔CO03 L708 "海牙公约国：邮寄是否可行要逐国查"〕〔CO03 L708 "内地虽是公约成员，但不接受邮寄"〕</small>
+- 海牙公约国是否接受邮寄要逐国查；内地虽是公约成员，但不接受邮寄。<small style="opacity: 0.55">〔CO03 L734 "海牙公约国：邮寄是否可行要逐国查"〕〔CO03 L734 "内地虽是公约成员，但不接受邮寄"〕</small>
 - 境外送达的认收期限由许可命令限定。
 
 **常见问题与往届**：把单方提出的管辖建议当作管辖条款（2025-08）；以为合约有送达条款就不需要许可；对内地被告用邮寄。
 
 **给分句**
+*答题主线*
 - B6-1　Seek leave to serve [D] out. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
 - B6-2　There is a good arguable case within O.11 r.1(1)[limb] because [connecting fact]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
 - B6-3　The contemporaneous [record] raises a serious issue to be tried on [cause]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
 - B6-4　Hong Kong is clearly the appropriate forum given [witnesses, performance and applicable law], despite [foreign connection]. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
 - B6-5　File supporting evidence of D’s whereabouts and disclose the competing case. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
 - B6-6　Obtain directions for service, translation and acknowledgment. <small style="opacity: 0.55">〔O11 L22–L49 "the claim is brought against a person duly served within or out of the jurisdiction"〕〔O11 L84–L108 "Application for, and grant of, leave to serve writ out of jurisdiction (O. 11, r."〕〔O11 L123–L141 "Service of writ in the Mainland or Macao through judicial authorities (O. 11, r. 5A)"〕〔📄SBO11 p.1〕</small>
-- B6-7　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
-- B6-8　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
+*规则与依据*
+- B6-7　Every copy of the writ lodged must be in Chinese or accompanied by a Chinese translation certified as correct by the translator (O.11 r.5A). <small style="opacity: 0.55">〔R11 L137 "must be in Chinese or accompanied by a Chinese translation"〕</small>
+- B6-8　Where an overseas principal has an agent residing and carrying on business in Hong Kong who entered into the contract, service may be effected on that agent with leave (O.10 r.2). <small style="opacity: 0.55">〔LG3V L325 "Where D is overseas but has an agent"〕</small>
+- B6-9　Leave to serve the agent of an overseas principal is sought by ex parte application with full explanation (O.10 r.2). <small style="opacity: 0.55">〔LG3V L327 "Requires leave of the Court (Ex-parte"〕</small>
+- B6-10　The order must fix the time for acknowledgment and both the order and writ must be posted to the overseas principal (O.10 r.2). <small style="opacity: 0.55">〔LG3V L329 "Must include the time when D must"〕</small>
+- B6-11　A contractual method extending outside Hong Kong does not remove the need to consider leave for service out under O.11. <small style="opacity: 0.55">〔LG3V L337 "The agreed method can extend to serving"〕</small>
+*例外*
+- B6-12　Service out of the jurisdiction must not contradict the law of the place of service, and a writ served in accordance with that law need not be served personally (O.11 r.5(2)–(3)). <small style="opacity: 0.55">〔LG3V L581 "So long as it does not contradict the"〕</small> <small style="opacity: 0.55">〔LG3V L583 "Writ to be served out of jurisdiction"〕</small>
+- B6-13　If a writ is served out without prior leave, the court may grant retrospective leave under O.2 r.1 to cure the irregularity where good cause is shown (China Medical Technologies Inc v Paul Weiss). <small style="opacity: 0.55">〔LG3V L631 "If P served a writ out of jurisdiction"〕</small>
+*期限与程序*
+- B6-14　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
 
 **期限句**
 - B6-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
@@ -976,9 +1012,9 @@ flowchart TD
 **规则要点**
 - 域内送达的认收期限是送达后 14 日，包括送达当日；境外送达按许可命令所定期限。<small style="opacity: 0.55">〔O12 L63 "fourteen days after service of the writ (including the day of service)"〕〔CO03 L47 "域内 14 日含送达日（r.5(a)）"〕</small>
 - 被告要争议管辖权，须提交认收书（Form 14）表明拟抗辩，再在抗辩书送达期限内以传票并附誓章依 O.12 r.8 申请。<small style="opacity: 0.55">〔CO03 L227 "若争管辖，被告应依规定提交 Form 14 并在 Defence 期限内发传票、备誓章"〕</small>
-- 逾期没有依 r.8 申请的，认收视为服从香港法院管辖（O.12 r.8(6)、(7)）；只写 O.12 r.7 不得全分。<small style="opacity: 0.55">〔CO03 L978 "争议管辖：认收书不当然免于接受管辖"〕</small>
+- 逾期没有依 r.8 申请的，认收视为服从香港法院管辖（O.12 r.8(6)、(7)）；只写 O.12 r.7 不得全分。<small style="opacity: 0.55">〔CO03 L1014 "争议管辖：认收书不当然免于接受管辖"〕</small>
 - 在认收书上写明只就「香港法院无管辖权」这一具体理由抗辩，不写一般拟抗辩（2023-01 Q1b）。
-- 送达有瑕疵的，依 r.8(1) 申请撤销送达；送达有效但认为香港不是合适法院的，依 r.8(2) 申请搁置（Spiliada）。<small style="opacity: 0.55">〔CO03 L980 "r8(1)瑕疵／leave／writ等与r8(2)不应exercise分开"〕</small>
+- 送达有瑕疵的，依 r.8(1) 申请撤销送达；送达有效但认为香港不是合适法院的，依 r.8(2) 申请搁置（Spiliada）。<small style="opacity: 0.55">〔CO03 L1016 "r8(1)瑕疵／leave／writ等与r8(2)不应exercise分开"〕</small>
 
 **常见问题与往届**：认收后先提交抗辩书，失去管辖异议；引错条文。
 
@@ -988,6 +1024,12 @@ flowchart TD
 - B7-3　Do not plead to the merits meanwhile. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 - B7-4　For local service the 14-day acknowledgment period includes [service date], so the last day is [date]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
 - B7-5　For service out use the period in the order. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>
+- B7-6　Where the parties agreed an exclusive jurisdiction clause, there is a heavy burden on the party seeking to escape it: if the clause names another forum and the action is started in Hong Kong, there is a strong case to stay the Hong Kong action. <small style="opacity: 0.55">〔LG3V L683 "there is a heavy burden to persuade the court not to hold the parties to their contractual bargain"〕</small><small style="opacity: 0.55">〔LG3V L685 "there will be a strong case to stay the Hong Kong action"〕</small>
+- B7-7　For forum non conveniens, the defendant must show both that Hong Kong is not the natural or appropriate forum and that another available forum is clearly or distinctly more appropriate (The Spiliada). <small style="opacity: 0.55">〔LG3V L667 "D has to show that (i) the Hong Kong"〕</small>
+- B7-8　If another forum is clearly more appropriate, the court considers whether the plaintiff would be deprived of a personal or juridical advantage of litigating in Hong Kong (The Spiliada). <small style="opacity: 0.55">〔LG3V L669 "If the above is shown, the court has to"〕</small>
+- B7-9　Where Hong Kong is named in a non-exclusive jurisdiction clause, very strong reasons are needed to show that Hong Kong is not the appropriate forum. <small style="opacity: 0.55">〔LG3V L689 "very strong reasons are needed to show why Hong Kong is not the appropriate forum"〕</small>
+- B7-10　Filing an unconditional acknowledgment of service is treated as submission to the jurisdiction of the Hong Kong courts (O.12 r.8(7); Re Resource 1). <small style="opacity: 0.55">〔LG3V L661 "Otherwise, the filing of an A/S"〕</small>
+- B7-11　Late acknowledgment does not extend the time for serving the Defence (O.12 r.6(2)). <small style="opacity: 0.55">〔LG3V L741 "if acknowledge later than the deadline,"〕</small>
 
 **后果句**
 - B7-R1　Seek to set aside [service or leave] for [defect]. <small style="opacity: 0.55">〔O12 L60–L66 "Time limited for acknowledging service (O. 12, r. 5)"〕〔O12 L76–L114 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small>

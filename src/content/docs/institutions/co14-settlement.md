@@ -172,13 +172,15 @@ SG06 的 Joey 信标了 without prejudice，内容是否认停工要求、附条
 - I1-2　The parties were genuinely negotiating settlement of an existing dispute, so without prejudice protection applies irrespective of the label. <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
 - I1-3　If the issue is whether a binding settlement resulted, identify only the communications needed for that exception. <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
 - I1-4　Keep a letter marked without prejudice save as to costs from the trial judge until the merits have been determined. <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
+- I1-5　Written or oral communications genuinely made without prejudice in settlement negotiations may not be adduced as evidence in the proceedings without the consent of both parties. <small style="opacity: 0.55">〔LG14MD L171 "and communications used in such negotiat"〕</small>
+- I1-6　A letter marked “without prejudice save as to costs” may not be adduced on the merits, but the party reserves the right to produce it on the question of costs. <small style="opacity: 0.55">〔LG14MD L181 "without prejudice correspondence cannot"〕</small>
 
 **后果句**
 - I1-R1　A bare demand without compromise is different. <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
 
 **常见错误**
 - 标签本身不决定特权。
-- 若为证明已达成协议或涉及明确不当行为，只在例外目的内使用，不能整封公开。<small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L505–L524 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+- 若为证明已达成协议或涉及明确不当行为，只在例外目的内使用，不能整封公开。<small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L519–L538 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
 **范文**
 
@@ -197,7 +199,7 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 <small style="opacity: 0.55">〔CL8 L35–L45 "protected by LPP (Hong Kong Civil Procedure 2026 24/5/11; CITIC Pacific Ltd v Secretary for"〕</small>
 
 
-> **事实改变时**　If the communication simply asserts the full claim and makes no genuine attempt at compromise, the label alone will not protect it. <small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L505–L524 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+> **事实改变时**　If the communication simply asserts the full claim and makes no genuine attempt at compromise, the label alone will not protect it. <small style="opacity: 0.55">〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕〔CO08 L519–L538 "0D. 异议与特权：Without Prejudice、法律专业特权"〕〔CO14 L134–L143 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
 
 **连带考点**：E3 命令、和解及执行措辞（和解分期付款，要保密且违约即可执行）；I6 Calderbank 与正式制度（without prejudice、Calderbank）
 <!-- END:answer-block I1 -->
@@ -294,6 +296,10 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 - I7-2　Otherwise obtain signed consent of all parties before trial or apply under r.3 for leave on terms. <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
 - I7-3　Identify the precise claim withdrawn and any surviving counterclaim. <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
 - I7-4　Budget for the other side’s costs and check limitation before any fresh action. <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
+- I7-5　The court may depart from the usual costs rule in exceptional circumstances and may receive evidence on costs, but there should not be a trial solely to determine costs (Townmens Investment Co Ltd v Wider River Ltd). <small style="opacity: 0.55">〔LG14MD L263 "general rule in exceptional circumstance"〕</small>
+- I7-6　The general rule is that costs follow discontinuance, so the party who discontinues pays the other party’s costs (Ta Tung China & Arts Ltd v Fontana Restaurant Ltd). <small style="opacity: 0.55">〔LG14MD L261 "general rule is costs to follow disconti"〕</small>
+- I7-7　Unless the court imposes terms when granting leave, discontinuance or withdrawal is not a defence to a later action for the same or substantially the same cause of action (O.21 r.4). <small style="opacity: 0.55">〔LG14MD L267 "has discontinued an action or countercla"〕</small>
+- I7-8　The plaintiff may discontinue the action without leave within 14 days after service of the Defence, and the defendant may discontinue a counterclaim without leave within 14 days after service of the Defence to Counterclaim (O.21 r.2(1)–(2)). <small style="opacity: 0.55">〔LG14MD L249 "Within 14 days after filing of the Defen"〕</small> <small style="opacity: 0.55">〔LG14MD L251 "which wishes to discontinue its counterc"〕</small>
 
 **后果句**
 - I7-R1　Proceedings on the same matter may be stayed pending payment of the earlier costs. <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
@@ -303,7 +309,7 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 
 **常见错误**
 - 核尚存反申索、终止方费用、旧费未付的 stay 和时效。
-- 撤诉不等同对方放弃反诉。<small style="opacity: 0.55">〔CO14 L258–L281 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
+- 撤诉不等同对方放弃反诉。<small style="opacity: 0.55">〔CO14 L260–L283 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
 
 **范文**
 
@@ -318,7 +324,7 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 <small style="opacity: 0.55">〔O21 L18–L51 "Discontinuance of action, etc., without leave (O. 21, r. 2)"〕</small>
 
 
-> **事实改变时**　If D maintains the counterclaim, seek an agreement or directions about that claim before telling the client the litigation is over. <small style="opacity: 0.55">〔CO14 L258–L281 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
+> **事实改变时**　If D maintains the counterclaim, seek an agreement or directions about that claim before telling the client the litigation is over. <small style="opacity: 0.55">〔CO14 L260–L283 "和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；I6 Calderbank 与正式制度（双方都撤回、各自承担讼费）；Master「算日方法」
 <!-- END:answer-block I7 -->
@@ -351,25 +357,35 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 <!-- BEGIN:answer-block I2 -->
 **答题块 I2｜正式要约与付款**（本卡 4.2 谁用什么；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：原告愿意打折，被告拟给钱或另提供五年服务。
+**题面信号**：一方想以正式要约或付款入法院和解：被告拟付款，或提出非金钱方案（如提供服务、交付货物）；或原告愿意打折作出要约。
 
 **规则要点**
 - O.22 诉讼开始后原告用 written sanctioned offer。
 - 被告纯金钱须 payment 入庭及 Form 23，非金钱用 offer，混合列全条款并付入金钱部分。<small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 
 **给分句**
+*答题主线*
 - I2-1　D must pay the money into court and serve Form 23 to obtain O.22 protection for a monetary settlement. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-2　A letter alone will not do. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-3　For mixed relief state all terms in a sanctioned offer and pay the monetary element into court. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-4　Specify the claims covered, interest and treatment of earlier payments. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-5　The effective date is service of the notice, not payment into court. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 - I2-6　Serve the Director of Legal Aid where required. <small style="opacity: 0.55">〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
+*规则与依据*
+- I2-7　A nominal sanctioned payment is not in itself unreasonable merely because it is small (CEP v Wuxi). <small style="opacity: 0.55">〔CV14-CEP L13 "名义金额的付款本身并不不合理"〕〔📄CL14 第174段〕</small>
+- I2-8　A sanctioned offer must not be disclosed to the court until after judgment, and must also be kept from the Court of Appeal until it has decided the appeal (O.22 r.25). <small style="opacity: 0.55">〔LG14MD L299 "sanctioned offers are not to be disclose"〕</small>
+- I2-9　A defendant’s non-monetary settlement proposal must be made by sanctioned offer (O.22 r.3(1)). <small style="opacity: 0.55">〔LG14MD L335 "For non-monetary proposal"〕</small>
+- I2-10　A sanctioned offer must be in writing and must set out the terms of the offer (O.22 r.5). <small style="opacity: 0.55">〔LG14MD L345 ", setting out the terms of the offer"〕</small>
+- I2-11　A sanctioned offer must state whether it relates to the whole claim or only part of the claim (O.22 r.5). <small style="opacity: 0.55">〔LG14MD L347 "whether it relates to the whole claim or"〕</small>
+- I2-12　The notice of sanctioned payment must state the amount paid in, whether it covers the whole or part of the claim, whether it includes money already paid for another reason, and any interest calculation (O.22 r.8; Form 23). <small style="opacity: 0.55">〔LG14MD L365 "Whether the payment was inclusive of any"〕</small>
+*例外*
+- I2-13　Where disclosure would embarrass the court in deciding an interlocutory application, a sanctioned offer should also be kept confidential from the judge hearing that application (Tse Tsz Chong v Law Sze Man). <small style="opacity: 0.55">〔LG14MD L301 "judges hearing interlocutory application"〕</small>
 
 **常见错误**
 - 明确全部或部分、利息、已付款及反申索。
 - 由送达而非入款日算。
 - 受法援另送署长。
-- 若条款复杂，另核合同履行和 Tomlin。<small style="opacity: 0.55">〔CO14 L328–L369 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
+- 若条款复杂，另核合同履行和 Tomlin。<small style="opacity: 0.55">〔CO14 L334–L375 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
 
 **范文**
 
@@ -388,7 +404,7 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 <small style="opacity: 0.55">〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕〔O22 L37–L78 "Defendant’s offer to settle (O. 22, r. 3)"〕〔O22 L96–L122 "Notice of sanctioned payment (O. 22, r. 8)"〕</small>
 
 
-> **事实改变时**　Treat the counterclaimant as claimant for that claim. An offer settling only the main action leaves the counterclaim to be resolved. <small style="opacity: 0.55">〔CO14 L328–L369 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
+> **事实改变时**　Treat the counterclaimant as claimant for that claim. An offer settling only the main action leaves the counterclaim to be resolved. <small style="opacity: 0.55">〔CO14 L334–L375 "争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式"〕〔J4 L131–L158 "结论：不能单方面以服务抵债，必须DataC同意，而且DataC本身就"〕</small>
 
 **往届考法**
 - 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
@@ -398,7 +414,7 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 - 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
 - 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（2024-01 Q1）；A2 时效与保护性令状（2024-01 Q1）；A7 未成年人和解（2024-07 Q5）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F8 专家与第二意见（2023-01 Q2）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；G8 把审讯控制在估时内（2024-07 Q4）；I3 接受、撤回及提款（2022-01 Q2）；I4 被告付款与判决（2026-01 Q4）；I5 原告要约与平局（想和解，同时给对方讼费压力）；I6 Calderbank 与正式制度（2022-01 Q2）；I8 连续报价计算（想和解，同时给对方讼费压力）；J2 中间费用词义（2024-07 Q4）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（2023-01 Q2）
+**连带考点**：A1 诉权与法院（2024-01 Q1）；A2 时效与保护性令状（2024-01 Q1）；A7 未成年人和解（2024-07 Q5）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F8 专家与第二意见（2023-01 Q2）；F11 争议文件真伪（2024-07 Q5）；G4 Unless order 与宽免（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；G8 把审讯控制在估时内（2024-07 Q4）；I3 接受、撤回及提款（2022-01 Q2）；I4 被告付款与判决（2026-01 Q4）；I5 原告要约与平局（想和解，同时给对方讼费压力）；I6 Calderbank 与正式制度（2022-01 Q2、象征性金额付款、双方撤回各自承担讼费（drop hands）；I8 连续报价计算（想和解，同时给对方讼费压力）；J2 中间费用词义（2024-07 Q4）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（2023-01 Q2）
 <!-- END:answer-block I2 -->
 
 ### 4.3 形式与送达
@@ -530,14 +546,32 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 - 核有无有效撤回、减额或待决申请。<small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 
 **给分句**
+*答题主线*
 - I3-1　The payment remains capable of acceptance unless effectively withdrawn. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 - I3-2　It was served on [date], so the ordinary acceptance period ended on [date]. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 - I3-3　As costs remain disputed after expiry, seek leave and directions for costs. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 - I3-4　Once authorised, file and serve Form 24 and obtain payment out by Form 25. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 - I3-5　For timely acceptance without leave P normally recovers costs to service of the acceptance notice. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
-- I3-6　On late acceptance with leave under O.22 r.15(3), the court’s costs discretion follows r.23: unless it is unjust, the court makes the r.23 order; the test is whether that order would be unjust, not whether there are special circumstances (Or Siu Lung v Fu Hong Home for the Elderly Co Ltd [2018] 1 HKLRD 872). <small style="opacity: 0.55">〔CV14-OSL L14 "测试是“是否不公平”，不宜改写成“特殊情况”"〕〔CV14-OSL L15 "法院须以粗略方式评估付款条款是否合理"〕</small>
-- I3-7　The plaintiff ordinarily recovers its costs up to the last day on which the payment could have been accepted without leave; the defendant’s costs after that day are paid by the plaintiff on the indemnity basis (O.22 r.23(4)(a)). <small style="opacity: 0.55">〔📄CL14 第259段〕〔📄CL14 第260段〕</small>
-- I3-8　The court may also award interest on those costs at a rate not exceeding 10% above judgment rate (O.22 r.23(4)(b)). <small style="opacity: 0.55">〔R22 L334 "at a rate not exceeding 10% above judgment rate"〕</small>
+*规则与依据*
+- I3-6　It is not unjust to make the usual r.23 order merely because expert evidence obtained after the payment turned out unfavourable to the plaintiff, since the plaintiff knew of that risk when the payment was made. <small style="opacity: 0.55">往届对照 · 〔📄PP24MS p.4·往届仅参考〕〔📄PP24MS p.5·往届仅参考〕</small>
+- I3-7　The court may also award interest on those costs at a rate not exceeding 10% above judgment rate (O.22 r.23(4)(b)). <small style="opacity: 0.55">〔R22 L334 "at a rate not exceeding 10% above judgment rate"〕</small>
+*条件与测试*
+- I3-8　On an application for leave to withdraw, the court considers whether there has been a change of circumstances making it unfair to allow the offeree to benefit from the offer (Flynn v Scougall). <small style="opacity: 0.55">〔LG14MD L381 "there has been a change of circumstances"〕</small>
+- I3-9　The main criterion for leave to accept out of time is whether there has been a change of circumstances making it unjust for the offeree to benefit from the offer or payment. <small style="opacity: 0.55">〔LG14MD L445 "further evidence which completely turned"〕</small>
+- I3-10　In deciding whether to permit acceptance out of time, the court may consider delay, the parties’ conduct, third-party interests and what justice requires. <small style="opacity: 0.55">〔LG14MD L447 "third party interests etc are all releva"〕</small>
+- I3-11　The burden is on the defendant to persuade the court why the usual costs rule should be departed from (Etratech Asia-Pacific Ltd v Leader Printed Circuit Boards Ltd). <small style="opacity: 0.55">〔LG14MD L511 "to persuade the Court why the primary ru"〕</small>
+- I3-12　A settlement sum far below HK$3 million may support a different costs order where there was no need to litigate in the High Court (Wong Chim Hing v Discovery Bay Transit Services Ltd). <small style="opacity: 0.55">〔LG14MD L513 "Chim Hing v Discovery Bay Transit Servic"〕</small>
+- I3-13　A pre-action offer which the plaintiff could have accepted and which would have produced the same position may justify departing from the usual costs rule (Wong Ka Chi v Cheung Li Glass Engineering Co Ltd). <small style="opacity: 0.55">〔LG14MD L515 "in exactly the same position as acceptin"〕</small>
+*例外*
+- I3-14　On late acceptance with leave under O.22 r.15(3), the court’s costs discretion follows r.23: unless it is unjust, the court makes the r.23 order; the test is whether that order would be unjust, not whether there are special circumstances (Or Siu Lung v Fu Hong Home for the Elderly Co Ltd [2018] 1 HKLRD 872). <small style="opacity: 0.55">〔CV14-OSL L14 "测试是“是否不公平”，不宜改写成“特殊情况”"〕〔CV14-OSL L15 "法院须以粗略方式评估付款条款是否合理"〕</small>
+- I3-15　After the 28-day period, acceptance without leave remains available if the parties can agree on liability for costs (O.22 rr.15, 16). <small style="opacity: 0.55">〔LG14MD L435 "but parties can agree on the liability f"〕</small>
+*后果*
+- I3-16　The plaintiff ordinarily recovers its costs up to the last day on which the payment could have been accepted without leave; the defendant’s costs after that day are paid by the plaintiff on the indemnity basis (O.22 r.23(4)(a)). <small style="opacity: 0.55">〔📄CL14 第259段〕〔📄CL14 第260段〕</small>
+- I3-17　Where leave is required for late acceptance, the starting point is that the accepting party pays all costs incurred after the acceptance deadline. <small style="opacity: 0.55">〔LG14MD L471 "the party accepting the offer/payment ou"〕</small>
+- I3-18　Where the proceedings are in the High Court, costs on acceptance are taxed on the High Court scale by default even if the settlement is below HK$3 million (Oriental Daily Publisher Ltd v Ming Pao Holdings Ltd). <small style="opacity: 0.55">〔LG14MD L503 "within the jurisdiction of the District"〕</small>
+- I3-19　Where the defendant accepts the plaintiff’s sanctioned offer, the defendant must settle the claim on those terms and pay the plaintiff’s costs up to the date of acceptance (O.22 r.21). <small style="opacity: 0.55">〔LG14MD L523 "settle the claim according to the sancti"〕</small>
+- I3-20　In theory, an offer made less than 28 days before trial may remain capable of acceptance until the last day before judgment is handed down. <small style="opacity: 0.55">〔LG14MD L605 "offer up to the last day before judgment"〕</small>
+- I3-21　If an offer made less than 28 days before trial is not accepted, the O.22 costs consequences run only from the date when acceptance without leave ceases to be possible, ordinarily the date of judgment. <small style="opacity: 0.55">〔LG14MD L607 "is not capable of being accepted without"〕</small>
 
 **后果句**
 - I3-R1　The proceedings are stayed to the extent settled. <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
@@ -546,7 +580,7 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 - 付款用 Form 24 存档送达接受、Form 25 提款。
 - 对应部分 stay。
 - 晚接受按 O.22 rr.15–16 请求费用分段。
-- 不得把 28 日当失效日。<small style="opacity: 0.55">〔CO14 L441–L497 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
+- 不得把 28 日当失效日。<small style="opacity: 0.55">〔CO14 L457–L513 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
 
 **范文**
 
@@ -565,7 +599,7 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 <small style="opacity: 0.55">〔K2 L30–L50 "Slide 3 — Question 1(a) (7 marks)"〕〔K2 L74–L81 "Slide 9 — Question 1(c) (7 marks)"〕〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 
 
-> **事实改变时**　If a withdrawal application is pending, check whether leave is required before acceptance. Do not treat every proposal as open on identical terms. <small style="opacity: 0.55">〔CO14 L441–L497 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
+> **事实改变时**　If a withdrawal application is pending, check whether leave is required before acceptance. Do not treat every proposal as open on identical terms. <small style="opacity: 0.55">〔CO14 L457–L513 "作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1"〕</small>
 
 **往届考法**
 - 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
@@ -623,7 +657,7 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 **常见错误**
 - 先剔除不能作同口径比较的数字。
 - 判额减利息后才是比较基础之一，不能从已含息金额再加同一期间利息。
-- 明确哪份首次触发及其后为何不再改起点。<small style="opacity: 0.55">〔CO14 L588–L625 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+- 明确哪份首次触发及其后为何不再改起点。<small style="opacity: 0.55">〔CO14 L622–L659 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **范文**
 
@@ -642,7 +676,7 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 <small style="opacity: 0.55">往届对照 · 〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　If a later notice only adds to an existing payment, compare the cumulative amount actually in court. Do not add an unsuccessful negotiation figure. <small style="opacity: 0.55">〔CO14 L588–L625 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+> **事实改变时**　If a later notice only adds to an existing payment, compare the cumulative amount actually in court. Do not add an unsuccessful negotiation figure. <small style="opacity: 0.55">〔CO14 L622–L659 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **往届考法**
 - 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
@@ -683,12 +717,15 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 - I4-3　Under O.22 r.23, unless unjust, seek P’s costs to [cut-off] and D’s costs thereafter on the indemnity basis. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 - I4-4　Seek disallowance of interest on damages for the relevant later period and interest on D’s costs up to ten percentage points above judgment rate. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 - I4-5　Address the information available when P declined and explain why later offers do not move the first trigger. <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
+- I4-6　Because the trial judge will not know of the payment when giving judgment, the defendant whose payment was not beaten should promptly write to the court and to the other side, enclosing a draft order reflecting the r.23 consequences. <small style="opacity: 0.55">〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕</small>
+- I4-7　The de minimis rule does not apply when comparing the judgment with a sanctioned offer or payment (Charm Marine Incorporated v Elborne Mitchell; Antwerp Diamond Bank NV v Brink’s Inc (No.2)). <small style="opacity: 0.55">〔LG14MD L413 "Charm Marine Incorporated v Elborne Mitc"〕</small>
+- I4-8　In deciding whether the usual O.22 consequences are unjust, the court may consider the terms of the sanctioned offer or payment, the stage of the proceedings when it was made, and the parties’ conduct in giving or refusing information needed to evaluate it. <small style="opacity: 0.55">〔LG14MD L557 "the sanctioned offer / sanctioned paymen"〕</small> <small style="opacity: 0.55">〔LG14MD L559 "The stage of proceedings when the offer"〕</small> <small style="opacity: 0.55">〔LG14MD L563 "parties in giving / refusing information"〕</small>
 
 **常见错误**
 - 列前后两段费用、损害利息及费用利息。
 - 除非不公，逾期部分 indemnity。
 - 利率上限非自动值。
-- 未胜前不向实体法官披露。<small style="opacity: 0.55">〔CO14 L586–L600 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+- 未胜前不向实体法官披露。<small style="opacity: 0.55">〔CO14 L620–L634 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **范文**
 
@@ -707,14 +744,14 @@ P’s adjusted recovery of HK$[该日判额连适用利息] exceeds HK$[正式�
 <small style="opacity: 0.55">〔K2 L90–L109 "Slide 11 — Question 1(d) (6 marks)"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕</small>
 
 
-> **事实改变时**　Where recovery exactly equals D’s payment, P has not done better. State why that equality engages r.23 before addressing injustice. <small style="opacity: 0.55">〔CO14 L586–L600 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
+> **事实改变时**　Where recovery exactly equals D’s payment, P has not done better. State why that equality engages r.23 before addressing injustice. <small style="opacity: 0.55">〔CO14 L620–L634 "6.1 怎样比较"〕〔J4 L176–L227 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **往届考法**
 - 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
 - 2024-01 Q5：证据和修改先处理，晚接受另写费用命令。 <small style="opacity: 0.55">〔PPC L42 "2024-01 Q5"·往届仅参考〕</small>
 - 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
 
-**连带考点**：C6 修改与过时效（2024-01 Q5）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2026-01 Q4）；I3 接受、撤回及提款（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I8 连续报价计算（2022-08 Q5、判决与付款比较、利息）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）
+**连带考点**：C6 修改与过时效（2024-01 Q5）；F8 专家与第二意见（2024-01 Q5）；G8 把审讯控制在估时内（2022-08 Q5）；I2 正式要约与付款（2026-01 Q4）；I3 接受、撤回及提款（2022-08 Q5、2024-01 Q5、制度＋讼费：逾期接受付款后的讼费与利）；I8 连续报价计算（2022-08 Q5、判决与付款比较、利息）；J2 中间费用词义（判决附 costs order nisi，要求变更讼费命令）；J3 讼费基础及即时评定（制度＋讼费：逾期接受付款后的讼费与利息命令）；J4 正式评税与复核（2026-01 Q4、子题内引用）；J5 评税要约与净额（2026-01 Q4）；J7 费用获判、评定与支付（判决附 costs order nisi，要求变更讼费命令）
 <!-- END:answer-block I4 -->
 
 ### 6.3 被告未胜过原告的要约（r.24）
@@ -749,11 +786,12 @@ P’s adjusted recovery of HK$[该日判额连适用利息] exceeds HK$[正式�
 - I5-3　Unless unjust, seek ordinary costs up to [cut-off], indemnity costs thereafter, enhanced interest on damages and interest on those indemnity costs for the appropriate period. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 - I5-4　The ceiling is ten percentage points above judgment rate, not an automatic award. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 - I5-5　Explain why [information, time to assess and conduct] justify the requested rate. <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
+- I5-6　Where the defendant fails to beat the plaintiff’s sanctioned offer, the court may award interest on damages from the relevant cut-off date, and interest on the plaintiff’s indemnity costs, each at up to 10% above judgment rate (O.22 r.24(2), (3)(b)). <small style="opacity: 0.55">〔LG14MD L575 "paid interest on damages at judgment rat"〕</small> <small style="opacity: 0.55">〔LG14MD L577 "D to pay interest on P’s indemnity costs"〕</small>
 
 **常见错误**
 - 说明何以不公或不应给上限。
 - 若是被告付款，平局结论相反。
-- 距审讯不足 28 日另核触发时点。<small style="opacity: 0.55">〔CO14 L722–L745 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
+- 距审讯不足 28 日另核触发时点。<small style="opacity: 0.55">〔CO14 L759–L782 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
 
 **范文**
 
@@ -768,7 +806,7 @@ P did not improve on its HK$[原告要约] offer. Equality does not trigger r.24
 <small style="opacity: 0.55">〔O22 L351–L381 "a defendant is held liable for more than the proposals contained in a plaintiff ’s"〕</small>
 
 
-> **事实改变时**　If the adjusted recovery merely equals P’s offer, r.24 does not apply. Return to the ordinary costs position and any separate effective payment. <small style="opacity: 0.55">〔CO14 L722–L745 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
+> **事实改变时**　If the adjusted recovery merely equals P’s offer, r.24 does not apply. Return to the ordinary costs position and any separate effective payment. <small style="opacity: 0.55">〔CO14 L759–L782 "至要约作出后 28 日，原告讼费按 party-and-party"〕</small>
 
 **连带考点**：I2 正式要约与付款（想和解，同时给对方讼费压力）；I8 连续报价计算（想和解，同时给对方讼费压力、连续提议）
 <!-- END:answer-block I5 -->
@@ -836,8 +874,10 @@ O.22 只适用于审讯，不适用于上诉；原审要约不会自动带到上
 - 确实无法容纳时权衡合理性。<small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
 
 **给分句**
-- I6-1　The letter does not attract the O.22 consequences. <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
-- I6-2　Here D could have paid [sum] into court. <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
+- I6-1　Here D could have paid [sum] into court. <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
+- I6-2　A defendant who does not wish to pay the plaintiff’s costs on acceptance should send a Calderbank letter offering that each party bear its own costs, or alternatively pay a token sum into court; a full answer covers both options. <small style="opacity: 0.55">往届对照 · 〔PP23CAP L355 "you cannot use the sanction offer"·往届仅参考〕〔PP23CAP L358 "send off a cold bank letter"·往届仅参考〕〔PP23CAP L370 "score half of the points because you just managed to say one method"·往届仅参考〕〔📄PP23MS p.1·往届仅参考〕</small>
+- I6-3　A settlement offer not made in accordance with O.22, such as this letter, does not have the consequences specified in that Order unless the court so orders (O.22 r.2(4)). <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small> <small style="opacity: 0.55">〔LG14MD L307 "does not have the consequences specified"〕</small>
+- I6-4　The costs consequences of O.22 are fixed by the rules and cannot be varied by the terms of an offer, so a “drop hands” offer (each party to bear its own costs) can only be made by a Calderbank letter (Choi Tak Man). <small style="opacity: 0.55">〔CV14-CTM L13 "附讼费条款的要约与 O.22 机制不相容"〕〔📄PPT14 Slide 40〕〔CAP-C14 L2956 "cannot be made via sanctioned payment or offer"〕</small>
 
 **后果句**
 - I6-R1　Under O.62 r.5(1)(d) the court excludes a Calderbank proposal where the maker could have obtained equivalent protection by a sanctioned offer or payment (Wealthy Plus). <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
@@ -845,7 +885,7 @@ O.22 只适用于审讯，不适用于上诉；原审要约不会自动带到上
 
 **常见错误**
 - 切勿把任何非金钱建议都当成例外。
-- 判断为何不能以 mixed offer 达到相同结果。<small style="opacity: 0.55">〔CO14 L846–L859 "8. 实务陷阱、披露限制与职业操守"〕</small>
+- 判断为何不能以 mixed offer 达到相同结果。<small style="opacity: 0.55">〔CO14 L886–L899 "8. 实务陷阱、披露限制与职业操守"〕</small>
 
 **范文**
 
@@ -860,12 +900,12 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 <small style="opacity: 0.55">〔K2 L59–L66 "Slide 7 — Question 1(b) (8 marks)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕</small>
 
 
-> **事实改变时**　A short acceptance period selected by the sender does not by itself establish that a sanctioned payment was unavailable. <small style="opacity: 0.55">〔CO14 L846–L859 "8. 实务陷阱、披露限制与职业操守"〕</small>
+> **事实改变时**　A short acceptance period selected by the sender does not by itself establish that a sanctioned payment was unavailable. <small style="opacity: 0.55">〔CO14 L886–L899 "8. 实务陷阱、披露限制与职业操守"〕</small>
 
 **往届考法**
 - 2022-01 Q2：先把 Fitz 的付款与后来函件分开。 <small style="opacity: 0.55">〔PPC L19 "2022-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：I1 和解通信（without prejudice、Calderbank）；I2 正式要约与付款（2022-01 Q2）；I3 接受、撤回及提款（2022-01 Q2）；I7 撤诉与重诉（双方都撤回、各自承担讼费）
+**连带考点**：I1 和解通信（without prejudice、Calderbank）；I2 正式要约与付款（2022-01 Q2、象征性金额付款、双方撤回各自承担讼费（drop hands）；I3 接受、撤回及提款（2022-01 Q2）；I7 撤诉与重诉（双方都撤回、各自承担讼费）
 <!-- END:answer-block I6 -->
 
 ## 8. 实务陷阱、披露限制与职业操守
@@ -1003,6 +1043,7 @@ LG14A／LG14B PT 于 2026-10-30 19:00–21:00 授课（原课表工作表9!F15:F
 > | S6-R22 | RHC O22.md | 库外法源 | 2026-27 | 高院规则第 22 目：制裁性要约与入庭付款完整条文与后果 |
 > | AP9 | 本届 SG09 原任务书 | 本届官方 | 2026-27 | Hogwarts 案 Q5 |
 > | CL14 | 1. LG14 - O22, Settlement and Discontinuance etc.docx | 本届讲义 | 2026-27 | 本届主讲义（2026-27新编）；docx 无页码，按段落顺序编号引“第N段”（文字抽取计数） |
+> | LG14MD | 1. LG14 - O22, Settlement and Discontinuance etc（本届 Word 讲义 md 转本·pandoc·653 行） | 本届讲义 | 2026-27 |
 > | AX14 | 3. LG14 - Appendix.docx | 本届讲义 | 2026-27 | 样本和解协议；按段号引 |
 > | CH14 | 4. LG14A - O22 charts.docx | 本届讲义 | 2026-27 | O.22 讼费后果图表；按段号引 |
 > | PPT14 | LG14- PPT.pptx | 本届讲义 | 2026-27 | 本届 PPT 49 张；按 Slide 引 |

@@ -167,6 +167,11 @@ flowchart TD
 
 **给分句**
 - J1-1　[Party] achieved the practical object of the action, so seek costs following the event under O.62 r.3, to be taxed if not agreed (Tin Lik). <small style="opacity: 0.55">〔K1 L62–L64 "Default basis: party-and-party (costs necessary or proper for the litigation); common fund and"〕〔O62 L44–L79 "Order as to entitlement to costs (O. 62, r. 3)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕〔📄CL17 p.5〕</small>
+- J1-2　A party who fails to admit facts within 7 days after a notice to admit facts, or who gives notice of non-admission of a document, must pay the costs of proving those facts or that document unless the court otherwise orders (O.62 r.3(5)–(6)). <small style="opacity: 0.55">〔LG17MD L125 "If a party on whom a notice to admit fac"〕</small> <small style="opacity: 0.55">〔LG17MD L133 "gives notice of non-admission of any of the documents in acc"〕</small>
+- J1-3　The parties should normally attempt alternative dispute resolution, and failure to do so may lead to costs consequences (PD 31; O.1A r.1). <small style="opacity: 0.55">〔LG17MD L101 "Settlement” is a fixture of civil actio"〕</small>
+- J1-4　The costs of and occasioned by an amendment made without leave in a writ or pleading are borne by the party making the amendment unless the court otherwise orders (O.62 r.3(3)). <small style="opacity: 0.55">〔LG17MD L122 "(3) The costs of and occasioned by"〕</small>
+- J1-5　The costs of and occasioned by an application to extend time for serving or filing a document or doing any other act are borne by the applicant unless the court otherwise orders (O.62 r.3(4)). <small style="opacity: 0.55">〔LG17MD L124 "(4) The costs of and occasioned by"〕</small>
+- J1-6　Where a defendant discontinues a counterclaim or withdraws a claim by written notice without leave, the other party is entitled to the costs incurred up to receipt of the notice unless the court otherwise directs (O.62 r.3(7)). <small style="opacity: 0.55">〔LG17MD L135 "defendant by notice in writing and without leave discontinue"〕</small>
 
 **后果句**
 - J1-R1　The failed [issue] was distinct and occupied [hearing time] because of [conduct]. <small style="opacity: 0.55">〔K1 L62–L64 "Default basis: party-and-party (costs necessary or proper for the litigation); common fund and"〕〔O62 L44–L79 "Order as to entitlement to costs (O. 62, r. 3)"〕〔O62 L94–L118 "Special matters to be taken into account in exercising discretion (O. 62, r. 5)"〕〔📄CL17 p.5〕</small>
@@ -287,6 +292,9 @@ Although [实质胜方] won overall, the separate issue of [独立败诉争点] 
 - J2-2　Costs in the cause instead follow the final costs award. <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 - J2-3　If costs are reserved, ask the later judge to deal with them expressly. <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 - J2-4　On appeal include the hearing below under O.62 r.4(2). <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
+- J2-5　For interlocutory proceedings, the court may order costs to follow the event or make such other order as it sees fit (O.62 r.3(2A)). <small style="opacity: 0.55">〔LG17MD L121 "A) If the Court in the exercise of its d"〕</small>
+- J2-6　For interlocutory proceedings, costs following the event is an available option rather than the prescribed usual order, and the court may consider unreasonable conduct or misconduct (O.62 rr.3(2A), 5). <small style="opacity: 0.55">〔LG17MD L164 "Following the Civil Justice Reform, for"〕</small>
+- J2-7　A party seeking the court’s indulgence is generally liable for the costs, but the court may vary or divide the costs order where opposition to the application was unreasonable. <small style="opacity: 0.55">〔LG17MD L292 "Generally, if one of the parties has ask"〕</small>
 
 **后果句**
 - J2-R1　Seek the costs of this application in any event, payable forthwith. <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
@@ -296,7 +304,7 @@ Although [实质胜方] won overall, the separate issue of [独立败诉争点] 
 - in any event 决定归属不受终局影响。
 - forthwith 管支付时间。
 - no order 通常各负。
-- 上诉另请求覆盖下级聆讯。<small style="opacity: 0.55">〔CO17 L297–L322 "3. 评税基础：能追回几成"〕</small>
+- 上诉另请求覆盖下级聆讯。<small style="opacity: 0.55">〔CO17 L305–L330 "3. 评税基础：能追回几成"〕</small>
 
 **范文**
 
@@ -315,14 +323,14 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
 <small style="opacity: 0.55">〔K1 L56–L64 "On the appeal (Rainbow succeeds): the Judge in Chambers may order the costs of and"〕〔O62 L80–L93 "Stage of proceedings at which costs to be dealt with (O. 62, r. 4)"〕〔📄CL17 p.13〕〔📄CL17 p.14〕</small>
 
 
-> **事实改变时**　Distinguish entitlement from amount. A party winning an interim issue may still need assessment before it can recover a quantified sum. <small style="opacity: 0.55">〔CO17 L297–L322 "3. 评税基础：能追回几成"〕</small>
+> **事实改变时**　Distinguish entitlement from amount. A party winning an interim issue may still need assessment before it can recover a quantified sum. <small style="opacity: 0.55">〔CO17 L305–L330 "3. 评税基础：能追回几成"〕</small>
 
 **往届考法**
 - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
 - 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F4 特定披露（2025-08 Q2）；G8 把审讯控制在估时内（2024-07 Q4）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；I2 正式要约与付款（2024-07 Q4）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
+**连带考点**：E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；F4 特定披露（2025-08 Q2）；G8 把审讯控制在估时内（2024-07 Q4）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；I2 正式要约与付款（2024-07 Q4）；I4 被告付款与判决（判决附 costs order nisi，要求变更讼费命令）；J7 费用获判、评定与支付（判决附 costs order nisi，要求变更讼费命令）；L4 押记与出售（2025-08 Q2）；M4 新证据与新论点（2025-08 Q2）
 <!-- END:answer-block J2 -->
 
 ## 3. 评税基础：能追回几成
@@ -368,6 +376,12 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
 - J3-3　On the ordinary party-and-party basis challenge unnecessary or improper work. <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
 - J3-4　For indemnity costs identify the rule or exceptional conduct relied on. <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
 - J3-5　Even on that basis unreasonable expenditure or excessive amounts remain open to objection. <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
+- J3-6　The court may order costs to be taxed on the common fund basis or the indemnity basis instead of the party-and-party basis (O.62 r.28(3)). <small style="opacity: 0.55">〔LG17MD L437 "The Court in awarding costs to which thi"〕</small>
+- J3-7　The court may order indemnity costs where an appeal is entirely devoid of merit and should not have been brought (Huge Dragon Corp Ltd v Lung Mun Oasis (IO)). <small style="opacity: 0.55">〔LG17MD L259 "The Court has an unfettered right to ord"〕</small>
+- J3-8　For indemnity costs, the receiving party must show some special or unusual feature connected with the case, and the discretion is not confined to improper motive or deception (Commissioner of Inland Revenue v Poon Cho Ming). <small style="opacity: 0.55">〔LG17MD L261 "When considering indemnity costs, as per"〕</small>
+- J3-9　The principal consideration for a certificate for counsel is whether the complexity of the case justified instructing counsel or more than one counsel. <small style="opacity: 0.55">〔LG17MD L499 "Counsel is instructed when solicitors fe"〕</small>
+- J3-10　Where only one counsel is retained for a hearing before a Judge in chambers, a certificate for counsel is not required (O.62 r.32(1), First Schedule Part II). <small style="opacity: 0.55">〔LG17MD L495 "If a barrister, otherwise also referred"〕</small>
+- J3-11　Unreasonable failure to comply with the summary assessment directions is taken into account in the costs of the application and any further hearing caused by the failure (PD 14.3 para.15). <small style="opacity: 0.55">〔LG17MD L568 "The failure of a party, without reasonab"〕</small>
 
 **后果句**
 - J3-R1　Request taxation if the dispute cannot fairly be resolved now. <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
@@ -378,7 +392,7 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
 
 **常见错误**
 - 按 PD 14.3 带逐项费用表，反对重复人手、时间和费率。
-- 分清 summary assessment 与保留 taxation。<small style="opacity: 0.55">〔CO17 L331–L370 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
+- 分清 summary assessment 与保留 taxation。<small style="opacity: 0.55">〔CO17 L339–L378 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
 
 **范文**
 
@@ -397,7 +411,7 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 <small style="opacity: 0.55">〔📄CL17 p.20〕〔📄CL17 p.23〕〔📄CL17 p.25〕</small>
 
 
-> **事实改变时**　If the schedule cannot be assessed fairly at the hearing, ask for taxation and preserve the basis of assessment in the order. <small style="opacity: 0.55">〔CO17 L331–L370 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
+> **事实改变时**　If the schedule cannot be assessed fairly at the hearing, ask for taxation and preserve the basis of assessment in the order. <small style="opacity: 0.55">〔CO17 L339–L378 "较宽厚；案件有特别或不寻常特征；常见于 O.80（无行为能力人）类申"〕〔M1 L100 "按过程及个案命令；律师签署、核 counsel certificat"〕</small>
 
 **往届考法**
 - 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
@@ -434,7 +448,11 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 - J7-2　If the resulting direction falls within O.62 r.9B, comply within 14 days or by the date specified, subject to the aided-person exception. <small style="opacity: 0.55">〔O62 L345–L353 "Time for complying with direction or order for summary assessment (O. 62, r. 9B)"〕〔O62 L568 "The order nisi becomes absolute 14 days after it is made unless a party entitled"〕</small>
 - J7-3　If the judgment gives only a provisional costs order, apply to the deciding court within the stated window with the relevant offer and comparison. <small style="opacity: 0.55">〔O62 L345–L353 "Time for complying with direction or order for summary assessment (O. 62, r. 9B)"〕〔O62 L568 "The order nisi becomes absolute 14 days after it is made unless a party entitled"〕</small>
 - J7-4　Do not treat this as a review of an item in a taxed bill. <small style="opacity: 0.55">〔O62 L345–L353 "Time for complying with direction or order for summary assessment (O. 62, r. 9B)"〕〔O62 L568 "The order nisi becomes absolute 14 days after it is made unless a party entitled"〕</small>
-- J7-5　At the end of an interlocutory application the court may summarily assess the costs in place of taxation; the assessed costs are payable within 14 days of the order (O.62 rr.9A–9B). <small style="opacity: 0.55">〔📄CL17 p.20〕</small>
+- J7-5　The costs of an interlocutory application are normally dealt with when that application is disposed of, and only the costs of that application may be summarily assessed; the costs of preparing pleadings in the main action are not included. <small style="opacity: 0.55">〔📄CL17 p.14〕〔📄CL17 p.21〕〔CAP-C17 L1925-L1928 "the court cannot give an order without determining cause"〕</small>
+- J7-6　A party normally cannot recover costs without an express costs order. <small style="opacity: 0.55">〔LG17MD L228 "After the determination of the merits by"〕</small>
+- J7-7　The court may deal with costs at any stage and may order a person who is not an assisted person to pay them forthwith even before the proceedings conclude (O.62 r.4(1)). <small style="opacity: 0.55">〔LG17MD L278 "Costs may be dealt with by the Court at"〕</small>
+- J7-8　A party subject to a summary assessment may have the costs taxed, but may face further sanction if taxation was unnecessary or produces a disproportionately low outcome. <small style="opacity: 0.55">〔LG17MD L455 "Payment of the said sum pursuant to an o"〕</small>
+- J7-9　At the end of an interlocutory application the court may summarily assess the costs in place of taxation; the assessed costs are payable within 14 days of the order (O.62 rr.9A–9B). <small style="opacity: 0.55">〔📄CL17 p.20〕</small>
 
 **期限句**
 - J7-T1　within 14 days of the date of the direction or order; or <small style="opacity: 0.55">〔R62 L349 "within 14 days of the date of the direction or order; or"〕</small>　Master 期限表「Summary assessment」行（期限表；算日按 Master「算日方法」八步）
@@ -442,7 +460,7 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 **常见错误**
 - 受助人有例外。
 - 判决中 costs order nisi 不是 Master 的 provisional taxation，不可直接套 r.21B。
-- 若要约受保密限制，要在可披露时尽快交给作费用裁判的法官。<small style="opacity: 0.55">〔CO17 L410–L426 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L443–L453 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
+- 若要约受保密限制，要在可披露时尽快交给作费用裁判的法官。<small style="opacity: 0.55">〔CO17 L424–L440 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L461–L471 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
 
 **范文**
 
@@ -461,13 +479,13 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 <small style="opacity: 0.55">〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕〔O62 L345–L353 "Time for complying with direction or order for summary assessment (O. 62, r. 9B)"〕〔O62 L568 "The order nisi becomes absolute 14 days after it is made unless a party entitled"〕</small>
 
 
-> **事实改变时**　If the order fixes a different payment date, follow it. An aided person does not fall within the ordinary r.9B(1) rule. <small style="opacity: 0.55">〔CO17 L410–L426 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L443–L453 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
+> **事实改变时**　If the order fixes a different payment date, follow it. An aided person does not fall within the ordinary r.9B(1) rule. <small style="opacity: 0.55">〔CO17 L424–L440 "（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r"〕〔CO17 L461–L471 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕〔J4 L315–L328 "Q4(d) Minimising ServerX's costs liability"〕</small>
 
 **往届考法**
 - 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
 - 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
 
-**连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；J3 讼费基础及即时评定（indemnity、即时评定、取回中间申请讼费、中间申请胜诉后尽快拿到讼费）；J4 正式评税与复核（子题内引用）；Master「算日方法」
+**连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；I4 被告付款与判决（判决附 costs order nisi，要求变更讼费命令）；J2 中间费用词义（判决附 costs order nisi，要求变更讼费命令）；J3 讼费基础及即时评定（indemnity、即时评定、取回中间申请讼费、中间申请胜诉后尽快拿到讼费）；J4 正式评税与复核（子题内引用）；Master「算日方法」
 <!-- END:answer-block J7 -->
 
 ### 4.2 正式评税的时钟
@@ -502,14 +520,20 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 - J4-4　If unresolved, obtain a taxation appointment. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 - J4-5　Challenge a provisional assessment within 14 days if justified. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 - J4-6　After taxation preserve objections before the final certificate by seeking review by the taxing master within the prescribed period and requesting reasons. <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
+- J4-7　A bill not exceeding HK$200,000 may be set down for provisional taxation without a hearing by a Chief Judicial Clerk; a bill exceeding HK$200,000 may be set down for provisional taxation by a taxing master (PD 14.3 para.26(2)–(3)). <small style="opacity: 0.55">〔LG17MD L646 "set the bill down for taxation without a"〕</small> <small style="opacity: 0.55">〔LG17MD L648 "set the bill down for provisional taxati"〕</small>
+- J4-8　For failure to observe the directions in PD 14.3, the taxing master may make the party or the practitioner responsible personally liable for costs (PD 14.3 para.5). <small style="opacity: 0.55">〔LG17MD L528 "In case of failure to observe any of the"〕</small>
+- J4-9　If the paying party fails to file and serve a list of objections within the applicable period, the receiving party may apply for the bill to be taxed as drawn (PD 14.3 para.21(1)). <small style="opacity: 0.55">〔LG17MD L624 "Within 28 days after service of the NOCT"〕</small>
+- J4-10　A plaintiff who unreasonably seeks taxation or incurs disproportionate taxation costs may be penalized in costs (PD 14.3 para.39(4)). <small style="opacity: 0.55">〔LG17MD L764 "A plaintiff who unreasonably seeks taxat"〕</small>
+- J4-11　If the whole bill is not settled within 28 days after service of the objections, the receiving party must file and serve an Application to Set Down a Bill for Taxation (PD 14.3 para.21(2)). <small style="opacity: 0.55">〔LG17MD L626 "In the event that no settlement on the w"〕</small>
 
 **期限句**
-- J4-T1　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
+- J4-T1　within 14 days of the date of the direction or order; or <small style="opacity: 0.55">〔R62 L349 "within 14 days of the date of the direction or order; or"〕</small>　Master 期限表「Summary assessment」行（期限表；算日按 Master「算日方法」八步）
+- J4-T2　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - 书面暂评通常 14 日内申请聆讯。
 - 正式评税后按 r.33 在终证前通常 14 日内向原 Master 复核。
-- 向法官复核一般于 final certificate 签署后 14 日内发传票。<small style="opacity: 0.55">〔CO17 L510–L524 "4.3 O.62A 评税要约"〕〔CO17 L443–L455 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
+- 向法官复核一般于 final certificate 签署后 14 日内发传票。<small style="opacity: 0.55">〔CO17 L534–L548 "4.3 O.62A 评税要约"〕〔CO17 L461–L473 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
 
 **范文**
 
@@ -528,7 +552,7 @@ For a provisional assessment request a hearing within 14 days. After taxation se
 <small style="opacity: 0.55">〔O62 L390–L415 "Commencement of costs-only proceedings (O. 62, r. 11A)"〕〔O62 L834–L850 "Application to taxing master for review (O. 62, r. 33)"〕〔📄CL17 p.28〕</small>
 
 
-> **事实改变时**　Separate the deadline for disputing individual items from the window for challenging a provisional assessment. Record the triggering document for each. <small style="opacity: 0.55">〔CO17 L510–L524 "4.3 O.62A 评税要约"〕〔CO17 L443–L455 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
+> **事实改变时**　Separate the deadline for disputing individual items from the window for challenging a provisional assessment. Record the triggering document for each. <small style="opacity: 0.55">〔CO17 L534–L548 "4.3 O.62A 评税要约"〕〔CO17 L461–L473 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
 
 **往届考法**
 - 2022-08 Q2：获费基准与上诉担保分别回答。 <small style="opacity: 0.55">〔PPC L24 "2022-08 Q2"·往届仅参考〕</small>
@@ -568,6 +592,7 @@ O.62A 结构类似 O.22，但只用于评税和解，接受期较短——**14 �
 - J5-3　Use Forms 93A and 93B for acceptance and payment out. <small style="opacity: 0.55">〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
 - J5-4　Compare the taxed recovery with the payment under r.19 or the receiving party’s offer under r.20. <small style="opacity: 0.55">〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
 - J5-5　Offset only the amounts actually awarded and avoid counting money already received twice. <small style="opacity: 0.55">〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
+- J5-6　A party to taxation may make a costs offer by sanctioned payment, meaning a written costs offer accompanied by payment into court; the usual acceptance period is 14 days (O.62A). <small style="opacity: 0.55">〔LG17MD L105 "Settlement by way of O.62A is the mechan"〕</small>
 
 **后果句**
 - J5-R1　To limit the costs of taxation, make a sanctioned payment under O.62A by Form 93 on the items in dispute. <small style="opacity: 0.55">〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
@@ -576,7 +601,7 @@ O.62A 结构类似 O.22，但只用于评税和解，接受期较短——**14 �
 - 有关当事人现时或曾受法援时先查 r.1(2) 的排除。
 - 只接受部分时其余继续。
 - 把本金、损害利息、双方获准费用、费用利息及已付款分列再抵。
-- 不能用 O.22 的 28 日。<small style="opacity: 0.55">〔CO17 L540–L553 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
+- 不能用 O.22 的 28 日。<small style="opacity: 0.55">〔CO17 L564–L577 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
 
 **范文**
 
@@ -595,7 +620,7 @@ Check past as well as current legal aid in these proceedings. O.62A r.1(2) exclu
 <small style="opacity: 0.55">〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕〔O62A L22–L29 "offeree ( 受提議者 ) means the party t"〕〔O62A L40–L72 "Paying party’s costs offer requires sanctioned payment (O. 62A, r. 3)"〕〔O62A L128–L156 "If the offeror does not give the clarification requested under paragraph (1) within 7 days"〕</small>
 
 
-> **事实改变时**　Check whether either party has been legally aided in these proceedings. O.62A r.1(2) excludes the relevant aided party. <small style="opacity: 0.55">〔CO17 L540–L553 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
+> **事实改变时**　Check whether either party has been legally aided in these proceedings. O.62A r.1(2) excludes the relevant aided party. <small style="opacity: 0.55">〔CO17 L564–L577 "O.62A 结构类似 O.22，但只用于评税和解，接受期较短——"〕〔J4 L229–L256 "翻转后，ServerX仍须付DataC在8月24日前的讼费，金额可以"〕</small>
 
 **往届考法**
 - 2026-01 Q4：Part II 重开事实，最后做净额核算。 <small style="opacity: 0.55">〔PPC L59 "2026-01 Q4"·往届仅参考〕</small>
@@ -662,6 +687,13 @@ flowchart TD
 - J6-2　If just, seek a non-party costs order under s.52A HCO and O.62 r.6A after notice and an opportunity to be heard. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
 - J6-3　For [lawyer’s act], instead identify improper, unreasonable or negligent conduct under O.62 r.8, the wasted work it caused and the amount justly attributable to it. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
 - J6-4　Do not infer misconduct merely from defeat or invite disclosure of privileged advice. <small style="opacity: 0.55">〔📄CL17 p.11〕〔📄CL17 p.18〕〔O62 L137–L165 "an order under section 41 or 42 of the Ordinance ."〕</small>
+- J6-5　A wasted costs application should usually be made only at the conclusion of the proceedings, before the judge or master who tried the matter (PD 14.5 para.9). <small style="opacity: 0.55">〔LG17MD L835 "the application should usually only be made at the conclusion of the proceedings"〕</small>
+- J6-6　Wasted costs follow a two-stage approach: first a clear prima facie case must be shown, with the legal representative allowed to be heard; at the second stage the court assesses the application substantively (O.62 r.8B(1); Ma So So Josephine). <small style="opacity: 0.55">〔LG17MD L424 "has a two-stage approach, when a wasted costs summons is issued"〕</small><small style="opacity: 0.55">〔LG17MD L849 "at the second stage hearing when the Court proceeds to a substantive assessment"〕</small>
+- J6-7　The application is normally made by inter partes summons served on the legal representative concerned. <small style="opacity: 0.55">〔LG17MD L424 "normally invoked by an inter partes summons"〕</small>
+- J6-8　In deciding whether a non-party was the real party, the court may consider whether it owned or controlled a party, controlled or funded the proceedings, stood to benefit, or caused a false claim or defence to be pursued (Big Island Construction (HK) Ltd v Wu Yi Development Co Ltd). <small style="opacity: 0.55">〔LG17MD L248 "There were five limbs to this ground, be"〕</small>
+- J6-9　A wasted costs order may disallow costs as between the legal representative and the client, or direct the legal representative to repay to the client costs which the client was ordered to pay to other parties, or to indemnify other parties against costs incurred by them (O.62 r.8(2)). <small style="opacity: 0.55">〔LG17MD L376 "disallow the costs as between the legal representative and h"〕</small> <small style="opacity: 0.55">〔LG17MD L379 "repay to his client costs"〕</small> <small style="opacity: 0.55">〔LG17MD L380 "indemnify other parties against costs incurred by them"〕</small>
+- J6-10　The less clear or more complicated and wide-ranging the complaint is, the less likely the court will allow it to proceed to the second stage (PD 14.5 para.18). <small style="opacity: 0.55">〔LG17MD L861 "The less clear the complaint is and / or"〕</small>
+- J6-11　Where a wasted costs order is made, the costs of the application are normally payable by the legal representative on the party-and-party basis, subject to conduct in the wasted costs proceedings (PD 14.5 para.33). <small style="opacity: 0.55">〔LG17MD L895 "Where a wasted costs order is made such"〕</small>
 
 **常见错误**
 - 给被指者通知和答辩机会，保护客户特权。
@@ -856,6 +888,7 @@ LG17 于 2026-11-09 授课（FT 9:00–11:00；PT 19:00–21:00，原课表工�
 > | O62 | RHC O62.md | 库外法源 | 2026-27 |
 > | O62A | RHC O62A.md | 库外法源 | 2026-27 |
 > | PPC | Past Papers - Coverage and Checks.md | 凝结层 | 2026-27 |
+> | LG17MD | LG17 - Costs (Substantive)（本届 Word 讲义 md 转本·pandoc·1136 行）/LG17%20-%20Costs%20(Substantive)（md%20转本）.md) | 本届讲义 | 2026-27 |
 <!-- END:cite-legend -->
 
 <!-- BEGIN:open -->

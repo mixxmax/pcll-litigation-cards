@@ -195,6 +195,7 @@ flowchart TD
 > | S9DK | 本届SG09 Classroom & Desk（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
 > | S10Q2 | 本届SG10 Question 2（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
 > | S10Q3 | 本届SG10 Question 3（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
+> | LG14MD | 1. LG14 - O22, Settlement and Discontinuance etc（本届 Word 讲义 md 转本·pandoc·653 行） | 本届讲义 | 2026-27 |
 <!-- END:cite-legend -->
 
 ## 考试用法
@@ -509,6 +510,10 @@ flowchart TD
 - E1-2　Unless a special rule or direction applies, leave at least two clear days under O.32 r.3. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
 - E1-3　For the ordinary contested chambers hearing check PD 5.4, working back 72 hours for the applicant’s skeleton and 48 for the respondent’s. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
 - E1-4　Prepare the hearing bundle, draft order and costs schedule. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
+- E1-5　Before proceeding in absence, the court may require proof that the summons or resumed-hearing notice was duly served (O.32 r.5(2)). <small style="opacity: 0.55">〔LG7V L90 "Before proceeding in the absence of any"〕</small>
+- E1-6　If the court proceeded in a party’s absence and the order has not been perfected, it may rehear the summons where just (O.32 r.5(3)). <small style="opacity: 0.55">〔LG7V L92 "Where the Court hearing a summons"〕</small>
+- E1-7　Without the correct margin note, the court registry may reject filing or sealing of the summons. <small style="opacity: 0.55">〔LG7V L106 "the Court via the Registrar may reject"〕</small>
+- E1-8　Once a summons has been heard and dismissed, the unsuccessful applicant may not re-litigate it by filing a fresh summons; the proper course is appeal. <small style="opacity: 0.55">〔LG7V L120 "summons and only appealing of the"〕</small>
 
 **后果句**
 - E1-R1　Seek abridgment expressly if proper notice cannot be given. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
@@ -622,6 +627,10 @@ sequenceDiagram
 **给分句**
 - E3-1　Use a Tomlin order for [commercial terms outside the pleaded relief]. <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 - E3-2　Put quantities, inspection, delivery, payment, releases and consequences of default in the schedule. <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
+- E3-3　A consent order may be used only where the settlement falls within one of the situations specified in O.42 r.5A(2). <small style="opacity: 0.55">〔LG14MD L201 "Settlement must fall within one of the s"〕</small>
+- E3-4　Upon receiving a consent summons, the court may make an order in its terms, make requisitions, or reject it and require the parties to attend a hearing. <small style="opacity: 0.55">〔LG14MD L233 "A consent summons is a joint application"〕</small>
+- E3-5　If a consent order dismisses the claim, the plaintiff cannot sue again on the same cause of action even if the defendant defaults, although contractual enforcement of the consent terms may remain. <small style="opacity: 0.55">〔LG7V L186 "On the other hand, where a consent"〕</small>
+- E3-6　A draft requiring more than minor amendments will be returned for redrafting and prompt resubmission (PD 16.1 para.5). <small style="opacity: 0.55">〔LG7V L943 "Solicitors are reminded that it is"〕</small>
 
 **后果句**
 - E3-R1　Stay all further proceedings except for carrying the scheduled terms into effect, reserve liberty to apply and deal expressly with costs in the order. <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
@@ -632,7 +641,7 @@ sequenceDiagram
 
 **常见错误**
 - 附表不是自动可强制的禁令。
-- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+- 普通命令据宣告核期限，草拟方依 PD16.1 尽快且一般 7 日内呈批。<small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L211–L248 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **范文**
 
@@ -651,7 +660,7 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 <small style="opacity: 0.55">〔LG7V L143–L153 "(i) the dismissal, discontinuance or withdrawal of any proceedings, wholly or in part;"〕〔O42 L80–L101 "Drawing up and entry of judgments and orders (O. 42, r. 5)"〕</small>
 
 
-> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L209–L246 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
+> **事实改变时**　If the court can directly order the whole compromise, use precise operative terms. Name the party responsible, the act, the deadline and the costs disposition. <small style="opacity: 0.55">〔CO07 L482–L548 "0D. Consent Order 与 Tomlin Order"〕〔CO14 L211–L248 "正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By C"〕〔M1 L76 "从 pronouncement 核；核是否须 draw up、谁有 "〕</small>
 
 **往届考法**
 - 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
@@ -755,14 +764,24 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 - 香港有限公司另按 s.905 提 credible testimony 显示败诉将无力支付。<small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
 **给分句**
+*答题主线*
 - E2-1　D should apply promptly for security under [gateway]. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-2　Show the enforcement difficulty and provide a staged costs estimate. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-3　P should explain available assets, efforts to obtain funding and why the proposed sum would stifle a genuine claim. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 - E2-4　The application alone does not stop time. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
-- E2-5　Under O.23 r.1(1)(a) the court may order security for costs where the plaintiff, of whatever legal status, is ordinarily resident out of the jurisdiction; the burden of proof lies on the defendant. <small style="opacity: 0.55">〔LG7V L1084 "that the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1117 "a reference to the way in which things are usually or habitually ordered"；LG7B1 L121 "has a connotation of continuity"〕</small>
-- E2-6　For a corporate plaintiff, s.905 of the Companies Ordinance (Cap. 622) also applies where credible evidence on affidavit shows that the company will be unable to pay the defendant’s costs if the defendant succeeds (Dongguan Harris Plastic Products Co Ltd v Chan Dai Chung). <small style="opacity: 0.55">〔LG7V L1153 "An application for security for costs under s.905 would need to be supported by an affidavit"；LG7V L1155 "a purposive approach is taken which is meant to confer the protection of security for costs to defendants"；LG7B2 L67 "The purpose of section 357 is to confer the protection of security for costs on defendants who are sued by an impecunious limited company"〕</small>
-- E2-7　Even where a ground is made out, the order is discretionary: the court considers whether it is just, having regard to delay, the strength of the claim, the conduct of the litigation, assets in Hong Kong, enforceability of costs abroad and genuine evidence that security would stifle the claim. <small style="opacity: 0.55">〔CAP-C7 L2584 "on the ground of delay alone."〕</small>
-- E2-8　Security is not ordered against a defendant who is merely defending, and is not usually ordered where a co-plaintiff ordinarily resident in Hong Kong sues on the same cause of action or where the plaintiff is legally aided. <small style="opacity: 0.55">〔LG7V L1074 "security for costs cannot be required from a defendant who is exercising his right to defend"〕〔LG7V L1123 "ordinarily the Court will not make an order for security for costs but this is again subject to the discretion"〕〔LG7V L1133 "Normally, a plaintiff who is legally aided will not be subject to any order for security for costs"〕</small>
+*规则与依据*
+- E2-5　For a corporate plaintiff, s.905 of the Companies Ordinance (Cap. 622) also applies where credible evidence on affidavit shows that the company will be unable to pay the defendant’s costs if the defendant succeeds (Dongguan Harris Plastic Products Co Ltd v Chan Dai Chung). <small style="opacity: 0.55">〔LG7V L1153 "An application for security for costs under s.905 would need to be supported by an affidavit"；LG7V L1155 "a purposive approach is taken which is meant to confer the protection of security for costs to defendants"；LG7B2 L67 "The purpose of section 357 is to confer the protection of security for costs on defendants who are sued by an impecunious limited company"〕</small>
+- E2-6　Security is not ordered against a defendant who is merely defending, and is not usually ordered where a co-plaintiff ordinarily resident in Hong Kong sues on the same cause of action or where the plaintiff is legally aided. <small style="opacity: 0.55">〔LG7V L1074 "security for costs cannot be required from a defendant who is exercising his right to defend"〕〔LG7V L1123 "ordinarily the Court will not make an order for security for costs but this is again subject to the discretion"〕〔LG7V L1133 "Normally, a plaintiff who is legally aided will not be subject to any order for security for costs"〕</small>
+*条件与测试*
+- E2-7　Under O.23 r.1(1)(a) the court may order security for costs where the plaintiff, of whatever legal status, is ordinarily resident out of the jurisdiction; the burden of proof lies on the defendant. <small style="opacity: 0.55">〔LG7V L1084 "that the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1117 "a reference to the way in which things are usually or habitually ordered"；LG7B1 L121 "has a connotation of continuity"〕</small>
+- E2-8　Even where a ground is made out, the order is discretionary: the court considers whether it is just, having regard to delay, the strength of the claim, the conduct of the litigation, assets in Hong Kong, enforceability of costs abroad and genuine evidence that security would stifle the claim. <small style="opacity: 0.55">〔CAP-C7 L2584 "on the ground of delay alone."〕</small>
+- E2-9　The strength and merits of the plaintiff’s claim are relevant when considering security against a foreign plaintiff (Lauria v Le Salon Orient (Hong Kong) Ltd). <small style="opacity: 0.55">〔LG7V L1105 "A substantive consideration for the"〕</small>
+- E2-10　The court considers the difficulty of enforcing a costs order against the plaintiff in the relevant jurisdiction (Wong Kwok Mei Sanrita v Eversonic Inc). <small style="opacity: 0.55">〔LG7V L1109 "The Court will also consider the"〕</small>
+*例外*
+- E2-11　Security may also be ordered against a nominal plaintiff suing for another’s benefit (O.23 r.1(1)(b)), a plaintiff whose address is not stated or is incorrectly stated in the writ unless the omission was innocent (O.23 r.1(1)(c)), or a plaintiff who changed address to evade the consequences of the litigation (O.23 r.1(1)(d)). <small style="opacity: 0.55">〔LG7V L1127 "the Court may order security for costs against a nominal plaintiff"〕</small><small style="opacity: 0.55">〔LG7V L1129 "if this was done innocently and without an intention to deceive"〕</small><small style="opacity: 0.55">〔LG7V L1131 "a plaintiff’s address has changed during the course of the proceeding"〕</small>
+*后果*
+- E2-12　Security is unlikely where the plaintiff has substantial assets within Hong Kong sufficient to cover the security claimed (AG v Vianini Lavori SpA). <small style="opacity: 0.55">〔LG7V L1107 "Security is unlikely to be ordered by"〕</small>
+- E2-13　In an extreme case, the order may provide that default in payment results in dismissal of the action. <small style="opacity: 0.55">〔LG7V L1161 "In an extreme case where the Court"〕</small>
 
 **后果句**
 - E2-R1　[Accounts and unsatisfied demands] give credible reason to believe the corporate plaintiff cannot pay D’s costs if unsuccessful under s.905 of Cap.622. <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
@@ -771,7 +790,7 @@ O.23 r.1 与 s.905 均赋予法庭**完全裁量**（讲义 L1076、L1099），�
 **常见错误**
 - 门槛后说明跨境追索成本、申请时机、是否压制真实申索及困境是否由被告造成。
 - 主张 stifling 的原告要交本人及支持者财力证据。
-- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+- 地址如属无意误写且无意欺骗，不可仅凭该点命担保。<small style="opacity: 0.55">〔CO07 L672–L715 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L744–L796 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **范文**
 
@@ -790,7 +809,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 <small style="opacity: 0.55">〔O23 L15–L32 "Security for costs of action, etc. (O. 23, r. 1)"〕〔LG7V L1066–L1079 "The general principle(s) behind security for costs"〕〔LG7V L1157–L1187 "If security for costs is ordered, when and how much?"〕</small>
 
 
-> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L663–L706 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L735–L787 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
+> **事实改变时**　If the claim would stop for want of funds, explain why a lower or staged amount would or would not solve the problem. Keep existing pleading dates unless varied. <small style="opacity: 0.55">〔CO07 L672–L715 "让法庭命令原告先向法院缴存担保、否则诉讼中止——把“赢了官司赔光律师"〕〔CO07 L744–L796 "0F.1 Security for costs：先问事由，再问是否公"〕</small>
 
 **往届考法**
 - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>

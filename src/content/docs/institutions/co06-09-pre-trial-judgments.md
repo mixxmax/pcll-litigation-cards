@@ -115,6 +115,7 @@ flowchart TD
 > | LG6S | LG6- Admissions DJ（本届课堂幻灯 md 转本·413 行·55 张） | 本届讲义 | 2026-27 |
 > | LG6R | LG6 - Reference Material（本届官方·RHC O.13／O.13A／O.19 原文＋Appendix A 表格·916 行） | 本届官方 | 2026-27 |
 > | LG6QA | (NEW!) LG6 - Additional Notes（本届官方补充答疑·2026-09-28 到库·83 行） | 本届官方 | 2026-27 |
+> | LG6QA2 | (NEW!) LG6 - Additional Notes（本届讲义文件夹副本，与 Moodle 镜像版略有差异）%20LG6%20-%20Additional%20Notes.md) | 本届官方 | 2026-27 |
 > | LG6APP | LG6 - Appendices.pdf（本届官方案卷附录·88 页·库内无 md 伴生） | 本届官方 | 2026-27 |
 > | LG3V | LG3 - Service and Acknowledgement of Service (REV)（本届讲义·AOS 14 日出处） | 本届讲义 | 2026-27 |
 > | LG3R | LG3 - Reference Material（本届官方·RHC O.3 r.6／O.10／O.12 r.5・r.6 原文·866 行） | 本届官方 | 2026-27 |
@@ -172,6 +173,9 @@ flowchart TD
 > | R19 | RHC O19.md | 库外法源 | 2026-27 |
 > | R29 | RHC O29.md | 库外法源 | 2026-27 |
 > | R6 | LG6 - Reference Material.md | 本届讲义 | 2026-27 |
+> | CO16 | CO16 | 凝结层 | 2026-27 |
+> | OLD-M24-01 | 7. Knowledge Exam Mark Sheet (Jan 2024).pdf | 往届官方 | 2023-24 |
+> | R12 | RHC O12.md | 库外法源 | 2026-27 |
 <!-- END:cite-legend -->
 
 本卡将相关程序按功能合为一个主要论述；独有规则、课堂例子、来源及未决保留，重复总览不另设竞争版本。SG答案本身不随本次结构迁移改写。旧CO编号在原案例／修订记录中仍表示教学来源坐标，不代表另有独立活动主卡。
@@ -473,12 +477,27 @@ stateDiagram-v2
 - r.7 核认收、证明送达的誓章或律师签收。<small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 
 **给分句**
+*答题主线*
 - D1-1　P may enter judgment under O.13 only after checking the registry for a notice of intention to defend and proving due service under r.7. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-2　The prescribed time expired on [date] under r.6A. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-3　Enter final judgment for [liquidated demand] and interlocutory judgment for damages to be assessed for [unquantified loss]. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-4　Deal with any other relief under r.6 after serving the pleading as required. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
 - D1-5　Check the accompanying admission forms and the computation of interest before entry. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-- D1-6　Where the claim combines liquidated and unliquidated relief, the plaintiff may enter final judgment for the liquidated sum and interlocutory judgment for the unliquidated damages, to be assessed (O.13 r.5). <small style="opacity: 0.55">〔CAP-C6 L1348 "if a claim does not fall within the four claims"〕</small>
+*规则与依据*
+- D1-6　Where the writ was served by post or insertion through the letter box, the affidavit must state the plaintiff’s opinion that it would have come to the defendant’s knowledge within seven days (O.13 r.7). <small style="opacity: 0.55">〔LG6V L335 "If the service of the Writ is by post or"〕</small>
+- D1-7　Where service was by post, the affidavit or affirmation of service must also state that the letter has not been returned undelivered (O.10 r.1(3)(b)). <small style="opacity: 0.55">〔LG6QA2 L48 "Affirmation of service — filed by the pl"〕</small>
+- D1-8　Under O.13 r.7, service may be shown by the defendant’s acknowledgment of service, an affidavit proving due service, or a writ endorsed by the defendant’s solicitor confirming service. <small style="opacity: 0.55">〔LG6QA2 L68 "A: Under O.13 r.7, you cannot enter judg"〕</small>
+*条件与测试*
+- D1-9　Default judgment in default of acknowledgment is available only for liquidated claims, unliquidated damages, detention of goods, recovery of land, or a mixture of those claims (O.13 rr.1–5). <small style="opacity: 0.55">〔LG6V L253 "P can only obtain default judgment for 4"〕</small>
+- D1-10　Use O.13A (Form 16) only where the defendant needs time to pay or wishes to propose instalments; a past marking scheme treated an O.13A admission as the wrong answer where the defendant simply did not intend to contest. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.1·往届仅参考〕</small>
+*例外*
+- D1-11　A defendant who accepts the claim and does not wish to incur the costs of a defence should acknowledge service and indicate in the acknowledgment that it does not intend to contest the proceedings; O.13A is not available once the defendant has indicated in the acknowledgment that it does not intend to defend. <small style="opacity: 0.55">〔LG6S L52 "Not available if D already indicates no intention to defend in A/S"〕</small><small style="opacity: 0.55">〔R12 L56 "has indicated in the acknowledgment an intention to contest "〕</small><small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.1·往届仅参考〕</small>
+*后果*
+- D1-12　If the court considers the plaintiff’s opinion about notice within seven days unreasonable, it may hold service improper and refuse default judgment (Law Kwok Hung v Tse Ping Man). <small style="opacity: 0.55">〔LG6V L337 "P’s opinion must be reasonable. If the C"〕</small>
+*期限与程序*
+- D1-13　If the defendant fails to acknowledge service within 14 days after service, the plaintiff may enter default judgment as of right where the claim falls within O.13. <small style="opacity: 0.55">〔LG6V L251 "If D fails to file any A/S within 14 day"〕</small>
+- D1-14　The prescribed time under O.13 is the time limited for acknowledgment of service or, if the defendant returns an acknowledgment stating no intention to contest, the date it is received at the Registry (O.13 r.6A). <small style="opacity: 0.55">〔LG6S L220 "O.13, r.6A (Prescribed time)"〕</small>
+- D1-15　If a year has elapsed since service of the writ and the plaintiff has taken no step, a month’s notice of intention to proceed must be given before signing default judgment (O.3 r.6). <small style="opacity: 0.55">〔LG6S L306 "- Judgment in default may be signed at a"〕</small>
 
 **期限句**
 - D1-T1　after such acknowledgment of service or counterclaim has been filed, and not less than 2 clear days before entering judgment, the party intending to enter judgment has served notice in writing of his intention to do so on the party against whom judgment is sought or, if that party is legally represented, on his solicitor; <small style="opacity: 0.55">〔R19 L68 "after such acknowledgment of service or counterclaim has bee"〕</small>　Master 期限表「O.13／19 default」行（期限表；算日按 Master「算日方法」八步）
@@ -566,6 +585,11 @@ sequenceDiagram
 - D2-1　Serve written notice of intention to enter judgment on [solicitor of record or D], allow at least two clear days and file an affidavit of service. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 - D2-2　Check r.8A(2) for a court order prescribing or extending time or an unrepresented party with no local service address. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 - D2-3　Recheck that the pleading remains outstanding before entry. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
+- D2-4　Where the writ contains two or more claims within O.19 rr.2–5 and no other claim, the plaintiff may enter the judgment appropriate to each claim (O.19 r.6). <small style="opacity: 0.55">〔LG6V L301 "Mixed claims falling with rr.2-5: O.19 r"〕</small>
+- D2-5　For a claim outside O.19 rr.2–5, the plaintiff must apply to the court for judgment by summons supported by affidavit (O.19 r.7). <small style="opacity: 0.55">〔LG6S L213 "O.19, r.7 (Other claims)"〕</small>
+- D2-6　For an O.19 application, the plaintiff must also prove due service of the writ so that the court is satisfied the proceedings were properly brought to the defendant’s attention. <small style="opacity: 0.55">〔LG6QA2 L16 "A: No — an affidavit of service is impor"〕</small>
+- D2-7　In practice, the plaintiff may file an affidavit covering every step taken from service of the writ to the hearing so that the court has the full picture before entering default judgment. <small style="opacity: 0.55">〔LG6QA2 L64 "In practice, we usually file an affidavi"〕</small>
+- D2-8　The two-clear-day notice is not required where the defendant failed to give notice of intention to defend or is unrepresented and has no Hong Kong address for service (O.19 r.8A(2)). <small style="opacity: 0.55">〔LG6V L321 "Note: This requirement is not necessary"〕</small>
 
 **后果句**
 - D2-R1　Use O.19 because D indicated an intention to defend but failed to serve a Defence by [date]. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
@@ -575,7 +599,7 @@ sequenceDiagram
 
 **常见错误**
 - r.8A(2) 明文例外是法院已命令指定或延长有关抗辩期限，或无记录律师且没有提供境内送达地址。
-- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
+- 未认收通常另走 O.13。<small style="opacity: 0.55">〔CO06 L544–L569 "participant P as 原告 (Plaintiff)"〕</small>
 
 **范文**
 
@@ -594,7 +618,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 
-> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L525–L550 "participant P as 原告 (Plaintiff)"〕</small>
+> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L544–L569 "participant P as 原告 (Plaintiff)"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；D1 未认收与不拟抗辩（被告不应讼，想尽快入判）；D3 撤销缺席判决（O.19 入判警告）；Master「算日方法」
 <!-- END:answer-block D2 -->
@@ -633,7 +657,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 <!-- BEGIN:answer-block D4 -->
 **答题块 D4｜正式承认与分期**（本卡 3.1 被告依 O.13A；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：纯金钱案收到 Form 16 或 16C，被告只认一部分或求分期。
+**题面信号**：纯金钱案：被告承认欠款但需分期（被告以 Form 16 或 16C 承认），或原告收到 Form 16、16C 后要回应。
 
 **规则要点**
 - O.13A 定额全认或部分用 16，原告回 16A 或 B。
@@ -641,20 +665,34 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 - 原告通常收到后 14 日内回应。<small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 
 **给分句**
+*答题主线*
 - D4-1　D has admitted [sum or liability] under O.13A. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-2　Use [16A for the whole debt, 16B for part, 16D for liability alone or 16E for an offered sum]. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-3　If the dispute concerns payment terms, seek determination on the financial evidence under r.9. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-4　If P disputes the amount offered in full satisfaction, say so expressly and preserve the disputed balance. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
+*规则与依据*
 - D4-5　In an unliquidated claim Form 16C is used either to admit liability only (O.13A r.6) or to admit liability and offer a stated sum in satisfaction (O.13A r.7); in the second case the plaintiff may accept the sum, or reject it and request judgment on liability with damages to be assessed, by Form 16E. <small style="opacity: 0.55">〔LG6R L164 "the defendant admits liability but does not offer to pay a liquidated amount of money in satisfaction of the claim"〕〔LG6R L172 "The plaintiff may obtain judgment by filing in the Registry a request in Form No. 16D in Appendix A"〕〔LG6V L213 "If there is no such acceptance within 14 days, action stayed until he does: O.13A r.6(4)"〕〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
+- D4-6　A defendant who admits a money claim files an admission in Form 16 (liquidated claim) or Form 16C (unliquidated claim) in the Registry and serves a copy of the admission on the plaintiff (O.13A r.4(2)). <small style="opacity: 0.55">〔LG6V L169 "D makes an admission by filing the appropriate standard form"〕</small><small style="opacity: 0.55">〔LG6R L82 "filing in the Registry an admission in Form No. 16 in Appendix A"〕</small><small style="opacity: 0.55">〔LG6R L84 "serving a copy of the admission on the plaintiff"〕</small>
+- D4-7　On either form the defendant must set out his financial position and, if proposing instalments, the exact time and rate of payment and the reason why he can only pay by instalments (O.13A r.9). <small style="opacity: 0.55">〔LG6V L171 "On both forms, D is required to set out his financial position"〕</small><small style="opacity: 0.55">〔LG6V L175 "D will need to set out the exact time and rate by which he is to pay off P"〕</small>
+- D4-8　The admission should be made by the deadline for filing the Defence (O.13A r.3(1)(a)), but it may still be made later so long as the plaintiff has not obtained default judgment (O.13A r.3(2)(a)). <small style="opacity: 0.55">〔LG6V L149 "Primary deadline: by the deadline for filing Defence"〕</small><small style="opacity: 0.55">〔LG6V L151 "D can admit after the primary deadline, as long as P has not obtained any default judgment yet"〕</small>
+*后果*
+- D4-9　If no date or instalment arrangement is specified, the judgment debt and costs are payable immediately (O.13A r.4(7)). <small style="opacity: 0.55">〔LG6S L101 "O.13A, r.4(4)–(7)"〕</small>
+- D4-10　If the plaintiff does not accept a part admission in satisfaction of the whole claim, the action proceeds as a defended claim. <small style="opacity: 0.55">〔LG6V L203 "P’s only options in the above circumstan"〕</small>
+- D4-11　After acceptance of an admission of liability for the whole unliquidated claim, judgment on liability is entered with damages to be assessed (O.13A rr.6(5)–(6)). <small style="opacity: 0.55">〔LG6V L215 "When acceptance filed, judgment on liabi"〕</small>
+- D4-12　Where the plaintiff accepts the defendant’s offered sum, the court enters judgment for the amount admitted or offered upon the plaintiff’s request (O.13A rr.7(7)–(8)). <small style="opacity: 0.55">〔LG6V L235 "The Court is to give judgment in the sum"〕</small>
+- D4-13　Where payment by the proposed date or instalments is ordered or agreed, execution is stayed while the defendant complies with those terms (O.13A r.9(7)). <small style="opacity: 0.55">〔LG6S L403 "- If P accepts: P files Form No. 16A wit"〕</small>
 
 **后果句**
 - D4-R1　Respond within 14 days of receipt or the action will be stayed until the response is filed. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
+
+**期限句**
+- D4-T1　Master 期限表「O.13A admission」行（期限表；算日按 Master「算日方法」八步）：O.13A rr.3–7：通常 Defence 期限内承认；原告收到后通常 14 日回应 入判前的晚承认仍可核 r.3；OS 查回复誓章；区分 Form 16A／B／D／E <small style="opacity: 0.55">〔M1 L70 "O.13A admission"〕</small>
 
 **常见错误**
 - 逾期会 stay 至回应。
 - 部分款是否作全案清偿与是否接受还款期是两个问题。
 - 要求入息负债资料。
-- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+- 违一期查 r.9(8)。<small style="opacity: 0.55">〔CO06 L628–L655 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **范文**
 
@@ -673,12 +711,12 @@ Use Form 16E to respond to the proposed satisfaction figure. If the dispute is o
 <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 
 
-> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L604–L631 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
+> **事实改变时**　If D wishes to negotiate quantum without admitting liability, do not offer a figure by a form that also admits liability. <small style="opacity: 0.55">〔CO06 L628–L655 "被告不是躲避诉讼，而是愿意认账——只是未必拿得出全款或不想一次付清。"〕〔M1 L70 "原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；D9 认责、失权与重新报价（2023-07 Q5、Form 16、16A、16C，承认欠款、分期）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5）；M1 聆案官上诉（子题内引用）
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；D9 认责、失权与重新报价（2023-07 Q5、被告承认欠款但需要分期，或只承认责任（Form 16、16）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block D4 -->
 
 <!-- BEGIN:answer-block D5 -->
@@ -721,12 +759,14 @@ This was a conditional concession during genuine compromise negotiations. It can
 
 
 > **事实改变时**　Read the whole communication. An offer conditional on a full release may not contain the unqualified admission needed for judgment. <small style="opacity: 0.55">〔M0 L91–L94 "被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式"〕〔CO06 L317–L356 "具体ground、能否用证据及是否plain and obvious"〕</small>
+
+**连带考点**：D6 简易判决入口（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；D8 中期付款（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）
 <!-- END:answer-block D5 -->
 
 <!-- BEGIN:answer-block D9 -->
 **答题块 D9｜认责、失权与重新报价**（本卡 3.1 被告依 O.13A；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：被告本想折价和解，却以 Form 16C 提出金额，已被入责任判决，相关 unless order 期限也已届满。
+**题面信号**：被告误用 O.13A 表格（例如以 Form 16C 报价却未保留责任）而被入判，或判决与 unless order 制裁同时生效，需要依次解除后再改用正式要约或付款。
 
 **规则要点**
 - 按往届 Dotcon 先指出 Form 16C 已承认责任。
@@ -748,7 +788,7 @@ This was a conditional concession during genuine compromise negotiations. It can
 
 **常见错误**
 - 不能以正式承认代替不承认责任的报价。
-- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+- 争责任又想保费用用 O.22 sanctioned payment。<small style="opacity: 0.55">〔CO06 L640–L657 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L808–L818 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **范文**
 
@@ -763,12 +803,12 @@ The deadline of [unless 履行最后日] has passed. Apply for relief from sanct
 <small style="opacity: 0.55">往届对照 · 〔R6 L180–L215 "7. Admission of liability to pay claim for unliquidated amount of money where defendant offers"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 
 
-> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L616–L633 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L778–L788 "0E.3 relief from sanctions：14 日窗口、"〕</small>
+> **事实改变时**　Correcting the proposed sum does not undo the admission or the sanction. Identify the order needed at each stage before submitting a fresh settlement proposal. <small style="opacity: 0.55">〔CO06 L640–L657 "必须详述财务状况（收入/开支/负债），说明分期偿付的期数、金额与理由"〕〔CO11 L808–L818 "0E.3 relief from sanctions：14 日窗口、"〕</small>
 
 **往届考法**
 - 2023-07 Q5：认责、制裁、补充清单及真实性异议是四个不同程序。 <small style="opacity: 0.55">〔PPC L37 "2023-07 Q5"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5、Form 16、16A、16C，承认欠款、分期）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5、Dotcon 三次换工具）；G4 Unless order 与宽免（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；I2 正式要约与付款（先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；D4 正式承认与分期（2023-07 Q5、被告承认欠款但需要分期，或只承认责任（Form 16、16）；F1 自动披露与遗失（2023-07 Q5）；F11 争议文件真伪（2023-07 Q5、Dotcon 三次换工具）；G4 Unless order 与宽免（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；I2 正式要约与付款（先后程序：误认责任、unless 已过、想争责任又想和解）；Master「算日方法」
 <!-- END:answer-block D9 -->
 
 ## 0E. Setting Aside Default Judgment
@@ -844,12 +884,24 @@ graph TD
 - 规则判决用 O.13 r.9 或 O.19 r.9，证明 real prospect。<small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 **给分句**
+*答题主线*
 - D3-1　Entry was irregular because [mandatory prerequisite] was missing. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-2　D seeks to set it aside as of right. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-3　Alternatively, [record] gives D a real prospect of defending [issue]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-4　Exhibit the draft Defence and explain both the original default and every material period since discovery. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-5　Offer prompt service and the costs thrown away. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-6　P may seek conditions to address demonstrated prejudice. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+- D3-2　Alternatively, [record] gives D a real prospect of defending [issue]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+- D3-3　Exhibit the draft Defence and explain both the original default and every material period since discovery. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+- D3-4　Offer prompt service and the costs thrown away. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+- D3-5　P may seek conditions to address demonstrated prejudice. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+*规则与依据*
+- D3-6　An irregular judgment may be set aside ex debito justitiae (as of right) without considering the merits of the defence (Po Kwong Marble Factory v Wah Yee Decoration). <small style="opacity: 0.55">〔LG6S L310 "D can set aside irregular judgment ex debito justitiae (as of right) without considering merits of defence"〕</small>
+- D3-7　A default judgment applied for after expiry of the acknowledgment period but sealed after the defendant had actually acknowledged service may be set aside (Kwan Tat Chung v Ho Cheuk Kwan). <small style="opacity: 0.55">〔LG6S L304 "- Kwan Tat Chung v. Ho Cheuk Kwan (HCPI"〕</small>
+- D3-8　The court may set aside a default judgment on such terms as it thinks just (O.13 r.9; O.19 r.9). <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕</small>
+- D3-9　The SG06 tutor and a prior-year marking note indicate that the court retains a residual discretion, so write that the court will ordinarily set the judgment aside, and add the merits route in the alternative. <small style="opacity: 0.55">往届对照 · 〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕</small>
+*条件与测试*
+- D3-10　The test for regularity of service is whether the writ was brought to the defendant’s notice, not merely whether it was delivered to the usual or last known address (Chu Kam Lun v Yap Lisa Susanto). <small style="opacity: 0.55">〔LG6V L382 "The test for regularity of service is th"〕</small>
+- D3-11　The court will usually accept a defendant’s convincing evidence that it did not know of the writ unless that assertion is not credible (BOC(HK) Ltd v Cheung King Fung). <small style="opacity: 0.55">〔LG6V L384 "D can assert that he did not know the ex"〕</small>
+- D3-12　In deciding whether to set aside a regular judgment, the court considers the nature of and reasons for default, the defendant’s conduct and delay, and any prejudice to third parties (Wong Pak v Ng Po Chui). <small style="opacity: 0.55">〔LG6V L412 "The Court is to consider the nature of a"〕</small>
+- D3-13　The most important consideration is whether the defendant shows a potential defence with a real prospect of success or some degree of conviction, not merely an arguable defence (Young Bing Ching v Chow Yung Fong). <small style="opacity: 0.55">〔LG6V L416 "Potential defence = The Court has to for"〕</small>
+*后果*
+- D3-14　Where an irregular default judgment is set aside, the plaintiff ordinarily pays the defendant’s costs; where a regular default judgment is set aside, the defendant ordinarily pays the plaintiff’s costs of obtaining and setting it aside. <small style="opacity: 0.55">〔LG6V L394 "Costs of setting aside the default judgm"〕</small> <small style="opacity: 0.55">〔LG6V L418 "Costs = D to pay P’s costs for obtaining"〕</small>
 
 **后果句**
 - D3-R1　Apply immediately by summons for a stay and to set aside under [O.13 r.9 or O.19 r.9]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
@@ -857,7 +909,7 @@ graph TD
 **常见错误**
 - 立即求 stay。
 - 交原始信件、拟抗辩及宣誓时间表，解释违约和知情至申请两个期间。
-- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+- 原告以拖延、证据流失、空泛否认回应。<small style="opacity: 0.55">〔CO06 L814–L858 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **范文**
 
@@ -876,7 +928,7 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
 
-> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L774–L818 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L814–L858 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
 
 **往届考法**
 - 2022-08 Q1：入判种类跟救济相连，撤销另问是否规则。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
@@ -949,10 +1001,26 @@ Summons须附支持affidavit/affirmation，核实请求事实并说明相信没�
 - 欺诈已无旧有概括排除。<small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 **给分句**
+*答题主线*
 - D6-1　P can seek summary judgment under O.14 after serving the Statement of Claim and receiving notice of intention to defend. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 - D6-2　Verify [transaction, performance and outstanding amount] by affidavit and state the belief that there is no defence to [claim or part]. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 - D6-3　Serve the summons, affidavit and exhibits at least ten clear days before the return day. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 - D6-4　If liability alone is clear, seek judgment with damages to be assessed. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
+*规则与依据*
+- D6-5　On an O.14 application the usual order is judgment for the plaintiff with costs where judgment is entered, and costs to the defendant where the application is dismissed. <small style="opacity: 0.55">〔CL9 L436 "- Judgment for the plaintiff (O 14 r 3)"〕</small> <small style="opacity: 0.55">〔CL9 L442 "- Application dismissed (O 14 r 7) with"〕</small>
+*条件与测试*
+- D6-6　The supporting affidavit must be made by the plaintiff or a duly authorised person and must itself state that the deponent is authorised to make it. <small style="opacity: 0.55">〔CL9 L176 "Made by the plaintiff or by any person d"〕</small>
+- D6-7　A plaintiff who knows that the defendant has an arguable defence entitling it to unconditional leave cannot honestly state a belief that there is no defence. <small style="opacity: 0.55">〔CL9 L212 "If before the issue of the summons the p"〕</small>
+- D6-8　The defendant must serve the counterclaim before seeking summary judgment on it (O.14 r.5). <small style="opacity: 0.55">〔CL9 L415 "Given that the defendant might have a si"〕</small>
+*例外*
+- D6-9　An action including a claim for libel, slander, malicious prosecution, false imprisonment or seduction is excluded from O.14 (O.14 r.1(2)(a)). <small style="opacity: 0.55">〔CL9 L76 "(a) an action which includes a claim by"〕</small>
+*后果*
+- D6-10　If the defendant files no evidence by the callover hearing, the Master may enter judgment for the plaintiff unless the plaintiff’s case is defective. <small style="opacity: 0.55">〔CL9S1 L131 "- (d) If at the “call over” hearing no e"〕</small>
+- D6-11　Failure to state the sources and grounds of information or belief may make the summary judgment application defective. <small style="opacity: 0.55">〔CL9 L176 "Made by the plaintiff or by any person d"〕</small>
+- D6-12　Late filing of an affirmation in a summary judgment application will normally be contentious because adjournments of substantive hearings are to be avoided (Dutfield International Group Co Ltd v Nine Dragon Investment Ltd). <small style="opacity: 0.55">〔CL9 L184 "The late filing of an affirmation in sum"〕</small>
+- D6-13　If the plaintiff fails to satisfy the scope or procedural requirements of O.14, the summons will be dismissed, although defects may sometimes be cured by a later affirmation (Hongkong Chinese Bank Ltd v Delon Photo & Hi-Fi Centre Ltd). <small style="opacity: 0.55">〔CL9 L210 "If either of the foregoing are not satis"〕</small>
+- D6-14　It is an abuse to apply for summary judgment knowing the application has no chance of success merely to compel disclosure of the defence (M Pocock v ADAC). <small style="opacity: 0.55">〔CL9 L214 "Also, if a plaintiff applies for summary"〕</small>
+- D6-15　If the case is outside O.14 or the plaintiff knew the defendant was entitled to unconditional leave, the court may dismiss the application with costs payable forthwith (O.14 r.7). <small style="opacity: 0.55">〔CL9 L431 "If the plaintiff makes an application un"〕</small>
 
 **后果句**
 - D6-R1　The pleaded fraud does not itself exclude the procedure. <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
@@ -963,7 +1031,7 @@ Summons须附支持affidavit/affirmation，核实请求事实并说明相信没�
 
 **常见错误**
 - 原告先以有权作证者核实申索及无抗辩信念。
-- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+- O.14 r.2(3) 聆讯前至少 10 clear days 送 summons、affidavit 及附件。<small style="opacity: 0.55">〔CO06 L953–L1010 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **范文**
 
@@ -982,7 +1050,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 <small style="opacity: 0.55">往届对照 · 〔O14 L15–L33 "Application by plaintiff for summary judgment (O. 14, r. 1)"〕〔CL9 L77–L94 "(b) an action which includes a claim by the plaintiff based on an allegation of"〕〔OLD-R25 L28 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 
 
-> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L901–L958 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
+> **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L953–L1010 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -990,7 +1058,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
 - 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D7 抵御 O.14（2022-01 Q3、2025-01 Q4、简易判决、O.14、没有真实抗辩、被）；D10 诉状本身残缺与有条件许可（2025-01 Q4、两次 O.14 阻断）；G8 把审讯控制在估时内（2023-01 Q3）；H4 充分披露与撤令（2025-08 Q3）；H6 Mareva 冻结（2025-08 Q3）；H8 令后转账与藐视（2025-08 Q3）；M1 聆案官上诉（子题内引用）；M2 CFI 法官与区院上诉（2022-01 Q3）；Master「算日方法」
+**连带考点**：A1 诉权与法院（尽快追回欠款、先给对方压力）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D5 承认事实直接入判（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；D7 抵御 O.14（2022-01 Q3、2025-01 Q4、简易判决、O.14、没有真实抗辩、被）；D8 中期付款（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；D10 诉状本身残缺与有条件许可（2025-01 Q4、两次 O.14 阻断）；G8 把审讯控制在估时内（2023-01 Q3）；H4 充分披露与撤令（2025-08 Q3）；H6 Mareva 冻结（2025-08 Q3）；H8 令后转账与藐视（2025-08 Q3）；M1 聆案官上诉（子题内引用）；M2 CFI 法官与区院上诉（2022-01 Q3）；Master「算日方法」
 <!-- END:answer-block D6 -->
 
 ### 5.6 程序次序：传票 → 10 clear days → callover → 证据方向 → 实体聆讯
@@ -1107,10 +1175,28 @@ stateDiagram-v2
 - 法官可辨识虚假说法，不能审完可信性。<small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 **给分句**
+*答题主线*
 - D7-1　D should have unconditional leave to defend. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
-- D7-2　The dated [message] supports a variation of [term] and conflicts with [P’s record]. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
-- D7-3　Resolving that conflict requires cross-examination, not a mini-trial on affidavits. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
+- D7-2　[D’s contemporaneous document] supports [D’s version] and conflicts with [P’s evidence]. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
+- D7-3　Where the affidavit evidence conflicts on a material fact, the conflict should be resolved by cross-examination at trial, not by a mini-trial on affidavits. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 - D7-4　If the defence is merely shadowy, the court may impose a proportionate condition that D can meet. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
+*规则与依据*
+- D7-5　Where the defence rests on a collateral oral agreement whose sole effect is to vary or add to the terms of a written document, the defendant must adduce evidence and strictly prove it (Bank of India v Surtani). <small style="opacity: 0.55">〔CL9 L220 "the defendant has the burden to adduce evidence and strictly prove the existence of the collateral oral agreement"〕</small>
+- D7-6　On a summary judgment application the court may find the terms of the alleged collateral contract too vague and uncertain to be enforceable. <small style="opacity: 0.55">〔CL9 L224 "the terms of the alleged collateral contract are too vague and uncertain"〕</small>
+- D7-7　The defendant’s affirmation must condescend upon particulars in relation to the entire claim or part of it; general denials and the mere assertion of fact will not normally suffice. <small style="opacity: 0.55">〔CL9 L306 "The defendant’s affidavit / affirmation must “condescend upon particulars” in relation to the entire claim or part thereof."〕</small><small style="opacity: 0.55">〔CL9 L308 "The mere assertion of fact in an affidavit / affirmation does not necessarily give leave to defence"〕</small>
+- D7-8　Hearsay is admissible in the defendant’s affirmation provided the sources or grounds of information or belief are disclosed (O.41 r.5(2)). <small style="opacity: 0.55">〔CL9 L310 "Matters of hearsay are admissible in the defendant’s affidavit / affirmation provided the sources or grounds of information or belief are disclosed"〕</small>
+*条件与测试*
+- D7-9　In an O.14 application the defendant bears the burden of showing a triable issue (O.14 r.3). <small style="opacity: 0.55">〔CL9 L380 "The issue is not whether the defendant’s assertions are to be believed; it is whether those assertions are believable"〕</small>
+- D7-10　A defendant raising fraud by way of defence must give sufficiently definite facts pointing to fraud to make it reasonable to allow that defence (Wallingford v Mutual Society). <small style="opacity: 0.55">〔CL9 L101 "(e) Where an allegation of fraud is rais"〕</small>
+- D7-11　Unless the application is dismissed or the defendant shows an issue or question which ought to be tried, or some other reason for trial, the court may give judgment for the plaintiff (O.14 r.3(1)). <small style="opacity: 0.55">〔CL9 L188 "Unless on the hearing of an application"〕</small>
+- D7-12　The defendant bears the burden of showing a real or bona fide defence and a fair or reasonable probability that such a defence exists (Bhagwandas Kewalram Murjani v Bank of India). <small style="opacity: 0.55">〔CL9 L262 "- “The burden is on the defendant to sat"〕</small>
+- D7-13　At the summary stage the question is whether the defendant’s assertions are believable, not whether they will ultimately be believed (Ng Shou Chun v Hung Chun San). <small style="opacity: 0.55">〔CL9 L262 "- “The burden is on the defendant to sat"〕</small>
+- D7-14　Credibility is assessed against the background facts which are undisputed or beyond reasonable dispute (Re Safe Rich Industries Ltd). <small style="opacity: 0.55">〔CL9 L262 "- “The burden is on the defendant to sat"〕</small>
+- D7-15　A doubt about the plaintiff’s case must be material in the sense that, if confirmed, it would or would tend to impeach the validity of the claim (Nolan v Wright). <small style="opacity: 0.55">〔CL9 L264 "- In China Life Insurance (Overseas) Co"〕</small>
+*后果*
+- D7-16　Documents relied on should be exhibited, each with an exhibit certificate (O.41 r.11; see 附卡 誓章); a defence asserted without documents or other evidence is liable to be treated as shadowy. <small style="opacity: 0.55">〔CO16 L250 "**证物证明书（O.41 r.11）。**"〕</small><small style="opacity: 0.55">〔CL9 L362 "what the Defendant said amounted to bare assertions, unsubstantiated by any other evidence, documentary or otherwise"〕</small>
+- D7-17　If the defendant’s evidence is incredible in any material respect, there is no fair or reasonable probability of a real or bona fide defence (Yung Wai Man v Leung Kwok Pong). <small style="opacity: 0.55">〔CL9 L340 "If the defendant’s evidence is incredibl"〕</small>
+- D7-18　Where conditional or unconditional leave to defend is granted, the usual costs order is costs in the cause. <small style="opacity: 0.55">〔CL9 L438 "- Conditional leave to defend (O 14 r 4("〕</small>
 
 **后果句**
 - D7-R1　If no defence exists, enter judgment on the clear part and consider staying execution pending determination of the independent counterclaim. <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
@@ -1118,7 +1204,7 @@ stateDiagram-v2
 **常见错误**
 - 真正争点给 unconditional leave。
 - 可疑但尚非虚假才考虑 conditional leave，金额须可履行。
-- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 独立反诉考虑判后 stay，无争部分可先判。<small style="opacity: 0.55">〔CO06 L1207–L1235 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1207–L1249 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1137,7 +1223,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <small style="opacity: 0.55">〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔CL9 L197–L243 "(3) The Court may give a defendant against whom such an application is made leave"〕</small>
 
 
-> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1121–L1149 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1121–L1163 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1207–L1235 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1207–L1249 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
@@ -1231,7 +1317,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 <!-- BEGIN:answer-block D10 -->
 **答题块 D10｜诉状本身残缺与有条件许可**（本卡 5.23 Conditional leave；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：原告誓章补了未诉要件，被告又只说商品合格。
+**题面信号**：原告在 O.14 誓章中补充诉状没有写的要件或新增损失；被告反对誓章只有空泛否认、没有证物；或法院拟以付款入法院作为许可抗辩的条件而被告无力缴付。
 
 **规则要点**
 - Royal 题先查 SoC 是否完整。
@@ -1241,16 +1327,18 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 **给分句**
 - D10-1　Withdraw the summons if the pleaded claim omits [essential fact]. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 - D10-2　Amend, serve and apply again. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
-- D10-3　D should exhibit the quality records rather than assert compliance. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
+- D10-3　D should exhibit [documents supporting its defence] rather than merely assert [compliance]. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 - D10-4　If a condition is proposed, show why neither D nor a realistic source of assistance can meet it. <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 - D10-5　An impossible condition would amount to judgment (Kwong Key Construction v Sunlink). <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
+- D10-6　A defendant relying on impecuniosity must make full and frank disclosure of its means and show that compliance with the condition is impossible, not merely difficult, including that it cannot raise the money from relatives, friends or institutions. <small style="opacity: 0.55">〔CL9 L368 "the onus is on him to put sufficient and proper evidence before the court as to his means"〕</small>
+- D10-7　Once that is shown, the correct order is unconditional leave even if the defence is shadowy, because a condition requiring payment of the full sum into court amounts to refusing leave (Unic v Centus; Kwong Key Construction v Sunlink). <small style="opacity: 0.55">〔CL9 L372 "the correct order would then be unconditional leave to defend even if the defence is shadowy"〕</small>
 
 **后果句**
 - D10-R1　An affidavit cannot repair that omission for O.14 purposes (Wong Chow Hoi Sze Elsie v Crown Wine Cellars). <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 **常见错误**
 - 若拟命付款担保，证明被告本人及实际可用资助来源均无力履行。
-- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+- 条件等于直接败诉时请求无条件许可。<small style="opacity: 0.55">〔CO06 L1207–L1234 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **范文**
 
@@ -1269,7 +1357,7 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 <small style="opacity: 0.55">往届对照 · 〔O14 L35–L54 "Judgment for plaintiff (O. 14, r. 3)"〕〔📄OLD-M25-01 p.4·往届仅参考〕</small>
 
 
-> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1121–L1148 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
+> **事实改变时**　If D can provide some security but not the amount suggested, put actual means and a workable alternative before the court. <small style="opacity: 0.55">〔CO06 L1207–L1234 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
@@ -1441,7 +1529,7 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 <!-- BEGIN:answer-block D8 -->
 **答题块 D8｜中期付款**（本卡 6.4 准入：r.11(1)；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：责任已认、已判待评或庭审前急需现金。
+**题面信号**：责任已认、已判待评、欠款大部分无争议，或庭审前急需现金（损害赔偿或债务）。
 
 **规则要点**
 - AOS 期限后 O.29 r.10，通知 10 clear days。
@@ -1455,6 +1543,9 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 - D8-4　In a personal injury case establish the additional r.11(2) qualification. <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 - D8-5　Deduct [contributory fault, set-off and counterclaim] and justify the sum as a reasonable proportion of the likely net award. <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 - D8-6　It remains adjustable at trial. <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
+- D8-7　For a claim for a sum other than damages, such as a debt, an interim payment may be ordered if, were the action to proceed to trial, the plaintiff would obtain judgment for a substantial sum of money apart from any damages or costs (O.29 r.12(c)). <small style="opacity: 0.55">〔CL9 L529 "the plaintiff would obtain judgment against the defendant for a substantial sum of money apart from any damages or costs"〕</small>
+- D8-8　The supporting affidavit must verify the amount and grounds of the application and exhibit the documentary evidence relied on (O.29 r.10(3)). <small style="opacity: 0.55">〔CL9 L481 "(a) verify the amount of the damages, de"〕</small>
+- D8-9　In a personal injuries action, no interim payment may be ordered unless the defendant is insured or backed by a specified motor insurer or bureau, is a public authority, or has means and resources to make the payment (O.29 r.11(2)). <small style="opacity: 0.55">〔CL9 L502 "No order shall be made under paragraph ("〕</small>
 
 **期限句**
 - D8-T1　Master 期限表「O.29 interim payment」行（期限表；算日按 Master「算日方法」八步）：O.29 r.10：return day 前 ≥10 clear days 倒排传票、支持誓章及文件；没有统一的付款日期，按实令 <small style="opacity: 0.55">〔M1 L72 "O.29 interim payment"〕</small>
@@ -1462,7 +1553,7 @@ SG06 Q3 Kennedy的Clinton只有baredenials，是考虑O14的有利线索，但�
 **常见错误**
 - 估最终净额，扣共同疏忽、抵销反申索，取合理比例。
 - 其他款按 r.12 查算账、占用或实质款项。
-- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+- 紧迫不代替门槛。<small style="opacity: 0.55">〔CO06 L1523–L1556 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
 **范文**
 
@@ -1481,9 +1572,9 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 <small style="opacity: 0.55">〔O29 L104–L147 "(3) An application under this rule shall be supported by an affidavit which shall—"〕</small>
 
 
-> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1435–L1468 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
+> **事实改变时**　If an award of damages is still speculative, identify the missing evidence of liability or quantum. Need for cash alone cannot establish substantial recovery. <small style="opacity: 0.55">〔CO06 L1523–L1556 "往届学生稿标注 (c) 为最常见门（往届仅参考）：原告无需证明被告全"〕〔M1 L72 "被告举 counterclaim／set-off／contribut"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；D5 承认事实直接入判（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；D6 简易判决入口（欠款大部分无争议：部分承认、余额简易判决、中期付款、欠款大部分无争议：诉状部分承）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block D8 -->
 
 ### 6.5 程序（r.10）

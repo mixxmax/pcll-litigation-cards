@@ -180,6 +180,12 @@ flowchart TD
 - L1-2　Specify the books to be produced, serve the order and question the officer before the Master. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
 - L1-3　For an individual money debtor consider O.49B and the available attendance measures. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
 - L1-4　The examination identifies assets. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
+- L1-5　Imprisonment under O.49B does not extinguish the judgment debt (O.49B r.1C). <small style="opacity: 0.55">〔CL18 L63 "distinguish judgment debt"〕</small>
+- L1-6　If the debtor defaults on an instalment order, the creditor may apply for imprisonment for up to three months using Form 105 (O.49B r.1B(3), (5)). <small style="opacity: 0.55">〔CL18 L69 "- 违反者，债权人可申请监禁不超过 3 个月（O.49B r.1B(3)）；形式"〕</small>
+- L1-7　Failure to attend in compliance with the examination order may constitute contempt and lead to committal. <small style="opacity: 0.55">〔CL18 L75 "3. 债权人领回盖章命令并"〕</small>
+- L1-8　The costs of a productive examination are ordinarily awarded to the judgment creditor, while no order as to costs is made where the examination is unproductive (Trading Consultants). <small style="opacity: 0.55">〔CL18 L83 "no order as to costs"〕</small>
+- L1-9　If the debtor lies at the examination, the judgment creditor may recover costs on an indemnity basis (Hung Kai Finance). <small style="opacity: 0.55">〔CL18 L83 "no order as to costs"〕</small>
+- L1-10　The costs of the examination are added to the judgment debt (Tadashi Furusawa). <small style="opacity: 0.55">〔CL18 L84 "Tadashi Furusawa"〕</small>
 
 **后果句**
 - L1-R1　Check the unsatisfied judgment balance and any actual stay first. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
@@ -345,14 +351,18 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 - L5-2　Secure the remaining shortfall against [equity after prior charges]. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 - L5-3　Credit all realisations against one running balance and notify the court of overlapping orders. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 - L5-4　For property abroad obtain advice on recognition and enforcement where the property is situated. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
-- L5-5　In Hong Kong a judgment cannot be enforced against the property of the judgment debtor’s spouse. <small style="opacity: 0.55">〔CAP-C18 L2798 "in Hong Kong, the answer is no"〕</small>
+- L5-5　A stay of one mode of execution does not prevent the creditor from using another available mode of enforcement. <small style="opacity: 0.55">〔CL18 L174 "：即使获暂缓，债权人仍可改用"〕</small>
+- L5-6　In Hong Kong a judgment cannot be enforced against the property of the judgment debtor’s spouse. <small style="opacity: 0.55">〔CAP-C18 L2798 "in Hong Kong, the answer is no"〕</small>
+- L5-7　A common ground for a bankruptcy petition is an unpaid debt of at least HK$10,000 (BO s.6(2)). <small style="opacity: 0.55">〔CL18 L292 "：债权人呈请常见理由——债务"〕</small>
+- L5-8　A bankruptcy petition commonly follows service of a statutory demand and non-payment for three weeks. <small style="opacity: 0.55">〔CL18 L292 "：债权人呈请常见理由——债务"〕</small>
+- L5-9　A company may be deemed unable to pay its debts where a statutory demand for at least HK$10,000 is served at its registered office and not satisfied for three weeks (CWUMPO s.178(1)(a)). <small style="opacity: 0.55">〔CL18 L293 "：常见理由——公司无力偿债（s.177(1)(d) CWUMPO）；定义之一："〕</small>
 
 **后果句**
 - L5-R1　If collective insolvency proceedings have intervened, check any stay, priority and proof-of-debt route before incurring more execution costs. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 
 **常见错误**
 - 不得以破产或清盘迫付有实质争议的债务。
-- 外国资产须向所在地核承认、登记及当地执行。<small style="opacity: 0.55">〔CO18 L312–L333 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L368–L392 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
+- 外国资产须向所在地核承认、登记及当地执行。<small style="opacity: 0.55">〔CO18 L318–L339 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L378–L402 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
 
 **范文**
 
@@ -367,9 +377,9 @@ Check the stay, priority and proof-of-debt position before individual execution.
 <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 
 
-> **事实改变时**　Prioritise recovery after costs and ranking, not the face value of the asset. Avoid further expenditure if a collective process now controls recovery. <small style="opacity: 0.55">〔CO18 L312–L333 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L368–L392 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
+> **事实改变时**　Prioritise recovery after costs and ranking, not the face value of the asset. Avoid further expenditure if a collective process now controls recovery. <small style="opacity: 0.55">〔CO18 L318–L339 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L378–L402 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
 
-**连带考点**：L4 押记与出售（想执行公司董事或债务人配偶的财产）
+**连带考点**：L2 扣押动产（判决后债务人要求暂缓执行、按月分期付款（O.47 r.1））；L4 押记与出售（想执行公司董事或债务人配偶的财产）
 <!-- END:answer-block L5 -->
 
 ## 4. Fi fa：扣押并变卖债务人的货物
@@ -397,7 +407,14 @@ fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通�
 - L2-1　Issue a writ of fieri facias directed to [location] for goods owned by the judgment debtor, after obtaining leave under O.46 r.2 if required. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 - L2-2　Provide the bailiff with the inventory, deposit and ownership information. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 - L2-3　A third-party claim may require interpleader. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
-- L2-4　Premises that are merely rented cannot be the subject of execution; goods held under hire-purchase in which the debtor has no beneficial title cannot be seized. <small style="opacity: 0.55">〔SG9REC L193 "which enforcement action to take"〕〔SG9REC L193 "might be worth very little"〕〔SG9REC L193 "subject to hire purchase agreements"〕〔SG9REC L193 "garnishee order under Order 49"〕</small>
+- L2-4　Execution may be stayed under O.47 r.1(1) where there are special circumstances which render it inexpedient to enforce the judgment, or where the applicant is unable to pay (BIS Consultants Ltd v Dao Heng Bank Ltd). <small style="opacity: 0.55">〔CL18 L167 "O.47 r.1(1)"〕</small>
+- L2-5　The Registrar seals the writ only upon production of the judgment and confirmation that the time for payment has expired (O.46 r.6(2), (4)). <small style="opacity: 0.55">〔CL18 L146 "- Registrar 凭判决正本并确认付款期已过，方盖章签发（O.46 r.6"〕</small>
+- L2-6　Premises that are merely rented cannot be the subject of execution; goods held under hire-purchase in which the debtor has no beneficial title cannot be seized. <small style="opacity: 0.55">〔SG9REC L193 "which enforcement action to take"〕〔SG9REC L193 "might be worth very little"〕〔SG9REC L193 "subject to hire purchase agreements"〕〔SG9REC L193 "garnishee order under Order 49"〕</small>
+- L2-7　Tools of the debtor’s trade and necessary clothing and bedding of the debtor and dependants are exempt up to a total value of HK$10,000. <small style="opacity: 0.55">〔CL18 L123 "：债务人的营业工具、其本人及受养家人的必要衣物与寝具，合计"〕</small>
+- L2-8　Leave is required to issue execution where a change has occurred in the parties, such as death (O.46 r.2(1)(b)). <small style="opacity: 0.55">〔CL18 L140 "，除非（O.46 r.2(1)）："〕</small>
+- L2-9　If the execution creditor admits the third-party claim, the bailiff withdraws from possession (O.17 r.2(4)). <small style="opacity: 0.55">〔CL18 L134 "3. 承认→bailiff 撤回占有（r.2(4)）；否认→bailiff 可向"〕</small>
+- L2-10　A purchaser of goods sold under the writ obtains good title (HCO s.21D(2)). <small style="opacity: 0.55">〔CL18 L162 "- 须在合理时间内以可得的最佳价格售出（Textbook §18-124）；买家"〕</small>
+- L2-11　The application may be made orally when judgment is given or afterwards by summons supported by affidavit, served on the judgment creditor not less than four days before the return day; the stay may be absolute or for a period and on conditions (O.47 r.1(2)–(4)). <small style="opacity: 0.55">〔CL18 L172 "summons"〕</small>
 
 **后果句**
 - L2-R1　Exclude leased goods and compare expected sale proceeds with seizure and storage costs. <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
@@ -408,7 +425,7 @@ fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通�
 
 **常见错误**
 - 第三人主张可触发 interpleader。
-- 债务人以特殊情况或无力一次偿付申请 O.47 stay，提出可靠分期。<small style="opacity: 0.55">〔CO18 L377–L427 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
+- 债务人以特殊情况或无力一次偿付申请 O.47 stay，提出可靠分期。<small style="opacity: 0.55">〔CO18 L387–L437 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
 **范文**
 
@@ -427,9 +444,9 @@ More than six years have passed since [判决日]. Seek leave before issuing the
 <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 
 
-> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L377–L427 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
+> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L387–L437 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；L4 押记与出售（合伙经营的铺位或合伙财产、执行合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；L4 押记与出售（合伙经营的铺位或合伙财产、执行合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙）；L5 收款策略与竞合（判决后债务人要求暂缓执行、按月分期付款（O.47 r.1））；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block L2 -->
 
 ### 4.2 只能扣债务人的货物：所有权与 interpleader
@@ -505,7 +522,7 @@ A（garnishee）欠 B（判定债务人）$100，B 欠 C（判定债权人）$10
 <!-- BEGIN:answer-block L3 -->
 **答题块 L3｜银行扣债**（本卡 5.2 成立条件；考试时在 EX01-K 同号子题下抄写）
 
-**题面信号**：已知客户从某银行收到对手转账。
+**题面信号**：已知判定债务人在某银行有存款或账户（例如曾收到对方转账），想扣押银行欠债务人的款项。
 
 **规则要点**
 - O.49 先核已定额判债至少 HK$1,000，再证明银行在境内且欠债务人到期或将到期债。
@@ -513,17 +530,26 @@ A（garnishee）欠 B（判定债务人）$100，B 欠 C（判定债权人）$10
 - 先取 nisi。<small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
 **给分句**
+*答题主线*
 - L3-1　Check that the quantified judgment debt is at least HK$1,000. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-2　Apply ex parte under O.49 for a garnishee order nisi. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-3　Exhibit [remittance] and explain why the bank within the jurisdiction is believed to owe a debt due or accruing due to the judgment debtor. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-4　Serve the bank personally at least 15 days before the return day. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-5　Unless otherwise ordered serve the debtor at least seven days later and at least seven days before the hearing. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 - L3-6　Seek an absolute order if unopposed. <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
+*条件与测试*
+- L3-7　A debt accruing due must arise from an existing obligation, even though payment becomes due only in the future. <small style="opacity: 0.55">〔CL18 L186 "= 现在应付或因现有义务将来须付的款项；债务人与 garnishee 之间须存在债权人—债务人关系（Textbook §"〕</small>
+- L3-8　The garnished debt must be solely and beneficially owned by the judgment debtor rather than held as trustee or agent. <small style="opacity: 0.55">〔CL18 L187 "CCIG Credit Ltd v Ng Chin Hung"〕</small>
+- L3-9　A corporate garnishee is within the jurisdiction if it carries on business in Hong Kong (Transunion Ltd v Hongkong Taijin Industry Ltd). <small style="opacity: 0.55">〔CL18 L191 "Transunion Ltd v Hongkong Taijin"〕</small>
+*后果*
+- L3-10　When a garnishee order nisi is made, the relevant debt is attached pending the return day. <small style="opacity: 0.55">〔CL18 L202 "- 法院私下审阅；若认为 garnishee 确欠债务人款项且无明显不应支付的理"〕</small>
+- L3-11　Payment by the garnishee in compliance with an order absolute is a valid discharge of the garnishee’s liability to the judgment debtor (O.49 r.8). <small style="opacity: 0.55">〔CL18 L212 "- garnishee 遵守 absolute order = 对债务人之责任有"〕</small>
+- L3-12　The judgment creditor’s costs of the garnishee proceedings are retained in priority to the judgment debt (O.49 r.10). <small style="opacity: 0.55">〔CL18 L213 "（收款先填讼费再填债务，O.49 r.10）；garnishee 通常亦得对债权人之讼费（无辜第三方，Blue Book"〕</small>
 
 **常见错误**
 - 亲送银行至少早 15 天，自送达约束。
 - 其后至少 7 日再送债务人，且至少在回庭前 7 日。
-- 查联名、透支、抵销及竞争权利。<small style="opacity: 0.55">〔CO18 L478–L529 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
+- 查联名、透支、抵销及竞争权利。<small style="opacity: 0.55">〔CO18 L495–L546 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 
 **范文**
 
@@ -542,7 +568,7 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
 
-> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L478–L529 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
+> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L495–L546 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 <!-- END:answer-block L3 -->
 
 ### 5.3 程序：先 nisi，再 absolute
@@ -646,20 +672,35 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 - 取 nisi、办理登记、送受影响人。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 
 **给分句**
+*答题主线*
 - L4-1　Seek a charging order nisi under O.50 over the debtor’s beneficial interest in [asset]. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-2　Identify the judgment, balance, known creditors, title evidence and prior encumbrances. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-3　Register both the nisi and, when made, the absolute order where appropriate and serve the nisi papers at least seven days before the hearing unless directed otherwise. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-4　Address prejudice to other creditors before seeking an absolute order. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 - L4-5　To realise the security, apply separately for sale by originating summons with affidavit evidence under O.50 r.9A. <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
+*规则与依据*
 - L4-6　For premises run by a partnership, check whether they were bought or rented and, if bought, whether title is held in the debtor’s own name (whatever his share) or in the partnership’s name; valuable goods in the shop belonging to the debtor may be taken by writ of fi fa. <small style="opacity: 0.55">往届对照 · 〔📄MS24 p.4·往届仅参考〕</small>
 - L4-7　Whether the judgment can be enforced against the property depends first on whether any equity remains after prior charges such as the mortgage. <small style="opacity: 0.55">往届对照 · 〔📄MS24 p.4·往届仅参考〕</small>
 - L4-8　A charging order attaches only to the interest the judgment debtor actually holds; once the debtor has contracted to sell, the beneficial interest passes to the purchaser (Ho King-yim v Lau King-mo [1980] HKLR 42; the past mark sheet cites Tse Fook Choy, Joey Callan v Kwong On Bank Ltd). <small style="opacity: 0.55">往届对照 · 〔CV-HY L13 "押记令**只能及于判定债务人实际拥有的权益**"〕〔CV-HY L14 "**注册优先不因“协议并入转让契”而失去**"〕〔CL18 L265 "Ho King-yim v Lau King-mo"〕〔📄MS24 p.4·往届仅参考〕</small>
-- L4-9　Where the debtor’s spouse has a pending application for ancillary relief over the matrimonial home, the court will usually not make the order absolute but will transfer the application to be heard with the ancillary relief proceedings (Harman v Glencross). <small style="opacity: 0.55">〔CV-CT L13 "通常做法是把 absolute 申请移交家事法庭与妻子附属济助申请一并处理"〕〔CL18 L263 "Chan Ting Wai William"〕</small>
+*条件与测试*
+- L4-9　A charging order requires an ascertained sum and is unavailable for unassessed damages or costs not fully assessed. <small style="opacity: 0.55">〔CL18 L228 "Cheung Yuk Chun v Yeung Wo Fai"〕</small>
+- L4-10　The charging order affidavit must verify that the interest to be charged is beneficially owned by the judgment debtor (O.50 r.1(3)(d)). <small style="opacity: 0.55">〔CL18 L246 "- 识别所执行的判决及申请日未付款额（r.1(3)(a)）；列明债务人姓名及申请"〕</small>
+*例外*
+- L4-11　Property held on trust for a third party cannot be charged for the trustee’s personal judgment debt (S-J v Chau Mei Ha). <small style="opacity: 0.55">〔CL18 L239 "HCA 787/1992, 29.01.1999) (CFI)"〕</small>
+*后果*
+- L4-12　Where the debtor’s spouse has a pending application for ancillary relief over the matrimonial home, the court will usually not make the order absolute but will transfer the application to be heard with the ancillary relief proceedings (Harman v Glencross). <small style="opacity: 0.55">〔CV-CT L13 "通常做法是把 absolute 申请移交家事法庭与妻子附属济助申请一并处理"〕〔CL18 L263 "Chan Ting Wai William"〕</small>
+- L4-13　A charging order nisi imposes an interim charge pending the return day. <small style="opacity: 0.55">〔CL18 L248 "- master 私下审阅，满意即作出 order nisi，指定 return"〕</small>
+- L4-14　A charging order gives the judgment creditor an equitable charge and makes the creditor a secured creditor (HCO s.20B(3)). <small style="opacity: 0.55">〔CL18 L276 "s.20B(3) HCO/s.52AB(3) DCO"〕</small>
+- L4-15　An unregistered charging order over land is void against a subsequent good-faith purchaser or mortgagee for valuable consideration (LRO s.3(2)). <small style="opacity: 0.55">〔CL18 L277 "Si Tou Choi Kam v Wealth Credit Ltd"〕</small>
+- L4-16　After a charging order nisi over securities, any disposition by the judgment debtor is invalid as against the judgment creditor (O.50 r.5(1)). <small style="opacity: 0.55">〔CL18 L278 "：order nisi 后债务人的任何处分对债权人"〕</small>
+- L4-17　Where money in court is charged, the judgment debtor must not dispose of it (O.50 r.6). <small style="opacity: 0.55">〔CL18 L279 "：债务人不得处分（O.50 r.6）。"〕</small>
+*期限与程序*
+- L4-18　Registration of a charging order over land ceases to have effect after five years but may be renewed from time to time (LRO s.17). <small style="opacity: 0.55">〔CL18 L277 "Si Tou Choi Kam v Wealth Credit Ltd"〕</small>
 
 **常见错误**
 - 通常至少提前 7 日送达。
 - absolute 是担保，收款仍须另求 sale。
-- 优先权和他人损害影响法院决定。<small style="opacity: 0.55">〔CO18 L584–L617 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
+- 优先权和他人损害影响法院决定。<small style="opacity: 0.55">〔CO18 L610–L643 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
 **范文**
 
@@ -678,7 +719,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 
 
-> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L584–L617 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
+> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L610–L643 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
 **往届考法**
 - 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
@@ -726,8 +767,8 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 - 再问拒绝 absolute 是否真能保障平均分配。<small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 
 **给分句**
-- L6-1　Establish that the bank is within the jurisdiction. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
-- L6-2　For an insolvent company examine what collective process has actually begun or is imminent. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
+- L6-1　For an insolvent company examine what collective process has actually begun or is imminent. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
+- L6-2　For a debt situated outside Hong Kong, cite Astro Nusantara v Mitra and Société Eram: a garnishee order may be considered only if the bank is within the jurisdiction and payment under the Hong Kong order would discharge the debt under the law governing it, which requires expert evidence of that foreign law. <small style="opacity: 0.55">往届对照 · 〔MKG L83 "Only if the debt will be extinguished"·往届仅参考〕〔📄MS23 p.3·往届仅参考〕〔📄MS23 p.4·往届仅参考〕</small>
 
 **后果句**
 - L6-R1　Obtain expert evidence whether payment under the Hong Kong order would discharge the deposit debt under the law governing it (Société Eram). <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
@@ -736,7 +777,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 
 **常见错误**
 - 日本定存不能只凭本地分行扣押。
-- 清盘传闻、财困或未落实方案不等于集体清偿已开始或迫在眉睫。<small style="opacity: 0.55">〔CO18 L495–L502 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L567–L582 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+- 清盘传闻、财困或未落实方案不等于集体清偿已开始或迫在眉睫。<small style="opacity: 0.55">〔CO18 L512–L519 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L593–L608 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
 
 **范文**
 
@@ -755,7 +796,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L495–L502 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L567–L582 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L512–L519 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L593–L608 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
 
 **往届考法**
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
