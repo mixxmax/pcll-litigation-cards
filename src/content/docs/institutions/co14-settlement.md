@@ -6,7 +6,7 @@ type: derived
 created: "2026-10-23"
 material_snapshot: "2026-12-09"
 enrichment_snapshot: "2026-12-09"
-enriched: "2026-12-09"
+enriched: "2026-12-17"
 status: "2026-12-09 回流 SG06／09／10 导师口径与往届和解评分；制度节维持"
 preservation: "原位融合；保留全部原有溯源标签与修订留痕"
 涵盖LG:
@@ -42,7 +42,7 @@ SG06本届关联: "Question 3 见 §10"
 
 # CO14 — Settlement, Sanctioned Offers and Discontinuance（和解、制裁性要约与终止诉讼）
 
-本卡按办事顺序写：谈判时怎样不留下承认，和解后用哪一种命令或撤诉收束，对方拒绝后又怎样转移讼费风险。速读看下面三张表。勘误、材料范围和未决事项在文末。
+本卡按办事顺序写：谈判时怎样不留下承认，和解后用哪一种命令或撤诉收束，对方拒绝后又怎样转移讼费风险。速读看下面三张表。
 
 > **当前状态（2026-12-09）**：LG14 已于 2026-10-16（FT）及 2026-10-30（PT）授课（讲师 Vivian Chan）。本卡以本届新编讲义（主讲义、Appendix、O.22 图表、PPT）、PT 字幕及 RHC O.21、O.22、O.42、O.62 为主要论述；主要判例已核读判词，事实与理由写在各“判例”框内。考试提醒：和解与 O.22 是知识卷常见题。〔CAP-C14 L49 "order settlement, um, is a usual topic in your exams"〕
 
@@ -131,7 +131,7 @@ flowchart TD
 
 ## 1. 谈判：公开、WP 与 Calderbank
 
-**三种谈判方式。** 和解让双方不经裁决解决争议，节省时间和讼费。〔📄CL14 第65段〕
+**和解谈判可以采用公开、WP 或 WP save as to costs 三种方式。** 和解让双方不经裁决解决争议，节省时间和讼费。〔📄CL14 第65段〕
 
 | 方式 | 效果 | 出处 |
 |---|---|---|
@@ -139,13 +139,13 @@ flowchart TD
 | WP | 不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收 $50,000”与 WP 标示下“我的车值 $50,000”的分别。 | 〔📄CL14 第75段〕〔📄CL14 第76段〕 |
 | WP save as to costs（Calderbank） | 诉讼中保留 WP 保护，但法院在决定讼费时可以考虑该要约。 | 〔📄CL14 第80段〕〔📄PPT14 Slide 7〕〔CAP-C14 L211-L232 "Call the bank letters or communications. They are marked without prejudice, save as to"〕 |
 
-**披露：不要把 WP 信列进文件清单。** WP 通讯不可披露，在文件清单 Schedule 1 Part 2 概括描述即可；讲义的理由是它属不可采证据（而非特权）。讲师提醒这是实习律师头一两年常犯的错误。〔📄CL14 第77段〕〔CAP-C14 L181 "So this is the mistake that trainees often make in the first or second years."〕〔CAP-C14 L177-L203 "So you do not need to list them in the list of documents. And then you would describe"〕
+**WP 通讯不应列进文件清单。** WP 通讯不可披露，在文件清单 Schedule 1 Part 2 概括描述即可；讲义的理由是它属不可采证据（而非特权）。讲师提醒这是实习律师头一两年常犯的错误。〔📄CL14 第77段〕〔CAP-C14 L181 "So this is the mistake that trainees often make in the first or second years."〕〔CAP-C14 L177-L203 "So you do not need to list them in the list of documents. And then you would describe"〕
 
-**实质重于形式。** 标了 WP 不一定受保护，没标也不一定不受保护。主张 WP 保护的一方须客观显示，通讯作出时：(i) 双方已有争议；(ii) 相关诉讼已开始或合理预期；(iii) 为合法目的、真诚试图和解一个或多个争议；(iv) 有意作 WP（*Re Jinro (HK) International*；*Re Crane World Asia*；*Fester v Fester*，讲义写法）。实质是催款函却标 WP，不受保护；没妥为标示就要另行主张，有被呈堂的风险——所以起草通信时就要标好（*Poon v Poon* [2019] HKCFI 3003 采传统进路，删去证人陈述书及文件清单中对 WP 讨论的引述，讲义写法）。〔📄PPT14 Slide 8〕〔CAP-C14 L268 "We look at the substance rather than the form."〕〔CAP-C14 L274-L284 "it should show that there's a dispute in existence between the parties"〕〔CAP-C14 L298-L310 "So some people will write a demand letter and write without prejudice."〕〔CAP-C14 L367-L373 "Is that a genuine attempt to settle? Well, not really"〕〔CAP-C14 L391-L414 "I think in that circumstance, if you think the settlement offer is unreasonable,"〕〔CAP-C14 L430 "please remember that when you're drafting, you're drafting your correspondences"〕
+**一封信是否受 WP 保护，取决于实质内容而不是标签。** 标了 WP 不一定受保护，没标也不一定不受保护。主张 WP 保护的一方须客观显示，通讯作出时：(i) 双方已有争议；(ii) 相关诉讼已开始或合理预期；(iii) 为合法目的、真诚试图和解一个或多个争议；(iv) 有意作 WP（*Re Jinro (HK) International*；*Re Crane World Asia*；*Fester v Fester*，讲义写法）。实质是催款函却标 WP，不受保护；没妥为标示就要另行主张，有被呈堂的风险——所以起草通信时就要标好（*Poon v Poon* [2019] HKCFI 3003 采传统进路，删去证人陈述书及文件清单中对 WP 讨论的引述，讲义写法）。〔📄PPT14 Slide 8〕〔CAP-C14 L268 "We look at the substance rather than the form."〕〔CAP-C14 L274-L284 "it should show that there's a dispute in existence between the parties"〕〔CAP-C14 L298-L310 "So some people will write a demand letter and write without prejudice."〕〔CAP-C14 L367-L373 "Is that a genuine attempt to settle? Well, not really"〕〔CAP-C14 L391-L414 "I think in that circumstance, if you think the settlement offer is unreasonable,"〕〔CAP-C14 L430 "please remember that when you're drafting, you're drafting your correspondences"〕
 
-保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一共同当事人不能仅因没参与就取得谈判材料（*Rush & Tompkins v Greater London Council* [1989] AC 1280）；和解是否成立、应否因欺诈、失实陈述或不当影响撤销等争点，可以看谈判内容（*Unilever v Procter & Gamble* [2000] 1 WLR 2436）；以勒索等清楚无疑的不当行为滥用保护时亦有例外，普通强硬索款不算。
+**WP 保护适用于真实和解谈判，但存在有限例外。** 政策保护适用于真实和解谈判，另一共同当事人不能仅因没参与就取得谈判材料（*Rush & Tompkins v Greater London Council* [1989] AC 1280）；和解是否成立、应否因欺诈、失实陈述或不当影响撤销等争点，可以看谈判内容（*Unilever v Procter & Gamble* [2000] 1 WLR 2436）；以勒索等清楚无疑的不当行为滥用保护时亦有例外，普通强硬索款不算。
 
-SG06 的 Joey 信标了 without prejudice，内容是否认停工要求、附条件致歉，并威胁若对方扰乱装修就反申索。导师要求抽出关键措辞逐句定性：没有提出妥协条款，就不是真诚和解谈判，标签不能单独决定该信可否呈堂。〔SG6Q4 L22 "without prejudice is just a label"〕
+**标签不能单独决定一封信可否呈堂。** SG06 的 Joey 信标了 without prejudice，内容是否认停工要求、附条件致歉，并威胁若对方扰乱装修就反申索。导师要求抽出关键措辞逐句定性：没有提出妥协条款，就不是真诚和解谈判，标签不能单独决定该信可否呈堂。〔SG6Q4 L22 "without prejudice is just a label"〕
 
 | 谈判工具 | 律师怎样用 |
 |---|---|
@@ -153,9 +153,9 @@ SG06 的 Joey 信标了 without prejudice，内容是否认停工要求、附条
 | WP | 为解决真实争议磋商；除例外或保护被放弃，法院不会用让步证明责任。 |
 | WP save as to costs | 实体争点裁决后才向法院出示，用于讼费；受 [7 Calderbank 与排除规则](#7-calderbank-与排除规则) 的排除规则限制。〔R62 L105 "the Court may not take the offer into account"〕 |
 
-谈判前要核对客户授权接受的净额、反申索或抵销、利息、讼费、履行时间、验收、担保、保密、免责和违约救济。和解有效成立后双方须按合同履行；诉讼是否同时暂缓或撤回，要看和解条款、O.22 接受的法定效果或法院命令。〔OLD14 L232 "Used when settlement terms are complex"·往届仅参考〕（往届讲义同句，仅参考）
+**谈判前应核对客户授权和和解条款的各项要素。** 谈判前要核对客户授权接受的净额、反申索或抵销、利息、讼费、履行时间、验收、担保、保密、免责和违约救济。和解有效成立后双方须按合同履行；诉讼是否同时暂缓或撤回，要看和解条款、O.22 接受的法定效果或法院命令。〔OLD14 L232 "Used when settlement terms are complex"·往届仅参考〕（往届讲义同句，仅参考）
 
-**本届样本和解协议**（Appendix）：调解后达成；签署后 14 日内原告交还储物室及全部锁匙；**同时**两名被告以银行本票或律师行支票付 HK$400,000；双方履行后租约视为终止，原告不再就管有或赔偿提出申索；原告申索及被告反申索撤销，no order as to costs（包括所有保留讼费），双方促使法院作同意令；各付讼费，不论先前讼费命令；香港法律及法院专属管辖。14 日和同时履行都来自合约条款，不是 O.22 的规则。〔📄AX14 第13段〕〔📄AX14 第14段〕〔📄AX14 第16段〕〔CAP-C14 L445 "So I've uploaded a sample settlement agreement so you can have a look at all of them."〕
+**本届样本和解协议采用同时履行和各自承担讼费的结构。** 调解后达成；签署后 14 日内原告交还储物室及全部锁匙；**同时**两名被告以银行本票或律师行支票付 HK$400,000；双方履行后租约视为终止，原告不再就管有或赔偿提出申索；原告申索及被告反申索撤销，no order as to costs（包括所有保留讼费），双方促使法院作同意令；各付讼费，不论先前讼费命令；香港法律及法院专属管辖。14 日和同时履行都来自合约条款，不是 O.22 的规则。〔📄AX14 第13段〕〔📄AX14 第14段〕〔📄AX14 第16段〕〔CAP-C14 L445 "So I've uploaded a sample settlement agreement so you can have a look at all of them."〕
 
 <!-- BEGIN:answer-block I1 -->
 **答题块 I1｜和解通信**（本卡 1. 谈判；考试时在 EX01-K 同号子题下抄写）
@@ -214,43 +214,43 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 
 ## 2. 落实和解：同意令、Tomlin Order、同意传票
 
-和解后可用同意令（包括 Tomlin Order）、同意传票，或简单撤回／终止结束诉讼。学生每年都混淆同意令与同意传票：两者唯一相同之处是双方都同意。〔📄CL14 第83段〕〔CAP-C14 L469 "Consent order sounds like a consent summons."〕
+**和解达成后，应按条款性质选择同意令、Tomlin Order、同意传票或撤诉。** 学生每年都混淆同意令与同意传票：两者唯一相同之处是双方都同意。〔📄CL14 第83段〕〔CAP-C14 L469 "Consent order sounds like a consent summons."〕
 
 ### 2.1 同意令（O.42 r.5A）
 
-- 正式记录和解的方式；律师依 r.5A(3) 拟定文字、注明 By Consent 并由各方律师背书；交登记处盖印，**无需法官签署**；正文写“By Consent”；须由各方签署。〔📄CL14 第88段〕〔📄CL14 第89段〕〔CAP-C14 L571 "you need to be signed by both parties"〕〔CAP-C14 L487-L505 "And it's actually an order itself. So what it is is It gets sent to the registry."〕
-- 只适用于 r.5A(2) 列明的情形（例如付款、撤诉、暂缓执行判决、撤销缺席判决、移交区院、Tomlin Order 及 liberty to apply；暂缓执行判决可附分期付款条件）。〔📄CL14 第90段〕〔📄PPT14 Slide 11〕〔LG7V L147 "terms which are scheduled to the order but which are not otherwise part of it"；LG7V L149 "the stay of enforcement of a judgment, either unconditionally or upon condition that the money due under judgment is paid by instalments"〕
-- 不适用：任何一方为亲自诉讼人（r.5A(1)）；海事、商业案件表、无行为能力人等（r.5A(4)–(5)）。〔R42 L136 "any of the parties is a litigant in person or a person under a disability"〕
-- 可因双方同意、错误、欺诈或不合情理撤销（*Ng Shui Ling v Lai Hang* [1983] 1 HKC 158，讲义写法）。〔📄CL14 第92段〕〔CAP-C14 L604-L607 "And then it can be set aside by the parties agreement."〕
+- **同意令是正式记录和解并由登记处盖印的法院命令。** 律师依 O.42 r.5A(3) 拟定文字、注明 By Consent 并由各方律师背书，再交登记处盖印；无需法官签署，但须由各方签署。〔📄CL14 第88段〕〔📄CL14 第89段〕〔CAP-C14 L571 "you need to be signed by both parties"〕〔CAP-C14 L487-L505 "And it's actually an order itself. So what it is is It gets sent to the registry."〕
+- **同意令只适用于 r.5A(2) 列明的情形。** 这些情形包括付款、撤诉、暂缓执行判决、撤销缺席判决、移交区院、Tomlin Order 及 liberty to apply；暂缓执行判决可以附分期付款条件。〔📄CL14 第90段〕〔📄PPT14 Slide 11〕〔LG7V L147 "terms which are scheduled to the order but which are not otherwise part of it"；LG7V L149 "the stay of enforcement of a judgment, either unconditionally or upon condition that the money due under judgment is paid by instalments"〕
+- **该简易程序不适用于亲自诉讼人、海事案件、商业案件表案件和无行为能力人案件。** 任何一方为亲自诉讼人时适用 r.5A(1) 的限制；海事、商业案件表、无行为能力人等案件按 r.5A(4)–(5) 处理。〔R42 L136 "any of the parties is a litigant in person or a person under a disability"〕
+- **同意令可以因双方同意、错误、欺诈或不合情理而撤销。** 该例外见 *Ng Shui Ling v Lai Hang* [1983] 1 HKC 158（讲义写法）。〔📄CL14 第92段〕〔CAP-C14 L604-L607 "And then it can be set aside by the parties agreement."〕
 
-（以上两个是旧标题锚点：其他文件链入此处；内容即 [2.2 Tomlin Order](#22-tomlin-order)。）
+
 
 ### 2.2 Tomlin Order
 
-**什么时候用。** 条款复杂、涉及未来或先后履行的义务，或双方想保密时。名称来自判例。很多人用它是因为方便。〔📄CL14 第95段〕〔CAP-C14 L621-L673 "we use a Tomlin order when we have an agreement that requires the parties to complete certain acts"〕〔CAP-C14 L913 "A lot of the times people will deal with it by way of Tomlin order because it's much easier."〕
+**条款复杂或需要保密时，通常使用 Tomlin Order。** 名称来自判例。很多人用它是因为方便。〔📄CL14 第95段〕〔CAP-C14 L621-L673 "we use a Tomlin order when we have an agreement that requires the parties to complete certain acts"〕〔CAP-C14 L913 "A lot of the times people will deal with it by way of Tomlin order because it's much easier."〕
 
-**结构：正文与附表分开。**
+**Tomlin Order 由正文和附表组成，正文只作程序命令，实质和解条款放在附表。**
 
-- 正文暂缓一切其后程序；标准措辞：“And the plaintiff and defendant having agreed to the terms set forth in the schedule hereto, it is ordered that all further proceedings in this action be stayed except for the purpose of carrying such terms into effect. Liberty to apply as to carrying such terms into effect.”〔📄CL14 第101段〕
-- 和解条款放在附表，**附表不属命令本身**（*Dashwood v Dashwood* [1927] WN 290，讲义写法；O.42 r.5A(2)(b)(iii)）。〔📄CL14 第99段〕〔R42 L111 "terms which are scheduled to the order but which are not otherwise part of it"〕〔LG7V L147 "which are not otherwise part of it"〕
-- 附表条款保密；但保密范围及第三方可否取得，要另看归档及查阅规则（见 open）。〔❓Tomlin 附表须否另行盖印或密封，库内无出处·待核，已登记文末 open 块〕〔CAP-C14 L871-L874 "So in relation to a Tomlin order. So it's kept confidential."〕
-- 要第三方承担义务，须取得其有效同意。
+- **命令正文应暂缓其后程序，并保留执行附表的申请权限。** 标准措辞为：“And the plaintiff and defendant having agreed to the terms set forth in the schedule hereto, it is ordered that all further proceedings in this action be stayed except for the purpose of carrying such terms into effect. Liberty to apply as to carrying such terms into effect.”〔📄CL14 第101段〕
+- **和解条款应放在附表，附表不属于命令本身。** 该原则见 *Dashwood v Dashwood* [1927] WN 290（讲义写法）及 O.42 r.5A(2)(b)(iii)。〔📄CL14 第99段〕〔R42 L111 "terms which are scheduled to the order but which are not otherwise part of it"〕〔LG7V L147 "which are not otherwise part of it"〕
+- **附表条款原则上保密，但具体查阅范围须另看归档及查阅规则。**〔CAP-C14 L871-L874 "So in relation to a Tomlin order. So it's kept confidential."〕
+- **需要第三方承担义务时，必须取得该第三方的有效同意。**
 
-**违约怎么办。** 守约方可在原案依 liberty to apply 申请执行附表，**无须另行起诉**；或解除暂缓，继续原诉或就违反和解另诉。附表本身是合同：申请人要指出哪项义务已届期、如何违约、请法院作哪项执行命令，不能把附表当成已有的金钱判决直接执行。〔📄CL14 第98段〕〔📄CL14 第100段〕〔CAP-C14 L691-L694 "enforce the schedule without starting a new action"〕〔CAP-C14 L736-L739 "So what liberty to apply means. It's the parties are reserving their rights to apply to"〕
+**一方违约时，守约方可以依 liberty to apply 回原案申请执行。** 或解除暂缓，继续原诉或就违反和解另诉。附表本身是合同：申请人要指出哪项义务已届期、如何违约、请法院作哪项执行命令，不能把附表当成已有的金钱判决直接执行。〔📄CL14 第98段〕〔📄CL14 第100段〕〔CAP-C14 L691-L694 "enforce the schedule without starting a new action"〕〔CAP-C14 L736-L739 "So what liberty to apply means. It's the parties are reserving their rights to apply to"〕
 
-**限制。** 双方方案常常超出诉讼争议范围，法院会拒作该命令（例：追讨贷款，以借款人转让物业给贷款人和解）。〔📄CL14 第102段〕〔📄CL14 第103段〕
+**法院不会把明显超出诉讼争议范围的和解方案作成 Tomlin Order。** 例如追讨贷款的案件以借款人转让物业给贷款人和解，便可能超出原诉争议范围。〔📄CL14 第102段〕〔📄CL14 第103段〕
 
-**考试写法。** 打算用 Tomlin Order，就要写“Tomlin Order，属 O.42 的一种同意令”；只写“consent order”或“O.42”会被认为不知道是 Tomlin。〔📄CL14 第94段〕〔CAP-C14 L3079 "you need to deal with it by way of Tomlin order, which is a type of consent order under order 42"〕
+**考试中如果采用 Tomlin Order，必须明确写出该名称和性质。** 答案应写“Tomlin Order，属 O.42 的一种同意令”；只写“consent order”或“O.42”，会被认为不知道所用的是 Tomlin。〔📄CL14 第94段〕〔CAP-C14 L3079 "you need to deal with it by way of Tomlin order, which is a type of consent order under order 42"〕
 
 > **Exam / Drafting Formulation:** "All further proceedings be stayed except for the purpose of carrying the scheduled terms into effect, with liberty to apply."
 
-导师在 SG06 把 **liberty to apply** 称为必须写入命令正文的用语：没有这几个字，一方不履行附表时须另启新诉，才能执行和解协议。导师同时说，公众查册看不到附表内容。查册范围和是否密封，本届规则材料没有写死，见文末 open；口授不升格为“附表一律密封”。〔SG6Q3 L23 "liberty to apply. That's a magic"〕〔SG6Q3 L23 "公众查册看不到附件内容"〕
+**liberty to apply 必须写入 Tomlin Order 的命令正文。** 导师在 SG06 指出，没有这几个字，一方不履行附表时须另启新诉，才能执行和解协议。导师同时说，公众查册看不到附表内容。〔SG6Q3 L23 "liberty to apply. That's a magic"〕〔SG6Q3 L23 "公众查册看不到附件内容"〕
 
 → 文书层：Tomlin Order 正文与附表（待建，由文书卡负责人处理）
 
 ### 2.3 同意传票
 
-所求命令不属 r.5A(2) 时，双方可联名发同意传票，请法院按其条款作命令；法院（通常是聆案官）可照准、提出要求，或拒绝而要求出席聆讯。例：双方同意被告受永久禁制令约束，原告不想用 Tomlin、想要正式盖印的命令。实务上已排定聆讯、要撤销聆讯日期时，不能用同意令，须用同意传票；不属 r.5A 而用了同意令，会被要求重做。〔📄CL14 第105段〕〔📄CL14 第106段〕〔📄CL14 第107段〕〔CAP-C14 L805-L842 "So a consent summons is a joint application to the court to to invite it to make an"〕〔CAP-C14 L958-L988 "to vacate a hearing, we can't do that by way of consent order"〕
+**所求命令不属于 r.5A(2) 时，双方应使用同意传票。** 双方可联名发同意传票，请法院按其条款作命令；法院（通常是聆案官）可照准、提出要求，或拒绝而要求出席聆讯。例：双方同意被告受永久禁制令约束，原告不想用 Tomlin、想要正式盖印的命令。实务上已排定聆讯、要撤销聆讯日期时，不能用同意令，须用同意传票；不属 r.5A 而用了同意令，会被要求重做。〔📄CL14 第105段〕〔📄CL14 第106段〕〔📄CL14 第107段〕〔CAP-C14 L805-L842 "So a consent summons is a joint application to the court to to invite it to make an"〕〔CAP-C14 L958-L988 "to vacate a hearing, we can't do that by way of consent order"〕
 
 → 文书层：同意令与同意传票（待建，由文书卡负责人处理）
 
@@ -263,13 +263,13 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 | 想要真正的命令（如永久禁制令）而不属 r.5A | 同意传票 | 由法院按条款作命令 |
 | 不需法院命令 | O.21 撤回或终止（[3 O.21](#3-o21撤回与终止诉讼)） | 简单结束诉讼 |
 
-讲师答案要点：简单的限期付款用同意令，复杂的用 Tomlin；经调解达成的方案往往较有创意，多半要用 Tomlin。〔CAP-C14 L3553 "if simple is just payment of money within a certain time, then we can deal with it by way of consent order"〕〔CAP-C14 L3505 "this can also be done via mediation"〕
+**简单的限期付款可用同意令，复杂或有创意的和解通常用 Tomlin Order。** 经调解达成的方案往往较有创意，多半要用 Tomlin。〔CAP-C14 L3553 "if simple is just payment of money within a certain time, then we can deal with it by way of consent order"〕〔CAP-C14 L3505 "this can also be done via mediation"〕
 
 ## 3. O.21：撤回与终止诉讼
 
-和解不需要法院作大量命令时，原告也可以简单撤回或终止诉讼。〔📄CL14 第111段〕
+**和解不需要法院作大量命令时，原告也可以撤回或终止诉讼。** 〔📄CL14 第111段〕
 
-**无需许可的情形。**
+**部分撤回或终止可以在指定期限内不经许可完成。**
 
 | 情形 | 期限 | 规则 |
 |---|---|---|
@@ -279,15 +279,15 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 | 原诉传票案 | 被告依 O.28 r.1A(2) 存档誓章证据后 14 日内（rr.2(3A)–(3B)） | 〔R21 L31 "the defendant’s affidavit evidence filed pursuant"〕 |
 | 各方同意 | 审讯前向登记处交全体签署的同意书（r.2(4)） | 〔📄CL14 第117段〕 |
 
-讲义、PPT 和讲师口述都说“抗辩书**存档**（filing）后 14 日”，规则定本是“送达”（service）；本卡按规则写，说法差异登记在 open。有多名被告时，原则上以最后一份抗辩书计；有人未答辩而其期限较迟，按 r.2(3) 核较迟期限。〔📄CL14 第114段〕〔CAP-C14 L1012 "it is within 14 days after the filing of the defense"〕〔CAP-C14 L1009-L1015 "So if you want to discontinue or withdraw a claim without leave of the court."〕
+**不经许可撤回或终止的期限，由抗辩书送达后起算十四日。** 有多名被告时，原则上以最后一份抗辩书计；有人未答辩而其期限较迟，按 O.21 r.2(3) 核较迟期限。〔R21 L20 "within 14 days after service of the defence"〕〔CAP-C14 L1009-L1015 "So if you have multiple defendants you would look at the latest defense"〕
 
-**须许可的情形。** 不属 r.2 时，依 r.3 以传票（或 O.25 r.7 通知）申请许可，法院会一并考虑讼费，可就讼费或再诉附条件。已获中期付款的一方要撤诉、撤反申索或撤某项申索，须依 r.2(2A) 取得其他各方同意或法院许可；撤回已发出的传票须依 r.6 取得许可。〔📄CL14 第119段〕〔R21 L53 "may not withdraw it without the leave"〕
+**超过指定期限或存在法定例外时，撤回或终止必须取得法院许可。** 不属 r.2 时，依 r.3 以传票（或 O.25 r.7 通知）申请许可，法院会一并考虑讼费，可就讼费或再诉附条件。已获中期付款的一方要撤诉、撤反申索或撤某项申索，须依 r.2(2A) 取得其他各方同意或法院许可；撤回已发出的传票须依 r.6 取得许可。〔📄CL14 第119段〕〔R21 L53 "may not withdraw it without the leave"〕
 
-**讼费。** 一般规则：终止者付讼费（*Ta Tung China & Arts v Fontana Restaurant* [1999] 1 HKLRD 404，讲义写法）；例外情况可偏离（*Townmens Investment v Wider River*，HCA 538/2009，讲义写法），法院可收证据，但不应为讼费另开审讯。〔📄CL14 第120段〕〔📄CL14 第121段〕
+**撤回或终止诉讼的一方通常须支付对方讼费。** 一般规则：终止者付讼费（*Ta Tung China & Arts v Fontana Restaurant* [1999] 1 HKLRD 404，讲义写法）；例外情况可偏离（*Townmens Investment v Wider River*，HCA 538/2009，讲义写法），法院可收证据，但不应为讼费另开审讯。〔📄CL14 第120段〕〔📄CL14 第121段〕
 
-**再诉。** 终止或撤回本身不构成就同一或实质相同诉因再诉的抗辩，但法院给许可时可附条件（r.4）；撤诉一方未付前案讼费又再诉同一诉因，法院可应申请暂缓后案直至付清（r.5）——r.5 不是自动赔付全部抗辩讼费的义务。实务上终止与撤回差别不大。〔📄CL14 第123段〕〔R21 L39 "the bringing of a subsequent action"〕〔R21 L48 "stayed until those costs are paid"〕〔CAP-C14 L1018-L1039 "So this is just a summary of order 21 so you can read it yourself for defense, for"〕
+**原告就同一事项再次起诉时，法院可以因前案讼费未付而暂缓新案。** 终止或撤回本身不构成就同一或实质相同诉因再诉的抗辩，但法院给许可时可附条件（r.4）；撤诉一方未付前案讼费又再诉同一诉因，法院可应申请暂缓后案直至付清（r.5）——r.5 不是自动赔付全部抗辩讼费的义务。实务上终止与撤回差别不大。〔📄CL14 第123段〕〔R21 L39 "the bringing of a subsequent action"〕〔R21 L48 "stayed until those costs are paid"〕〔CAP-C14 L1018-L1039 "So this is just a summary of order 21 so you can read it yourself for defense, for"〕
 
-**多名被告。** 原告与 D1 和解后不再有兴趣告 D2、D3，可对他们终止诉讼；没有协议时，法院决定讼费，可考虑 Sanderson 或 Bullock 命令，或由原告承担。〔📄CL14 第125段〕〔📄CL14 第126段〕
+**只撤回对部分被告的申索时，其余程序通常仍可继续。** 原告与 D1 和解后不再有兴趣告 D2、D3，可对他们终止诉讼；没有协议时，法院决定讼费，可考虑 Sanderson 或 Bullock 命令，或由原告承担。〔📄CL14 第125段〕〔📄CL14 第126段〕
 
 <!-- BEGIN:answer-block I7 -->
 **答题块 I7｜撤诉与重诉**（本卡 3. O.21；考试时在 EX01-K 同号子题下抄写）
@@ -351,26 +351,26 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 
 ### 4.1 用途
 
-- 争取在审讯前和解；即使不成，也能管理讼费风险；不损害己方在案中的正式立场。〔📄CL14 第130段〕〔📄CL14 第131段〕〔📄CL14 第132段〕
-- 可含金钱、非金钱条款或两者（例：限制性契约案，原告只要求被告受 12 个月而非诉状所求 24 个月的竞业限制）。〔📄CL14 第133段〕
-- 可只针对部分申索或某个争点（r.2(1)），可计及反申索或抵销（r.2(2)）。〔R22 L30 "may take into account any counterclaim or set-off"〕
-- 也适用于中间申请（*MGA Entertainment v Toys & Trends*；*Montrio v Tse Ping Shun David*；*Sino Trifone v Fond Express Logistics*，讲义写法）。例：被告申请 $1m 讼费保证，原告以 sanctioned payment 付 $400,000 入庭；法院判的保证少于 $400,000 或驳回申请，被告就面对 O.22 后果。但不能把讼费保证款当作付给原告的和解款。〔📄CL14 第135段〕〔📄CL14 第137段〕〔CAP-C14 L1183-L1209 "So order 22 regime can apply to settling or managing costs exposure for interlocutory"〕
-- 诉讼开始前不能作 O.22 要约。
+- **O.22 的主要用途是在审讯前促成和解，并管理和解不成时的讼费风险。** 即使和解不成，要约或付款仍会影响其后讼费；作出要约或付款不损害己方在案中的正式立场。〔📄CL14 第130段〕〔📄CL14 第131段〕〔📄CL14 第132段〕
+- **O.22 要约可以包含金钱条款、非金钱条款或两者。** 例如在限制性契约案中，原告可以只要求被告接受十二个月竞业限制，而不是诉状所求的二十四个月。〔📄CL14 第133段〕
+- **O.22 要约可以只针对部分申索或个别争点。** 该类要约可以只针对部分申索或某个争点（r.2(1)），也可以计及反申索或抵销（r.2(2)）。〔R22 L30 "may take into account any counterclaim or set-off"〕
+- **O.22 机制也可以适用于中间申请。** 讲义列举 *MGA Entertainment v Toys & Trends*、*Montrio v Tse Ping Shun David*、*Sino Trifone v Fond Express Logistics*。例如被告申请 1,000,000 元讼费保证，原告以 sanctioned payment 付 400,000 元入庭；法院判的保证少于 400,000 元或驳回申请时，被告便面对 O.22 后果，但不能把讼费保证款当作付给原告的和解款。〔📄CL14 第135段〕〔📄CL14 第137段〕〔CAP-C14 L1183-L1209 "So order 22 regime can apply to settling or managing costs exposure for interlocutory"〕
+- **诉讼开始前不能作出 O.22 要约。**
 
 ### 4.2 谁用什么
 
 | 作要约者 | 提议内容 | 工具 | 规则 |
 |---|---|---|---|
-| 原告 | 不论金钱与否 | 只能 sanctioned offer | r.4〔📄CL14 第153段〕 |
-| 被告 | 非金钱 | sanctioned offer | r.3(1)〔📄CL14 第157段〕 |
-| 被告 | 金钱 | sanctioned payment（须把等额款项付入法院；只发信不算 O.22 要约） | r.3(2)〔R22 L41 "the offer must be made by way of a sanctioned payment"〕〔📄CL14 第158段〕 |
-| 被告 | 金钱＋非金钱 | 一份 sanctioned offer 列全部条款，另把金钱部分付入法院 | r.3(1)〔📄CL14 第160段〕 |
+| 原告 | 不论申索是否金钱 | 原告只能作 sanctioned offer | O.22 r.4〔📄CL14 第153段〕 |
+| 被告 | 非金钱申索 | 被告应作 sanctioned offer | O.22 r.3(1)〔📄CL14 第157段〕 |
+| 被告 | 金钱申索 | 被告必须把等额款项付入法院；只发信不算 O.22 要约 | O.22 r.3(2)〔R22 L41 "the offer must be made by way of a sanctioned payment"〕〔📄CL14 第158段〕 |
+| 被告 | 金钱＋非金钱申索 | 被告应以一份 sanctioned offer 列明全部条款，并另把金钱部分付入法院 | O.22 r.3(1)〔📄CL14 第160段〕 |
 
-反申索按该申索中的原告、被告身份套用同样规则。
+**反申索按该申索中的原告、被告身份套用同样规则。**
 
-**严格要件。** 不按 O.22 作出的要约没有 O.22 的后果，除非法院另有命令（r.2(4)）。〔R22 L34 "unless the Court so orders."〕〔📄CL14 第143段〕
+**不按 O.22 作出的要约通常不产生 O.22 的法定后果。** 除非法院另有命令（r.2(4)）。〔R22 L34 "unless the Court so orders."〕〔📄CL14 第143段〕
 
-被告就金钱申索只写 sanctioned offer、不把等额款项付入法院的，导师在 SG10 称为程序上无效：不产生 O.22 列明的后果，即使要约金额高于后来的判决也一样。〔SG10Q4 L18 "the offer must be made by way of sanctioned payment"〕〔SG10Q4 L18 "procedurally invalid. Doesn't have any of the consequences set out in Order 22"〕
+**被告就金钱申索只发信而不付款入庭的，该要约不产生 O.22 后果。** 导师在 SG10 称这种要约程序上无效：即使要约金额高于后来的判决，也不产生 O.22 列明的后果。〔SG10Q4 L18 "the offer must be made by way of sanctioned payment"〕〔SG10Q4 L18 "procedurally invalid. Doesn't have any of the consequences set out in Order 22"〕
 
 <!-- BEGIN:answer-block I2 -->
 **答题块 I2｜正式要约与付款**（本卡 4.2 谁用什么；考试时在 EX01-K 同号子题下抄写）
@@ -387,6 +387,16 @@ Obtain all parties’ signed consent before trial or apply under r.3 for leave o
 - 保密：判决前不得向法院披露，上诉时上诉庭裁决前也不得披露（抄 I2-8）；会影响中间申请判断的，也不让审理该申请的法官知道（抄 I2-13）
 - 金额很小的付款 → 不因为金额小本身就属不合理（抄 I2-7）
 - 对方接受或拒绝以后看 I3、I4、I5
+
+**程序步骤框架**（「怎样提出报价才有讼费保障」题按步编号写）
+
+【被告纯金钱方案】
+
+> (1) Pay the sum of HK$[金额] into court — a mere letter, even marked without prejudice save as to costs, does not attract O.22 protection. (2) Serve a Notice of Sanctioned Payment (Form 23) stating the amount, whether it covers the whole or part of the claim, the treatment of interest and of any earlier payments. (3) The payment takes effect on service of the notice, not the date of payment in. (4) Do not disclose the payment to the court before judgment. <small style="opacity: 0.55">〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
+
+【被告非金钱或混合方案／原告提议】
+
+> Make a sanctioned offer in writing setting out all terms, stating whether it relates to the whole or part of the claim; any monetary element must be paid into court. The same secrecy rule applies until judgment (and, on appeal, until the appeal is decided). <small style="opacity: 0.55">〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
 
 **题面信号**：一方想以正式要约或付款入法院和解：被告拟付款，或提出非金钱方案（如提供服务、交付货物）；或原告愿意打折作出要约。
 
@@ -457,29 +467,29 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 | 送达对象 | 受要约人；受法援时另送法援署署长（r.6） | 原告；受法援时另送法援署署长（r.9） |
 | 出处 | 〔📄CL14 第162段〕〔📄CL14 第165段〕 | 〔📄CL14 第168段〕〔R22 L161 "A sanctioned payment is made when a sanctioned payment notice is served"〕〔R22 L111 "other than as security for costs"〕 |
 
-作出日期很重要，因为 28 日从这天起算；付入法院的金额原告看不到，靠通知知道。何时作出见 r.12：要约以送达受要约人之日，付款以通知送达原告之日。〔CAP-C14 L1558 "The plaintiff does not does not see it."〕〔R22 L161 "A sanctioned payment is made when a sanctioned payment notice is served"〕
+**要约或付款的作出日期决定二十八日接受期从何时起算。** 按 O.22 r.12，要约以送达受要约人之日视为作出，付款以付款通知送达原告之日视为作出；原告看不到付入法院的款项，只能依靠付款通知知悉金额。〔CAP-C14 L1558 "The plaintiff does not does not see it."〕〔R22 L161 "A sanctioned payment is made when a sanctioned payment notice is served"〕
 
 **名义金额的付款也有效。**
 
 > [!example] 判例：*CEP Ltd v Wuxi Jiacheng Solar Energy Technology Co Ltd* [2014] 4 HKLRD 44（CFI）
-> **事实**：被告于 2012-10-18 付款入庭约 HK$1,105（相当 €100），原告 28 日内没有接受，审讯后全败。被告申请此后的讼费按 indemnity 计并取得加强利息；原告辩称付款只是“名义要约”，不合理。
-> **裁判**：原告付被告 70% 的诉讼讼费——至 2012-11-15 按 party-and-party，其后按 indemnity，并计加强利息。
-> **理由**：名义金额本身不不合理：付款明显是为保障被告讼费地位、迫使原告实际地审视申索；原告若接受，便自动取得至该阶段的讼费，不能说不是真诚要约。要求付款必须“实质”才触发 r.23，是规则所无、且违反规则目的的附加条件；认为自己案情很强的被告，不应因不愿付大额而失去保障。
+> **案情是，** 被告于 2012-10-18 付款入庭约 HK$1,105（相当 €100），原告 28 日内没有接受，审讯后全败。被告申请此后的讼费按 indemnity 计并取得加强利息；原告辩称付款只是“名义要约”，不合理。
+> **法院裁定，** 原告付被告 70% 的诉讼讼费——至 2012-11-15 按 party-and-party，其后按 indemnity，并计加强利息。
+> **法院的理由是，** 名义金额本身不不合理：付款明显是为保障被告讼费地位、迫使原告实际地审视申索；原告若接受，便自动取得至该阶段的讼费，不能说不是真诚要约。要求付款必须“实质”才触发 r.23，是规则所无、且违反规则目的的附加条件；认为自己案情很强的被告，不应因不愿付大额而失去保障。
 > 只扣 30% 的原因：被告虽然赢了，却不合理、不必要地争议多项有同期文件可证的事实（O.62 r.5 的行为考量，CO17）。
-> **支撑的原理**：O.22 保护的是对案情判断正确的一方，而不是出价高的一方；但触发 O.22 后果，不排除法院按双方行为调整讼费比例。〔CV14-CEP L13 "名义金额的付款本身并不不合理"〕〔📄CL14 第174段〕
+> **这一判决说明的规则是，** O.22 保护的是对案情判断正确的一方，而不是出价高的一方；但触发 O.22 后果，不排除法院按双方行为调整讼费比例。〔CV14-CEP L13 "名义金额的付款本身并不不合理"〕〔📄CL14 第174段〕
 
 **讼费条款与 O.22 不相容。**
 
 > [!example] 判例：*Choi Tak Man v Chan Yuk Lan, Didi* [2017] 5 HKLRD 619（CFI）
-> **事实**：原告主张逆权管有，被告（刚买入该地的业主）反申索侵入。原告存档“Notice of Sanctioned Offer”：接受判原告胜诉、驳回反申索，作为全面和解，“with no order as to costs”。原告审讯全胜后，以该要约申请 indemnity 讼费。
-> **裁判**：该要约不是 sanctioned offer；作为 Calderbank 考虑后，也不判 indemnity 讼费。
-> **理由**：采 *Wong Yim Man Anthea v Wong Ho Ming Felix*：O.22 要约被接受后，r.20／r.21 的讼费后果自动随之；附讼费条款会阻止法定后果发生，所以与 O.22 机制不相容；原告的要约同理；受要约人放弃讼费而接受，也不能事后把它变成 sanctioned offer。不属 O.22 要约，仍可依 O.62 r.5(1)(d) 作 Calderbank 考虑；但被告刚买地、要求原告严格证明并无不妥，不判 indemnity。
-> **支撑的原理**：O.22 的讼费后果是法定的，当事人不能用要约条款改写。所以“drop hands”（各自承担讼费）要约只能以 Calderbank 作出。〔CV14-CTM L13 "附讼费条款的要约与 O.22 机制不相容"〕〔📄PPT14 Slide 40〕〔CAP-C14 L2956 "cannot be made via sanctioned payment or offer"〕
+> **案情是，** 原告主张逆权管有，被告（刚买入该地的业主）反申索侵入。原告存档“Notice of Sanctioned Offer”：接受判原告胜诉、驳回反申索，作为全面和解，“with no order as to costs”。原告审讯全胜后，以该要约申请 indemnity 讼费。
+> **法院裁定，** 该要约不是 sanctioned offer；作为 Calderbank 考虑后，也不判 indemnity 讼费。
+> **法院的理由是，** 采 *Wong Yim Man Anthea v Wong Ho Ming Felix*：O.22 要约被接受后，r.20／r.21 的讼费后果自动随之；附讼费条款会阻止法定后果发生，所以与 O.22 机制不相容；原告的要约同理；受要约人放弃讼费而接受，也不能事后把它变成 sanctioned offer。不属 O.22 要约，仍可依 O.62 r.5(1)(d) 作 Calderbank 考虑；但被告刚买地、要求原告严格证明并无不妥，不判 indemnity。
+> **这一判决说明的规则是，** O.22 的讼费后果是法定的，当事人不能用要约条款改写。所以“drop hands”（各自承担讼费）要约只能以 Calderbank 作出。〔CV14-CTM L13 "附讼费条款的要约与 O.22 机制不相容"〕〔📄PPT14 Slide 40〕〔CAP-C14 L2956 "cannot be made via sanctioned payment or offer"〕
 
 ### 4.4 澄清与利息
 
-- 受要约人可要求要约人分项说明（r.14）；要约人应 7 日内回复，否则受要约人可申请法院命令澄清；法院批令时会指定要约视为作出之日，请求本身不会自动重置 28 日。〔📄CL14 第185段〕〔R22 L182 "within 7 days of a sanctioned offer or a sanctioned payment being made"〕〔CAP-C14 L1801-L1855 "that breakdown is actually very useful for you at trial"〕
-- 要约或付款视为包含计至作出后 28 日（即不经许可可接受的最后一日）的利息，除非另有说明（r.26）；评估是否足够时**必须把利息算进去**。〔📄CL14 第187段〕〔📄CL14 第193段〕〔R22 L399 "inclusive of all interest until the last date"〕
+- **受要约人可以依 O.22 r.14 要求要约人分项说明要约或付款。** 要约人应在七日内回复；不回复时，受要约人可以申请法院命令澄清。法院批令时会指定要约视为作出之日，请求本身不会自动重置二十八日接受期。〔📄CL14 第185段〕〔R22 L182 "within 7 days of a sanctioned offer or a sanctioned payment being made"〕〔CAP-C14 L1801-L1855 "that breakdown is actually very useful for you at trial"〕
+- **要约或付款原则上视为包含计至最后可接受日的利息。** 该最后一日是作出后第二十八日，除非文件另有说明（O.22 r.26）；评估是否足够时必须把利息计算在内。〔📄CL14 第187段〕〔📄CL14 第193段〕〔R22 L399 "inclusive of all interest until the last date"〕
 
 ## 5. 接受、撤回与 28 日时钟
 
@@ -487,39 +497,39 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 
 | 情形 | 规则 | 出处 |
 |---|---|---|
-| 审讯前不少于 28 日作出 | 作出后 28 日内非经许可不得撤回或减额（r.7(1)、r.10(1)） | 〔📄CL14 第179段〕 |
-| 同上，28 日后 | 可**书面**通知撤回；撤回后不再有 O.22 效力 | 〔📄CL14 第181段〕〔R22 L94 "If a sanctioned offer is withdrawn"〕 |
-| 审讯前不足 28 日作出的要约 | 非经许可完全不得撤回（r.7(2)）；付款没有对应条文 | 〔📄CL14 第182段〕 |
-| 有撤回或减额申请待决 | 非经许可不得接受 | 〔📄CL14 第183段〕 |
+| 在审讯前不少于二十八日作出 | 要约或付款作出后二十八日内，非要经法院许可不得撤回或减额（O.22 r.7(1)、r.10(1)） | 〔📄CL14 第179段〕 |
+| 同上，二十八日后 | 要约人可以书面通知撤回；撤回后，该要约不再具有 O.22 效力 | 〔📄CL14 第181段〕〔R22 L94 "If a sanctioned offer is withdrawn"〕 |
+| 在审讯前不足二十八日作出的要约 | 非要经法院许可不得撤回（O.22 r.7(2)）；付款没有对应条文 | 〔📄CL14 第182段〕 |
+| 有撤回或减额申请待决 | 非要经法院许可不得接受该要约或付款 | 〔📄CL14 第183段〕 |
 
-许可撤回时，法院看情况有无改变，以致让受要约人得益不公平（*Flynn v Scougall* [2004] 1 WLR 3069，讲义写法）。〔📄CL14 第180段〕〔CAP-C14 L1756-L1798 "Unless it's withdrawn. Right. So this is in relation to withdrawing or or diminishing"〕考试时题目没写要约已撤回，就假设仍然有效。〔CAP-C14 L2161-L2188 "if in an exam paper we do not write that an offer has been withdrawn, just assume it's all still there"〕
+**法院许可撤回时，主要审查情况是否已改变到令受要约人得益不公平。** 具体测试是情况有无改变到令受要约人得益不公平（*Flynn v Scougall* [2004] 1 WLR 3069，讲义写法）。〔📄CL14 第180段〕〔CAP-C14 L1756-L1798 "Unless it's withdrawn. Right. So this is in relation to withdrawing or or diminishing"〕考试时题目没写要约已撤回，就假设仍然有效。〔CAP-C14 L2161-L2188 "if in an exam paper we do not write that an offer has been withdrawn, just assume it's all still there"〕
 
 > [!example] 判例：*Rai Rana Magar Pabitra v Pacific Construction (HK) Co Ltd* [2011] 3 HKLRD 469（CFI，Bharwaney J）
-> **事实**：工人在深港西部通道工地被运载预制件的机器致死，遗属起诉三被告。2009-11-18 原告作责任方面的 sanctioned offer：责任各半。被告不回应，半年后才拒绝并提出 70% 共同疏忽。原告方其后三次口头告知不再愿意按 50/50 和解（取得大律师意见后）。审讯前夕（2011-02-01）被告来函接受该要约，申请许可逾期接受。
-> **裁判**：拒绝许可。
-> **理由**：O.22 纯属程序性，不受合约法影响，故曾作反要约不妨碍日后申请接受。r.7(1) 隐含 28 日后可撤回，但撤回须以书面送达才生效；**口头表示不再愿意和解，不是有效撤回**——鉴于未胜过要约的严重后果，审讯时是否有存续的要约必须确定。其后作出较高的第二、第三份要约，**不会撤回**较早仍存续的要约。许可逾期接受：裁量广泛，主要看情况是否改变到令受要约人得益为不公平；重大影响双方强弱的新证据可以是理由；在审讯前夕申请、对方又有充分理由反对时，法院较不倾向给予许可。本案原告受法援，作要约时未有大律师意见，其后的评估属重大改变。
-> **支撑的原理**：O.22 要靠确定性运作：要约在不在、什么时候在，必须有书面记录可查。〔CV14-RR L14 "口头表示不再愿意按要约和解，不构成有效撤回"〕〔CV14-RR L15 "其后提出第二、第三份较高的要约，并不撤回较早未被接受、仍然存续的要约"〕
+> **案情是，** 工人在深港西部通道工地被运载预制件的机器致死，遗属起诉三被告。2009-11-18 原告作责任方面的 sanctioned offer：责任各半。被告不回应，半年后才拒绝并提出 70% 共同疏忽。原告方其后三次口头告知不再愿意按 50/50 和解（取得大律师意见后）。审讯前夕（2011-02-01）被告来函接受该要约，申请许可逾期接受。
+> **法院裁定，** 拒绝许可。
+> **法院的理由是，** O.22 纯属程序性，不受合约法影响，故曾作反要约不妨碍日后申请接受。r.7(1) 隐含 28 日后可撤回，但撤回须以书面送达才生效；**口头表示不再愿意和解，不是有效撤回**——鉴于未胜过要约的严重后果，审讯时是否有存续的要约必须确定。其后作出较高的第二、第三份要约，**不会撤回**较早仍存续的要约。许可逾期接受：裁量广泛，主要看情况是否改变到令受要约人得益为不公平；重大影响双方强弱的新证据可以是理由；在审讯前夕申请、对方又有充分理由反对时，法院较不倾向给予许可。本案原告受法援，作要约时未有大律师意见，其后的评估属重大改变。
+> **这一判决说明的规则是，** O.22 要靠确定性运作：要约在不在、什么时候在，必须有书面记录可查。〔CV14-RR L14 "口头表示不再愿意按要约和解，不构成有效撤回"〕〔CV14-RR L15 "其后提出第二、第三份较高的要约，并不撤回较早未被接受、仍然存续的要约"〕
 
 ### 5.2 接受的时钟
 
-28 日不是硬期限，期限后仍可能接受，只是条件不同。〔CAP-C14 L1945 "So this is not a hard deadline where you can't accept afterwards."〕
+**二十八日不是绝对期限，期限届满后仍可能接受，只是条件不同。**〔CAP-C14 L1945 "So this is not a hard deadline where you can't accept afterwards."〕
 
 | 要约作出时间 | 接受时间 | 需否许可 | 出处 |
 |---|---|---|---|
-| 审讯前不少于 28 日 | 作出后 28 日内 | 不需（rr.15(1)、16(1)） | 〔📄CL14 第205段〕〔R22 L193 "files with the Court and serves on the defendant"〕 |
-| 同上 | 28 日后，双方同意讼费 | 不需 | 〔📄CL14 第207段〕〔R22 L201 "if the parties agree on the liability for costs"〕 |
-| 同上 | 28 日后，讼费谈不拢 | 须许可 | 〔📄CL14 第209段〕〔R22 L250 "may be accepted only with the leave of the Court"〕 |
-| 审讯前不足 28 日 | 双方同意讼费 | 不需（rr.15(2)、16(2)） | 〔📄CL14 第217段〕 |
-| 同上 | 否则 | 须许可 | 〔📄CL14 第221段〕 |
+| 在审讯前不少于二十八日作出 | 在作出后二十八日内接受 | 不需许可（O.22 rr.15(1)、16(1)） | 〔📄CL14 第205段〕〔R22 L193 "files with the Court and serves on the defendant"〕 |
+| 同上 | 在二十八日后接受，且双方同意讼费承担 | 不需许可 | 〔📄CL14 第207段〕〔R22 L201 "if the parties agree on the liability for costs"〕 |
+| 同上 | 在二十八日后接受，但双方不能同意讼费承担 | 须取得法院许可 | 〔📄CL14 第209段〕〔R22 L250 "may be accepted only with the leave of the Court"〕 |
+| 在审讯前不足二十八日作出 | 双方同意讼费承担 | 不需许可（O.22 rr.15(2)、16(2)） | 〔📄CL14 第217段〕 |
+| 同上 | 双方不能同意讼费承担 | 须取得法院许可 | 〔📄CL14 第221段〕 |
 
-许可的依据（*ICICI Bank v Daimart*，讲义写法；*Rai Rana*）：裁量不受限制但须司法地行使；主要准则是情况是否改变到令受要约人得益不公平（例如新证据彻底扭转案情）；迟延、当事人行为、第三方利益亦相关；最终为当事人伸张公义。〔📄CL14 第211段〕〔📄CL14 第212段〕〔CV14-RR L16 "主要准则：情况是否改变到令受要约人得益为不公平"〕
+**法院决定是否许可接受时，主要看情况是否已改变到令受要约人得益不公平。** 许可依据见 *ICICI Bank v Daimart*（讲义写法）及 *Rai Rana*：裁量不受限制但须司法地行使；主要准则是上述不公平测试（例如新证据彻底扭转案情）；迟延、当事人行为、第三方利益亦相关；最终为当事人伸张公义。〔📄CL14 第211段〕〔📄CL14 第212段〕〔CV14-RR L16 "主要准则：情况是否改变到令受要约人得益为不公平"〕
 
-另有约束：部分被告作出的要约（r.18）、受保护当事人等须法院批准的情形（r.19、O.80 r.10）。2024-07 往届讲评：未成年人的和解若未约定按 common fund basis 评税，沉默视为 party-and-party，法院拒绝批准。〔📄PP24JRV Slide 26·往届仅参考〕
+**部分被告作出的要约和受保护当事人的和解，另受法院批准规则约束。** 具体而言，部分被告作出的要约（r.18）、受保护当事人等须法院批准的情形（r.19、O.80 r.10）。2024-07 往届讲评：未成年人的和解若未约定按 common fund basis 评税，沉默视为 party-and-party，法院拒绝批准。〔📄PP24JRV Slide 26·往届仅参考〕
 
 ### 5.3 接受方式
 
-- 要约：没有特定格式，书面通知要约人接受即可。〔📄CL14 第232段〕
-- 付款：存档 Form 24 接受通知；之后以 Form 25 申请付款出庭。考试有出过。〔📄CL14 第233段〕〔📄CL14 第235段〕〔CAP-C14 L2221 "you also need to file a notice of acceptance"〕
+- **接受要约没有特定格式。** 受要约人以书面通知要约人接受即可。〔📄CL14 第232段〕
+- **接受付款必须存档 Form 24 接受通知。** 其后原告以 Form 25 申请取出付款。考试曾考这一步。〔📄CL14 第233段〕〔📄CL14 第235段〕〔CAP-C14 L2221 "you also need to file a notice of acceptance"〕
 
 → 文书层：Sanctioned Payment 的 Form 23、Form 24 与 Form 25（待建，由文书卡负责人处理）
 
@@ -527,44 +537,44 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 
 | 情形 | 后果 | 出处 |
 |---|---|---|
-| 原告不经许可接受被告的要约或付款（r.20） | 被告按要约和解；原告取得至送达接受通知日的讼费，除非法院另有命令；诉讼暂缓（以履行要约为限） | 〔R22 L270 "up to the date of serving notice of acceptance"〕〔CAP-C14 L2248-L2267 "entitled to his cost of the proceedings up to the date of the serving of the notice of acceptance"〕 |
-| 被告接受原告的要约（r.21） | 被告按要约和解、付原告至接受日讼费、诉讼暂缓 | 〔📄CL14 第252段〕 |
-| 只接受部分或某争点（r.22） | 相应部分暂缓，其余照常推进；没有讼费协议，依 r.22(3) 请法院决定 | 〔R22 L296 "the claim is stayed as to that part or issue"〕 |
-| 须许可的逾期接受（r.15(3)、r.16(3)） | 法院作讼费命令，测试同 r.23（见下） | 〔📄CL14 第223段〕 |
+| 原告不经许可接受被告的要约或付款（O.22 r.20） | 被告按要约和解；原告取得至送达接受通知日的讼费，除非法院另有命令；诉讼在履行要约所需的范围内暂缓 | 〔R22 L270 "up to the date of serving notice of acceptance"〕〔CAP-C14 L2248-L2267 "entitled to his cost of the proceedings up to the date of the serving of the notice of acceptance"〕 |
+| 被告接受原告的要约（O.22 r.21） | 被告按要约和解，支付原告至接受日的讼费，诉讼相应暂缓 | 〔📄CL14 第252段〕 |
+| 只接受部分申索或个别争点（O.22 r.22） | 被接受的部分暂缓，其余部分照常推进；没有讼费协议时，依 r.22(3) 请法院决定 | 〔R22 L296 "the claim is stayed as to that part or issue"〕 |
+| 须许可的逾期接受（O.22 r.15(3)、r.16(3)） | 法院就讼费作命令，测试方法比照 r.23 | 〔📄CL14 第223段〕 |
 
-**推论：不愿付对方讼费，就不能用 O.22。** 被告作要约等于预先接受要付原告至接受日的讼费；被告不愿付原告讼费，就不应接受原告的要约。〔📄CL14 第249段〕〔📄CL14 第254段〕
+**不愿在对方接受时支付对方讼费的一方，不能使用 O.22。** 被告作要约等于预先接受要付原告至接受日的讼费；被告不愿付原告讼费，就不应接受原告的要约。〔📄CL14 第249段〕〔📄CL14 第254段〕
 
-**高院尺度是默认。** 高院案件接受付款后，讼费默认按高院尺度评税，即使和解额低于区院管辖上限。被告想争区院尺度，须按 *Etratech* 预先警告并证明例外情况。〔📄CL14 第241段〕〔CAP-C14 L2296-L2317 "taxed in the High Court scale by default, even if the settlement is less than 3 million"〕
+**高院案件接受付款后，讼费原则上按高院尺度评税。** 即使和解额低于区院管辖上限。被告想争区院尺度，须按 *Etratech* 预先警告并证明例外情况。〔📄CL14 第241段〕〔CAP-C14 L2296-L2317 "taxed in the High Court scale by default, even if the settlement is less than 3 million"〕
 
 > [!example] 判例：*Oriental Daily Publisher Ltd v Ming Pao Holdings Ltd* [2011] 3 HKLRD 425（CA）
-> **事实**：诽谤案，上诉庭把赔偿从约 $1.8m 减至合共 $200,000，均在当时区院管辖范围内；被告主张原审讼费应按区院尺度。
-> **裁判**：上诉讼费改为被告得 60%；原审讼费仍按高院尺度（法院不干预原审讼费命令）。
-> **理由**：旧 s.44A(6) DCO 下，属区院管辖的申索在高院提起，默认按区院尺度；**现行 s.52D HCO 下，须有原讼法庭或上诉庭的具体命令，才按区院尺度评税**。测试：原告发令状时是否有合理前景取得超过区院上限的金额。
-> **支撑的原理**：尺度的默认值由法例定，偏离要有命令。注意本案不是 O.22 案件；讲义把它用于接受付款的情境，是经 *Wong Chim Hing v Discovery Bay Transit Services* 把 s.52D 的默认规则延伸过来。〔CV14-OD L13 "须有原讼法庭或上诉庭的具体命令，才按区院尺度评税"〕〔CV14-OD L18 "本案不是 sanctioned payment 案件"〕
+> **案情是，** 诽谤案，上诉庭把赔偿从约 $1.8m 减至合共 $200,000，均在当时区院管辖范围内；被告主张原审讼费应按区院尺度。
+> **法院裁定，** 上诉讼费改为被告得 60%；原审讼费仍按高院尺度（法院不干预原审讼费命令）。
+> **法院的理由是，** 旧 s.44A(6) DCO 下，属区院管辖的申索在高院提起，默认按区院尺度；**现行 s.52D HCO 下，须有原讼法庭或上诉庭的具体命令，才按区院尺度评税**。测试：原告发令状时是否有合理前景取得超过区院上限的金额。
+> **这一判决说明的规则是，** 尺度的默认值由法例定，偏离要有命令。注意本案不是 O.22 案件；讲义把它用于接受付款的情境，是经 *Wong Chim Hing v Discovery Bay Transit Services* 把 s.52D 的默认规则延伸过来。〔CV14-OD L13 "须有原讼法庭或上诉庭的具体命令，才按区院尺度评税"〕〔CV14-OD L18 "本案不是 sanctioned payment 案件"〕
 
 > [!example] 判例：*Etratech Asia-Pacific Ltd v Leader Printed Circuit Boards Ltd* [2013] 4 HKC 282（CFI，Poon J）
-> **事实**：原告向被告买印刷电路板装入锁组件，售予美国客户作枪械保险箱部件；锁因静电失灵，原告赔偿客户后起诉被告（申索增至约 US$448,000）。被告付款入庭 HK$100,000，附函称讼费应按区院尺度、申索严重夸大；原告接受付款。被告申请依 r.20(1) “unless the Court otherwise orders”令各付讼费或只付 25%；原告申请按高院尺度。
-> **裁判**：被告申请驳回；原告取得讼费，按高院尺度。
-> **理由**：r.20(1) 下原告初步有权取得至接受日的讼费；讼费后果的确定性是 O.22 有效运作的基础，所以**只在例外情况**才偏离，举证完全在被告。另外，偏离会剥夺原告讼费，公平要求被告**事先警告**原告将援引该条及如何援引，让原告知情地决定是否接受。两个条件缺一不可。本案接受 HK$100,000 不等于原申索夸大（申索基于已付客户的赔偿，有文件证明，原告有商业理由接受）；警告则已由附函满足。尺度：申索复杂，明显属高院案件。
-> **支撑的原理**：接受要约的一方须能预知讼费后果；想改变后果的一方须预先说明。讲义据此要求被告在作付款时同时以书面预先警告。〔CV14-ET L15 "只在例外情况才偏离"〕〔CV14-ET L16 "公平要求在原告考虑是否接受时，事先警告被告将援引该条及如何援引"〕〔📄CL14 第243段〕〔📄CL14 第244段〕
+> **案情是，** 原告向被告买印刷电路板装入锁组件，售予美国客户作枪械保险箱部件；锁因静电失灵，原告赔偿客户后起诉被告（申索增至约 US$448,000）。被告付款入庭 HK$100,000，附函称讼费应按区院尺度、申索严重夸大；原告接受付款。被告申请依 r.20(1) “unless the Court otherwise orders”令各付讼费或只付 25%；原告申请按高院尺度。
+> **法院裁定，** 被告申请驳回；原告取得讼费，按高院尺度。
+> **法院的理由是，** r.20(1) 下原告初步有权取得至接受日的讼费；讼费后果的确定性是 O.22 有效运作的基础，所以**只在例外情况**才偏离，举证完全在被告。另外，偏离会剥夺原告讼费，公平要求被告**事先警告**原告将援引该条及如何援引，让原告知情地决定是否接受。两个条件缺一不可。本案接受 HK$100,000 不等于原申索夸大（申索基于已付客户的赔偿，有文件证明，原告有商业理由接受）；警告则已由附函满足。尺度：申索复杂，明显属高院案件。
+> **这一判决说明的规则是，** 接受要约的一方须能预知讼费后果；想改变后果的一方须预先说明。讲义据此要求被告在作付款时同时以书面预先警告。〔CV14-ET L15 "只在例外情况才偏离"〕〔CV14-ET L16 "公平要求在原告考虑是否接受时，事先警告被告将援引该条及如何援引"〕〔📄CL14 第243段〕〔📄CL14 第244段〕
 
-被告可证明的例外情况举例（讲义写法）：和解额远低于高院门槛、没必要在高院诉讼（*Wong Chim Hing*）；被告曾作诉前要约，原告当时接受会得到同样结果（*Wong Ka Chi v Cheung Li Glass Engineering*）。〔📄CL14 第246段〕〔📄CL14 第247段〕
+**被告只有在例外情况下，并能证明曾预先警告时，才可争取偏离通常讼费后果。** 讲义举出的例外情况包括：和解额远低于高院门槛、没必要在高院诉讼（*Wong Chim Hing*）；被告曾作诉前要约，原告当时接受会得到同样结果（*Wong Ka Chi v Cheung Li Glass Engineering*）。〔📄CL14 第246段〕〔📄CL14 第247段〕
 
 ### 5.5 逾期接受的讼费
 
-起点是逾期接受方付期限届满后的全部讼费；不公平时可偏离；法院考虑所有情况（不限 r.23(6)），例如当初不接受是否合理。〔📄CL14 第225段〕〔📄CL14 第227段〕
+**逾期接受的一方原则上须支付期限届满后的讼费，但法院可在不公平时偏离。** 法院考虑所有情况（不限 r.23(6)），例如当初不接受是否合理。〔📄CL14 第225段〕〔📄CL14 第227段〕
 
 > [!example] 判例：*Or Siu Lung v Fu Hong Home for the Elderly Co Ltd* [2018] 1 HKLRD 872（CA）
-> **事实**：88 岁的林女士在护老院睡觉时被天花剥落的混凝土击中，双腿骨折，从此坐轮椅。她索偿约 $938,000，被告承认责任，在起诉后不久付款入庭 $380,000，她没有接受。她其后因无关疾病去世，独子接手，申请许可接受付款并要讼费。原审准接受，但命原告付期限届满后的被告讼费。
-> **裁判**：上诉得直，被告承担至接受日的讼费。
-> **理由**：逾期经许可接受时，r.15(3) 的讼费裁量以 r.23 为指引：除非不公平，否则按 r.23(3) 命令；测试是“是否不公平”，不宜改写成“特殊情况”，高度取决于事实。没有判决可比较，法院须粗略评估付款是否合理。本案责任不争议、伤势严重，$380,000 明显在合理赔偿范围之外；付款在极早期作出，其后的讼费无法避免；林女士当初不接受是合理的。若付款在合理范围内，结果可能不同。法院也不应坚持要审讯才处理讼费。
-> **支撑的原理**：逾期接受的讼费惩罚，针对的是本应早接受而没接受；付款本身不合理，就没有可惩罚的拒绝。〔CV14-OSL L14 "测试是“是否不公平”，不宜改写成“特殊情况”"〕〔CV14-OSL L15 "法院须以粗略方式评估付款条款是否合理"〕
+> **案情是，** 88 岁的林女士在护老院睡觉时被天花剥落的混凝土击中，双腿骨折，从此坐轮椅。她索偿约 $938,000，被告承认责任，在起诉后不久付款入庭 $380,000，她没有接受。她其后因无关疾病去世，独子接手，申请许可接受付款并要讼费。原审准接受，但命原告付期限届满后的被告讼费。
+> **法院裁定，** 上诉得直，被告承担至接受日的讼费。
+> **法院的理由是，** 逾期经许可接受时，r.15(3) 的讼费裁量以 r.23 为指引：除非不公平，否则按 r.23(3) 命令；测试是“是否不公平”，不宜改写成“特殊情况”，高度取决于事实。没有判决可比较，法院须粗略评估付款是否合理。本案责任不争议、伤势严重，$380,000 明显在合理赔偿范围之外；付款在极早期作出，其后的讼费无法避免；林女士当初不接受是合理的。若付款在合理范围内，结果可能不同。法院也不应坚持要审讯才处理讼费。
+> **这一判决说明的规则是，** 逾期接受的讼费惩罚，针对的是本应早接受而没接受；付款本身不合理，就没有可惩罚的拒绝。〔CV14-OSL L14 "测试是“是否不公平”，不宜改写成“特殊情况”"〕〔CV14-OSL L15 "法院须以粗略方式评估付款条款是否合理"〕
 
-往届评分把“付款本身不合理”和“后来的证据对己不利”分开（2024-01，仅参考）。专家报告对原告不利后才申请逾期接受，评分认为并非不公正：原告在付款作出时已经知道专家证据可能对自己不利。常见失分是不说明理由，或写成原告看到报告后才知道康复、所以不该受罚。命令要写到日期：Chang 付 Wang 至 2023-07-04 的讼费，Wang 自 2023-07-05 起按 indemnity 付 Chang 的讼费。题目没写付款是否已含利息、也没给截至该日的利息数额时，评分要求先说明当时不能给确定的讼费意见。〔📄PP24MS p.4·往届仅参考〕〔📄PP24MS p.5·往届仅参考〕
+**往届评分把付款本身不合理和后来证据对己不利两种情形分开处理。**专家报告对原告不利后才申请逾期接受，评分认为并非不公正：原告在付款作出时已经知道专家证据可能对自己不利。常见失分是不说明理由，或写成原告看到报告后才知道康复、所以不该受罚。命令要写到日期：Chang 付 Wang 至 2023-07-04 的讼费，Wang 自 2023-07-05 起按 indemnity 付 Chang 的讼费。题目没写付款是否已含利息、也没给截至该日的利息数额时，评分要求先说明当时不能给确定的讼费意见。〔📄PP24MS p.4·往届仅参考〕〔📄PP24MS p.5·往届仅参考〕
 
-2022-01 往届讲评对逾期接受另给日期：双方没有讼费协议时，须法院许可才可接受；命令是许可接受，George 付 Fitz 至 2020-09-29 的讼费，Fitz 自 2020-09-30 付至 2021-12-01。〔📄PP22RV p.4·往届仅参考〕
+**2022-01 往届讲评把逾期接受后的讼费命令写到具体日期。**双方没有讼费协议时，须法院许可才可接受；命令是许可接受，George 付 Fitz 至 2020-09-29 的讼费，Fitz 自 2020-09-30 付至 2021-12-01。〔📄PP22RV p.4·往届仅参考〕
 
-2023-07 往届评分写明，逾期接受的考虑同 r.15(3) 对准 r.23，并点名 *Or Siu Lung*。证人在审讯中表现崩溃，并不改变命令：Small Island 取得至 2023-05-18 的讼费；Bespoke 自 2023-05-19 至 2023-06-05 按 indemnity 取得讼费，并自 2023-05-19 起按不超过判定利率加 10% 取得该笔讼费的利息，计至付款日。〔📄PP23JMS p.2·往届仅参考〕
+**2023-07 往届评分把逾期接受的考虑依 r.15(3) 对准 r.23，并点名 Or Siu Lung。** 证人在审讯中表现崩溃，并不改变命令：Small Island 取得至 2023-05-18 的讼费；Bespoke 自 2023-05-19 至 2023-06-05 按 indemnity 取得讼费，并自 2023-05-19 起按不超过判定利率加 10% 取得该笔讼费的利息，计至付款日。〔📄PP23JMS p.2·往届仅参考〕
 
 <!-- BEGIN:answer-block I3 -->
 **答题块 I3｜接受、撤回及提款**（本卡 5.5 逾期接受的讼费；考试时在 EX01-K 同号子题下抄写）
@@ -573,7 +583,7 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
 - 要约或付款是哪天送达的？28 日的接受期哪天届满？（抄 I3-2；日期怎么数看 B8）
 - 对方是在 28 日内接受的吗？
  - 是 → 不需要法院许可；原告拿到接受之前的讼费（抄 I3-5）；原告的要约被被告接受的，被告按条款和解并付原告至接受日的讼费（抄 I3-19）
- - 整段答案见下方范文「期内接受」
+ - 命令整段用上方命令段框架「28 日内接受」
  - 否，已经过了 28 日
  - 要约或付款还在吗，没有被撤回？（抄 I3-1；对方申请撤回时看 I3-8）
  - 双方能谈妥讼费由谁付 → 仍然不需要许可（抄 I3-15）
@@ -581,10 +591,28 @@ Serve a written sanctioned offer on [受要约方] defining the claims settled, 
  - 法院准不准：主要看情况有没有改变，也看拖延和双方表现（抄 I3-9、I3-10）
  - 准了以后讼费怎么判：通常由接受的一方承担 28 日届满后的讼费（抄 I3-14、I3-17、I3-16、I3-7）；只因付款后取得的专家证据对原告不利，不算不公（抄 I3-6）
  - 被告想改变这个通常结果，要由被告说服法院（抄 I3-11）；例如和解金额远低于 300 万又不必在高院诉讼（抄 I3-12），或原告本可接受诉前要约（抄 I3-13）；高院案件默认按高院标准评定（抄 I3-18）
- - 整段答案见下方范文「逾期，仍有效」
+ - 命令整段用上方命令段框架「逾期接受：通常规则」及「被告主张背离通常规则」
 - 要约是在审讯前不足 28 日才作出的吗？
  - 是 → 抄 I3-20、I3-21；整段答案见下方范文「距审讯不足28日」
 - 接受以后：已和解的部分暂缓诉讼（抄 I3-R1）；提交 Form 24，再用 Form 25 领取款项（抄 I3-4）
+
+**命令段框架**（「接受后讼费怎么判」题整段写；先按判断次序定情形，再选段抄）
+
+【28 日内接受】
+
+> The offer/payment was served on [送达日] and accepted on [接受日], within the 28-day period, so no leave was required. The Plaintiff recovers his costs up to service of the notice of acceptance, to be taxed if not agreed. <small style="opacity: 0.55">〔O22 L189–L241 "III. Acceptance of Sanctioned Offer or Sanctioned Payment"〕</small>
+
+【逾期接受：通常规则】
+
+> The 28-day period expired on [届满日]. Acceptance now requires agreement on costs or leave of the court. On late acceptance the usual order, unless unjust, is that the accepting party bears the costs incurred after the expiry of the period (O.22 r.15(3); Or Siu Lung v Fu Hong Home for the Elderly Co Ltd). The test is whether the usual order would be unjust, not whether special circumstances exist. Interest on those costs may reach 10% above judgment rate (O.22 r.23(4)(b)). <small style="opacity: 0.55">〔CV14-OSL L14 "测试是“是否不公平”，不宜改写成“特殊情况”"〕〔R22 L334 "at a rate not exceeding 10% above judgment rate"〕</small>
+
+【被告主张背离通常规则】
+
+> The Defendant bears the burden of persuading the court to depart from the usual rule (Etratech Asia-Pacific Ltd v Leader Printed Circuit Boards Ltd). Available grounds: the settlement sum is far below HK$3 million and there was no need to litigate in the High Court (Wong Chim Hing v Discovery Bay Transit Services Ltd); or the plaintiff could have accepted a pre-action offer producing the same position (Wong Ka Chi v Cheung Li Glass Engineering Co Ltd). It is not unjust merely because expert evidence obtained after the payment turned out unfavourable, since the plaintiff knew that risk. <small style="opacity: 0.55">〔LG14MD L511 "to persuade the Court why the primary ru"〕〔LG14MD L513 "Chim Hing v Discovery Bay Transit Servic"〕〔LG14MD L515 "in exactly the same position as acceptin"〕</small>
+
+【撤回要约或付款】
+
+> On an application for leave to withdraw, the question is whether there has been a change of circumstances making it unfair to allow the offeree to benefit from the offer (Flynn v Scougall); delay, conduct and third-party interests are also relevant. <small style="opacity: 0.55">〔LG14MD L381 "there has been a change of circumstances"〕</small>
 
 **题面信号**：对方决定接受，但已过 28 日、临近开审或有撤回申请；法官准许原告逾期接受付款，问应作什么讼费与利息命令。
 
@@ -661,7 +689,7 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 
 ### 5.6 接受后领款与履约
 
-原告接受付款后依 r.17 以 Form 25 领款；书面要约被接受后，按要约约定的日期履行；对方不履行，可依 r.22(6) 在原案申请执行，除非法院另令。O.22 没有统一的“14 日付款”或自动入判规则，双方可以自行约定。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO22 L226 "the plaintiff may obtain payment out of the sum in court"〕〔RO22 L293 "either party may apply to enforce those terms without the need to commence new proceedings"〕</small></small>
+**原告接受付款后应依 O.22 r.17 以 Form 25 申请领款，另一方不履行被接受条款时可在原案申请执行。** 书面要约被接受后，按要约约定的日期履行；对方不履行时，可依 O.22 r.22(6) 在原案申请执行，除非法院另令。O.22 没有统一的“14 日付款”或自动入判规则，双方可以自行约定。 <small style="opacity: 0.55">〔RO22 L226 "the plaintiff may obtain payment out of the sum in court"〕〔RO22 L293 "either party may apply to enforce those terms without the need to commence new proceedings"〕</small>
 
 > **Exam / Drafting Formulation:** "The notice of acceptance was filed and served on [date]."
 
@@ -669,18 +697,18 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
 
 ### 6.1 怎样比较
 
-- 与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo Steel v Peako Engineering*，讲义写法）；利息按 r.26 同一标准计入。〔📄CL14 第195段〕
-- 不适用 de minimis：多一点点也算胜过。〔📄CL14 第196段〕
-- 有多份要约时，按时间顺序逐份核对，找出一方首次未胜过的那份，惩罚从它起算（*Rai Rana*；*Hung Sau Fung v Lai Ping Wai*，讲义写法）。较后、较优的要约不会撤回较早仍存续的要约。〔📄CL14 第280段〕〔📄PPT14 Slide 36〕〔CAP-C14 L2791-L2827 "So when answering questions relating to sanction offers and payments, we need to"〕
-- 逐一评论所有要约，先核是否合规；不合规者不会自动被忽略，可作 Calderbank（受 [7 Calderbank 与排除规则](#7-calderbank-与排除规则) 排除规则限制）。〔📄PPT14 Slide 39〕
+- **判决应与要约或付款在最后可接受日的状况比较。** 比较点是“在不经许可可接受的最后一日作出判决时的状况”（*Novo Steel v Peako Engineering*，讲义写法）；利息按 O.22 r.26 的同一标准计入。〔📄CL14 第195段〕
+- **比较不适用 de minimis。** 判决只要多一点点，也算胜过要约或付款。〔📄CL14 第196段〕
+- **有多份要约时，应按时间顺序逐份核对。** 应找出一方首次未胜过的那份，惩罚自该份起算（*Rai Rana*；*Hung Sau Fung v Lai Ping Wai*，讲义写法）；较后、较优的要约不会撤回较早仍存续的要约。〔📄CL14 第280段〕〔📄PPT14 Slide 36〕〔CAP-C14 L2791-L2827 "So when answering questions relating to sanction offers and payments, we need to"〕
+- **考试中应逐一评论所有要约，并先核形式是否合规。** 不合规者不会自动被忽略，仍可能作为 Calderbank 要约考虑，但受 [7 Calderbank 与排除规则](#7-calderbank-与排除规则) 的排除规则限制。〔📄PPT14 Slide 39〕
 
-2025-08 评分（往届参考）要求按时间顺序找出第一份本应接受的要约，并先算出利息再比较；只有这一份吸引 O.22 后果，其后的要约不再另起一个惩罚期。〔📄PP25MG p.10·往届仅参考〕该届评分表的演算是：2024 年 6 月的付款，因为判决加利息在 28 日届满时已高于付款，讼费上忽略；2024 年 12 月原告的要约未被胜过，其后按 r.24，自 2025 年 1 月起按 indemnity；2025 年 6 月标了 without prejudice save as to costs 的信，因为当时可以付款入庭，不计入。〔PP25SC L29 "inclusive of interest unless otherwise stated"·往届仅参考〕〔PP25SC L29 "The June 2025 letter is to be ignored for the purpose of costs"·往届仅参考〕〔PP25SC L29 "D could have put forward that offer by way of an SP"·往届仅参考〕
+**2025-08 往届评分要求先按时间顺序找出第一份本应接受的要约，再算入利息后比较。** 只有这一份吸引 O.22 后果，其后的要约不再另起一个惩罚期。〔📄PP25MG p.10·往届仅参考〕该届评分表的演算是：2024 年 6 月的付款，因为判决加利息在 28 日届满时已高于付款，讼费上忽略；2024 年 12 月原告的要约未被胜过，其后按 r.24，自 2025 年 1 月起按 indemnity；2025 年 6 月标了 without prejudice save as to costs 的信，因为当时可以付款入庭，不计入。〔PP25SC L29 "inclusive of interest unless otherwise stated"·往届仅参考〕〔PP25SC L29 "The June 2025 letter is to be ignored for the purpose of costs"·往届仅参考〕〔PP25SC L29 "D could have put forward that offer by way of an SP"·往届仅参考〕
 
 > [!example] 判例：*Antwerp Diamond Bank NV v Brink's, Inc (No 2)* [2015] 4 HKLRD 628（CA）
-> **事实**：银行主张为三批钻石的质权人，Brink's Hong Kong 把钻石误交他人，银行以侵占起诉。银行于 2011-07-08 作 sanctioned offer：接受 US$850,000（不含利息）。原审银行败诉；上诉得直，判 US$852,339 加利息——只比要约多 US$2,339。
-> **裁判**：部分准许银行的加强讼费申请。
-> **理由**（官方报告摘要）：折让只有 0.27%，本身不使 indemnity 命令变得不公平，不能据此说要约只是策略、不真诚；收到折让小的要约者，应认真考虑并以更实际的反要约回应。原审讼费自最后可接受日起按 indemnity。上诉讼费则不同：上诉阶段没有作新要约，原审要约只作为上诉讼费一般裁量的考虑因素之一；被告在原审胜诉，不接受不能说不合理，故上诉讼费按 party-and-party。
-> **支撑的原理**：比较是严格的，差距再小也算胜过；但 O.22 只管审讯，上诉另作一般裁量。〔CV14-ADB L11 "折让只有0.27%，本身不使命令变得不公平"〕〔CV14-ADB L12 "原审要约只作为上诉讼费一般裁量的考虑因素之一"〕
+> **案情是，** 银行主张为三批钻石的质权人，Brink's Hong Kong 把钻石误交他人，银行以侵占起诉。银行于 2011-07-08 作 sanctioned offer：接受 US$850,000（不含利息）。原审银行败诉；上诉得直，判 US$852,339 加利息——只比要约多 US$2,339。
+> **法院裁定，** 部分准许银行的加强讼费申请。
+> **法院的理由是，**折让只有 0.27%，本身不使 indemnity 命令变得不公平，不能据此说要约只是策略、不真诚；收到折让小的要约者，应认真考虑并以更实际的反要约回应。原审讼费自最后可接受日起按 indemnity。上诉讼费则不同：上诉阶段没有作新要约，原审要约只作为上诉讼费一般裁量的考虑因素之一；被告在原审胜诉，不接受不能说不合理，故上诉讼费按 party-and-party。
+> **这一判决说明的规则是，** 比较是严格的，差距再小也算胜过；但 O.22 只管审讯，上诉另作一般裁量。〔CV14-ADB L11 "折让只有0.27%，本身不使命令变得不公平"〕〔CV14-ADB L12 "原审要约只作为上诉讼费一般裁量的考虑因素之一"〕
 
 <!-- BEGIN:answer-block I8 -->
 **答题块 I8｜连续报价计算**（本卡 6.1 怎样比较；考试时在 EX01-K 同号子题下抄写）
@@ -691,6 +719,45 @@ Service on [通知送达日] was less than 28 days before trial on [审讯首日
  - 算法：把未付本金和到该日的利息加起来，先前已付的款项只扣一次（抄 I8-2）；除非明确排除，要约和付款都包括利息（抄 I8-R1）
  - 第一个提议没有被触发（抄 I8-R2）→ 看下一个提议是否触发 r.23 或 r.24（抄 I8-3）；整段答案见下方范文「被告追加付款」或「首次未胜过即止」
  - 有非正式的数字（例如后来的 Calderbank 信件）→ 不能取代可用的正式程序（抄 I8-R3）；整段答案见下方范文「另有非正式数字」
+- 定出触发的提议以后：被告的付款或要约未被胜过的，命令看 I4；原告的要约被胜过的，命令看 I5
+
+**计算表**（金额与讼费题先在草稿画表填数，填完才写命令段；不要边想边写）
+
+| # | 提议及身份 | 送达／付款日 | 免许可接受末日 | 该日判决名义额 | 提议额 | 是否触发 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [sanctioned payment HK$金额] | [日期] | [付款日后 28 日] | [本金＋至该日利息] | [金额] | [触发 r.23／未胜过判决不触发] |
+| 2 | [plaintiff's sanctioned offer HK$金额] | [日期] | [要约送达后 28 日] | [同上，按此末日另算] | [金额] | [被告未胜过→触发 r.24] |
+| 3 | [WPSATC 信 HK$金额] | [日期] | [信中所定期限] | [仅对照用] | [金额] | [不能取代正式程序] |
+
+填表规则：
+
+1. 正式付款或要约的免许可接受期为 28 日，逾期未接受再接受须法院许可；期限按 Master「算日方法」逐步算（期限表「O.22 接受期限」行）。
+2. 「该日判决名义额」按**该份提议自己的**免许可接受末日计算：未付本金加至该日为止的利息；先前已付入法院的款项只扣减一次；正式要约和付款除非明确写明不包括，均视为包含利息（O.22 r.26）。
+3. 利息写明月额的：整月部分按月数乘月额；不足一个月的部分按日折算（以该月实际天数为分母），不能把整个月额直接加乘。
+4. 后来的付款通知只是在既有付款上追加的：比较对象是**法院内累计实缴总额**，不是追加额本身；谈判中提过但未成交的数字不加入任何一行。
+5. 比较方向按提议人身份：被告的付款或要约**不低于**判决额（打平也算）→ 原告没有取得更有利的判决，本应接受，触发 r.23；判决额**高过**原告的要约 → 被告被判承担更多，本应接受，触发 r.24（打平不触发）。反向则该份不触发，再算下一份；序列中只有**第一份本应被接受的提议**产生 O.22 费用制裁，其后的提议不再改变已定的费用与利息起点（*Rai Rana* 连续报价原则；*2025-08 Q4(c)* 评分表明确此点）。
+6. WPSATC／Calderbank 信只作对照：可以用正式程序达到同样保护而不用的，费用上不获考虑（O.62 r.5(1)(d)）。<small style="opacity: 0.55">〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕</small>
+
+**通例算例**（框架用法示范，数字为自拟）
+
+判决：本金 HK$900,000，利息自 1 月 1 日起每月 HK$6,000，9 月 15 日判。
+
+- 被告 3 月 10 日付款入法院 HK$950,000 → 接受末日 4 月 7 日。至 4 月 7 日名义额：本金 900,000＋利息 3 个月×6,000＋4 月首 6 日折算（6,000×6/30≈1,200）＝919,200。950,000 胜过 919,200 → 触发 r.23：原告获得至 4 月 7 日的讼费，被告获得其后的讼费。
+- 若不是被告付款而是原告 3 月 10 日要约 HK$950,000：同一末日名义额 919,200 高过要约 950,000？否，919,200 少于 950,000，即被告胜过了原告的要约 → 不触发 r.24，原告不能获得弥偿基准费用；继续看下一份提议。
+
+**命令段框架**（填完表后，按触发结果选用）
+
+【被告付款触发 r.23】
+
+> The Defendant's sanctioned payment of HK$[金额] was not less than the judgment sum of HK$[名义额] calculated at [接受末日], the last date for acceptance without leave, so the Plaintiff failed to obtain a judgment more favourable than the payment. Under O.22 r.23, the Plaintiff is entitled to his costs up to [接受末日], and the Defendant is entitled to his costs thereafter, with interest on such costs.
+
+【原告要约触发 r.24】
+
+> The Defendant failed to better the Plaintiff's sanctioned offer of HK$[金额], as the judgment sum at [接受末日] was HK$[名义额]. Under O.22 r.24, the Plaintiff is entitled to costs on an indemnity basis from [接受末日], with interest on such costs at an enhanced rate of up to 10% above judgment rate, and enhanced interest on the judgment sum.
+
+【 Calderbank 信不获考虑】
+
+> The letter of [日期] marked "without prejudice save as to costs" is not taken into account: the Defendant could have used the sanctioned payment procedure to obtain the same protection (O.62 r.5(1)(d)).
 
 **题面信号**：付款、反要约及 WPSATC 函件先后出现，题面只给终局本息。
 
@@ -731,7 +798,6 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 <small style="opacity: 0.55">往届对照 · 〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕〔O22 L392–L404 "a plaintiff ’s sanctioned offer which offers to accept a sum of money; or"〕〔K2 L104–L109 "Slide 13 — Answering O22 Questions with consecutive SO/SP"〕〔OLD-R25 L29 "To compare a sanctioned offer/payment with the Judgment, need to compare it with what P"·往届仅参考〕</small>
 
 
-> **事实改变时**　If a later notice only adds to an existing payment, compare the cumulative amount actually in court. Do not add an unsuccessful negotiation figure. <small style="opacity: 0.55">〔CO14 L670–L707 "与“在不经许可可接受的最后一日作出判决时的状况”比较（*Novo S"〕〔J4 L176–L228 "比较金额是检验DataC拒绝和解对不对；日期决定从哪天起由它自己承担"〕</small>
 
 **往届考法**
 - 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
@@ -749,19 +815,20 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
 | 原告该日后的赔偿利息被剥夺 | r.23(2)〔📄CL14 第263段〕 |
 | 原告付被告讼费的利息，最高为判定利率加 10% | r.23(4)(b)〔R22 L334 "at a rate not exceeding 10% above judgment rate"〕 |
 
-除非法院认为不公平（r.23(5)–(6)），否则作出上述命令；**举证在原告**，不是被告要证明为何应判 indemnity。法院考虑：要约条款、作出阶段、双方当时掌握的资料、提供或拒绝资料以让对方评估要约的行为。〔📄CL14 第266段〕〔R22 L343 "the information available to the parties at the time"〕
+**除非法院认为不公平，否则原告未胜过被告要约或付款时会产生 r.23 的通常后果。** 除非法院认为不公平（r.23(5)–(6)），否则作出上述命令；**举证在原告**，不是被告要证明为何应判 indemnity。法院考虑：要约条款、作出阶段、双方当时掌握的资料、提供或拒绝资料以让对方评估要约的行为。〔📄CL14 第266段〕〔R22 L343 "the information available to the parties at the time"〕
 
-被告的要约与原告所得相同（打平）时，原告没有取得更有利的判决，进入 r.23。
+**被告的要约与原告所得相同即构成打平，原告因此没有取得更有利的判决。** 被告的要约与原告所得相同（打平）时，原告没有取得更有利的判决，进入 r.23。
 
-判决作出时，审讯法官还不知道有付款或要约（[8 实务陷阱、披露限制与职业操守](#8-实务陷阱披露限制与职业操守)）。判决不如仍有效的付款时，应同时致函对方律师和法庭，指出判决低于缴存金额，并附上反映 r.23 后果的命令草案；法官判案时不知道有缴存。〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕〔R22 L381 "until all questions of liability and the amount of money"〕
+**判决低于仍有效的付款时，应同时致函对方律师和法庭并提出相应命令草案。** 判决作出时，审讯法官还不知道有付款或要约（[8 实务陷阱、披露限制与职业操守](#8-实务陷阱披露限制与职业操守)）。判决不如仍有效的付款时，应同时致函对方律师和法庭，指出判决低于缴存金额，并附上反映 r.23 后果的命令草案；法官判案时不知道有缴存。〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕〔R22 L381 "until all questions of liability and the amount of money"〕
 
-导师在 SG09 把同一后果说给胜诉的原告听：判决不及 sanctioned payment 时，法庭可不准予利息，接纳期届满后的讼费安排逆转；即便拿到判决，仍可能在讼费上损失很大。〔SG9Q5 L21 "不接纳 sanctioned payment 的风险"〕〔SG9Q5 L21 "即便胜诉方拿了判决，仍可能在讼费上大受损失"〕
+**即使原告取得判决，判决不及被告付款时，讼费和利息后果仍可能逆转。** 导师在 SG09 把同一后果说给胜诉的原告听：判决不及 sanctioned payment 时，法庭可不准予利息，接纳期届满后的讼费安排逆转；即便拿到判决，仍可能在讼费上损失很大。〔SG9Q5 L21 "不接纳 sanctioned payment 的风险"〕〔SG9Q5 L21 "即便胜诉方拿了判决，仍可能在讼费上大受损失"〕
 
 <!-- BEGIN:answer-block I4 -->
 **答题块 I4｜被告付款与判决**（本卡 6.2 原告未胜过；考试时在 EX01-K 同号子题下抄写）
 
 **判断次序**
-- 判决结果胜过被告的付款吗？比较时用同一基准：都算到不经许可可接受的最后一天（抄 I4-1）；利息怎样计算看 I8
+- 有两份以上要约或付款，或者要逐份计算利息吗？是 → 先翻 I8 填计算表，找出第一份触发后果的提议及起算日，再回到本块
+- 判决结果胜过被告的付款吗？比较时用同一基准：都算到不经许可可接受的最后一天（抄 I4-1）；利息的计算方法见 I8
  - 原告的判决额不高于被告第一次有效付款（抄 I4-2）→ 除非不公，按 O.22 r.23：原告取得截止日前的讼费，被告取得其后按弥偿基准计算的讼费（抄 I4-3）；可不准其后期间的损害赔偿利息，并就被告讼费判最高高于判定利率 10% 的利息（抄 I4-4）；整段答案见下方范文「低于或等于」
  - 比较时不适用「微不足道」规则，差一点也算（抄 I4-7）
  - 后来的付款不会改变第一次付款触发的后果；说明原告拒绝时已掌握的资料（抄 I4-5）
@@ -769,6 +836,20 @@ A negotiation figure was never paid into court. Exclude it from the cumulative p
  - 原告胜过付款 → 不触发 r.23；整段答案见下方范文「原告胜过」
 - 是否不公：法院考虑要约或付款的条款、作出的阶段、双方提供资料的情况等（抄 I4-8）
 - 判决时法官不知道有付款 → 未被胜过的被告要尽快去信法院和对方（抄 I4-6）
+
+**命令段框架**（「应作什么讼费命令／怎样更改 nisi」题整段写；先用 I8 计算表定触发日，再选段抄）
+
+【被告付款未被打败：r.23 命令全段】
+
+> The Plaintiff failed to better the Defendant's sanctioned payment of HK$[金额]: the judgment sum calculated at [接受末日], the last date for acceptance without leave, was HK$[名义额]. The de minimis rule does not apply; a small shortfall still engages the consequences (Charm Marine Incorporated v Elborne Mitchell). Unless unjust, the order under O.22 r.23 is: (1) the Plaintiff's costs up to and including [接受末日], to be taxed if not agreed; (2) the Defendant's costs thereafter on the indemnity basis, with interest on those costs at up to 10% above judgment rate (O.22 r.23(4)(b)); and (3) interest on the Plaintiff's damages disallowed for the period after [接受末日]. Later payments do not move the first trigger; what matters is what the Plaintiff knew when it declined ([当时已掌握的资料]). <small style="opacity: 0.55">〔O22 L320–L350 "Costs consequences where plaintiff fails to do better than sanctioned offer or sanctioned payment"〕〔LG14MD L413 "Charm Marine Incorporated v Elborne Mitc"〕</small>
+
+【法官不知有付款：更改 nisi 的程序】
+
+> The trial judge made the costs order nisi without knowing of the sanctioned payment, which could not be disclosed before judgment. The Defendant should promptly write to the court and to the Plaintiff, enclosing a draft order reflecting the r.23 consequences, and apply to vary the costs order nisi accordingly. <small style="opacity: 0.55">〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕</small>
+
+【原告主张不公】
+
+> The court may depart only if the usual consequences are unjust, considering the terms of the payment, the stage when it was made, and the parties' conduct in giving or refusing information needed to evaluate it (O.22 r.23; [论据]). The burden is on the party resisting the usual order. <small style="opacity: 0.55">〔LG14MD L557 "the sanctioned offer / sanctioned paymen"〕</small>
 
 **题面信号**：被告入款，判额含利息，后来又有更优付款。
 
@@ -828,23 +909,34 @@ P’s adjusted recovery of HK$[该日判额连适用利息] exceeds HK$[正式�
 | 赔偿利息自该日起，最高为判定利率加 10% | r.24(2)〔📄CL14 第276段〕 |
 | indemnity 讼费的利息，最高为判定利率加 10% | r.24(3)(b)〔📄CL14 第277段〕 |
 
-除非不公平（r.24(4)–(5)）。只有被告被判承担更多、或判决对原告更有利时才触发；原告的要约只是被打平，不满足 r.24。〔R22 L352 "a defendant is held liable for more than"〕〔S6-R22 L363 "paragraphs (2) and (3) unless it considers it unjust"〕
+**只有被告被判承担更多或判决对原告更有利时，才会触发 r.24。** 除非不公平（r.24(4)–(5)）。只有被告被判承担更多、或判决对原告更有利时才触发；原告的要约只是被打平，不满足 r.24。〔R22 L352 "a defendant is held liable for more than"〕〔S6-R22 L363 "paragraphs (2) and (3) unless it considers it unjust"〕
 
-**两种讼费基础。** party-and-party 只准为伸张公义所必需或恰当的讼费；indemnity 除不合理产生者外全部准许。讲师的实务估算：party-and-party 约回收 65%；评税仍逐项进行。〔📄CL14 第261段〕〔📄CL14 第262段〕〔CAP-C14 L2515-L2539 "we usually say practically is, oh, it's around 65%"〕
+**party-and-party 与 indemnity 两种讼费基础的赔付范围不同。** party-and-party 只准为伸张公义所必需或恰当的讼费；indemnity 除不合理产生者外全部准许。讲师的实务估算：party-and-party 约回收 65%；评税仍逐项进行。〔📄CL14 第261段〕〔📄CL14 第262段〕〔CAP-C14 L2515-L2539 "we usually say practically is, oh, it's around 65%"〕
 
-**判定利率加 10% 的意思。** “not exceeding 10% above judgment rate”是上限，法院可准至多加 10%（例：加 3%）。判定利率由司法机构公布、不可调整；讲义写现为 8.25%，讲师口头说约 8% 或“八点几、9%”（见 open）。〔📄CL14 第265段〕〔CAP-C14 L2547-L2554 "So judgment rate fluctuates. It's around 8%."〕
+**“判定利率加十厘”只是上限，法院可以准至多加十厘。** “not exceeding 10% above judgment rate” 指最高不得超过判定利率加十厘，法院可以只准较低加幅。判定利率以司法机构公布为准；考试按题目或当时公布利率计算。〔📄CL14 第265段〕〔R22 L334 "at a rate not exceeding 10% above judgment rate"〕
 
-**图解**（LG14A charts）：原告申索 $2m，t 日作要约 $1.4m（默认含利息）。被告 t+28 前接受：付 $1.4m 及至接受日讼费。判 $1.8m：被告付 $1.8m；至 t+28 按 party-and-party，t+28 至判决按 indemnity；$1.8m 自 t+28 起及 indemnity 讼费都最高按判定利率加 10% 计息。判 $1m：只是一般讼费命令。被告付款 $1.1m 的一边对称：判 $0.8m，至 t+28 被告付原告讼费，其后原告按 indemnity 付被告讼费，原告 t+28 后无利息；判 $1.3m，被告付原告全部讼费。〔📄CH14 第9段〕〔📄CH14 第37段〕
+**LG14A 图表用两组数字说明接受期内外的利息和讼费分段。** 原告申索 $2m，t 日作要约 $1.4m（默认含利息）。被告 t+28 前接受：付 $1.4m 及至接受日讼费。判 $1.8m：被告付 $1.8m；至 t+28 按 party-and-party，t+28 至判决按 indemnity；$1.8m 自 t+28 起及 indemnity 讼费都最高按判定利率加 10% 计息。判 $1m：只是一般讼费命令。被告付款 $1.1m 的一边对称：判 $0.8m，至 t+28 被告付原告讼费，其后原告按 indemnity 付被告讼费，原告 t+28 后无利息；判 $1.3m，被告付原告全部讼费。〔📄CH14 第9段〕〔📄CH14 第37段〕
 
 <!-- BEGIN:answer-block I5 -->
 **答题块 I5｜原告要约与平局**（本卡 6.3 被告未胜过；考试时在 EX01-K 同号子题下抄写）
 
 **判断次序**
+- 有两份以上要约或付款，或者要逐份计算利息吗？是 → 先翻 I8 填计算表，确定触发后果的是哪一份提议、从哪天起算，再回到本块
 - 原告作出了正式要约，判决结果比要约好吗？
  - 原告必须胜过自己的要约，才触发 O.22 r.24（抄 I5-1、I5-2）
  - 胜过 → 除非不公，原告取得截止日前的一般讼费、其后的弥偿讼费，加上提高的损害赔偿利息和该讼费的利息（抄 I5-3、I5-6）；整段答案见下方范文「判决优于原告提议」
  - 上限是高于判定利率 10 个百分点，不是自动给到上限（抄 I5-4）；要说明资料、评估时间和对方行为为何支持所求的利率（抄 I5-5）
  - 打平或更低 → 不触发 r.24；整段答案见下方范文「打平或更低」
+
+**命令段框架**（原告要约触发 r.24 时整段写）
+
+【判决优于原告要约】
+
+> The Plaintiff's sanctioned offer of HK$[金额] served on [日期] was not bettered by the Defendant: the judgment sum is HK$[判额]. Unless unjust, under O.22 r.24 the Plaintiff is entitled to: (1) his costs on the indemnity basis from [接受末日次日]; (2) interest on those costs at up to 10% above judgment rate; and (3) enhanced interest on the judgment sum. The enhanced rate is a maximum, not an entitlement: justify the rate sought by reference to the information available, the stage of the offer and the parties' conduct ([论据]).
+
+【打平或更低】
+
+> The judgment of HK$[判额] does not exceed the Plaintiff's own offer of HK$[金额]: r.24 is not engaged and the usual costs order follows; treat the offer as neutral and examine the next proposal in sequence.
 
 **题面信号**：原告作出要约，最终判决与要约同额或更高，双方争议加计利息与 indemnity 讼费。
 
@@ -885,21 +977,21 @@ P did not improve on its HK$[原告要约] offer. Equality does not trigger r.24
 
 ### 6.4 审讯前不足 28 日的要约
 
-后果规定相同，但实际效果很不同（*Tsoi Hak Kong Herbert v Kok Wai Chun*，讲义写法；与英国 CPR Part 36 不同）：双方同意讼费就能不经许可接受，没有确定期限，理论上可接受到判决前一日；所以惩罚只从判决日起。讼费大多在审讯中已产生，要约人得益有限，只剩利息差别，罕有惩罚效果。讲义因此说：实际上只有审讯前超过 28 日作出的要约才有有效惩罚作用。讲师说考试不太考。〔📄CL14 第256段〕〔📄CL14 第292段〕〔📄CL14 第293段〕〔CAP-C14 L2716-L2773 "the largest costs are actually incurred during the trial"〕
+**审讯前不足二十八日作出的要约虽然适用相同规则，但实际惩罚效果有限。** 相关法律后果相同，但实际效果很不同（*Tsoi Hak Kong Herbert v Kok Wai Chun*，讲义写法；与英国 CPR Part 36 不同）：双方同意讼费就能不经许可接受，没有确定期限，理论上可接受到判决前一日；所以惩罚只从判决日起。讼费大多在审讯中已产生，要约人得益有限，只剩利息差别，罕有惩罚效果。讲义因此说：实际上只有审讯前超过 28 日作出的要约才有有效惩罚作用。讲师说考试不太考。〔📄CL14 第256段〕〔📄CL14 第292段〕〔📄CL14 第293段〕〔CAP-C14 L2716-L2773 "the largest costs are actually incurred during the trial"〕
 
 ### 6.5 上诉
 
-O.22 只适用于审讯，不适用于上诉；原审要约不会自动带到上诉（*Ryder Industries v Chan Shui Woo*；*Antwerp Diamond Bank (No 2)*；*CEP v Wuxi* CA，讲义写法）。上诉庭处理两套讼费：原审讼费要考虑 sanctioned offer（O.59 r.10(1)；O.22 r.23）；上诉讼费属一般裁量，可考虑原审 sanctioned offer 及原审或上诉的 Calderbank。〔📄CL14 第284段〕〔📄CL14 第286段〕〔📄CL14 第287段〕〔CAP-C14 L2688-L2704 "order 22 will only apply to trials and not appeals"〕（CO19）2024-07 往届讲评：上诉改判 $1.8 million，低于上诉前 $2 million 的要约时，原审讼费不改，仍随事件；备选表述是该信只关乎上诉聆讯，不影响原审讼费。〔📄PP24JRV Slide 22·往届仅参考〕
+**O.22 只适用于审讯，不适用于上诉。** 原审要约不会自动带到上诉（*Ryder Industries v Chan Shui Woo*；*Antwerp Diamond Bank (No 2)*；*CEP v Wuxi* CA，讲义写法）。上诉庭处理两套讼费：原审讼费要考虑 sanctioned offer（O.59 r.10(1)；O.22 r.23）；上诉讼费属一般裁量，可考虑原审 sanctioned offer 及原审或上诉的 Calderbank。〔📄CL14 第284段〕〔📄CL14 第286段〕〔📄CL14 第287段〕〔CAP-C14 L2688-L2704 "order 22 will only apply to trials and not appeals"〕（CO19）2024-07 往届讲评：上诉改判 $1.8 million，低于上诉前 $2 million 的要约时，原审讼费不改，仍随事件；备选表述是该信只关乎上诉聆讯，不影响原审讼费。〔📄PP24JRV Slide 22·往届仅参考〕
 
 > **Exam / Drafting Formulation:** "The judgment is no better than the Defendant's sanctioned payment; the usual orders under Order 22 rule 23 apply unless it is unjust."
 
 ## 7. Calderbank 与排除规则
 
-**来源与性质。** *Calderbank v Calderbank* [1976] Fam 93 容许当事人在实体问题解决后出示保留讼费的和解信，供法院决定讼费。〔📄CL14 第79段〕
+**Calderbank 信是保留讼费权利的和解信。** *Calderbank v Calderbank* [1976] Fam 93 容许当事人在实体问题解决后出示保留讼费的和解信，供法院决定讼费。〔📄CL14 第79段〕
 
-**排除规则。** O.62 r.5(1)(d)：若要约人作出要约时本可用 sanctioned payment 或 offer 保护其讼费地位，法院不可考虑该 Calderbank 信。〔R62 L105 "the Court may not take the offer into account"〕〔📄CL14 第147段〕〔CAP-C14 L1294-L1297 "Okay. So there's an exclusionary rule. Um, it says colder bank letters may not be"〕
+**能用 O.22 取得同等保障而不用的当事人，通常不能依赖 Calderbank 信。** O.62 r.5(1)(d)：若要约人作出要约时本可用 sanctioned payment 或 offer 保护其讼费地位，法院不可考虑该 Calderbank 信。〔R62 L105 "the Court may not take the offer into account"〕〔📄CL14 第147段〕〔CAP-C14 L1294-L1297 "Okay. So there's an exclusionary rule. Um, it says colder bank letters may not be"〕
 
-**什么时候 Calderbank 仍有用：O.22 容纳不了的时候。**
+**Calderbank 信只有在 O.22 容纳不了有关条款或保障时才有实际用途。**
 
 | 情形 | 例子 | 出处 |
 |---|---|---|
@@ -909,29 +1001,29 @@ O.22 只适用于审讯，不适用于上诉；原审要约不会自动带到上
 | O.22 未能给予充分保障 | 令状送达前根本不能付款入庭（*Wealthy Plus*） | 见下框 |
 | 上诉阶段 | O.22 不适用，靠一般裁量 | [6.5 上诉](#65-上诉) |
 
-涉及非诉讼当事人（如母公司、担保人）的权利义务，或仲裁程序，旧卡亦列为 Calderbank 适用情形，本届材料未见出处（见 open）。
+
 
 > [!example] 判例：*Wealthy Plus Ltd v Lai Man Ho* [2001] 4 HKC 691（区域法院，旧制度）
-> **事实**：邻居渗水纠纷。管理处已安排视察，被告律师同日发公开信并附 Calderbank 信，提出 $2,000；原告次日发令状（法院认定 Calderbank 信在令状送达前发出）。审讯第一日被告承认责任并付 $2,000，原告接受，其后 4 天多都在争讼费。
-> **裁判**：判原告胜诉 $2,000，但原告要付争讼费聆讯等讼费，其余不作讼费命令。
-> **理由**：（旧条文下）Calderbank 只限于要约人当时不能以付款入庭保障讼费地位的情况；令状发出及送达前，被告根本不能付款入庭。知识产权案中“即使有合理要约也可起诉”的说法不是普遍规则；邻里纠纷应鼓励尽早和解。原告在有要约、有谈判空间、视察已安排时起诉，属不合理；被告不能以付款入庭充分保障自己，法院可考虑其 Calderbank 要约。
-> **支撑的原理**：排除规则的前提是 O.22 本可提供保障；保障不存在时，Calderbank 回到讼费裁量之中。注意本案是 2008 年改革前的判例，现行条文为 O.62 r.5(1)(d)；讲义以它支持“条款无法以 O.22 容纳时仍可用 Calderbank”，判词的直接情境是诉前无法付款入庭。〔CV14-WP L13 "令状发出及送达前，被告根本不能付款入庭"〕
+> **案情是，** 邻居渗水纠纷。管理处已安排视察，被告律师同日发公开信并附 Calderbank 信，提出 $2,000；原告次日发令状（法院认定 Calderbank 信在令状送达前发出）。审讯第一日被告承认责任并付 $2,000，原告接受，其后 4 天多都在争讼费。
+> **法院裁定，** 判原告胜诉 $2,000，但原告要付争讼费聆讯等讼费，其余不作讼费命令。
+> **法院的理由是，** （旧条文下）Calderbank 只限于要约人当时不能以付款入庭保障讼费地位的情况；令状发出及送达前，被告根本不能付款入庭。知识产权案中“即使有合理要约也可起诉”的说法不是普遍规则；邻里纠纷应鼓励尽早和解。原告在有要约、有谈判空间、视察已安排时起诉，属不合理；被告不能以付款入庭充分保障自己，法院可考虑其 Calderbank 要约。
+> **这一判决说明的规则是，** 排除规则的前提是 O.22 本可提供保障；保障不存在时，Calderbank 回到讼费裁量之中。注意本案是 2008 年改革前的判例，现行条文为 O.62 r.5(1)(d)；讲义以它支持“条款无法以 O.22 容纳时仍可用 Calderbank”，判词的直接情境是诉前无法付款入庭。〔CV14-WP L13 "令状发出及送达前，被告根本不能付款入庭"〕
 
-**往届讲评里的两条分界（仅参考，不替代本届规则）。**
+**往届讲评把不想付对方讼费和把信误当 O.22 要约分成两类错误。**
 
-被告不想在接受时付原告讼费的，不能用 sanctioned offer 或 sanctioned payment，因为接受后的讼费后果是自动的；改发 Calderbank，写明各自承担讼费。另一条被评分接受的备选，是付入象征性金额。2023-01 往届讲评说，两条都写到才是该问的满分；多数人只写了一种，只拿到一半。〔PP23CAP L355 "you cannot use the sanction offer"·往届仅参考〕〔PP23CAP L358 "send off a cold bank letter"·往届仅参考〕〔PP23CAP L370 "score half of the points because you just managed to say one method"·往届仅参考〕〔📄PP23MS p.1·往届仅参考〕
+**被告不想在接受时支付原告讼费的，不能使用会产生自动讼费后果的 O.22 要约或付款。** 被告不想在接受时付原告讼费的，不能用 sanctioned offer 或 sanctioned payment，因为接受后的讼费后果是自动的；改发 Calderbank，写明各自承担讼费。另一条被评分接受的备选，是付入象征性金额。2023-01 往届讲评说，两条都写到才是该问的满分；多数人只写了一种，只拿到一半。〔PP23CAP L355 "you cannot use the sanction offer"·往届仅参考〕〔PP23CAP L358 "send off a cold bank letter"·往届仅参考〕〔PP23CAP L370 "score half of the points because you just managed to say one method"·往届仅参考〕〔📄PP23MS p.1·往届仅参考〕
 
-标成 without prejudice save as to costs 的金钱信，不是 sanctioned offer。2022-01 往届讲评说，把它当成 sanctioned offer、并说原告没胜过它所以要受罚的，该问没有分数。该信之前已经作出的付款入庭仍要比较；原告的判决高于那笔付款时，付款不影响讼费，这封信也因当时本可付款入庭而不计入，讼费随事件。小问写明忽略前一问时，不要把“逾期接受”和“一直不接受、打到判决”写成同一个答案。〔PP22CAP L454 "a lot of the students thought that George's letter"·往届仅参考〕〔PP22CAP L439 "one talks about accepting, uh, sanctioned payment"·往届仅参考〕〔PP22CAP L478 "there is still a sanctioned payment of $800,000"·往届仅参考〕〔PP22CAP L484 "the sanction payment was to be ignored"·往届仅参考〕〔📄PP22RV p.5·往届仅参考〕
+**标成 without prejudice save as to costs 的金钱信，不因此成为 sanctioned offer。** 标成 without prejudice save as to costs 的金钱信，不是 sanctioned offer。2022-01 往届讲评说，把它当成 sanctioned offer、并说原告没胜过它所以要受罚的，该问没有分数。该信之前已经作出的付款入庭仍要比较；原告的判决高于那笔付款时，付款不影响讼费，这封信也因当时本可付款入庭而不计入，讼费随事件。小问写明忽略前一问时，不要把“逾期接受”和“一直不接受、打到判决”写成同一个答案。〔PP22CAP L454 "a lot of the students thought that George's letter"·往届仅参考〕〔PP22CAP L439 "one talks about accepting, uh, sanctioned payment"·往届仅参考〕〔PP22CAP L478 "there is still a sanctioned payment of $800,000"·往届仅参考〕〔PP22CAP L484 "the sanction payment was to be ignored"·往届仅参考〕〔📄PP22RV p.5·往届仅参考〕
 
-**对比。**
+**O.22 与 Calderbank 的主要区别如下。**
 
 | 对比维度 | O.22 要约／付款 | Calderbank |
 |---|---|---|
-| 性质 | 严格法定程序 | 普通和解要约，标明“WP save as to costs” |
-| 金钱申索 | 被告须实际付款入庭（Form 23） | 只需书面承诺，无须先付款 |
-| 后果 | 半自动：indemnity 讼费＋最高判定利率加 10% 利息，除非不公平 | 没有自动惩罚；只是 O.62 讼费裁量的考虑因素 |
-| 适用范围 | 审讯；受排除规则优先 | 只在 O.22 容纳不了时补充 |
-| 撤回 | 28 日锁定期内须许可；之后须书面撤回 | 按要约条款及一般合同规则 |
+| 性质 | O.22 是严格法定程序 | Calderbank 是标明 “WP save as to costs” 的普通和解要约 |
+| 金钱申索 | 被告须实际付款入庭，并使用 Form 23 通知 | 被告只需书面承诺，无须先行付款 |
+| 后果 | 通常产生 indemnity 讼费和最高判定利率加十厘的利息，除非不公平 | 没有自动惩罚，只作为 O.62 讼费裁量的考虑因素 |
+| 适用范围 | 适用于审讯，并受排除规则优先限制 | 只在 O.22 容纳不了有关条款或保障时补充适用 |
+| 撤回 | 二十八日锁定期内须经许可，其后须书面撤回 | 按要约条款及一般合同规则处理 |
 
 > **Exam / Drafting Formulation:** "The offer is relied on solely on the question of costs."
 
@@ -943,6 +1035,20 @@ O.22 只适用于审讯，不适用于上诉；原审要约不会自动带到上
  - 这个提议本来可以用正式付款或要约做到 → 信件没有 O.22 的后果（抄 I6-3）；法院在讼费上不考虑这封信（抄 I6-R1、I6-1）；整段答案见下方范文「普通付款可实现」
  - 提议含有正式机制做不到的条款（例如涉及第三方）→ 请法院在一般讼费裁量中考虑这封信，并说明对方拒绝为何不合理（抄 I6-R2）；整段答案见下方范文「不能由正式机制完整实现」
 - 被告不想在对方接受时付原告的讼费 → O.22 的讼费后果是固定的，不能以要约条款更改（抄 I6-4）；只能另发 Calderbank 信件提出各自承担讼费（抄 I6-2）
+
+**答题框架**
+
+【Calderbank 信不获考虑】
+
+> The letter of [日期] marked "without prejudice save as to costs" is not taken into account on costs: the same protection was available under the sanctioned payment or sanctioned offer procedure, and a party who chooses not to use it cannot rely on the letter instead (O.62 r.5(1)(d)).
+
+【正式机制做不到时】
+
+> The offer in the letter of [日期] could not have been made by sanctioned payment or sanctioned offer because [涉及第三方／非金钱条款正式机制不能涵盖]. The court may therefore take it into account in its general discretion on costs; the question is whether the rejection was unreasonable in the light of [判决结果与信内条款的比较].
+
+【以服务或货物抵销的提议】
+
+> A proposal to settle by [服务／货物／其他非金钱对价] cannot be a sanctioned payment; it must be made as a sanctioned offer in writing setting out all terms, any monetary element being paid into court. If the proposal includes terms the formal mechanism cannot accommodate, a Calderbank letter is the fallback, with the weaker costs protection noted above.
 
 **题面信号**：被告函件高于判决，但未正式付款，或提出无法标准化的多方方案。
 
@@ -988,17 +1094,17 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 
 ## 8. 实务陷阱、披露限制与职业操守
 
-**向审讯法官披露的限制（r.25）。** sanctioned offer 视为 WP save as to costs；付款入庭的事实在责任和金额决定前不得向审讯法官透露；上诉时对上诉庭亦须保密；适当情况下也应对中间申请法官保密（*Tse Tsz Chong v Law Sze Man*，讲义写法）。r.25(3) 对诉前提存、接受后暂缓，以及先裁责任后评金额等情形设例外。把要约、收据和 Calderbank 信放进独立的讼费文件册；误披露时立即说明范围，由法院决定是否继续、押后或回避。〔📄CL14 第139段〕〔📄CL14 第140段〕〔R22 L381 "until all questions of liability and the amount of money"〕
+**在责任和金额决定前，O.22 r.25 禁止向审讯法官披露 O.22 要约或付款。** sanctioned offer 视为 WP save as to costs；付款入庭的事实在责任和金额决定前不得向审讯法官透露；上诉时对上诉庭亦须保密；适当情况下也应对中间申请法官保密（*Tse Tsz Chong v Law Sze Man*，讲义写法）。r.25(3) 对诉前提存、接受后暂缓，以及先裁责任后评金额等情形设例外。把要约、收据和 Calderbank 信放进独立的讼费文件册；误披露时立即说明范围，由法院决定是否继续、押后或回避。〔📄CL14 第139段〕〔📄CL14 第140段〕〔R22 L381 "until all questions of liability and the amount of money"〕
 
-**原告一方核对。** 先核真正要解决的申索和反申索，把净额、利息、讼费和履行期限写进要约；被告要付款给原告，按 r.3(2) 走付款入庭。
+**原告应先核对真正要解决的申索、反申索、净额、利息、讼费和履行期限。** 先核真正要解决的申索和反申索，把净额、利息、讼费和履行期限写进要约；被告要付款给原告，按 r.3(2) 走付款入庭。
 
-**被告一方核对。** 从送达日起登记 28 日；核是否属审讯前不足 28 日的要约、有否撤回申请、须否申请许可；不同意金额时也核范围、抵销和利息基准。
+**被告应从送达日起登记二十八日，并核对撤回、许可、范围、抵销和利息基准。** 从送达日起登记 28 日；核是否属审讯前不足 28 日的要约、有否撤回申请、须否申请许可；不同意金额时也核范围、抵销和利息基准。
 
-**签署与执行前。** 查签署权限及各方名称；执行前核暂缓范围、附表义务、付款及解除条件。
+**签署与执行前应核对权限、当事人名称、暂缓范围、附表义务、付款及解除条件。** 查签署权限及各方名称；执行前核暂缓范围、附表义务、付款及解除条件。
 
-**调解（PD 31）。** 不合理拒绝调解，法院可在 O.62 讼费裁量中考虑，即使胜诉亦可能被剥夺部分讼费（本层归纳；旧卡更称可“反向承担”败诉方讼费，本届材料未见出处，见 open）。讲师提到调解常带来更有创意的和解方案。〔CAP-C14 L3505 "this can also be done via mediation"〕
+**不合理拒绝调解可能影响讼费。** 法院可以在 O.62 讼费裁量中考虑一方不合理拒绝调解，即使该方胜诉，也可能被剥夺部分讼费。讲师提到调解常带来更有创意的和解方案。〔CAP-C14 L3505 "this can also be done via mediation"〕
 
-**律师的建议义务与授权。**（本层归纳）须向客户全面解释所收要约在 28 日后的讼费与利息后果；未取得客户明确书面指示，不得接受要约或发出有约束力的和解提议；不得为早日收取律师费而向客户施加不当和解压力。SG06 导师亦强调：客户给出的和解底线不等于已授权签署具体条款。
+**律师必须向客户解释 O.22 后果，并在取得明确指示后才可接受或提出有约束力的和解。** 须向客户全面解释所收要约在 28 日后的讼费与利息后果；未取得客户明确书面指示，不得接受要约或发出有约束力的和解提议；不得为早日收取律师费而向客户施加不当和解压力。SG06 导师亦强调：客户给出的和解底线不等于已授权签署具体条款。
 
 ## 9. 后果链总表
 
@@ -1018,19 +1124,19 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 
 ## 10. 课堂练习、SG 与实战应用
 
-**本届讲义练习**（讲师答案要点，不是 SG 事实）：
+**本届讲义练习提供了三类典型应用。**
 
 | 练习 | 事实 | 答案要点 |
 |---|---|---|
-| Quincy v Rainbow | Quincy 追讨 1,000 台电视货款 $4.5m；Rainbow 以质量差抗辩并反申索 $3m。和解：退回劣质电视、交付合格电视、付 $2m、各付讼费 | 有持续未来义务、条款与原申索不对应 → Tomlin Order；和解协议附于同意令，暂缓诉讼，违约可申请执行或恢复诉讼。讲义所列两个履行日期先后矛盾（见 open） |
+| Quincy v Rainbow | Quincy 追讨 1,000 台电视货款 $4.5m；Rainbow 以质量差抗辩并反申索 $3m。和解：退回劣质电视、交付合格电视、付 $2m、各付讼费 | 有持续未来义务、条款与原申索不对应 → Tomlin Order；和解协议附于同意令，暂缓诉讼，违约可申请执行或恢复诉讼 |
 | Elaine v Lantau Hospital | 医疗疏忽；医院 2026-01-02 付款入庭 $4m（含利息），Elaine 没接受；判 $4.8m（含利息）。PPT 另说医院曾作 $5.5m sanctioned offer | Elaine 胜过付款；$5.5m 要约无效——被告就金钱申索须付款入庭（r.3(2)）；两者都无后果 → 讼费随事件，医院按 party-and-party 付讼费。答完回看题目问什么 |
 | Cynthia v Davina | 借 $200,000，约定 2026-02-28 还 $220,000，违约后在区院被告，Cynthia 自认无抗辩 | 付款 $100,000 入庭没用（判决很可能是 $220,000 加利息）；可依 O.13A r.2(1)(a) 承认全部已清算申索（Form 16）并依 r.9 请求宽限分期（须详细披露财务）；建议私下谈分期和解，可用协议、通信或 Tomlin Order 记录 |
 
 出处：〔📄CL14 第296段〕〔📄CL14 第304段〕〔📄CL14 第307段〕〔📄PPT14 Slide 42〕〔📄PPT14 Slide 44〕〔📄PPT14 Slide 46〕〔📄PPT14 Slide 47〕〔📄PPT14 Slide 48〕〔CAP-C14 L3220 "remember to look back at the question to see what they're asking you"〕
 
-**SG10 Q4（ServerX）。** 完整题面与学习稿见 Q4。Part I：被告承认迟交，提议用未来五年的数据分析服务抵偿金钱申索。含服务等非金钱条款的方案在 O.22 下难以估值；导师示意的出路是双方达成协议后，用同意令或 Tomlin order 处理。转写里后续的条文编号含混，不把含混编号写成确定条文。〔SG10Q4 L21 "以同意令/Tomlin order 方式处理"〕
+**SG10 Q4（ServerX）。** 完整题面与学习稿见 Q4。Part I：被告承认迟交，提议用未来五年的数据分析服务抵偿金钱申索。含服务等非金钱条款的方案在 O.22 下难以估值；导师示意的出路是双方达成协议后，用同意令或 Tomlin order 处理。〔SG10Q4 L21 "以同意令/Tomlin order 方式处理"〕
 
-Part II 的题面写明各次要约和付款都符合 O.22，但都没有被接受；判决是 DataC 获 HK$4,800,000（含利息），讼费 to be taxed if not agreed。通则仍是 [4.2 谁用什么](#42-谁用什么)：被告的金钱要约若不付款入庭，程序上无效。本题是题目自己假设各次都合规，所以按题面逐次比较，不在这道题里把 2026-07-25 的 HK$5,500,000 要约因形式剔除。比较时取第一份原告没有胜过的被告提议；其后日期更晚的付款不能取代较早的保护。判决当时法官不知道有缴存，所以要致函对方律师和法庭，并附上 r.23 的命令草案（[6.2 原告未胜过被告的要约或付款](#62-原告未胜过被告的要约或付款r23)）。〔SG10Q4 L18 "procedurally invalid. Doesn't have any of the consequences set out in Order 22"〕〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕
+**ServerX Part II 应按题面假设逐次比较各次要约和付款。** Part II 的题面写明各次要约和付款都符合 O.22，但都没有被接受；判决是 DataC 获 HK$4,800,000（含利息），讼费 to be taxed if not agreed。通则仍是 [4.2 谁用什么](#42-谁用什么)：被告的金钱要约若不付款入庭，程序上无效。本题是题目自己假设各次都合规，所以按题面逐次比较，不在这道题里把 2026-07-25 的 HK$5,500,000 要约因形式剔除。比较时取第一份原告没有胜过的被告提议；其后日期更晚的付款不能取代较早的保护。判决当时法官不知道有缴存，所以要致函对方律师和法庭，并附上 r.23 的命令草案（[6.2 原告未胜过被告的要约或付款](#62-原告未胜过被告的要约或付款r23)）。〔SG10Q4 L18 "procedurally invalid. Doesn't have any of the consequences set out in Order 22"〕〔SG10Q4 L19 "因为法官判案时不知道有缴存"〕
 
 **SG06 Q3（Kennedy v Clinton）。** Kennedy Limited 的客户 Carmen 收到 Clinton 的方案：2026-11-30 前装运 100 台其他型号电视，并在 14 日内付 HK$1,000,000；（Clinton 原提 2026 年 11 月 30 日前装运）Carmen 的底线是不少于 HK$1,300,000 净现金并保留货物权利；Clinton 坚持不承认责任、不留下判决记录。〔AP6 L95 "marked “Without Prejudice Save as to Costs”, offering to sett"〕〔S6-AP L97 "not less than HK$1.3 million"〕
 
@@ -1049,7 +1155,7 @@ Part II 的题面写明各次要约和付款都符合 O.22，但都没有被接�
 
 ### 往届知识卷讲评补读（2026-12-11）
 
-以下各条出自往届知识卷讲评录像字幕（自动转写，引文照录原字），属往届评分说法，只作参照，不替代本届讲义与本届考试安排。
+**以下各条只反映往届评分说法，不替代本届讲义和本届考试安排。**
 
 - **接受付款后要取款。** 往届讲评：接受 sanctioned payment 后许多考生漏答取款：须按 O.22 r.17 以 Form 25 申请取出；讼费依 O.22 r.20 计至接受日。 <small style="opacity: 0.55">〔PP2501V L454 "form order 25 under order 2217"·往届仅参考〕</small>
 - **不愿和解时用 sanctioned payment。** 往届讲评：被告决意抗辩到底，节省费用的方法是 sanctioned payment，不是调解。 <small style="opacity: 0.55">〔REV24 L346 "the correct procedure must be making a sanction payment rather than arranging mediation"·往届仅参考〕</small>
@@ -1059,7 +1165,7 @@ Part II 的题面写明各次要约和付款都符合 O.22，但都没有被接�
 
 ## 11. 本届课表定位
 
-LG14A／LG14B PT 于 2026-10-30 19:00–21:00 授课（原课表工作表9!F15:F21）；FT 于 2026-10-16 13:00–15:00。关联讲：LG7（2026-09-22）、LG8（09-29）、LG9（09-30）、LG17（11-09）。SG06（10-28）、SG09（11-19）、SG10（11-26）。课表来源见 frontmatter。
+**本课题在 2026 年 10 月授课，并与 SG06、SG09、SG10 直接相连。** LG14A／LG14B PT 于 2026-10-30 19:00–21:00 授课（原课表工作表9!F15:F21）；FT 于 2026-10-16 13:00–15:00。关联讲：LG7（2026-09-22）、LG8（09-29）、LG9（09-30）、LG17（11-09）。SG06（10-28）、SG09（11-19）、SG10（11-26）。课表来源见 frontmatter。
 
 ## 12. 材料矩阵与核读范围
 
@@ -1078,8 +1184,27 @@ LG14A／LG14B PT 于 2026-10-30 19:00–21:00 授课（原课表工作表9!F15:F
 | SG6Q3、SG6Q4、SG9Q5、SG10Q4 | 本届 SG 已审计黄色块 | 导师口径写入 §1、§2.2、§4.2、§6.2、§10 | 黄色块全文；转录稿只回查引号 |
 | PP22RV、PP22CAP、PP23MS、PP23CAP、PP23JMS、PP24MS、PP24JRV、PP25SC、PP25MG | 往届官方 | §5.2、§5.5、§6.1、§6.5、§7 的评分口径与常见错误 | 相关题与讲评段落；标往届参考 |
 
+
+> [!note]- 分层重写审计留痕（2026-12-17）
+>
+> **重写方式。** 本次按 CO07 §0F 样板重写正文第 1 至 10 节的导语、规则句、主要表格与判例框；每段以完整白话句开头，编辑过程说明、材料冲突处理和无出处边界移入本审计区。8 个 answer-block、引注图例、open 块、frontmatter、速读定位层、本卡地图、考试用法及既有锚点均保持原结构。备份：`_workspace/backup-2026-12-17-co14-plain-rewrite/`。
+>
+> **下移的编辑性内容。**
+> - 原第 224 行：（以上两个是旧标题锚点：其他文件链入此处；内容即 [2.2 Tomlin Order](#22-tomlin-order)。）（旧标题锚点说明属编辑结构记录，正文删除，原句收审计区。）
+> - 原第 234 行：- 附表条款保密；但保密范围及第三方可否取得，要另看归档及查阅规则（见 open）。〔❓Tomlin 附表须否另行盖印或密封，库内无出处·待核，已登记文末 open 块〕（附表查阅范围的无出处引注和 open 指针移审计区；正文只保留可确定规则。）
+> - 原第 245 行：导师在 SG06 把 **liberty to apply** 称为必须写入命令正文的用语：没有这几个字，一方不履行附表时须另启新诉，才能执行和解协议。导师同时说，公众查册看不到附表内容。查册范围和是否密封，本届规则材料没有写死，见文末 open；口授不升格为“附表一律密封”。〔SG6Q3 L23 "liberty to apply. That's a magic"〕〔SG6Q3 L23 "公众查册看不到附件内容"〕（SG06 对附表查册范围的口授边界移审计区；正文保留确定的 liberty to apply 要求。）
+> - 原第 280 行：讲义、PPT 和讲师口述都说“抗辩书**存档**（filing）后 14 日”，规则定本是“送达”（service）；本卡按规则写，说法差异登记在 open。有多名被告时，原则上以最后一份抗辩书计；有人未答辩而其期限较迟，按 r.2(3) 核较迟期限。〔📄CL14 第114段〕〔CAP-C14 L1012 "it is within 14 days after the filing of the defense"〕〔CAP-C14 L1009-L1015 "So if you want to discontinue or withdraw a claim without leave of the court."〕（讲义与规则关于 filing／service 的冲突考证移审计区；正文按规则定本保留。）
+> - 原第 912 行：**判定利率加 10% 的意思。** “not exceeding 10% above judgment rate”是上限，法院可准至多加 10%（例：加 3%）。判定利率由司法机构公布、不可调整；讲义写现为 8.25%，讲师口头说约 8% 或“八点几、9%”（见 open）。〔📄CL14 第265段〕〔CAP-C14 L2547-L2554 "So judgment rate fluctuates. It's around 8%."〕（判定利率数字冲突和 open 指针移审计区；正文保留规则结构和考试操作。）
+> - 原第 999 行：涉及非诉讼当事人（如母公司、担保人）的权利义务，或仲裁程序，旧卡亦列为 Calderbank 适用情形，本届材料未见出处（见 open）。（旧卡对非诉讼当事人和仲裁程序的 unsupported 扩展移审计区；正文不写成规则。）
+> - 原第 1100 行：**调解（PD 31）。** 不合理拒绝调解，法院可在 O.62 讼费裁量中考虑，即使胜诉亦可能被剥夺部分讼费（本层归纳；旧卡更称可“反向承担”败诉方讼费，本届材料未见出处，见 open）。讲师提到调解常带来更有创意的和解方案。〔CAP-C14 L3505 "this can also be done via mediation"〕（旧卡关于“反向承担”及未见出处说明移审计区；正文保留 PD31 可确定的一般后果。）
+> - 原第 1126 行：| Quincy v Rainbow | … | … 讲义所列两个履行日期先后矛盾（见 open） |（讲义练习日期矛盾登记移审计区；open 已保留。）
+> - 原第 1132 行：**SG10 Q4（ServerX）。** 完整题面与学习稿见 Q4。Part I：被告承认迟交，提议用未来五年的数据分析服务抵偿金钱申索。含服务等非金钱条款的方案在 O.22 下难以估值；导师示意的出路是双方达成协议后，用同意令或 Tomlin order 处理。转写里后续的条文编号含混，不把含混编号写成确定条文。〔SG10Q4 L21 "以同意令/Tomlin order 方式处理"〕（SG10 转写条文编号含混的考证移审计区；正文保留导师明确的出路。）
+>
+> **待核登记。** O.21 r.2(1) 的 filing／service 差异、Tomlin 附表查阅范围、判定利率数字、Quincy 练习日期、PD31 旧卡表述、Calderbank 对非诉讼当事人及仲裁程序的扩展、SG10 条文转写，均已在 open 块登记；本次只把这些考证从正文移出，不作新的实体判断。
+
 ## 修订记录
 
+- **2026-12-17 正文可读性分层重写**：按 CO07 §0F 样板重写第 1 至 10 节的导语、规则句、主要表格与判例框；段首黑体句改为完整白话句，压缩表达和主要电报式表格改成完整句。O.21 filing／service 差异、Tomlin 附表查阅范围、判定利率数字、Quincy 练习日期、PD31 旧卡表述、Calderbank unsupported 扩展、SG10 条文转写等编辑性考证移至卡尾「分层重写审计留痕」。8 个 answer-block、cite-legend、open、frontmatter 结构、速读定位层、本卡地图、考试用法和既有锚点保持不变。备份：`_workspace/backup-2026-12-17-co14-plain-rewrite/`。机械复核：讲义／幻灯行号引用 325→329、斜体判例名 33→33、条文号 228→232、引注标签 491→499，四类缺失均为 0；增加项来自审计区照录及恢复显式条文挂接。
 - **2026-10-23**：初建预装配稿，依据规则定本与往届材料建立完整框架，登记待授课状态。
 - **2026-10-28**：结合 SG06 Question 3 题面核定和解谈判要点，补强 Kennedy 案实操策略。
 - **2026-11-13**：全卡依 CO13 架构重构。吸收 LG14 PT 实录字幕（1296 条）全部精粹；补入标准双图（地图决策树 + O.21 倒排时序图）；规范化三段式 §0K；确立物理审计截断与折叠。全部 66 项原有有效引注 100% 零损耗保留。
@@ -1199,3 +1324,5 @@ LG14A／LG14B PT 于 2026-10-30 19:00–21:00 授课（原课表工作表9!F15:F
 > - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 8 个答题块（I1–I6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 I4、I5、I8 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - I8 比较方向更正（2026-12-17）：「填表规则」第 5 条原写「被告付款高过判决额触发 r.23；原告要约不低于判决额触发 r.24」，两半方向均有误，与本卡 6.2、6.3 及 I5 矛盾。改为：被告付款或要约不低于判决额（打平也算）触发 r.23；判决额高过原告要约触发 r.24（打平不触发）。命令段框架「被告付款触发 r.23」的 exceeded 同步改为 was not less than。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。

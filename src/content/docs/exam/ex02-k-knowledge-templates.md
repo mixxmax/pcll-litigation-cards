@@ -36,8 +36,8 @@ EX01-K 规则
 | can / whether / is it valid / advise whether | 能否 | 题型 4 | 给分句、后果句 |
 | explain the meaning / effect of the order | 解释效果 | 题型 5 | 给分句、后果句 |
 | client wants to … / what can be done | 目的反推 | 题型 6 | 先查 EX01-K 逆向索引，再抄所列各答题块 |
-| what evidence / documents | 证据文件 | 题型 7 | 范文；需要中文规则时翻制度卡答题块的规则要点 |
-| what order as to costs / interest / compare offer | 金额与讼费 | 题型 8 | 给分句、期限句 |
+| what evidence / documents | 证据文件 | 题型 7 | 子题的「所需文件」清单（D1 等）与范文；需要中文规则时翻制度卡答题块的规则要点 |
+| what order as to costs / interest / compare offer | 金额与讼费 | 题型 8 | I8 计算表＋I4/I3 命令段框架；给分句、期限句 |
 | state any further information required | 补充资料 | 所属题型加写「取决于哪些事实、需补充哪些资料」一段（题型 4 第 5 段） | 常见错误 |
 | with authorities / support with references | 依据要求 | 不单独成段 | 每个问点的给分句都要带条文或判例 |
 
@@ -218,7 +218,7 @@ EX01-K 规则
 
 **第 2 段　规则与依据**
 
-写什么：抄所选子题答题块的**给分句**（一般一至两句，编号如 H4-1）。只引条文号不给分。
+写什么：抄所选子题答题块的**给分句**（一般一至两句，编号如 H4-1）。只引条文号不给分。子题有**答题框架**的（E2、D6、H1、A1），整段照框架填空更快，树状末端会写明何时用框架、何时用范文。
 
 > 2. Under [条文或判例，例如 s.827 of the Companies Ordinance (Cap. 622)], [规则的内容，例如 a writ may be served on a company by leaving it at, or sending it by post to, its registered office].
 
@@ -238,7 +238,7 @@ EX01-K 规则
 
 **第 5 段　取决于哪些事实、需补充哪些资料**
 
-写什么：结论取决于题目没有交代的事实时，逐项写出这些事实，以及要向客户索取的资料。题目要求「state any further information required」时必写。
+写什么：结论取决于题目没有交代的事实时，逐项写出这些事实，以及要向客户索取的资料。题目要求「state any further information required」时必写。**先翻所选子题的「需索资料」栏目**（E2、D6、L5 等已备）：每条已按「资料名称：有则怎样／无则怎样」写好，逐条换入本题事实即可；子题没有该栏目时才自行合成。
 
 > 5. The answer depends on [事实一，例如 whether there is any equity left in the property], [事实二] and [事实三]. I would need the following further information: [资料一], [资料二].
 
@@ -398,7 +398,7 @@ EX01-K 规则
 
 **第 3 段　逐项计算**
 
-写什么：每个要约一行：要约金额、截止日、判决在截止日的价值（本金＋利息）、比较结果。
+写什么：每个要约一行：要约金额、截止日、判决在截止日的价值（本金＋利息）、比较结果。**先在草稿照抄 EX01-K I8 的「计算表」逐行填数**——免许可接受末日、月息折算、累计付款、比较方向与「第一份本应被接受的提议」原则都已写在该表填表规则内，填完表才写本段，不要边想边写。
 
 > 3. (1) [要约一]: HK$[金额], open until [日期]. The judgment with interest to that date is worth HK$[金额]. [结果].
 > (2) [要约二]: [同上].

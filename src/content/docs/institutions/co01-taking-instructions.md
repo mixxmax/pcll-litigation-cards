@@ -4,7 +4,7 @@ description: "香港民事诉讼接案面谈、诉前尽职调查、管辖与时
 cohort: "2026-27"
 type: derived
 enrichment_snapshot: "2026-10-23"
-enriched: "2026-12-09"
+enriched: "2026-12-18"
 status: "2026-12-09 凝结层重构：分析线标题、骨架熔合，并回流 SG03 LBA 讲评、SG06 澳门路径、SG09 竞业剩余期限、SG10 偿付能力及 2023 Jul 评分表"
 preservation: "原有凝结正文保留；Supplement 原址留重定向存根；双备份见 _workspace/backup-2026-10-10-8010-institutions/ 与 backup-2026-10-09-8010-condensation/"
 涵盖LG:
@@ -156,6 +156,17 @@ flowchart TD
 > | INTRO2 | Introductory Video Lecture 2 大纲（本届 Moodle 发放） | 本届官方 | 2026-27 |
 > | INTRO3 | Introductory Video Lecture 3 大纲（本届 Moodle 发放） | 本届官方 | 2026-27 |
 > | INTRO3P | Intro3 PPTX原件（Slide7已核） | 本届官方 | 2026-27 |
+> | INTRO1P | Intro1 PPTX原件（Slide 5、7 已核） | 本届官方 | 2026-27 |
+> | INTRO2P | Intro2 PPTX原件（Slide 11–16 已核） | 本届官方 | 2026-27 |
+> | INTRO1C | Intro1 字幕 8010_LECTURE_PT_e8b903c6.md（ASR） | 本届讲义 | 2026-27 |
+> | INTRO2C | Intro2 字幕 8010_LECTURE_PT_ce49ee55.md（ASR） | 本届讲义 | 2026-27 |
+> | LAO | Legal Aid Ordinance (Cap. 91) 摘录（HKLII 整合版 2026-12-04） | 库外法源 | 2026-27 |
+> | LAO24 | Legal Aid Ordinance s.5、s.5A 旧版（2024-12-13，讲义所据） | 库外法源 | 2026-27 |
+> | LAR | Cap. 91B 资源评估规例摘录（2020-04-01） | 库外法源 | 2026-27 |
+> | DCOJ | District Court Ordinance ss.32–44 摘录（2024-08-18） | 库外法源 | 2026-27 |
+> | SCTO | Small Claims Tribunal Ordinance s.5、s.19、Schedule 摘录（2025-03-28） | 库外法源 | 2026-27 |
+> | LPO64 | Legal Practitioners Ordinance s.64 摘录（2025-08-24） | 库外法源 | 2026-27 |
+> | OPV | 遗漏知识点核验记录 README（判例核验表） | 本层自拟 | 2026-27 |
 > | LG17 | LG17 Costs (Substantive)（往届讼费讲义·本届未发放 LG17） | 往届官方 | 2025-26 |
 > | OLD-SET1 | 往届 Set 1 SG1 学生稿 | 往届学生稿 | 2025-26 |
 > | OLD-25S | 2025 Aug Answer Scoresheet（2024-25 补考评分表） | 往届官方 | 2024-25 |
@@ -467,6 +478,18 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 - 在哪个法院起诉？先算申索总额：本金、损失加已累积的约定利息；整段答案见下方范文「算总额（本金、损失、已累积约定利息）」
  - 不超过区域法院的金额上限 → 在区域法院起诉（抄 A1-5）；整段答案见下方范文「一般债项在区院权限内」
  - 超过上限 → 在原讼法庭起诉，或放弃超出部分留在区域法院；整段答案见下方范文「超过区院上限」
+ - 不超过 HK$75,000 的合约、准合约或侵权金钱申索 → 小额钱债审裁处，除非另求其他济助或属其不受理的事项（抄 A1-7）
+ - 已在错误的法院起诉 → 区院移交或剔除、原讼法庭须移交、双方同意可移交区院（抄 A1-8）；整表见本卡 1A
+
+**答题框架**（「在哪个法院起诉／怎样命名当事人」题整段写）
+
+【法院选择：先算申索总额】
+
+> The choice of court turns on the total amount claimed: principal of HK$[本金] plus damages plus accrued contractual interest up to the issue of the writ — contracted interest counts towards the jurisdictional limit. If the total does not exceed the District Court limit, sue there; if it exceeds the limit, sue in the Court of First Instance, or abandon the excess to stay in the District Court.
+
+【当事人命名】
+
+> The contract was made by [公司全名] and the loss was suffered by it, so the company sues in its own name; the director is not joined absent a personal guarantee. Before suing, obtain the signed contract and business registration records. A defendant trading under a business name is sued as "[公司／个人全名] trading as [商号]".
 
 **题面信号**：商号、集团、董事、合伙人混在一起，客户想以自己名字追款。
 
@@ -482,11 +505,13 @@ PG-FLAP课堂五步并非只填标题：首步把“要求赔设备”与“担�
 - A1-4　No personal undertaking by [director] appears. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 - A1-5　For an ordinary contract or tort claim of HK$[amount] within the District Court’s monetary jurisdiction, I would sue there under s.32 of the District Court Ordinance and plead the jurisdictional basis under PD 27 para.4. <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 - A1-6　Where a company carries on business under a business name, the plaintiff (or defendant) should be named as [company’s full name] trading as [business name], e.g. “Small Island Ltd trading as Small Island Souvenirs”; a business name is not a legal person. <small style="opacity: 0.55">〔INTRO3 L174 "must sue in the sole proprietor's own name – the business has no separate legal entity"〕〔INTRO3 L176 "allows the sole proprietor to be sued in the name of the business only"〕</small><small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.1·往届仅参考〕</small>
+- A1-7　A monetary claim founded in contract, quasi-contract or tort not exceeding HK$75,000 must be brought in the Small Claims Tribunal, unless it also seeks other relief such as a declaration or injunction; the Tribunal does not hear defamation, claims by licensed money lenders for money lent, matters within the Labour Tribunal’s jurisdiction or matrimonial maintenance agreements (Small Claims Tribunal Ordinance s.5(2)–(3), Schedule). <small style="opacity: 0.55">〔SCTO L16 "no claim within the jurisdiction of the tribunal shall be actionable in any other court"〕〔SCTO L17 "may be brought in another court if there is included in such claim a claim for some other relief"〕〔📄INTRO1P Slide 5 "Excludes defamation, action by licensed moneylender for the recovery of money lent"〕</small>
+- A1-8　A District Court action outside its jurisdiction must be transferred to the Court of First Instance, or may be struck out on the defendant’s application if the plaintiff knew or ought to have known that the court lacked jurisdiction (DCO s.41(1)–(2)); the Court of First Instance must transfer a claim likely to fall within the District Court’s jurisdiction unless its importance or complexity requires otherwise (s.43(3); Chow Koon Tung v Sze Kwok Yiu Larry), and with the parties’ consent may transfer a claim above the limit to the District Court (s.44). <small style="opacity: 0.55">〔DCOJ L82 "is outside the jurisdiction of the Court but is within the jurisdiction of the Court of First Instance"〕〔DCOJ L83 "knew or ought to have known that the Court had no jurisdiction"〕〔DCOJ L106 "is required to make an order under this section unless"〕〔DCOJ L111 "if the parties consent, order the transfer"〕〔INTRO1 L239 "even on a favourable view of P’s case"〕</small>
 
 **常见错误**
 - 单一董事没有当然个人责任。
 - 先找个人保证、独立侵权或实际订约，再列他为被告。
-- 低额案贸然上高院会招致移送和讼费风险。<small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L488–L496 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+- 低额案贸然上高院会招致移送和讼费风险。<small style="opacity: 0.55">〔CO01 L425–L447 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L501–L511 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
 **范文**
 
@@ -514,7 +539,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 <small style="opacity: 0.55">往届对照 · 〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔INTRO1 L137–L149 "Small Claims Tribunal: up to $75,000 for contract, quasi-contract and tort claims."〕〔📄OLD-K25 p.6·往届仅参考〕</small>
 
 
-> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L414–L436 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L488–L496 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
+> **事实改变时**　If the apparent defendant only signed for a disclosed principal, I would correct the proposed title before issue. A business name alone does not identify who owes this debt. <small style="opacity: 0.55">〔CO01 L425–L447 "本节的三张矩阵就是这三关的检查表：管辖矩阵按标的净额把案件分流到 S"〕〔CO01 L501–L511 "需随时准备披露全体合伙人真实姓名与住址清单（以商号名义起诉可省去逐一"〕</small>
 
 **往届考法**
 - 2023-07 Q3：先计合约利息，再看未盖印的判决。 <small style="opacity: 0.55">〔PPC L35 "2023-07 Q3"·往届仅参考〕</small>
@@ -524,6 +549,34 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 
 **连带考点**：A2 时效与保护性令状（2024-01 Q1）；A5 诉前信与调解（尽快追回欠款、先给对方压力）；B9 送达不当的后果（2025-08 Q1）；D1 未认收与不拟抗辩（2025-08 Q1、尽快追回欠款、先给对方压力）；D4 正式承认与分期（尽快追回欠款、先给对方压力）；D6 简易判决入口（尽快追回欠款、先给对方压力）；F10 证人不愿作证（2025-08 Q4）；G1 诉答关闭至 CMS（2025-08 Q1）；I2 正式要约与付款（2024-01 Q1）；I8 连续报价计算（2025-08 Q4）；L5 收款策略与竞合（子题内引用）；M6 被上诉人与终审法院（2025-08 Q4）；M8 宣判后未盖印（2023-07 Q3）
 <!-- END:answer-block A1 -->
+
+### 1A. 管辖例外、土地与衡平、专属管辖及移交
+
+**本节补足金额分层以外的选院规则。** 本课程以合约与侵权为主，讲师要求对土地与衡平事项只需知道金额上的差别；下表供选院核对，不展开土地法或家事法。<small style="opacity: 0.55">〔INTRO1C L493 "we will only cover contract and torts"〕〔INTRO1C L499 "But also know about the difference in value"〕</small>
+
+| 法院或事项 | 规则 | 例外与注意 | 依据 |
+| --- | --- | --- | --- |
+| 小额钱债审裁处：专属 | 金额不超过 HK$75,000 的合约、准合约或侵权金钱申索属审裁处专属管辖，不能在其他法院起诉；律师不得出庭。 | 申索同时要求其他济助（例如 declaration、injunction）的，可在区院或高院起诉。 | <small style="opacity: 0.55">〔SCTO L16 "no claim within the jurisdiction of the tribunal shall be actionable in any other court"〕〔SCTO L17 "may be brought in another court if there is included in such claim a claim for some other relief"〕〔SCTO L30 "no barrister or solicitor"〕〔INTRO1 L141 "must also start his case at other courts"〕</small> |
+| 小额钱债审裁处：不受理 | — | 诽谤；持牌放债人追讨贷出款项或执行相关协议、抵押；属劳资审裁处管辖的事项；婚姻赡养协议。讲义列这四项；条例另列小额薪酬索偿仲裁处管辖事项、已交地产代理监管局处理的事项，以及未在审裁处起诉的单纯讼费申索。 | <small style="opacity: 0.55">〔📄INTRO1P Slide 5 "Excludes defamation, action by licensed moneylender for the recovery of money lent"〕〔INTRO1C L436 "you do not start defamation actions"〕〔SCTO L40 "(i) defamation;"〕〔SCTO L42 "maintenance agreement within the meaning"〕〔SCTO L43 "money lender licensed under"〕〔SCTO L44 "Minor Employment Claims"〕〔SCTO L45 "within the jurisdiction of the Labour Tribunal"〕〔SCTO L46 "Estate Agents Authority established"〕〔SCTO L47 "costs of and incidental to a dispute"〕</small> |
+| 劳资审裁处 | 雇佣纠纷（例如不公平解雇、长期服务金、遣散费）属劳资审裁处专属管辖，不论金额。 | 高院不能受理属劳资审裁处专属管辖的诉讼。 | <small style="opacity: 0.55">〔INTRO1 L143 "deals exclusively with employment disputes"〕〔📄INTRO1P Slide 7 "action falling within the exclusive jurisdiction of other tribunals cannot be commenced in the High Court"〕〔INTRO1C L571 "the High Court cannot deal with actions which fall within the Labor tribunal or the Lands Tribunal"〕</small> |
+| 土地审裁处 | 对部分土地纠纷（例如政府收回土地）有专属管辖，其余土地纠纷与法院并存管辖。 | 只有属其专属管辖的部分不能在高院开始。 | <small style="opacity: 0.55">〔INTRO1 L173 "has the exclusive jurisdiction over some land disputes"〕〔INTRO1 L173 "concurrent jurisdiction with other courts for land disputes"〕</small> |
+| 区院：金钱申索 | 合约、准合约或侵权申索不超过 HK$3,000,000（s.32(1)）。 | 计算金额时扣除抵销或被告可追回的债项、已收的雇员补偿，以及原告在申索陈述书承认的共同疏忽（s.32(2)）；不计利息与讼费。 | <small style="opacity: 0.55">〔DCOJ L15 "does not exceed $3,000,000"〕〔DCOJ L18 "any set-off or any debt or demand"〕〔DCOJ L19 "any compensation, as defined in section 3"〕〔DCOJ L20 "any contributory negligence, that the plaintiff admits"〕〔INTRO1 L149 "net of any set-off or previous compensation received"〕</small> |
+| 区院：放弃超额 | 原告放弃超出部分，即可在区院起诉（s.34(1)）。 | 判决金额不得超过上限，且判决对该诉因作全部清偿，超出部分不能再诉（s.34(2)–(3)）。 | <small style="opacity: 0.55">〔DCOJ L36 "on the plaintiff abandoning the amount"〕〔DCOJ L37 "cannot award to the plaintiff in an action under this section"〕〔DCOJ L38 "in full discharge of all demands"〕〔INTRO1 L161 "this represents a full and final decision"〕</small> |
+| 区院：收回土地、业权 | 年租、应课差饷租值或年值（取最低者）不超过 HK$320,000（ss.35–36）。 | 以起诉时的应课差饷租值为准，其后上升不影响管辖（*Gainfield Investment Ltd v Lam Yi Lai*）；adverse possession 申索，区院判例分别依 s.35（*Wang Hanzhen*）或 s.36（*Ng Cho Chu Judy v Chan Wing Hung*）受理。判词未核。 | <small style="opacity: 0.55">〔DCOJ L42 "Jurisdiction for recovery of land The Court"〕〔DCOJ L49 "for any other case, the rateable value"〕〔INTRO1 L167 "Even if subsequently the annual rateable value rose to >$320,000"〕〔INTRO1 L171 "Several DC cases suggest that the DC has jurisdiction either under s.35"〕</small> |
+| 区院：衡平管辖 | s.37(1) 七类：遗产管理；信托；按揭的止赎或赎回、执行押记或留置权；土地买卖或租赁协议的强制履行、更正、撤销等；未成年人的赡养或提升；合伙解散；欺诈或错误的济助。 | 上限：不涉及土地 HK$3,000,000；全部涉及土地 HK$7,000,000；部分涉及土地时，非土地部分超过 HK$3,000,000 则上限为 HK$3,000,000，否则为 HK$7,000,000（s.37(2)）。涉及收回土地或土地业权的，仍受 HK$320,000 限制（s.37(4)）。 | <small style="opacity: 0.55">〔DCOJ L56 "proceedings relating to or for the administration of the estate"〕〔DCOJ L58 "foreclosure or redemption of a mortgage"〕〔DCOJ L59 "specific performance, or for the rectification"〕〔DCOJ L62 "relief against fraud or mistake"〕〔DCOJ L72 "$3,000,000, where the proceedings do not involve"〕〔DCOJ L74 "$7,000,000, where the proceedings wholly involve"〕〔DCOJ L75 "$7,000,000, where the proceedings partly involve"〕〔DCOJ L77 "Nothing in this section gives jurisdiction to the Court in proceedings for the recovery of land"〕〔INTRO1 L177 "underlying value of the land does not exceed $7 million"〕〔INTRO1 L195 "the annual rateable value must still be <$320,000"〕</small> |
+| 专属在区院开始 | 雇员补偿、婚姻案件、部分税务上诉（例如印花税）。 | — | <small style="opacity: 0.55">〔INTRO1 L197 "Claims to be exclusively started at the DC"〕〔INTRO2 L90 "Employees’ Compensation / Divorce / Some tax appeals"〕</small> |
+| 专属在原讼法庭开始 | 司法覆核、清盘、破产、部分法定上诉。 | — | <small style="opacity: 0.55">〔INTRO1 L209 "Claims to be exclusively started in CFI"〕〔INTRO2 L88 "Winding up of limited companies / Bankruptcy / Judicial review"〕</small> |
+
+**选错法院后的移交（DCO ss.41–44）。**
+
+| 情形 | 条文 | 法院可作的命令 | 依据 |
+| --- | --- | --- | --- |
+| 在区院起诉但超出区院管辖 | s.41(1) | 区院须移交原讼法庭（主动或应申请）。 | <small style="opacity: 0.55">〔DCOJ L82 "is outside the jurisdiction of the Court but is within the jurisdiction of the Court of First Instance"〕〔INTRO1C L640 "The district court shall I. It must transfer"〕</small> |
+| 同上，且原告知道或应知区院无管辖 | s.41(2) | 应被告申请，区院可改为剔除诉讼。 | <small style="opacity: 0.55">〔DCOJ L83 "knew or ought to have known that the Court had no jurisdiction"〕〔INTRO1C L646 "knew or ought to have known"〕</small> |
+| 本诉在区院管辖内，反申索超出 | s.41(3)–(5) | 全案移交；或只移交反申索，本诉留在区院（抵销抗辩除外）；或报告原讼法庭，由其决定全案移交、全案留区院或只移交反申索。 | <small style="opacity: 0.55">〔DCOJ L85 "makes a counterclaim which is not within the jurisdiction"〕〔DCOJ L92 "the whole proceedings be heard and determined in the Court"〕〔INTRO1 L229 "D makes a counterclaim > $3 million"〕</small> |
+| 区院案件属原讼法庭或土地审裁处管辖 | s.42 | 任何阶段可移交。 | <small style="opacity: 0.55">〔DCOJ L99 "order at any stage the transfer to the Court of First Instance or the Lands Tribunal"〕〔INTRO1 L231 "subsequently fall within the jurisdiction of CFI"〕</small> |
+| 原讼法庭案件看来属区院管辖 | s.43 | 须移交区院，除非因问题重要或复杂等理由应留在原讼法庭；原告索价虽超过上限，但有利地看其案情最高赔额仍不超过 HK$3,000,000 的，也应移交（*Chow Koon Tung v Sze Kwok Yiu Larry*）。 | <small style="opacity: 0.55">〔DCOJ L106 "is required to make an order under this section unless"〕〔INTRO1 L235 "the CFI must transfer to DC unless"〕〔INTRO1 L239 "even on a favourable view of P’s case"〕〔INTRO1C L694 "The CFI is required to transfer any claim"〕</small> |
+| 双方同意由区院审理超额案件 | s.44 | 原讼法庭可移交（包括反申索），区院即取得管辖，可判超过上限的金额。 | <small style="opacity: 0.55">〔DCOJ L111 "if the parties consent, order the transfer"〕〔DCOJ L113 "notwithstanding any enactment to the contrary"〕〔INTRO1 L243 "DC will have jurisdiction even if the claim > $3m"〕〔INTRO1C L727 "the parties can consent to transfer to the district court"〕</small> |
 
 ### 2. 法定时效与保全机制矩阵（Limitation & Protective Writ）
 
@@ -569,7 +622,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 **常见错误**
 - 不要把催款信当作中止时效。
 - 若期限将届，先发 protective writ，记录独立的送达期限。
-- 抗辩方应明示时效及起算事实。<small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L590–L600 "Client interview、conflict check、re"〕</small>
+- 抗辩方应明示时效及起算事实。<small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L633–L643 "Client interview、conflict check、re"〕</small>
 
 **范文**
 
@@ -588,7 +641,7 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 <small style="opacity: 0.55">〔INTRO2 L92–L112 "Limitation period: any issue regarding time bar? Limitation Ordinance (Cap.347)"〕</small>
 
 
-> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L590–L600 "Client interview、conflict check、re"〕</small>
+> **事实改变时**　If limitation expires during the proposed reply period, I would obtain authority to issue now rather than rely on the debtor’s promise to respond. <small style="opacity: 0.55">〔M1 L42 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO01 L633–L643 "Client interview、conflict check、re"〕</small>
 
 **往届考法**
 - 2024-01 Q1：查承认债项、商号主体及保护费用的正式提议。 <small style="opacity: 0.55">〔PPC L38 "2024-01 Q1"·往届仅参考〕</small>
@@ -621,7 +674,7 @@ Issue a protective writ now. I would not risk the claim on whether the correspon
 
 **常见错误**
 - 区分知道损害重要、可归因及责任人身份与取得完整专家意见。
-- 被告可用早年警告证明合理查询早应发现。<small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+- 被告可用早年警告证明合理查询早应发现。<small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
 **范文**
 
@@ -640,7 +693,7 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L178–L186 "Death and personal injuries: 3 years from being aware of the injury and the identity"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
+> **事实改变时**　If the claimant could reasonably have identified the cause of the damage from [earlier report], time may already have run despite the later expert confirmation. <small style="opacity: 0.55">〔M1 L42–L44 "取每项诉因及承认时间；届满前及时发 protective writ"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕</small>
 
 **连带考点**：A2 时效与保护性令状（时效、违约日与发现损失日不同）；M1 聆案官上诉（子题内引用）
 <!-- END:answer-block A3 -->
@@ -675,7 +728,7 @@ The alleged negligent act is outside the fifteen-year limit which expired on [�
 **常见错误**
 - 诉因发生时已有 disability 才走相应延后规则。
 - 逾期说明证据保存及双方损害，申请 s.30。
-- 未成年人由 next friend 起诉，和解须法院批准。<small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+- 未成年人由 next friend 起诉，和解须法院批准。<small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
 **范文**
 
@@ -694,7 +747,7 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 <small style="opacity: 0.55">往届对照 · 〔OLD-INTRO L180–L216 "Personal injury – 3 years from the date of accrual of the cause of action"·往届仅参考〕〔O80 L94–L104 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L538–L572 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
+> **事实改变时**　For a dependent’s claim I would separately establish whether the deceased could still have sued immediately before death and when this dependant acquired the requisite knowledge. <small style="opacity: 0.55">〔M1 L43 "核 date of knowledge、disability、法院是"〕〔CO01 L581–L615 "人身伤害侵权诉讼须在诉因产生之日（Accrual of cause "〕〔CO14 L129–L148 "保护的范围与例外（往届及判例说法）：政策保护适用于真实和解谈判，另一"〕</small>
 
 **往届考法**
 - 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
@@ -747,13 +800,10 @@ Apply s.22 first. The disability existed at accrual and ceased on [障碍消失�
 - A7-R1　Specify costs on the common fund basis, to be taxed if not agreed. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
 - A7-R2　The bare words “taxed if not agreed” leave the basis unresolved and did not protect the minor in this example. <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
 
-**期限句**
-- A7-T1　Master 期限表「人伤 LBA」行（期限表；算日按 Master「算日方法」八步）：PD 18.1 ¶¶15–21：通常开案前至少 4 个月先发；1 个月实质答复 若按期 substantive reply，则再用 3 个月交换资料；若无则核何时可起诉；将近时效先发 writ <small style="opacity: 0.55">〔M1 L45 "人伤 LBA"〕</small>
-
 **常见错误**
 - 往届 Janet 讲评不接受只约定“不一致才评税”，因未写基准。
 - 要求 common fund basis。
-- 批准和怎样保管赔款是两项独立请求。<small style="opacity: 0.55">〔CO17 L824 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+- 批准和怎样保管赔款是两项独立请求。<small style="opacity: 0.55">〔CO17 L825 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
 **范文**
 
@@ -772,7 +822,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 <small style="opacity: 0.55">往届对照 · 〔O80 L94–L114 "Compromise, etc., by person under disability (O. 80, r. 10)"〕〔📄OLD-M24-07 p.26·往届仅参考〕</small>
 
 
-> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L824 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
+> **事实改变时**　If money has already been paid into court, acceptance on behalf of the child still requires approval. Ask how the money will be held for the child. <small style="opacity: 0.55">〔CO17 L825 "往届 2024-07 讲评：和解写 costs to be taxe"〕</small>
 
 **往届考法**
 - 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
@@ -954,7 +1004,7 @@ LBA须说明代表谁、有关背景、诉因、损失及金额、符合客户�
 **常见错误**
 - 即将届满先保时效。
 - 若通知会导致移资，先评估不通知申请。
-- 和解条件另发 WP 函，保留可用于证明诉前行为的公开信。<small style="opacity: 0.55">〔CO01 L859–L895 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L956–L1010 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L956–L965 "PD 18.1：Letter of Claim、constructi"〕</small>
+- 和解条件另发 WP 函，保留可用于证明诉前行为的公开信。<small style="opacity: 0.55">〔CO01 L902–L938 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L999–L1053 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L999–L1008 "PD 18.1：Letter of Claim、constructi"〕</small>
 
 **范文**
 
@@ -973,7 +1023,7 @@ Limitation expires on [时效届满日]. Issue protectively before then. If adva
 <small style="opacity: 0.55">〔LG1V L407–L420 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"〕</small>
 
 
-> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L859–L895 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L956–L1010 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L956–L965 "PD 18.1：Letter of Claim、constructi"〕</small>
+> **事实改变时**　If the insurer supplies only an acknowledgment within the first month, identify what remains unanswered before applying the further three-month negotiation timetable. <small style="opacity: 0.55">〔CO01 L902–L938 "三道准入审查已过、客户同意先行索赔，现在要把「事实＋诉因＋金额」压成"〕〔CO01 L999–L1053 "别把「发 LBA」当成 PD 18.1 的义务——普通财产案发不发函"〕〔M1 L45 "若按期 substantive reply，则再用 3 个月交换资料"〕〔CO01 L999–L1008 "PD 18.1：Letter of Claim、constructi"〕</small>
 
 **往届考法**
 - 2023-07 Q1：核伤者、起算日、当事人及起诉文件。 <small style="opacity: 0.55">〔PPC L33 "2023-07 Q1"·往届仅参考〕</small>
@@ -1184,6 +1234,7 @@ Solicitors for the Claimant
  - 案卷内 BGW 致客户函：「the court will normally require the losing party to pay **60 to 80% of the costs** actually incurred by the successful party」（A11 委托条款函 p.21，另见 A15 p.29 同一表述）。 <small style="opacity: 0.55">〔📄BATCH-A p.21 "the court will normally require the losing party to pay 60 to 80% of the costs"〕〔📄BATCH-A p.29 "the court will normally require the losing party to pay"〕</small>
  - 两者只是说法不同（一般说明 vs 该所信件），**不冲突**；旧版本卡所称「Indemnity 基准约 80%–90%、仅限欺诈」在本库检索**无任何依据** → 已删除该数字与「仅限欺诈」的要件（弥偿基准的门槛是「特别或异常因素」＋「诉前行为不合理」，见上）。
 - **对客户的书面揭示义务**：须同时说明①胜诉亦不能全额追偿、②败诉须付对方讼费、③对方无支付能力时判决可能无法执行、④如有需要须提供讼费预估①②两项目的在案卷委托条款内有逐字对应：账单义务「irrespective of the outcome of the case or of any costs order(s) made against your opponent」、败诉须付对方讼费；④讼费预估另见。惟③「对方无支付能力时判决可能无法执行」一项，2026-10-10 并主时发现已有着落：本届 LG2 大纲全文引述 *Solicitors' Guide* **Principal 4.01**，其中含「胜诉亦可能拿不回全额、且对方可能无能力支付被判数额」的告知要求——该项不再是无出处（2026-09-29 登记的已查范围未含 LG2 大纲，原「库内无出处·待核」登记作废；公开撤回记录见文末 open 块与 2026-10-10 迁移记录）。 <small style="opacity: 0.55">〔📄BATCH-A p.21 "irrespective of the outcome of the case or of any costs order(s) made against your opponent"〕〔📄BATCH-A p.21 "the court will normally require the losing party to pay the legal costs"〕〔INTRO2 L172 "When required, the solicitor is also under a duty to provide an estimate of costs"〕〔LG2V L491 "and may not be capable of paying what he has been ordered to pay"〕</small>
+- **不能约定「胜诉才收费」**：讲师指出，香港没有许多普通法地区常见的 no win, no fee 安排。<small style="opacity: 0.55">〔INTRO2C L829 "often on a no win, no fee basis"〕〔INTRO2C L832 "There is no such no win, no fee thing in Hong Kong"〕</small>条文依据是 Legal Practitioners Ordinance s.64(1)(b)：律师在诉讼中约定只在胜诉时收取报酬的协议，不因 ss.58–62 的收费协议条文而有效；仲裁的结果关连收费结构（ORFS）协议除外。<small style="opacity: 0.55">〔LPO64 L20 "stipulates for payment only in the event of success"〕〔LPO64 L21 "that is not an ORFS agreement for arbitration"〕</small>讲师所说的「illegal」是口头简化；是否另违反操守指引或普通法的包揽诉讼规则，本卡未核（见 O-LA2）。实务上应与客户讨论按时收费或固定收费、讼费风险、法援、保险或其他资金安排（本层归纳）。
 
 ---
 
@@ -1198,6 +1249,8 @@ Solicitors for the Claimant
 - 涉及公司和个人吗？
  - 公司不能申请一般法援（抄 A6-4）；个人可以自己申请（抄 A6-5）；整段答案见下方范文「公司及个人共同被告」
 - 法援怎样审查：范围、经济状况、案情三项分开看（抄 A6-3）；个人被持牌放债人追债而作抗辩的，不在排除之列（抄 A6-7）
+ - 律师须主动查明并建议申请（抄 A6-8）；经济审查门槛与案情审查标准（抄 A6-9）；小额钱债审裁处、劳资审裁处程序及诽谤不在范围内（抄 A6-11）；整套规则见本卡 3A
+- 对方受法援 → 即使胜诉，讼费也可能追不回（抄 A6-10）
 
 **题面信号**：受伤者未成年、出钱者是父母、共同被告有个人和公司。
 
@@ -1213,11 +1266,23 @@ Solicitors for the Claimant
 - A6-5　[Individual] may apply personally. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A6-6　Obtain approval under O.80 r.10 for a settlement in the proceedings. <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 - A6-7　Defending a claim by a licensed moneylender for recovery of a loan is not excluded under Schedule 2 of the Legal Aid Ordinance (Cap. 91), so an individual defendant may apply under the ordinary scheme if he satisfies the means test. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.3·往届仅参考〕</small>
+- A6-8　A solicitor must take the initiative to consider whether the client may be eligible for legal aid and, if so, inform the client of its availability and procedure and recommend an application (Solicitors’ Guide to Professional Conduct §4.01(9)). <small style="opacity: 0.55">〔INTRO2 L178 "there is a positive duty on a solicitor to ascertain whether the client is entitled to legal aid"〕〔INTRO2 L236 "One must recommend application of legal aid"〕</small>
+- A6-9　Legal aid requires both a means test and a merits test: financial resources not exceeding HK$461,370 for the ordinary scheme, or above that figure but not exceeding HK$2,306,830 for the supplementary scheme (Legal Aid Ordinance ss.5, 5A; check the current figures), and reasonable grounds for taking or defending the proceedings, meaning a reasonable as opposed to a fanciful chance of success (s.10(3); Nguyen Trong Son v Director of Legal Aid). <small style="opacity: 0.55">〔LAO L15 "do not exceed $461,370"〕〔LAO L23 "exceed $461,370 but do not exceed $2,306,830"〕〔LAO L36 "has reasonable grounds for taking, defending"〕〔INTRO2C L949 "reasonable as opposed to fanciful"〕</small>
+- A6-10　Where costs are ordered against a legally aided defendant in favour of an unaided plaintiff, neither the aided person nor the Director is liable, save to the extent that the aided person’s contribution exceeds the costs incurred by the Director on his behalf (Legal Aid Ordinance s.16C(1)(b)(ii)); where an aided plaintiff loses to an unaided defendant, the Director pays those costs (s.16C(1)(b)(i)). <small style="opacity: 0.55">〔LAO L67 "is a defendant or respondent in the proceedings (other than a defendant"〕〔LAO L70 "neither the Director nor the aided person shall be liable"〕</small>
+- A6-11　Legal aid is not available for proceedings in the Small Claims Tribunal or the Labour Tribunal, or for defamation except in defending a counterclaim for defamation (Legal Aid Ordinance Sch 2 Pt 2). <small style="opacity: 0.55">〔LAO L149 "defamation, other than the defence of a counterclaim"〕〔LAO L158 "In the Small Claims Tribunal, proceedings under"〕〔LAO L159 "In the Labour Tribunal, proceedings under"〕</small>
 
 **常见错误**
 - 未成年人自己申请，纯属代表的成年人不因此成为原告。
 - 和解先取得批准。
-- 问费用时另交代自付开支和败诉费用，不展开无关诉前事项。<small style="opacity: 0.55">〔CO01 L1219 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+- 问费用时另交代自付开支和败诉费用，不展开无关诉前事项。<small style="opacity: 0.55">〔CO01 L1265 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+
+**需索资料**（「费用担忧、法援／还需什么资料」题逐项写，每项给两种结果）
+
+- [客户（未成年案件中是未成年人本人）的经济状况]：符合经济资格 → 可申请法援；代表人经济状况不作准（抄 A6-2）。
+- [案情胜算的证据]：法援的范围、经济资格、案情三项独立评估（抄 A6-3）；胜算弱 → 法援难批。
+- [当事人是自然人还是公司]：公司无普通法援资格（抄 A6-4）；个人可以自己名义申请（抄 A6-5）。
+- [讼费估算与胜诉后不能回收的差额]：即使案情良好，客户须先知自付部分，再决定是否诉讼。
+- [有无 ATE 保险或第三方资助安排]：有 → 法援之外的风险转移路径；无 → 法援为主要选项。
 
 **范文**
 
@@ -1232,7 +1297,7 @@ Solicitors for the Claimant
 <small style="opacity: 0.55">往届对照 · 〔OLD-K22 L271–L328 "Okay. Um, this question also intended to, uh, test you whether or not you know"·往届仅参考〕〔📄OLD-M24-01 p.3·往届仅参考〕〔O80 L94–L108 "Compromise, etc., by person under disability (O. 80, r. 10)"〕</small>
 
 
-> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1219 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
+> **事实改变时**　Even with a good claim, the client needs a separate estimate of unrecovered solicitor’s charges and the opponent’s costs at risk. <small style="opacity: 0.55">〔CO01 L1265 "往届讲评：问「当事人」时要同时答原告与被告，起诉合伙要写出合伙的命名"〕</small>
 
 **往届考法**
 - 2022-01 Q1：未成年 Anne 以本人名义起诉，分开诉权、代表和法援。 <small style="opacity: 0.55">〔PPC L18 "2022-01 Q1"·往届仅参考〕</small>
@@ -1241,6 +1306,49 @@ Solicitors for the Claimant
 
 **连带考点**：A4 人伤、死亡与未成年（2022-01 Q1、2023-07 Q1）；A5 诉前信与调解（2023-07 Q1）；F3 检视、真实性及使用（2024-01 Q4）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；L4 押记与出售（2024-01 Q4）
 <!-- END:answer-block A6 -->
+
+### 3A. 法律援助：资格、审查与讼费后果
+
+**律师须主动查明客户能否取得法律援助。** 讲义把这一点与讼费说明相连：律师须主动探讨客户的资格，不能等客户提出；认为客户可能符合资格时，须告知法援及申请程序，并建议申请（Solicitors’ Guide to Professional Conduct §4.01(9)）。操守指引原文未核，以本届讲义为据。<small style="opacity: 0.55">〔INTRO2 L178 "there is a positive duty on a solicitor to ascertain whether the client is entitled to legal aid"〕〔INTRO2 L236 "One must recommend application of legal aid"〕</small>
+
+**适用范围由附表 2、附表 3 决定。**
+
+- 法援只给自然人，居港与否均可；法团或非法团团体不能申请（LAO s.2「person」的定义，见 A6-4）。<small style="opacity: 0.55">〔📄INTRO2P Slide 11 "Available to any natural person in HK, resident or non-resident"〕〔INTRO2C L841 "available to any natural person, resident or nonresident"〕</small>
+- 普通计划适用于附表 2 第 1 部所列程序：终审法院、上诉法庭、原讼法庭及区院的民事程序，以及转介程序、部分死因研讯、土地审裁处的租务程序、诉前协商及调解等；第 2 部所列程序除外。<small style="opacity: 0.55">〔LAO L135 "Civil proceedings in any of the following courts"〕</small>
+- 第 2 部中考试常见的排除：诽谤（抗辩诽谤反申索除外）；选举呈请；被告只争债项及讼费的还款时间与方式（例如 O.13A 自认、只余讼费的程序）；**小额钱债审裁处及劳资审裁处的程序**；证券衍生工具或期货合约的金钱申索（受欺诈、欺骗或失实陈述诱使者除外）；申请人在其业务过程中贷出款项的追讨；公司与股东之间的权利争议；合伙争议；讼费评定（申请人在原诉讼已受法援的除外）。<small style="opacity: 0.55">〔LAO L149 "defamation, other than the defence of a counterclaim"〕〔LAO L153 "Election petitions arising"〕〔LAO L154 "only question to be brought before the court is as to the time and mode"〕〔LAO L158 "In the Small Claims Tribunal, proceedings under"〕〔LAO L159 "In the Labour Tribunal, proceedings under"〕〔LAO L162 "money claims in derivatives of securities"〕〔LAO L163 "recovery of a loan made in the ordinary course of a business"〕〔LAO L164 "disputes between limited companies or their shareholders"〕〔LAO L165 "disputes over partnerships"〕〔LAO L166 "proceedings for the taxation of costs, unless"〕〔INTRO2 L196 "Disputes which only go to the time of payment of money and/or costs"〕</small>
+- 放债排除针对的是以业务放债的申请人本人追讨贷款；被追讨的借款人作抗辩不在排除之列（A6-7）。<small style="opacity: 0.55">〔LAO L163 "recovery of a loan made in the ordinary course of a business conducted by the person seeking legal aid"〕</small>
+- 辅助计划只适用于附表 3 第 1 部：人身伤亡索偿（区院案件须署长认为索偿额可能超过指定数额）、雇员补偿、医疗牙科及法律专业疏忽、指定专业人士疏忽、获授权保险人或持牌保险中介的疏忽、一手住宅物业买卖的金钱申索、持牌金融中介的专业疏忽，以及受诱使买卖衍生工具的申索等。<small style="opacity: 0.55">〔LAO L179 "for damages in a claim arising from personal injuries"〕〔LAO L184 "brought under the Employees’ Compensation Ordinance"〕〔LAO L186 "medical, dental or legal professional negligence"〕〔LAO L192 "professional negligence of any of the following persons"〕〔LAO L206 "negligence of an insurer which is authorized"〕〔📄INTRO2P Slide 12 "Limited to: Employees’ compensation claims"〕</small>
+
+**经济审查按法定公式计算，门槛以现行条文为准。**
+
+| 项目 | 规则 | 依据 |
+| --- | --- | --- |
+| 门槛（现行） | 普通计划：财务资源不超过 HK$461,370；辅助计划：超过 HK$461,370 但不超过 HK$2,306,830。 | LAO s.5(1)、s.5A（HKLII 整合版 2026-12-04）<small style="opacity: 0.55">〔LAO L15 "do not exceed $461,370"〕〔LAO L23 "exceed $461,370 but do not exceed $2,306,830"〕</small> |
+| 讲义数字 | 本届讲义（as at 13 December 2024）为 HK$449,620 与 HK$2,248,110，已被上列现行数字取代；幻灯「$2,248,1100」是排版错误。门槛定期调整，考前须再核。 | <small style="opacity: 0.55">〔INTRO2 L226 "$449,620 (as at 13 December 2024)"〕〔INTRO2 L228 "between $449,620 and $2,248,110"〕〔INTRO2 L234 "it is prudent to double check every time"〕〔LAO24 L15 "do not exceed $449,620"〕</small> |
+| 财务资源 | 每月可动用收入乘 12，加可动用资本。 | <small style="opacity: 0.55">〔LAR L14 "multiplying that person"〕〔INTRO2 L226 "annual disposable income + total disposable assets"〕</small> |
+| 不计入资本 | 唯一或主要居所；家具及家居用品；个人衣物；个人营业工具。 | <small style="opacity: 0.55">〔LAR L45 "household furniture and effects"〕〔LAR L47 "personal tools and equipment of his trade"〕〔LAR L49 "only or main dwelling in which the person concerned resides"〕〔INTRO2 L232 "applicant’s own home, tools of trade, furniture, bedding"〕</small> |
+| 配偶 | 配偶的资源合并计算；配偶在争议中利益相反，或双方分居的，不合并。 | <small style="opacity: 0.55">〔LAR L19 "the resources of his or her spouse shall be treated"〕〔LAR L22 "the spouse has a contrary interest"〕〔LAR L23 "living separate and apart"〕〔📄INTRO2P Slide 13 "unless they have separated or have opposing interests in the proceedings"〕</small> |
+| 子女 | 子女作为申请人时与父母分开计算，只看子女自己的资源（包括应付给子女的赡养费）。 | <small style="opacity: 0.55">〔INTRO2 L238 "parent and child are considered as separate applicants for legal aid"〕〔INTRO2C L895 "So a child is treated separately"〕〔LAR L28 "the infant’s resources shall include"〕</small> |
+| 负资产物业 | 按零值计算，不能用来抵减其他资源（*Ng Ai Kheng Jasmine v Master M Yuen and Legal Aid Department*）。 | <small style="opacity: 0.55">〔📄INTRO2P Slide 13 "negative equity property could not be taken into account in reducing the value"〕〔OPV L34 "Ng Ai Kheng Jasmine"〕</small> |
+| 未清偿债务 | 不能用来扣减可动用收入（*Shem Yin Fun v Director of Legal Aid*）。 | <small style="opacity: 0.55">〔📄INTRO2P Slide 13 "outstanding debt owed by the applicant cannot be taken into account"〕〔OPV L35 "Shem Yin Fun"〕</small> |
+| 情况改变 | 财务状况改变后可再申请。 | <small style="opacity: 0.55">〔📄INTRO2P Slide 13 "Applicant can re-apply if financial circumstances change"〕</small> |
+
+**案情审查的门槛不高，但署长另有拒绝理由。**
+
+- 申请人须证明有合理理由提出、抗辩、反对或继续程序（LAO s.10(3)）；标准是审讯法院有「合理而非空想」的机会作出对申请人有利的裁决（*Nguyen Trong Son v Director of Legal Aid*，经 *Chung Yuk Ying v The Registrar of High Court* 采用）。<small style="opacity: 0.55">〔LAO L36 "has reasonable grounds for taking, defending"〕〔INTRO2 L222 "the court contrasted “reasonable” with “fanciful”"〕〔INTRO2C L949 "reasonable as opposed to fanciful"〕〔OPV L34 "reasonable as opposed to fanciful"〕</small>
+- 署长另可因下列理由拒绝：申请人只得微小利益；程序简单，通常不聘律师（讲师以不准律师代表的小额钱债审裁处为例）；在个案情况下给予法援不合理；申请后离港连续 6 个月；不遵守提交文件或亲身到署的要求；让法援要约失效或表示撤回；另有利益相同的人可提出实质相同的诉讼等（s.10(3)(a)–(g)）。<small style="opacity: 0.55">〔LAO L37 "only a trivial advantage"〕〔LAO L38 "solicitor would not ordinarily be employed"〕〔LAO L40 "remained outside Hong Kong for any continuous period of 6 months"〕〔INTRO2C L928 "if it's the Small claims tribunal where legal representation is not allowed"〕</small>
+
+**讼费责任规定在 LAO s.16C，不是 s.16。** 讲义幻灯引「s.16」；s.16B(f) 规定受助人的讼费责任按 s.16C 决定，s.16 是受助人上诉的规定。<small style="opacity: 0.55">〔📄INTRO2P Slide 16 "(s. 16 Legal Aid Ordinance)"〕〔LAO L54 "his liability for costs shall be determined in accordance with section 16C"〕</small>
+
+| 情形 | 讼费责任 | 依据 |
+| --- | --- | --- |
+| 受助人对署长代其支出的费用 | 普通计划以其分担费用为限；辅助计划按 s.32 处理。 | s.16C(1)(a)<small style="opacity: 0.55">〔LAO L60 "Subject to section 18A , the liability of an aided person"〕</small> |
+| 受助原告败诉，须付非受助被告的讼费 | 由署长支付。 | s.16C(1)(b)(i)<small style="opacity: 0.55">〔LAO L67 "is a defendant or respondent in the proceedings (other than a defendant"〕〔INTRO2C L964 "If a plaintiff who is legally aided"〕</small> |
+| 受助被告败诉，须付非受助原告的讼费 | 署长与受助人都无须负担；但受助人须按 s.18(1)(b) 付分担费用，而分担费用超过署长代其支出的费用时，署长以超出部分为限代付。 | s.16C(1)(b)(ii)<small style="opacity: 0.55">〔LAO L70 "neither the Director nor the aided person shall be liable"〕〔📄INTRO2P Slide 16 "neither he nor the Director of Legal Aid would be liable for such costs"〕〔INTRO2C L967 "But in relation to a defendant, if he is legally aided and he is ordered to pay"〕</small> |
+| 双方都受法援 | 各自以本人的分担费用为限。 | s.16C(1)(c)<small style="opacity: 0.55">〔LAO L71 "in favour of a person who is also receiving legal aid"〕</small> |
+| 受助人胜诉 | 追回的讼费先付给署长，抵偿其代付的费用；不足之数以所追回或保全的财产为署长的首要押记。 | s.18A(1)<small style="opacity: 0.55">〔LAO L96 "shall be a first charge for the benefit of the Director"〕〔📄INTRO2P Slide 16 "the recovered costs will be paid to the Director of Legal Aid"〕〔INTRO2C L982 "the costs he is able to recover from the litigation is paid to the director first"〕</small> |
+
+**策略含义。** 讲师提醒，对方受法援且法援署认为其有合理胜算时，要先想清楚是否值得起诉，因为讼费可能无法收回；接案时应把这一点放进成本效益分析。<small style="opacity: 0.55">〔INTRO2C L979 "You think about whether you want to start a claim against that defendant"〕</small>
 
 ## 0G. 费用、执行风险与诉前不能出错之处
 **所处阶段**： 信件定稿、令状备发，风险从「程序走对没有」转到「钱」：客户要付多少、赢了能追回多少、哪些措辞会变成对方日后攻击的材料。**本节内容**： 本节把诉前阶段的七条不能出错之处列成一张表——告错原告、错过时效、选错法院、情绪化用词、误引 PD 18.1、授权瑕疵、讼费揭示不足——每条写明违背后果与正确操作；0G.1 另收教授的方法指引与考核说法。**易混淆的程序**： 讼费「裁量」（O.62 r.5：谁付、是否因诉前行为不合理而加重）与讼费「评定基准」（O.62 r.28 的 party and party／common fund／indemnity 三档，决定实际可追回比例；三档条文文本本库仅见往届 LG17 讲义，展开见 0F.3）是两套规则，别混为一谈。 <small style="opacity: 0.55">〔LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"〕</small>
@@ -1333,7 +1441,7 @@ LG1A反复强调sample用于尝试之后的自我比较，skills guide是可迁�
 | 5 | 不核时效／时效届满未发令状：诉权永久灭失 | 【自动后果】Cap. 347：合同与一般侵权 6 年、盖印契约 12 年、人身伤害 3 年，逾期诉权灭失（人身伤害仅余 s.30 法庭裁量豁免）；对律师构成执业疏忽（§六 要点 2）。【救济门槛】届满前发保护性令状中断时效。 <small style="opacity: 0.55">〔INTRO2 L94 "Contract: 6 years from the date of breach – s.4(1)"；INTRO2 L100 "Other tort claims (e.g. nuisance, trespass to land, conversion): 6 years from when the damage was sustained"；INTRO2 L106 "the Court has the discretion to override any time limit if it thinks appropriate"〕</small> |
 | 6 | 保护性令状发出后 12 个月内不送达／不延展：令状失效 | 【自动后果】令状自发出日起 12 个月有效；延展每次不超过 12 个月且须在届满前申请；「gathering evidence」被列为延展的 bad reason——保护性令状不能当无限拖延工具；被告亦可依 O.12 r.8A(1) 发送达通知促执行（原告并不完全掌控送达时点）。【救济门槛】届满前申请延展并备 good reason。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"；INTRO3 L132 "Bad reasons: (i) negotiations were going on; (ii) legal aid application is pending; (iii) gathering evidence"；INTRO3 L134 "the writ can only be extended for no more than 12 months starting from the date of expiry"；INTRO3 L116 "It does not mean that P is in complete control as to when service of the writ should occur within the 12 months"〕</small> |
 | 7 | 告错原告（开票的姊妹公司／商号）：诉状被剔除 | 【制裁暴露】O.18 r.19：无合理诉因或程序滥用可剔除，法院可依职权或依申请、于诉讼任何阶段作出。【救济门槛】以直接受损及承担经济损失的主体为原告（本案 Greenhouse 而非 Supplies），附发票证明实际损失承担链（§六 要点 1）。 <small style="opacity: 0.55">〔LG4V L626 "discloses no reasonable cause of action or defence"；LG4V L650 "abuse of the process of the Court"；LG4V L656 "The Court may order a strike out on its own motion or an application of parties"〕</small> |
-| 8 | 错选法院（≤300 万却入高院）：移交＋讼费层面不利 | 【自动后果】DCO s.43(3)：原讼法庭须把案件移交区域法院，除非案情复杂宜在 CFI（Chow Koon Tung：即使有利看原告，最高赔额不超 300 万即应移交）。【制裁暴露】「按地院标准核定讼费」——⚠️ 本届讲义幻灯无明文，仅往届学生稿一说，并列不裁决（open 块既有登记）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"；INTRO1 L239 "the Court should transfer the case to DC if, even on a favourable view of P's case"；OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕</small> |
+| 8 | 错选法院（≤300 万却入高院）：移交＋讼费层面不利 | 【自动后果】DCO s.43(3)：原讼法庭须把案件移交区域法院，除非案情复杂宜在 CFI（Chow Koon Tung：即使有利看原告，最高赔额不超 300 万即应移交）。【制裁暴露】「按地院标准核定讼费」——⚠️ 本届讲义幻灯无明文，仅往届学生稿一说，并列不裁决（open 块既有登记）。 <small style="opacity: 0.55">〔INTRO1 L235 "the CFI must transfer to DC unless the complexity of the case warrants it to be heard at CFI"；INTRO1 L239 "the Court should transfer the case to DC if, even on a favourable view of P's case"；OLD-SET1 L24 "the court can have the cost to be taxed on a DC level" ·往届仅参考〕</small>；区院方面：案件超出区院管辖须移交原讼法庭，原告知道或应知无管辖时被告可申请剔除（DCO s.41(1)–(2)，见本卡 1A）<small style="opacity: 0.55">〔DCOJ L83 "knew or ought to have known that the Court had no jurisdiction"〕</small> |
 | 9 | 财产损失案 LBA 援引 PD 18.1：法律错误 | 【执业暴露】PD 18.1 只适用于人身伤害申索，财产损失案援引即法律错误并损专业形象（§六 要点 4/5）；往届人身伤害真题反而明确要求 ignore PD 18.1。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；📄OLD-24J p.7 "please ignore Practice Direction 18.1 or other procedural rules in relation to personal injuries claims" ·往届仅参考〕</small> |
 | 10 | 不发 LBA（财产损失案）：无程序制裁，但有讼费裁量暴露 | 【自动后果】发函非强制（唯一例外人身伤害 PD 18.1）；对方不回复「No specific implications」——不回复本身无程序效果（案卷 A45 逾 14 天无回音后即建议起诉）。【制裁暴露】讼费裁量考虑各方诉前行为，行为不合理者可被判以弥偿基准付对方讼费（O.62 r.5(1)(e)/(2)(d)）；旧卡另两项制裁（剥夺判决前利息／赔被告应诉费）库内无据，仍列 open 待核。【救济门槛】无需救济——但函件本身是争取和解与有利讼费事实的工具。 <small style="opacity: 0.55">〔LG1V L407 "Generally “no”; Exception: Personal Injury claims (see Practice Direction 18.1)"；LG1V L433-L435 "What if the other side fails to respond to a letter before action … No specific implications"；LG1V L409 "if the Court considers a party to have acted unreasonably before action, it may order that party to pay the other party's costs"；📄BATCH-A p.75 "More than 14 days have elapsed and we have received no response from the"〕</small> |
 | 11 | LBA 威胁起诉但无客户指示：越权步骤 | 【执业暴露】Skills Guide 说法：表明「不遵守即提起法律程序」以获指示为前提（"if so instructed"）。【救济门槛】先取指示再发函；或只提协商请求（0A.6 表行 3）。 <small style="opacity: 0.55">〔LG1V L473 "not comply (if so instructed) | Other points"〕</small> |
@@ -1723,6 +1831,9 @@ SG03 正课前约 15 分钟，导师讲评各组不计分的 SG01 letter before 
 > - **0B 总表行 8「错向高院起诉的讼费核减机制」**：与上方既有 open 项（§一 1 L94 两条）同源，维持「本届无明文＋往届学生稿一说」并列，不裁决。
 > 
 > - **【O-R1】O-R1｜2026-11-15｜正文仍残留历史编号 §一–§六／0A.x 交叉引用（未逐一改写，速读定位层已加新旧对照行作路标）；如需彻底统一编号另行批量处理。**
+> - **O-LA1｜2026-12-18｜法援门槛版本**：本届讲义数字（as at 13 December 2024：HK$449,620／HK$2,248,110）与 LAO 现行整合版（HKLII 2026-12-04：HK$461,370／HK$2,306,830）不同。按用户指示以现行数字为准，讲义数字并列（3A、A6-9）。HKLII 版本日期为平台整合日；本机经代理连 eLegislation 失败，生效日期未以 eLegislation 复核。<small style="opacity: 0.55">〔LAO L15 "do not exceed $461,370"〕〔INTRO2 L226 "$449,620 (as at 13 December 2024)"〕</small>
+> - **O-LA2｜2026-12-18｜操守指引与 no win, no fee**：Solicitors’ Guide §4.01(8)、(9) 原文未取得，以 Intro 2 大纲为据；no win, no fee 以 LPO s.64(1)(b) 为据，是否另违反操守指引或包揽诉讼规则未核。
+> - **O-J1｜2026-12-18｜管辖判例**：*Gainfield*、*Wang Hanzhen*、*Ng Cho Chu Judy*、*Chung Yuk Ying* 判词未核，以本届 Intro 1、Intro 2 大纲为据；*Chow Koon Tung*、*Ng Ai Kheng Jasmine*、*Shem Yin Fun* 已核，见 OPV。
 > <!-- END:open -->
 > ## 2026-10-06 实质内容入口
 > 
@@ -1825,3 +1936,5 @@ SG03 正课前约 15 分钟，导师讲评各组不计分的 SG01 letter before 
 > - 图示调整（2026-12-13）：删除 0H 时限倒排单线图、0D 与流程图重合的状态图；本卡地图改为按考试问题分流的判断图。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 7 个答题块（A1–A6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 期限句普查（2026-12-17）：删除 A7 中与未成年人和解无关的期限句（人伤诉前信时限）。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
+> - 遗漏知识点补入（2026-12-18）：新增 1A（小额钱债审裁处专属与例外、劳资及土地审裁处、区院土地与衡平管辖、专属管辖、DCO ss.41–44 移交）与 3A（法援主动告知义务、附表 2／3、经济审查与现行门槛、案情审查、LAO s.16C 讼费矩阵）；§0F.3 补 no win, no fee 与 LPO s.64(1)(b)；§0J 第 8 行补 s.41；答题块 A1 增 A1-7、A1-8，A6 增 A6-8 至 A6-11 及判断次序分支，EX01-K 经 compile_blocks.py 同步；图例新增 INTRO1P、INTRO2P、INTRO1C、INTRO2C、LAO、LAO24、LAR、DCOJ、SCTO、LPO64、OPV；open 新增 O-LA1、O-LA2、O-J1。讲义原引「s.16」更正为 s.16C（旧引不再使用）。答题块生成器 build_blocks.py 现已不能幂等重建（会删去后加的「答题框架」并回退行号），本次新句直接写入答题块，未经生成器。改前备份：`_workspace/backup-2026-12-18-omitted-points/pre/`；核验见 `output/reviews/8010 Condensation Gap Review - 2026-12-18.md`。

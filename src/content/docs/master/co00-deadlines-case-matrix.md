@@ -30,7 +30,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | 4 | 是否「净日」（clear days） | 做该事的日子与指定日之间，至少须相隔该数目的整日，两端都不计 | <small style="opacity: 0.55">〔O3 L27 "clear days before or after a specified date"〕</small> |
 | 5 | 期间是否 7 日或以下 | 7 日或以下的期间，排除其间的指明日子（周六、公众假期、八号风球日、黑雨日等）；超过 7 日的照常连续计算；O.10 的第 7 日推定明文不适用这一排除 | <small style="opacity: 0.55">〔O3 L29 "being a period of 7 days or less"〕〔O10 L25 "the date of service shall, unless the contrary is shown, be deemed to be the seventh day"〕</small> |
 | 6 | 以月计的期间 | 「月」指历月 | <small style="opacity: 0.55">〔O3 L15 "Month (月) means calendar month"〕</small> |
-| 7 | 高等法院、跨 8 月的诉答期限 | 除非法院另有指示，8 月 1 日至 31 日不计入送达、存档或修改诉答文书的期间；区域法院不适用；认收期限不因 8 月暂停 | <small style="opacity: 0.55">〔O3 L43 "the period of the Summer Vacation shall be excluded"〕〔CO03 L1488 "暑期对附 SOC 令状的 AOS 不暂停"〕</small> |
+| 7 | 高等法院、跨 8 月的期限 | 除非法院另有指示：诉答文书的送达、存档或修改期间不计 8 月 1 日至 31 日（O.3 r.3）；其他不超过一个月的期间（例如传票通知期、上诉通知）同样不计 8 月（HCO s.31(1)）；附有申索陈述书的令状，认收期限不因 8 月延长（s.31(1) 但书），一般背书令状的认收期限则不计 8 月；区域法院不适用 | <small style="opacity: 0.55">〔O3 L43 "the period of the Summer Vacation shall be excluded"〕〔CO03 L284 "不超过 1 个月的文书期限亦暂停"〕</small> |
 | 8 | 届满日办事处是否开门 | 须在法院办事处做的事，届满日为周六、公众假期、八号风球日、黑雨日或办事处关闭日的，顺延至下一个开门日 | <small style="opacity: 0.55">〔O3 L45 "Time expires on day on which office is closed (O. 3, r. 4)"〕〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small> |
 
 算完后再写第 9 步：期限届满后对方未做，己方最早何日可以采取什么行动（例如认收期限届满后的翌日才可申请缺席判决）。 **补充说明（三项边缘情形）**：①公众假期：周日属公众假期；材料不附年度假期表，答题时写一句「Assuming none of these days is a public holiday」，并列明须核对法院日历 <small style="opacity: 0.55">〔R3 L34 "a general holiday;"〕</small>。②「包括送达当日」只适用于在香港境内送达的令状（O.12 r.5(a)）；境外送达的认收期限以许可命令所定为准，不要自动套用 14 日或「包括送达日」<small style="opacity: 0.55">〔R12 L63 "in the case of a writ served within the jurisdiction, to fourteen days after service"〕</small>。③ O.3 r.4 的顺延只解决「须在办事处完成的行为」能否在下一开门日完成；顺延后的日期是否成为下一期限的起算点，材料未见明文，答题时写明所采算法 <small style="opacity: 0.55">〔R3 L48 "the act shall be in time if done on the ne"〕</small>。
@@ -69,7 +69,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | 阶段与卡号 | 触发事件 (Trigger) | 法定期限与规则号 (Deadline & Rule) | 日期起算与算法细节 | 一旦逾期或踏空的直接后果 | 对方立即可作的动作与我方补救入口 |
 | --- | --- | --- | --- | --- | --- |
 | CO06-09 O.13／19 default | 不认收、不拟抗辩或 Defence 期满仍未送 | O.13 rr.6A、7；O.19 r.8A 至少 2 clear days <small style="opacity: 0.55">〔R19 L64 "Notice of intention to enter judgment (O. 19, r. 8A)"〕</small> | O.13 核合规送达和 AOS；O.19 的书面通知须在入判前送足；一年未推进另给 O.3 r.6 一月通知 | 提前入判或不合规会成 irregular DJ | 查入判而非申请时间；被告分 set aside 与 stay CO06-09 |
-| CO06-09 O.13A admission | 只求金钱；收到 Form 16／16C | O.13A rr.3–7：通常 Defence 期限内承认；原告收到后通常 14 日回应 <small style="opacity: 0.55">〔CO06 L340 "条件三：O.13A 14 天自动中止阀"〕</small> | 入判前的晚承认仍可核 r.3；OS 查回复誓章；区分 Form 16A／B／D／E | 原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9 | 核余额、期限、和解及分期能力；非清晰承认不能当 O.27 取判 CO06-09 |
+| CO06-09 O.13A admission | 只求金钱；收到 Form 16／16C | O.13A rr.3–7：通常 Defence 期限内承认；原告收到后通常 14 日回应 <small style="opacity: 0.55">〔CO06 L347 "条件三：O.13A 14 天自动中止"〕</small> | 入判前的晚承认仍可核 r.3；OS 查回复誓章；区分 Form 16A／B／D／E | 原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9 | 核余额、期限、和解及分期能力；非清晰承认不能当 O.27 取判 CO06-09 |
 | CO06-09 O.14 summary judgment | 已送 SoC，有拟抗辩通知 | O.14 r.2(3)：return day 前 ≥10 clear days <small style="opacity: 0.55">〔R14 L27 "Manner in which application under rule 1 must be made (O. 14"〕</small> | 两端排除；10 日间的周末或公假一般仍计；反对材料按方向，课堂例 callover 前约 3 日 | 可能押后、拒批或判费用 | 被告给 triable issue 的具体证据；原告发现缺陷先修 SoC CO04-05-10 <small style="opacity: 0.55">〔RHC14 L33 "not less than 10 clear days before the return day"〕</small> |
 | CO06-09 O.29 interim payment | AOS 期届满并有 rr.11–12 入口 | O.29 r.10：return day 前 ≥10 clear days <small style="opacity: 0.55">〔R29 L99 "Application for interim payment (O. 29, r. 10)"〕</small> | 倒排传票、支持誓章及文件；没有统一的付款日期，按实令 | 不足门槛或数额不相称可拒绝批出 | 被告举 counterclaim／set-off／contributory negligence，要求合理比例 CO06-09 <small style="opacity: 0.55">〔RHC29 L112 "not less than 10 clear days before the return day"〕</small> |
 | CO07 一般 interlocutory summons | 聆讯／恢复排期已固定 | O.32 r.3：原则上 ≥2 clear days；个别规则较长 <small style="opacity: 0.55">〔R32 L26 "Services of summons (O. 32, r. 3)"〕</small> | 两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；具体项目另核 | 聆讯可改期并产生费用 | 先求 abridgment 或重排；对方要求适当答复时限 CO16 |
@@ -224,6 +224,10 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | CO19 Fresh evidence | Ladd v Marshall | 初审后关键证人翻转说法 | 须合理勤勉仍不能取得、可重要影响结果、且表面可信。 | 想在上诉才提出原可调查文件。 |
 | CO19 新上诉点 | Flywin Co Ltd v Strong & Associates Ltd | 二审新抗辩改变原庭举证 | 若原庭提出会使他方证据不同，通常不得在上诉首次提出；看实际程序公平。 | 败诉后改换抗辩基础。 |
 | CO19 判后盖印前 | In re L and B (Children) | 宣告裁定后盖印前欲改 | 盖印前仍可重考虑；法院权衡正义、终局及依赖，非自动 second bite。 | 理由已给而 order 未盖印。 |
+
+## 2026-12-17 暑期规则
+
+算日方法第 7 步原写「认收期限不因 8 月暂停」，没有条件，且只处理诉答期间。按本届 LG3 讲义（REV L227）及 LG3 参考法规所载 HCO s.31(1) 与但书（L158、L160）改为：诉答期间不计 8 月（O.3 r.3）；其他不超过一个月的期间亦不计 8 月（HCO s.31(1)）；附有申索陈述书的令状，认收期限不因 8 月延长，一般背书令状的认收期限则不计 8 月。原引注 CO03 L1488 无法核对，改引 CO03 L284。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
 
 ## 2026-12-13 用语清理
 

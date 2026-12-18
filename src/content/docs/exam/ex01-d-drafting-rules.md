@@ -4,7 +4,7 @@ description: "起草卷答题规则：文书类型识别、格式强制项与评
 cohort: "2026-27"
 type: condensation
 card: "DX"
-updated: "2026-12-13"
+updated: "2026-12-18"
 ---
 
 # EX01-D · Drafting｜规则
@@ -84,7 +84,7 @@ updated: "2026-12-13"
 | 推论 | 写成 "I believe that … because …"，不写成亲见 |
 | 对己方不利但单方申请必须披露的事实 | 写，并写出回应或补救 |
 | 未能确定的事实（日期、金额、账户、是否已付款） | 写方括号，不猜 |
-| 对方单方提出、己方未接受的条款（或反之） | 不写成已协议条款 |
+| 对方单方提出、己方未接受的条款（或反之） | 不写成已协议条款；2025-08 卷官方成稿的处理见第一节第 5、6 段 |
 
 ### 〇·读卷记录单
 
@@ -144,6 +144,14 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> Sample draft Statement of Claim endorsed on the Writ
+>
+> Statement of Claim
+
+<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
+
 ### 第 1 段　原告
 
 **从材料里找**：Attendance note（客户身份、谁签约）；合约抬头与签署栏；公司查册（法定全名、注册地）。
@@ -152,6 +160,7 @@ updated: "2026-12-13"
 - 原告必须是合约当事人。在场但没有签约的人不列为原告（2025-08 卷：新郎出席会议但没有签约，原告只有新娘）。经代理人订约的，原告是被代理人本人。<small style="opacity: 0.55">〔D01 L81 "**当事人和法院选对**"〕</small>
 - 公司原告写法定全名并写明是在香港注册的有限公司；注册地未经核实的写方括号并注明须查册。<small style="opacity: 0.55">〔D01 L168 "公司注册地等未经核实的事实，范本用方括号并注明要查"〕</small>
 - 原告的物业、营业地点后文会反复出现的，在本段定义（the “House”、the “Gallery”）。
+- 当事人可合并在一段：以 "At all material times," 起头，分项写原告、被告和代表被告订约的人，并写明其授权（官方成稿 ¶1）。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **常见问题**：把客户的配偶、董事个人或代理人列为原告；交代与本案无关的背景（追随者人数、个人经历），除非它支持某个要件。
 
@@ -160,6 +169,13 @@ updated: "2026-12-13"
 > 1. The Plaintiff is and was at all material times the owner of House 12 situated at 1234 Stanley Street, Stanley, Hong Kong (the “House”).
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
+
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 1. At all material times,
+> 1.1. the Plaintiff is, and was, an influencer focusing on luxury jewellery brands.
+
+<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 ### 第 2 段　被告
 
@@ -179,18 +195,19 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> 1. The Plaintiff, Evelyn Chong, is a lifestyle influencer specialising in luxury jewellery. The Defendant, Bespoke Wedding Avenue Limited, is a company incorporated in Japan which designs, supplies and installs bespoke wedding backdrops. Joanne Mok was its managing director and acted with its authority.
+> 1.2. the Defendant is, and was, a company incorporated in Japan, carrying on the business of designing, manufacturing and setting up bespoke wedding backdrops.
+> 1.3. Joanne Mok (“Mok”) is, and was, the Managing Director of the Defendant, with authority to act for and on behalf of the Defendant.
 
-<small style="opacity: 0.55">〔WPD L33 "1. The Plaintiff, Evelyn"〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 ### 第 3 段　合约
 
 **从材料里找**：书面合约、报价单、采购单、确认函；口头合约看会议记录（时间、地点、在场者、谈了什么）。
 
 **规则和知识**
-- 必写五项：订约方、日期（不确定写 on or about）、方式（书面列明构成合约的文件；口头写何时何地由谁订立）、标的、价款。书面合约列明文件即可，不必写谁签。<small style="opacity: 0.55">〔D01 L83 "**合约本身的五项 material facts**"〕〔D01 L174 "书面合约列明文件即可，不必写谁签"〕</small>
+- 必写五项：订约方、日期（不确定写 on or about）、方式（书面列明构成合约的文件；口头写何时何地由谁订立）、标的、价款。书面合约列明文件即可，不必写谁签。<small style="opacity: 0.55">〔D01 L83 "**合约本身的五项 material facts**"〕〔D01 L174 "书面合约列明文件即可，不必写谁签"〕</small>本届 Drafting Review 官方成稿写明经被告代表订约（"entered into a written agreement with Mok on behalf of the Defendant"），两种写法都可以。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 - 经代表订约："made between Mr. Wong on behalf of the Plaintiff and …"。<small style="opacity: 0.55">〔D01 L173 "经代表订约"〕</small>
 - 写明 "in the course of [its／his] business"，配合第 6 段的默示条款。
 - 合约在香港订立、而同一题另要写 O.11 誓章的，写明 "made in Hong Kong"。
@@ -203,11 +220,11 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> 3. By a written agreement made in Hong Kong on 13 August 2024, the Defendant agreed in the course of its business to design, manufacture, deliver and install the backdrop at the Rosewood Grand Ballroom for HK$480,000.
+> 2. On 13th August 2024, the Plaintiff entered into a written agreement with Mok on behalf of the Defendant, whereby the Defendant, in the course of its business, agreed to design, manufacture, produce, supply, deliver, set up and install a bespoke wedding backdrop at the Grand Ballroom of the Rosewood Hotel situated at Victoria Dockside, 18 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong (the “Rosewood Grand Ballroom”) by 10am on 14th February 2025 (the “Wedding Day”) for the sum of HK$480,000 (the “Agreement”).
 
-<small style="opacity: 0.55">〔WPD L37 "3. By a written agreemen"〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 ### 第 4 段　被告订约前已知悉的特殊情况
 
@@ -217,6 +234,7 @@ updated: "2026-12-13"
 - 原告要追讨特殊损失（下游租约的租金、推广合作的利益），必须证明被告订约时已知悉相关情况，损失才在合理预见之内。<small style="opacity: 0.55">〔D01 L87 "**被告的知悉**"〕</small>
 - 只在订约后才告知的，不能证明订约时预见。没有需要写的知悉就删去本段（2022-01 卷就没有）。<small style="opacity: 0.55">〔D01 L186 "没有知悉要写的就跳过"〕</small>
 - 这一段同时支持第 6.2 段的「告知用途」。
+- 位置与写法：本届 Drafting Review 官方成稿放在合约段之后、明示条款之前，以 "Prior to entering into the Agreement" 起句，写明会议日期、方式和对象，再分项写告知的内容。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **常见问题**：把订约后的电邮写成订约前的知悉；只写「被告知道」，没写被告知道什么、何时、怎样得知。
 
@@ -226,6 +244,14 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 3. Prior to entering into the Agreement, on 5th August 2024, the Plaintiff in a Zoom meeting with [Mok] of the Defendant expressly made known to [Mok] of the Defendant that the Plaintiff was an influencer focusing on luxury jewellery brands and she had an agreement with:
+> 3.1. Mikimoto (HK) Limited, a company that sells cultured pearls jewellery, whereby she would create and post 10 Instagram Reels on her Instagram account featuring a wedding backdrop with a centrepiece embedded with genuine Mikimoto pearls across 3 months from the Wedding Day for a Mikimoto bow charm pearl necklace at the retail price of HK$85,800 (the “Pearl Necklace”).
+> 3.2. Les Nereides Paris, a company that sells jewellery with floral themes, whereby there would be a collaboration between the two, provided that the Plaintiff featured in her Instagram Reels [a wedding backdrop embedded with genuine Mikimoto pearls] (the “Collaboration”).
+
+<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
+
 ### 第 5 段　明示条款
 
 **从材料里找**：合约条款（交付或完工日期、地点、付款期限、time of essence、法律选择、管辖、违约金）。
@@ -233,9 +259,10 @@ updated: "2026-12-13"
 **规则和知识**
 - 只写原告要倚赖的条款，分项写，写明是明示条款及其内容。付款期限严格说不是 material，但写履行、扣住余款时要用到，范本也写入。<small style="opacity: 0.55">〔D01 L85 "**重要条款**"〕〔D01 L86 "**履行要用到的条款也写**"〕</small>
 - 已有明示交付日期的，迟延案件不必再倚赖 SOGO（2025-01 卷讲评）。<small style="opacity: 0.55">〔D01 L335 "2025-01"〕</small>
-- 只有一方提出、对方未接受的条款不是合约条款（2025-08 卷：原告订约后电邮建议香港管辖，不能写成已协议的管辖条款）。
+- 书面合约的条款以 "The Agreement contained the following express terms:" 引出，分项写（官方成稿 ¶4）。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
+- 签约后一方单方提出、卷中未见对方接受的条款，不写成明示条款。2025-08 卷原告签约次日电邮建议香港管辖，卷中未见被告回复；本届 Drafting Review 官方成稿没有把它列入明示条款（¶4），而是列在默示条款项下（¶6.2，见第 6 段）。这样写的法律依据存疑，见 D01 O-D01-9。<small style="opacity: 0.55">〔📄SOC3 p.1〕〔📄SOC3 p.2〕</small>
 
-**常见问题**：把无关条款（版权、拍照许可）也写进来；把单方建议写成合意。
+**常见问题**：把无关条款（版权、拍照许可）也写进来；把单方建议写成已协议的明示条款。
 
 **范文**（本届 SG3 官方 Sample Draft Statement of Claim：口头合约、装修迟延完工）
 
@@ -244,6 +271,16 @@ updated: "2026-12-13"
 > 5.2. The Plaintiff would pay the Defendant the sum of HK$200,000 before the commencement of the Works and would settle the remaining balance in the sum of HK$100,000 upon completion of the Works.
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
+
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 4. The Agreement contained the following express terms:
+> 4.1. the Defendant to design, manufacture and produce a wedding backdrop (the “Wedding Backdrop”) to include a hanging ribbon centrepiece embedded with genuine Mikimoto pearls (the “Centrepiece”);
+> 4.2. the Wedding Backdrop to be delivered to, set up and installed at the Rosewood Grand Ballroom by 10am on the Wedding Day;
+> 4.3. the Plaintiff to pay the Defendant a deposit in the sum of HK$380,000 (the “Deposit”) within 14 days of the date of the Agreement; and
+> 4.4. the Plaintiff to pay the Defendant the remaining balance of HK$100,000 within 7 days after the Wedding Day.
+
+<small style="opacity: 0.55">〔📄SOC3 p.1〕〔📄SOC3 p.2〕</small>
 
 ### 第 6 段　默示条款
 
@@ -255,6 +292,7 @@ updated: "2026-12-13"
 - Cap. 26 s.16(3)：买方明示或默示告知特定用途的，货品须合理地适合该用途，除非情况显示买方并不倚赖或不合理地倚赖卖方的技能或判断。<small style="opacity: 0.55">〔📄CAP26 p.15〕</small>
 - Cap. 457 s.5：业务过程中提供服务，须以合理谨慎和技术提供；s.6：合约没有定出完成时间的，须在合理时间内完成；s.7：价款没有约定的，付合理费用（卖方或服务提供者追讨费用时用）。<small style="opacity: 0.55">〔📄CAP457 p.1〕〔📄CAP457 p.2〕</small>
 - 写出法定条文和产生条款的事实；明示条款可能被否认时，以默示条款作备位，用 "Further or alternatively"。<small style="opacity: 0.55">〔D01 L85 "**重要条款**"〕</small>
+- 货品连安装：本届 Drafting Review 官方成稿把 s.16(2)、(3) SOGO 写作 implied conditions（¶5），把 s.5 SSITO 写作 implied term（¶6.1），分两段以 "Further, the Agreement contained the following …" 引出；并在 ¶6.2 列入原告订约后提出的香港管辖内容，讲师说明是防备对方争议管辖（法律依据存疑，见 D01 O-D01-9）。<small style="opacity: 0.55">〔📄SOC3 p.2〕〔D01 L181 "Drafting Review 的范本提纲还列入管辖条款"〕</small>
 
 **常见问题**：只写「被告违反默示条款」而没写是哪一条；纯服务合约写了 SOGO；没写「在业务过程中」和「倚赖被告技能」。
 
@@ -265,11 +303,16 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.1〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> 5. The Plaintiff relied on the Defendant’s skill and judgment. It was an implied condition under sections 16(2) and (3) of the Sale of Goods Ordinance (Cap. 26) that the backdrop would be of merchantable quality and reasonably fit for the purposes in paragraph 2. It was an implied term under section 5 of the Supply of Services (Implied Terms) Ordinance (Cap. 457) that the installation would be carried out with reasonable care and skill.
+> 5. Further, the Agreement contained the following implied conditions:
+> 5.1. the Wedding Backdrop would be of merchantable quality under section 16(2) of the Sale of Goods Ordinance (Cap.26); and
+> 5.2. the Wedding Backdrop would be reasonably fit for the purpose of being a wedding backdrop for photo shooting under section 16(3) of the Sale of Goods Ordinance (Cap.26).
+> 6. Further, the Agreement contained the following implied term:
+> 6.1. the Defendant would install and set up the Wedding Backdrop with reasonable care and skill under section 5 of the Supply of Services (Implied Terms) Ordinance (Cap.457); and
+> 6.2. the Courts of Hong Kong shall have jurisdiction over any dispute controversy or claim arising out of the Agreement.
 
-<small style="opacity: 0.55">〔WPD L41 "5. The Plaintiff relied "〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
 
 ### 第 7 段　原告的履行
 
@@ -288,6 +331,12 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 7. On 28th August 2024, the Plaintiff paid the Deposit to the Defendant pursuant to the Agreement.
+
+<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
 ### 第 8 段　订约后、违约前的其他重要事件
 
 **从材料里找**：原告与第三方订立的下游安排（租约、推广协议、活动安排）、支付的中介费；被告开始履行或交货的日期。
@@ -304,12 +353,19 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 8. On the Wedding Day, the Defendant delivered, installed and set up the Wedding Backdrop at the Rosewood Grand Ballroom by 10am.
+
+<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
 ### 第 9 段　违约
 
 **从材料里找**：事故经过、迟延情况、往来催促函件、被告的回复。
 
 **规则和知识**
 - 先写被告违反了哪一条（第 5 或第 6 段的哪一项），再在 PARTICULARS OF BREACH 下逐项写被告做了什么或没做什么。违反默示条款的，每一项都要写被告怎样没有做到。<small style="opacity: 0.55">〔D01 L89 "**违约要写 particulars**"〕〔D01 L198 "每违反一项默示条款就问一次被告怎样没做到"〕</small>
+- 违反不同类别的默示条款时分段写：官方成稿 ¶9 写违反 s.16(2)、(3) SOGO 的 implied conditions，¶10 写违反 s.5 SSITO 的 implied term，每段各附 PARTICULARS OF BREACH；不清楚的技术原因写方括号（¶9.1、¶9.2、¶10.1）。<small style="opacity: 0.55">〔📄SOC3 p.2〕〔📄SOC3 p.3〕</small>
 - 有催促的写 "Despite repeated requests and demands by the Plaintiff"。<small style="opacity: 0.55">〔D01 L196 "In breach of the Agreement, the Defendant failed to complete the Works by 30 March 2026."〕</small>
 
 **常见问题**：只写「被告违约」没写具体事实；把原告的感受和评论写进来。
@@ -320,15 +376,22 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> 7. In breach of the implied conditions the centrepiece could not remain intact during ordinary display. Further or alternatively, the Defendant failed to secure it with reasonable care and skill.
+> 9. In breach of the implied conditions of the Agreement as pleaded in paragraphs 5.1 and 5.2 above, the Wedding Backdrop was not of merchantable quality and/or reasonably fit for purpose of being a wedding backdrop for photo shooting.
 >
-> PARTICULARS
-> (a) At about 12.30 p.m., before the display was unveiled, the centrepiece collapsed, broke into segments and scattered pearls across the ballroom.
-> (b) The arrangement failed to support the centrepiece throughout the wedding. The Defendant’s staff were unable to reattach the segments.
+> PARTICULARS OF BREACH
+> 9.1. The Centrepiece [could not bear its own weight, including the Mikimoto pearls];
+> 9.2. The Centrepiece [was not securely fixed and was unsafe as a hanging installation]; and
+> 9.3. The Centrepiece failed to stay intact for the duration of the Plaintiff’s wedding on the Wedding Day, and collapsed and broke into multiple segments within about 2 to 3 hours of being installed and set-up.
+>
+> 10. In breach of the implied term of the Agreement as pleaded in paragraph 6.1 above, the Defendant did not install and set up the Wedding Backdrop with reasonable care and skill.
+>
+> PARTICULARS OF BREACH
+> 10.1. [The fixing, hanging points or joints of the Centrepiece were not securely assembled or properly fastened]; and
+> 10.2. Failing to check, test, inspect and ensure that the Centrepiece could stay intact for the duration of the Plaintiff’s wedding as part of the Wedding Backdrop for photo shooting.
 
-<small style="opacity: 0.55">〔WPD L45 "7. In breach of the impl"〕〔WPD L49 "(a) At about 12.30 p.m.,"〕〔WPD L51 "(b) The arrangement fail"〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.2〕〔📄SOC3 p.3〕</small>
 
 ### 第 10 段　违约后果与原告的应对
 
@@ -337,6 +400,7 @@ updated: "2026-12-13"
 **规则和知识**
 - 写违约导致了什么，用原告 "had to" 做什么把违约和第 12 段的损失连起来。<small style="opacity: 0.55">〔D01 L90 "**违约后的重要事件**"〕〔D01 L202 "SG3 范本 ¶10 写取消租约"〕</small>
 - 违约使原告失去合约的实质全部利益（例如有时间性的婚礼），原告可接受毁约并终止合约，进而要求退还订金；何时、以何种方式接受，题目没说就写方括号取指示。<small style="opacity: 0.55">〔D01 L204 "接受毁约要取指示"〕</small>
+- 官方成稿先在 ¶11 逐项写违约当日的后果，写出因果链（无人拍照 → 无法制作 Reels → 失去项链与合作），再在 ¶12 以方括号写接受毁约的日期与方式。<small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
 
 **常见问题**：直接要求退款却没写接受毁约；把接受毁约的时间和方式凭空写出来。
 
@@ -346,11 +410,18 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.2〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> 8. The breach deprived the Plaintiff of substantially the whole benefit of this time-specific agreement. She accepted the repudiation by [confirm how and when acceptance was communicated]. The Plaintiff claims repayment of the HK$380,000 deposit. She has not paid the balance.
+> 11. As a result of the Defendant’s breaches referred to in paragraphs 9 and 10 above, on the Wedding Day,
+> 11.1. during the marching-in of the Plaintiff and the groom, the Centrepiece, which was behind curtains in the Rosewood Grand Ballroom and was only to be revealed after the Plaintiff and the groom had completed their marching-in, collapsed and broke into multiple segments (the “Incident”);
+> 11.2. no one, including the Plaintiff, took pictures and/or videos of the Centrepiece before it collapsed as pleaded in paragraph 11.1 above, as a result of which the Plaintiff was unable to create Instagram Reels of the Centrepiece featuring genuine Mikimoto pearls and, in turn, lost the Pearl Necklace and the Collaboration;
+> 11.3. the photo-shooting session with the Plaintiff’s guests and the Wedding Backdrop was cancelled;
+> 11.4. the Rosewood Hotel had to arrange emergency cleaning of the Rosewood Grand Ballroom as a result of the Incident; and
+> 11.5. An angel ornament of Rosewood Hotel was broken due to the Incident.
+>
+> 12. On [date], the Plaintiff [by letter or email], accepted the Defendant’s repudiation and terminated the Agreement.
 
-<small style="opacity: 0.55">〔WPD L53 "8. The breach deprived t"〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
 
 ### 第 11 段　减损
 
@@ -374,7 +445,7 @@ updated: "2026-12-13"
 **规则和知识**
 - 写明损失由违约造成；逐项列出项目、计算方法和金额，最后写 Total。<small style="opacity: 0.55">〔D01 L91 "**损失**"〕〔D01 L212 "批改中导师在本人损失表末补上"〕</small>
 - 原告扣住未付的余款要在计算中扣减（SG3 导师要求）。<small style="opacity: 0.55">〔D01 L209 "未付余款的扣减"〕</small>
-- 退还订金是定额款项，单独列为应付款项，不放进 loss and damage（2025-08 复习课范本）。<small style="opacity: 0.55">〔D01 L211 "固定款项"〕</small>
+- 退还订金是定额款项，与损害赔偿分开写：本届 Drafting Review 官方成稿 ¶13.1 写 "claims a refund of the Deposit under the Agreement"，¶13.2 才写 "has suffered loss and damages as follows" 并附 Items／Description／HK$ 三栏损失表，未定额的项目及合计写 [?]；prayer (1) 写 HK$380,000。<small style="opacity: 0.55">〔D01 L211 "固定款项"〕〔📄SOC3 p.4〕</small>
 - 追讨期待利益时，不另列为履约已花的费用（2025-01 卷：宣传费不列为损失）。<small style="opacity: 0.55">〔D01 L210 "不同性质的损失不混用"〕</small>
 - 损失存在但不能定额的，写 "particulars of which will be provided"，并在方括号写明须取得的资料。
 
@@ -394,21 +465,32 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
-**范文**（往届 2025-08 卷、本届复习课示范案：书面合约、婚礼背景板货品连安装；本库按复习课整理的成稿）
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
+> 13. By reason of the matters pleaded above, the Plaintiff
+> 13.1. claims a refund of the Deposit under the Agreement; and
+> 13.2. has suffered loss and damages as follows:
+>
 > PARTICULARS OF LOSS AND DAMAGE
-> (a) Emergency cleaning charges, HK$20,000.
-> (d) Loss of the collaboration, particulars of value to follow [obtain the commercial terms].
+>
+> | Items | Description | HK$ |
+> |---|---|---:|
+> | 1. | Emergency cleaning costs by the Rosewood Hotel | 20,000 |
+> | 2. | Compensation to the Rosewood Hotel for the damaged angel ornament | 72,000 |
+> | 3. | Loss of the Pearl Necklace | 85,800 |
+> | 4. | Loss of the Collaboration | [?] |
+> | | **Total:** | **[?]** |
 
-<small style="opacity: 0.55">〔WPD L59 "(a) Emergency cleaning c"〕〔WPD L65 "(d) Loss of the collabor"〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 ### 第 13 段　利息
 
 **从材料里找**：合约有没有利息条款及利率。
 
 **规则和知识**
-- 区域法院依 s.49 DCO，原讼法庭依 s.48 HCO，属须具体陈述的事项（O.18 r.8(4)）；可在正文和祈求都写，也可只写祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕〔CO04 L509 "**利息主张的规则（O.18 r.8(4) & HCO s.48）**"〕</small>
+- 区域法院依 s.49 DCO，原讼法庭依 s.48 HCO，属须具体陈述的事项（O.18 r.8(4)）；可在正文和祈求都写，也可只写祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕〔CO04 L523 "**利息主张的规则（O.18 r.8(4) & HCO s.48）**"〕</small>
 - 约定利息必须在正文写出依据（条款与利率），不能只写在祈求。<small style="opacity: 0.55">〔D01 L92 "**利息**"〕</small>
+- 官方成稿在正文 ¶14 写 s.49 DCO 利息（"interest on any amount found due to the Plaintiff at such rate and for such period as the Court deems fit"），prayer 只写 "Interest"。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **常见问题**：区院案件写了 s.48 HCO；约定利息只写在祈求。
 
@@ -418,9 +500,15 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> 14. The Plaintiff further claims from the Defendant interest on any amount found due to the Plaintiff at such rate and for such period as the Court deems fit pursuant to section 49 of the District Court Ordinance (Cap.336).
+
+<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
+
 ### 第 14 段　区域法院管辖
 
-**规则和知识**：PD 27 第 4 段要求区院令状载明救济在区院管辖之内并指明条文，可放在祈求前的最后一段；往届讲评认为附连令状的 SoC 严格说不需要，写上不扣分。原讼法庭案件删去本段。<small style="opacity: 0.55">〔D01 L93 "**区院管辖陈述**"〕</small>
+**规则和知识**：PD 27 第 4 段要求区院令状载明救济在区院管辖之内并指明条文，可放在祈求前的最后一段；往届讲评认为附连令状的 SoC 严格说不需要，写上不扣分。原讼法庭案件删去本段。<small style="opacity: 0.55">〔D01 L93 "**区院管辖陈述**"〕</small>本届 Drafting Review 官方成稿（附连令状、区院）没有写这一段，附连令状时不写也有本届官方依据（两说并列见 D01 O-D01-1）。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **范文**（本届 SG3 官方 Sample Draft Statement of Claim：口头合约、装修迟延完工）
 
@@ -430,7 +518,7 @@ updated: "2026-12-13"
 
 ### 祈求
 
-**规则和知识**：文末总列全部救济（O.18 r.15）；定额的写金额，不定额的写 Damages，再写利息和讼费；"further or other relief" 一般没有法律效果。<small style="opacity: 0.55">〔D01 L94 "**Prayer**"〕</small>
+**规则和知识**：文末总列全部救济（O.18 r.15）；定额的写金额，不定额的写 Damages，再写利息和讼费；"further or other relief" 一般没有法律效果。<small style="opacity: 0.55">〔D01 L94 "**Prayer**"〕</small>官方成稿以 "AND THE PLAINTIFF THEREFORE CLAIMS:" 引出，先列定额的 HK$380,000，再列 Damages、Interest、Costs。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **范文**（本届 SG3 官方 Sample Draft Statement of Claim：口头合约、装修迟延完工）
 
@@ -441,9 +529,19 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> AND THE PLAINTIFF THEREFORE CLAIMS:
+> (1) HK$380,000;
+> (2) Damages;
+> (3) Interest; and
+> (4) Costs.
+
+<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
+
 ### Statement of Truth
 
-**规则和知识**：自然人原告本人签，"I believe that the facts stated in this Statement of Claim are true."；公司原告写 "The Plaintiff believes"，由担任高级职位的人签；一般不由律师签。<small style="opacity: 0.55">〔D01 L95 "**Statement of Truth**"〕</small>
+**规则和知识**：自然人原告本人签，"I believe that the facts stated in this Statement of Claim are true."；公司原告写 "The Plaintiff believes"，由担任高级职位的人签；一般不由律师签。<small style="opacity: 0.55">〔D01 L95 "**Statement of Truth**"〕</small>官方成稿写 "I, Evelyn Chong, believe that the facts stated in this Statement of Claim are true."<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **范文**（本届 SG3 官方 Sample Draft Statement of Claim：口头合约、装修迟延完工）
 
@@ -459,11 +557,24 @@ updated: "2026-12-13"
 
 <small style="opacity: 0.55">〔📄SG3SD p.3〕</small>
 
+**范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
+
+> Dated this day of 202.
+> Spring, Autumn and Winter
+> Solicitors for the Plaintiff
+>
+> Statement of Truth
+> I, Evelyn Chong, believe that the facts stated in this Statement of Claim are true.
+> Signed:
+> Date:
+
+<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
+
 ### 全文通用（写每一段时都适用）
 
 - 只写 material facts，不写证据（文件、收据、发票、电邮），证据留给誓章。<small style="opacity: 0.55">〔D01 L96 "**只写 material facts，不写证据**"〕</small>
 - 不写无关事实，不写法律论证；可以引用默示条款的条文。<small style="opacity: 0.55">〔D01 L97 "**不写无关事实**"〕</small>
-- 每段一项主张；定义一经设定全文沿用；标题只用于 Particulars 等必要处。<small style="opacity: 0.55">〔D01 L98 "**版面**"〕</small>
+- 每段一项主张；定义一经设定全文沿用。标题要少：SG3 范本只在 Particulars 前设标题；本届 Drafting Review 官方成稿按结构设六个节标题（Parties、The Agreement、Events after the Agreement、Breach of the Agreement、Events after the Breach of the Agreement、Loss and Damage）。可以按结构设少量节标题，不要逐段设标题。<small style="opacity: 0.55">〔D01 L98 "**版面**"〕〔📄SOC3 p.1–p.4〕</small>
 - 题目没有的事实写方括号，不编造。<small style="opacity: 0.55">〔D01 L100 "**题面没有的事实用方括号，不编造**"〕</small>
 - 动笔前先做人物表、时间线和三句话的申索摘要。<small style="opacity: 0.55">〔D01 L101 "**先分析再动笔**"〕</small>
 
@@ -1024,7 +1135,7 @@ updated: "2026-12-13"
 - 事由所依赖的事实要有文件证明；例如管辖条款以原告注册办事处为准，就出示原告公司查册（2022-01 多数考生失分）。<small style="opacity: 0.55">〔D05 L45 "**事由所依赖的事实要有文件证明**"〕〔D05 L98 "多数考生没有出示原告公司查册来证明注册办事处在港"〕</small>
 - 即使找不到管辖条款，也应找到在港违约这一事由。<small style="opacity: 0.55">〔D05 L97 "即使找不到管辖条款，也应找到在港违约"〕</small>
 - 事由属法律事项，写成律师意见。<small style="opacity: 0.55">〔D05 L50 "**法律事项写成律师意见**"〕</small>
-- 只有一方提出、对方未接受的管辖建议不是管辖条款（2025-08：原告订约后电邮建议香港管辖）。
+- 只有一方提出、对方未接受的管辖建议不是管辖条款（2025-08：原告订约后电邮建议香港管辖）。本届 Drafting Review 官方 SoC 成稿在 ¶6.2 写入了这项管辖内容；誓章援引 (d)(iv) 时仍按本段先核被告有无接受，见 D01 O-D01-9。<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
 
 **常见问题**：只写一个事由；没有出示支持事由的文件；把单方建议写成合意。
 
@@ -1042,7 +1153,7 @@ updated: "2026-12-13"
 >
 > 3. On 14 August I proposed adding a Hong Kong jurisdiction clause by email, now produced as “EC-2”. [Check for Bespoke’s reply or any other acceptance.] I do not rely on my proposal alone as an agreed clause. Clause 6 allows retention of the deposit if I cancel within 30 days of the wedding. I did not cancel the wedding backdrop before the event. I complain of its collapse during the wedding. 往届对照 · 〔📄OLD-P25-08 p.5·往届仅参考〕〔📄OLD-P25-08 p.7·往届仅参考〕〔DS L39 "P emailed Mok proposing that “The Courts of Hong Kong shall have jurisdiction over any"〕
 
-<small style="opacity: 0.55">〔WPD L91 "1. I signed the agreement with Joanne Mok"〕〔WPD L95 "3. On 14 August I proposed adding a Hong Kong jurisdiction clause by email"〕</small>
+<small style="opacity: 0.55">〔WPD L220 "1. I signed the agreement with Joanne Mok"〕〔WPD L224 "3. On 14 August I proposed adding a Hong Kong jurisdiction clause by email"〕</small>
 
 ### 第 10 至 18 段　原告有良好诉因（严重争议）
 
@@ -1451,7 +1562,7 @@ updated: "2026-12-13"
 >
 > TO TUNG RESTAURANT LIMITED Defendant (Judgment Debtor)
 
-<small style="opacity: 0.55">〔WPD L171 "Ex parte application P / TT / 1st / 05.01.2029"〕〔WPD L187 "TO TUNG RESTAURANT LIMITED Defendant (Judgment Debtor)"〕</small>
+<small style="opacity: 0.55">〔WPD L300 "Ex parte application P / TT / 1st / 05.01.2029"〕〔WPD L316 "TO TUNG RESTAURANT LIMITED Defendant (Judgment Debtor)"〕</small>
 
 ### 文书标题、开头语与第 1 段
 
@@ -1468,7 +1579,7 @@ updated: "2026-12-13"
 
 > 1. I am an assistant solicitor with Messrs. Spring, Autumn and Winter, solicitors for the Plaintiff. I am authorised to make this affirmation in support of the Plaintiff’s application under O.49 for a Garnishee Order: Notice to Show Cause. I have conduct of the relevant file. Unless otherwise stated the facts are within my own knowledge. Where I identify other sources, I believe the information to be true. 往届对照 · 〔OLD-DR26 L254–L264 "State who the deponent is in relation to the action; State (where deponent is swearing"·往届仅参考〕〔O49 L21–L34 "Application for order (O. 49, r. 2)"〕
 
-<small style="opacity: 0.55">〔WPD L197 "1. I am an assistant solicitor with Messrs. Spring, Autumn and Winter"〕</small>
+<small style="opacity: 0.55">〔WPD L326 "1. I am an assistant solicitor with Messrs. Spring, Autumn and Winter"〕</small>
 
 ### 第 2 段　判定债务人
 
@@ -1484,7 +1595,7 @@ updated: "2026-12-13"
 
 > 2. The Judgment Debtor is To Tung Restaurant Limited. Its last known address is Basement, Fourseas Building, 208–212 Nathan Road, Kowloon, Hong Kong. I exhibit the company particulars search dated 17 December 2025 marked “TT-1”. [Obtain an updated search to check for a change of registered office.] 往届对照 · 〔📄OLD-P26-01 p.5·往届仅参考〕〔OLD-DR26 L272–L274 "state the name and the last known address of the judgment debtor;"·往届仅参考〕
 
-<small style="opacity: 0.55">〔WPD L199 "2. The Judgment Debtor is To Tung Restaurant Limited"〕</small>
+<small style="opacity: 0.55">〔WPD L328 "2. The Judgment Debtor is To Tung Restaurant Limited"〕</small>
 
 ### 第 3 至 4 段　判决与尚欠数额
 
@@ -1503,7 +1614,7 @@ updated: "2026-12-13"
 >
 > 4. I am informed by Portia Poon, the supervising solicitor, and believe that nothing has been paid. Excluding costs, HK$7,530,009.52 remains due on 5 January 2029. I calculate the sum as follows. 往届对照 · 〔OLD-DR26 L278–L286 "The judgment to be enforced was entered on 6th October 2028 (the “Judgment”) and it"·往届仅参考〕
 
-<small style="opacity: 0.55">〔WPD L201 "3. On 6 October 2028 judgment was entered"〕〔WPD L203 "4. I am informed by Portia Poon"〕</small>
+<small style="opacity: 0.55">〔WPD L330 "3. On 6 October 2028 judgment was entered"〕〔WPD L332 "4. I am informed by Portia Poon"〕</small>
 
 ### 第 5 至 7 段　第三债务人
 
@@ -1524,7 +1635,7 @@ updated: "2026-12-13"
 >
 > 7. I do not know the branch at which the account is kept. The advice establishes a past transfer. I cannot confirm the current balance or whether the account remains open. 往届对照 · 〔OLD-DR26 L294–L296 "state, where the garnishee is a bank having more than one place of business, the"·往届仅参考〕
 
-<small style="opacity: 0.55">〔WPD L211 "5. I believe the Garnishee is within Hong Kong"〕〔WPD L213 "6. I believe the Garnishee is indebted to the Judgment Debtor"〕〔WPD L215 "7. I do not know the branch"〕</small>
+<small style="opacity: 0.55">〔WPD L340 "5. I believe the Garnishee is within Hong Kong"〕〔WPD L342 "6. I believe the Garnishee is indebted to the Judgment Debtor"〕〔WPD L344 "7. I do not know the branch"〕</small>
 
 ### 第 8 段、Jurat 与存档背书
 
@@ -1539,7 +1650,7 @@ updated: "2026-12-13"
 
 > 8. I respectfully ask for an order requiring the Garnishee to show cause why it should not pay to the Judgment Creditor the debt attached, up to the outstanding judgment debt. 〔O49 L15–L23 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕
 
-<small style="opacity: 0.55">〔WPD L217 "8. I respectfully ask for an order requiring the Garnishee to show cause"〕</small>
+<small style="opacity: 0.55">〔WPD L346 "8. I respectfully ask for an order requiring the Garnishee to show cause"〕</small>
 
 ### 全文通用
 
@@ -1583,7 +1694,7 @@ updated: "2026-12-13"
 >
 > 2. As at 5 January 2029 the outstanding amount excluding costs is HK$7,530,009.52. This comprises the principal, HK$2,020,217.58 interest for 1,365 days at 10% and HK$107,744.94 for the next 91 days at 8%. 往届对照 · 〔OLD-DR26 L280–L286 "state the amount remaining unpaid under it at the time of application;"·往届仅参考〕
 
-<small style="opacity: 0.55">〔WPD L229 "1. On 6 October 2028 the Plaintiff obtained judgment against To Tung Restaurant Limited"〕〔WPD L231 "2. As at 5 January 2029 the outstanding amount"〕</small>
+<small style="opacity: 0.55">〔WPD L358 "1. On 6 October 2028 the Plaintiff obtained judgment against To Tung Restaurant Limited"〕〔WPD L360 "2. As at 5 January 2029 the outstanding amount"〕</small>
 
 ### 第 3 至 4 段　押记标的与实益拥有
 
@@ -1604,7 +1715,7 @@ updated: "2026-12-13"
 >
 > 4. I understand from the proceedings in which our firm held a watching brief that the Fire Safety Direction concerning those premises was served on the Judgment Debtor as owner. That is the basis of my belief that it owned the premises. It does not establish whether there has since been a disposition, mortgage or declaration of trust. 往届对照 · 〔📄OLD-P26-01 p.3·往届仅参考〕〔OLD-DR26 L298–L308 "identify the judgment to be enforced and state the amount unpaid at the date of"·往届仅参考〕
 
-<small style="opacity: 0.55">〔WPD L233 "3. The property sought to be charged"〕〔WPD L235 "4. I understand from the proceedings in which our firm held a watching brief"〕</small>
+<small style="opacity: 0.55">〔WPD L362 "3. The property sought to be charged"〕〔WPD L364 "4. I understand from the proceedings in which our firm held a watching brief"〕</small>
 
 ### 第 5 至 7 段　其他债权人、披露与请求
 
@@ -1620,7 +1731,7 @@ updated: "2026-12-13"
 
 > 5. [Identify all other creditors ascertainable after inquiry, their names, security and competing interests. Confirm present beneficial ownership and exhibit current title evidence.] I draw the Court’s attention to the interval between the direction and this application. The application extends only to the Judgment Debtor’s subsisting beneficial interest. 〔D09 L33–L38 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕
 
-<small style="opacity: 0.55">〔WPD L237 "5. [Identify all other creditors ascertainable after inquiry"〕</small>
+<small style="opacity: 0.55">〔WPD L366 "5. [Identify all other creditors ascertainable after inquiry"〕</small>
 
 ### 全文通用
 
@@ -1715,6 +1826,7 @@ updated: "2026-12-13"
 > | S5T | 8010_SG05_Otter_Transcript_Combined.md | 本届官方 | 2026-27 |
 > | DRT | 8010_Drafting_Review_1202_Otter_Transcript_Combined.md | 本届官方 | 2026-27 |
 > | SG3SD | 5. Sample Draft Statement of Claim.pdf | 本届官方 | 2026-27 |
+> | SOC3 | 3. Sample Statement of Claim for Drafting Examination Aug 2025.pdf（Drafting Review 官方成稿；同目录有 MD 阅读版） | 本届官方 | 2026-27 |
 > | INTRO1 | 2025-2025 Civil Litigation LG Outline - Introductory Video Lecture 1.md | 本届讲义 | 2026-27 |
 > | OLD-R25 | 14.1 Aug 2025 Answer Scoresheet_01.md | 往届官方 | 2024-25 |
 > | CAP26 | Cap. 26 - Sale of Goods Ordinance.pdf | 库外法源 | 2026-27 |

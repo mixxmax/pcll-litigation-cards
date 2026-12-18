@@ -316,6 +316,16 @@ Injunction 是衡平救济，申请人须有支持救济的权利基础。法院
 - 诉讼在香港以外 → 法院可协助外地诉讼批出临时禁令（抄 H1-14）
 - 要求对方做某事（强制性）或禁令会实际终结争议 → 看 H2
 
+**答题框架**（「能否立即制止对方」题按三步整段写，每步一段）
+
+【American Cyanamid 三步】
+
+> [Plaintiff] may apply for an interlocutory injunction. Under the American Cyanamid principles: (1) there is a serious question to be tried — the threshold is low and the claim in [诉因] is not frivolous; where the infringement has not yet occurred, there is a real risk of future damage requiring immediate relief. (2) Damages would not be an adequate remedy for the plaintiff because [损害无法准确计算／被告无支付能力]; [若损害赔偿足够：damages are adequate because the loss is quantifiable and the defendant can pay, so the injunction is generally refused without more]. (3) The balance of convenience favours preservation of the status quo: the harm to the plaintiff if the injunction is refused ([后果]) outweighs the harm to the defendant if it is granted ([后果]); where public interest such as freedom of expression is engaged it is weighed as well. Delay of about six weeks or more without explanation may count against the application. The plaintiff must give the usual undertaking as to damages.
+
+【离职员工消极承诺】
+
+> For an express negative covenant (non-solicitation/non-compete), once a serious question is made out the court may grant the injunction without extended inquiry into the balance of convenience; but a restraint cannot be used to prevent competition as such, and the length of time until trial affects whether the injunction is worthwhile.
+
 **题面信号**：持续侵害，要求在审前停止销售或披露。
 
 **规则要点**
@@ -376,7 +386,7 @@ Compare the irreversible consequences either way. Preserving [申请前无争议
 - 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H2 强制令与实质终局（2026-01 Q2、离职员工的不招揽、不竞争条款（限制性条款、营业限制）、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H2 强制令与实质终局（2026-01 Q2、离职员工的不招揽、不竞争条款「限制性条款、营业限制」、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
 <!-- END:answer-block H1 -->
 
 ### 0B.5 相对实力与强制性临时禁制令
@@ -448,7 +458,7 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 **往届考法**
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：H1 禁止性临时禁令（2026-01 Q2、离职员工的不招揽、不竞争条款（限制性条款、营业限制）、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：H1 禁止性临时禁令（2026-01 Q2、离职员工的不招揽、不竞争条款「限制性条款、营业限制」、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
 <!-- END:answer-block H2 -->
 
 ### 0B.6 特殊诉因的适用边界
@@ -585,6 +595,12 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
  - 紧急时可在起诉前批出禁令，条件是承诺随即发出令状或原诉传票（抄 H3-5）
  - 原诉文件没有申索禁令的，任何一方在审讯前后仍可申请（抄 H3-4）
 - 后续程序（送达、复讯）→ 整段答案见下方范文「接程序段」
+
+**程序步骤框架**（「怎样申请紧急禁令」题按步编号写）
+
+【紧急单方申请】
+
+> (1) Decide notice: the default is an inter partes summons. Ex parte application is justified only where the matter cannot wait for an inter partes hearing, or notice would prompt the removal of assets or destruction of evidence — answer both PD 11.1 questions in the affidavit. (2) Where short notice still protects the subject matter, give informal notice and the court may hear the application "ex parte on notice". (3) If proceedings are not yet commenced, the injunction may still be granted on an undertaking to issue the writ or originating summons forthwith. (4) Support with an affidavit giving full and frank disclosure and an undertaking as to damages. (5) After the ex parte order: serve the order and evidence on the respondent, and attend the return day fixed by the court, when the respondent may apply to discharge or vary and the court decides continuation and costs.
 
 **题面信号**：情况紧急但对方可在短时间内出庭，或预告会使救济落空。
 
@@ -795,6 +811,19 @@ Derby & Co. v Weldon 容许法院限制足以令判决落空的资产处置；�
 - 任何一项不成立 → 必须拒绝；即使都成立，漏报、冻结上限过高等也可导致拒绝或撤销（抄 H6-R1）
 - 命令批出后：被告可申请更改，以支付有客观理由的一般业务开支（抄 H6-5）；送达和银行看 H8
 
+**所需证据**（「Mareva 申请需要什么证据／为何证据不足」题逐项写，每项说明作用）
+
+1. **良好的可争辩案情**：誓章须陈述申索事实基础，达到 good arguable case（高过 serious question）。
+2. **被告在港资产**：誓章须识别资产种类与所在——[银行户口／物业／业务]；申请全球冻结的，另须证明本地资产不足而境外有足够资产。
+3. **资产转移的实际风险**：必须指出具体、不寻常的转移或耗散行为——[异常转账／低价转让／结束业务]；正常营商的变卖不足证风险，这正是证据不足最常见的失败点。
+4. **全面坦白披露**：誓章须同时披露对被告有利的情节与抗辩，漏报本身可导致撤销。
+5. **损害赔偿承诺及财力**：承诺须由有财力支持的主体作出，说明财力证明。
+6. 便利平衡与冻结上限：上限不应超过申索额加利息讼费的合理估算。
+
+**答题框架**
+
+> The evidence is insufficient. A Mareva injunction requires a good arguable case, assets within the jurisdiction, a real risk of dissipation and full and frank disclosure with a fortified undertaking as to damages. Here the affirmation [只证明被告正常变卖资产／未识别在港资产／未披露有利被告的事实]; in particular [第几项] is not made out because [对照]. To improve, the plaintiff should exhibit [具体异常转移的证据／银行记录／资产清单].
+
 **题面信号**：债权人发现变卖股票或清空账户，主张金钱赔偿。
 
 **规则要点**
@@ -1003,7 +1032,7 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
  - 理由：情况有重大改变、原命令有错误，或被告提供足够的承诺（抄 H10-2）；整段答案见下方范文「申请变更」
  - 被告要动用款项 → 以预算、账单或薪金记录支持，不要笼统要求「正常开支」（抄 H10-4）；法院客观判断释放资金是否公正，或被告是否证明属一般业务开支（抄 H10-3）
 - 判决后原告想取得被冻结的款项吗？
- - 冻结令本身不会把钱交给原告，要另行执行（看 L 主题）；整段答案见下方范文「个人判债」或「声称直接取得被冻结款项」
+ - 冻结令本身不会把钱交给原告，要另行执行（查找资产看 L1，扣押动产看 L2，银行扣债看 L3，押记与出售看 L4）；整段答案见下方范文「个人判债」或「声称直接取得被冻结款项」
 - 指控对方藐视 → 要指出命令中清楚的条款，按适用程序证明违反（抄 H10-R1）
 
 **题面信号**：被告提出可替代担保，或原告已经取得缺席判决想直接领钱；复讯时法院押后聆讯，并定下存档誓章、书面陈词的期限，问各项最后日期。
@@ -1029,7 +1058,7 @@ Serve the order on D and on every bank holding D’s accounts. Any person with n
 **常见错误**
 - 冻结并无转移所有权。
 - 要求 vesting 另证法律基础与可识别权益。
-- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
+- 只有个人金钱债权时检查银行对判定债务人的债务。<small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L500–L537 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **范文**
 
@@ -1050,7 +1079,7 @@ Compare [被告所提替代担保] with the outstanding HK$[判债余额]. Offer
 > **长题需要展开时**
 > A freezing order does not transfer the balance to P. Maintain protection only so far as needed pending enforcement and consider equivalent security on variation. After judgment identify whether the order declares a proprietary entitlement or merely directs payment. For a money judgment investigate attachment of the bank’s debt under O.49. For a vesting order identify an independent statutory basis and the property to which it applies. Do not infer either from default alone. <small style="opacity: 0.55">〔CL13 L746–L760 "Proprietary injunction(s), differences and compatibility"〕〔O49 L15–L35 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
-> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L495–L532 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
+> **事实改变时**　If the judgment awards only damages, identify the debtor’s own property and seek an execution order suited to that asset. <small style="opacity: 0.55">〔CO13 L857–L911 "若资产誓章的遗漏或矛盾妨碍执行，原告可申请盘问宣誓人，以核实资产并使"〕〔CO18 L500–L537 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔CO13 L1030 "Wismettac Asian Foods v United Top Properties"〕</small>
 
 **连带考点**：B8 期限计算（制度＋期限：Mareva 复讯后按法院指示存档誓章与书面陈词、押后聆讯指示中的日）；H4 充分披露与撤令（作为被告，被冻结后要恢复必要开支）；H5 赔偿承诺与强化（作为被告，被冻结后要恢复必要开支）；Master「算日方法」
 <!-- END:answer-block H10 -->
@@ -1430,6 +1459,7 @@ Search order 还须核对 PD 11.2 Schedules 3–4。原告在 Schedule 3 承诺�
 - **Costs。** (1) **Inter partes：** 法院可作出 costs in the cause，把中间申请的讼费纳入最终获判讼费一方可追收的讼费；也可依 Steepleglade 只给中间申请胜方有条件的费用权利。例如作 plaintiff's costs in the cause 时，原告最终获判讼费才可追收此次申请的讼费；若被告最终获判讼费，被告不能凭这项命令追收此次申请的讼费。若一方行为不当或申请全无根据，法院可即时判给讼费（King Fung）；若法院在批令时已能判断争点的是非，也可据此定讼费（Mendlowitz）。(2) **Ex parte：** 法院通常作 costs reserved，留待日后决定谁承担申请讼费；在 opposed ex parte 中，被告胜出可获判该次聆讯的讼费（Pickwick）。即使侵权成立，若侵害琐细且被告曾提出合理和解，法院仍可命原告支付讼费（Wealthy Plus）。 <small style="opacity: 0.55">〔CL13 L608 "The general rule for costs of an interlocutory inter partes injunction application is the successful"；CL13S1 L292 "- Depending on the outcome, an applicant where successful (or more successful than not) at"〕〔CL13 L610 "For an interlocutory injunction, where a party has acted improperly or is in some way"〕〔CL13 L612 "The general rule for costs of an ex parte injunction application is costs reserved but"〕〔CL13 L614 "Where the infringement of the plaintiff’s right(s) are trivial and in particular where the defendant"〕〔CAP-C13B L777-L778 "Right. So, um, normally when it comes to interlocutory injunctions, the standard court"〕〔CAP-C13B L703 "It's always, always cost reserved. You don't get any cost because it's been untested."〕〔CL13 L608 "successful party’s costs in the cause"；CL13 L610 "For an interlocutory injunction, where a party has acted improperly or is in some way"；CL13 L612 "The general rule for costs of an ex parte injunction application is costs reserved but"；CL13 L614 "Where the infringement of the plaintiff’s right(s) are trivial and in particular where the defendant"〕</small>
 - **推进实体程序。** 申请人取得命令后须及时推进诉讼。MGA Entertainment 中，原告迟延近六年后撤诉，被告因禁令多年停止销售产品；法院判原告赔偿禁令所致损失。赔偿旨在弥补损失，法院可从严审定金额。Chow Wing Man 与 Wang Li Shuang 同样要求当事人尽快推进实质程序。 <small style="opacity: 0.55">〔CL13 L616 "the effect of such delay was to put an end to the defendants’ products"〕</small>
 - **执行与 contempt。** 申请人依 O.52（藐视法庭的 committal 程序）提出指控时，须指出明确的命令条款，证明受令者已获适当送达或符合免送达等适用条件，并证明其后的违令行为。若命令规管 trespass 或人身冲突，申请人须以可识别的地点、边界及行为写明禁止范围，使受令者无需等正审裁断也能确定如何遵令（Cheung Churk Hung）。 <small style="opacity: 0.55">〔CL13 L620 "subject to a contempt of Court as per O 52"〕</small>
+- **藐视执行的完整步骤见 CO18。** O.45 r.5 与 r.7 的送达和通知、O.46 r.5 的 sequestration、O.52 rr.2–9 的许可与聆讯、证明标准及公司董事的两条责任路径，集中整理在 CO18 7.2 Contempt 与强制性执行；本卡只处理禁制令与 Mareva 违令的实务。
 
 ### 0I. 复讯、抗辩与执行检查
 
@@ -1874,3 +1904,5 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > - 图示调整（2026-12-13）：本卡地图与 0H.1 两张 40 节点大图各拆为三张小图。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 11 个答题块（H1–H9），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 H10 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 交叉链接（2026-12-18）：§0G「执行与 contempt」之后加一行，指向 CO18 7.2 的藐视执行程序链；本卡规则不变。

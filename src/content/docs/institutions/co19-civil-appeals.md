@@ -151,6 +151,15 @@ flowchart TD
 - 已过申请许可的期限 → 原审法院或上诉庭可在届满前后延长（抄 M2-7）；逾期上诉看 M5
 - 谁可以上诉？对诉讼没有法律利益的人不能只因受影响而成为上诉方（抄 M2-8）；第三方只有在被命令受原告与被告之间的诉讼约束时才可上诉（抄 M2-9）
 - 聆案官的决定看 M1
+- 日期怎么数看 B8；获准上诉以后的程序看 M9
+
+**程序步骤框架**（「怎样上诉／上诉途径」题按步编号写）
+
+【法官决定的上诉】
+
+> (1) Classify the decision: final or interlocutory, and by which court. (2) For a final decision of a CFI judge, no leave is needed: serve the notice of appeal within 28 days under O.59. (3) For an interlocutory decision of a judge, leave is generally required and the time is usually 14 days: apply first to the trial judge with draft grounds of appeal; if refused, renew the application to the Court of Appeal within 14 days. Going to the CA directly is allowed only in exceptional circumstances and is otherwise refused without consideration of the merits. (4) If leave is granted, serve the notice of appeal, usually within 7 days. (5) The respondent may file and serve a statement of opposition within 14 days of service; a party aggrieved by a paper decision may require an oral hearing within 7 days. (6) Out of time: the court below or the CA may extend time before or after expiry.
+
+【聆案官决定】先看 M1；区院决定按树状对应分支。
 
 **题面信号**：原审由原讼法庭法官或区域法院法官作出，问上诉的路径、许可与期限。
 
@@ -187,9 +196,6 @@ flowchart TD
 **后果句**
 - M2-R1　If refused renew in the Court of Appeal within 14 days. <small style="opacity: 0.55">〔O59 L25–L76 "Application to Court of Appeal for leave to appeal (O. 59, r. 2A)"〕〔O59 L95–L125 "An appeal to the Court of Appeal shall be by way of rehearing and must"〕〔DC58 L25–L60 "Appeals to Court of Appeal (O. 58, r. 2)"〕</small>
 
-**期限句**
-- M2-T1　Unless the Court otherwise orders, the notice must be issued within 14 days after the judgment, order or decision appealed against was given or made and must be served within 5 days after issue and an appeal to which this rule applies shall not be heard sooner than 2 clear days after such service. ( L.N. 404 of 1991 ; L.N. 129 of 2000 ) <small style="opacity: 0.55">〔R58 L21 "Unless the Court otherwise orders, the notice must be issued"〕</small>　Master 期限表「HC Master → Judge」行（期限表；算日按 Master「算日方法」八步）
-
 **常见错误**
 - 一般拒后 14 日向 CA 再求，获准后 7 日送 notice。
 - 核不可上诉事项、个别例外、档案与排期。<small style="opacity: 0.55">〔CO19 L108–L148 "保存实际作出日期、理由、命令、誊本、聆讯材料和送达记录；不要等命令盖"〕〔CO19 L176–L191 "往届讲评反复要求的第一步，不是背一整张期限表，而是认清决定由 mas"〕〔CO19 L193 "O.59 r.2A(7)：获通知决定后 7 日内可要求口头复议；被裁"〕</small>
@@ -217,7 +223,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 - 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
 - 2025-01 Q2：原题 Judge，改编 Master。不要把原题接受付款问带到改编题。 <small style="opacity: 0.55">〔PPC L49 "2025-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；D6 简易判决入口（2022-01 Q3）；D7 抵御 O.14（2022-01 Q3）；F2 保密与法律特权（2025-01 Q2）；I3 接受、撤回及提款（2025-01 Q2）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M5 Stay 与逾期（上诉许可申请期限的延长）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；D6 简易判决入口（2022-01 Q3）；D7 抵御 O.14（2022-01 Q3）；F2 保密与法律特权（2025-01 Q2）；I3 接受、撤回及提款（2025-01 Q2）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M5 Stay 与逾期（上诉许可申请期限的延长）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
 <!-- END:answer-block M2 -->
 
 ## 2. 时钟：issue、serve、许可各自计算
@@ -321,7 +327,7 @@ Check O.58 r.2 before using that route. A decision falling within the specified 
 **往届考法**
 - 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟、期限计算）；D7 抵御 O.14（2024-01 Q2）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M4 新证据与新论点（推翻聆案官的决定）；M7 上诉讼费担保（2024-01 Q2）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、制度＋期限：上诉许可与上诉通知的各个时）；Master「算日方法」
+**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟、期限计算）；D7 抵御 O.14（2024-01 Q2）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M4 新证据与新论点（推翻聆案官的决定）；M7 上诉讼费担保（2024-01 Q2）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭「两级」、制度＋期限：上诉许可与上诉通知的各个时）；Master「算日方法」
 <!-- END:answer-block M1 -->
 
 <!-- BEGIN:answer-block M8 -->
@@ -425,9 +431,6 @@ The record shows [盖印状态]. Do not assume the pre-sealing jurisdiction rema
 **后果句**
 - M3-R1　Leave is unlikely on a bare disagreement. <small style="opacity: 0.55">〔K1 L28–L36 "Final DC judgement, leave is required (RDC O.58 r.2). Apply for leave to apply by"〕〔📄CL19 p.13〕〔📄CL19 p.14〕</small>
 
-**期限句**
-- M3-T1　Unless the Court otherwise orders, the notice must be issued within 14 days after the judgment, order or decision appealed against was given or made and must be served within 5 days after issue and an appeal to which this rule applies shall not be heard sooner than 2 clear days after such service. ( L.N. 404 of 1991 ; L.N. 129 of 2000 ) <small style="opacity: 0.55">〔R58 L21 "Unless the Court otherwise orders, the notice must be issued"〕</small>　Master 期限表「HC Master → Judge」行（期限表；算日按 Master「算日方法」八步）
-
 **常见错误**
 - rehearing 并非重新听所有证人。
 - 指出记录页和该错怎样改变结果，不能只说另一结论更好。<small style="opacity: 0.55">〔CO19 L379–L420 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
@@ -451,7 +454,7 @@ Identify a wrong principle or material omission, not simply a preferable result.
 
 > **事实改变时**　Identify the passage of the judgment and the objective record said to contradict it. An alternative view of credibility is not enough by itself. <small style="opacity: 0.55">〔CO19 L379–L420 "3.1 许可门槛：多于“fanciful”，不必“probable”"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M9 许可之后的上诉程序（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；Master「算日方法」
 <!-- END:answer-block M3 -->
 
 ### 3.2 上诉理由要精确
@@ -777,6 +780,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
  - 上诉人送达通知后不排期 → 被上诉人可以传票申请剔除，并要求讼费（抄 M9-6）
  - 上诉通知无效或无理 → 上诉庭可剔除（抄 M9-7）
  - 上诉人不想继续 → 上诉通常被驳回并判讼费（抄 M9-8）
+- 日期怎么数看 B8
 
 **题面信号**：已准 leave，客户问下一步直至 hearing，或被上诉人另争理由。
 
@@ -815,7 +819,7 @@ Following service on [通知送达日], lodge the sealed order, written reasons 
 
 > **事实改变时**　A notice attacking only quantum will not ordinarily permit an attack on liability without leave. Identify the exact substituted order sought. <small style="opacity: 0.55">〔CO19 L226–L235 "O.59 r.2B：决定后 14 日内先向原审申请；被拒后 14 日"〕</small>
 
-**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭（两级）、制度＋期限：上诉许可与上诉通知的各个时）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭（两级）、聆案官决定 → 向法官上诉 → 再向上）；M6 被上诉人与终审法院（子题内引用）
+**连带考点**：B8 期限计算（制度＋期限：上诉许可与上诉通知的各个时钟）；M1 聆案官上诉（聆案官决定后再上诉至法官、上诉庭「两级」、制度＋期限：上诉许可与上诉通知的各个时）；M2 CFI 法官与区院上诉（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M3 许可、事实与裁量（聆案官决定后再上诉至法官、上诉庭「两级」、聆案官决定 → 向法官上诉 → 再向上）；M6 被上诉人与终审法院（子题内引用）
 <!-- END:answer-block M9 -->
 
 ## 7. 终审法院：许可、担保与程序
@@ -1074,3 +1078,5 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 > - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 9 个答题块（M2–M6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 M2、M9 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 期限句普查（2026-12-17）：删除 M2、M3 中聆案官上诉的 14 日与 5 日期限句（O.58 r.1，只适用于 M1）。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。

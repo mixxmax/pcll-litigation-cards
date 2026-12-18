@@ -4,7 +4,7 @@ description: "起草卷文书模板库：按题型组织的成稿骨架。"
 cohort: "2026-27"
 type: condensation
 card: "DX"
-updated: "2026-12-13"
+updated: "2026-12-18"
 ---
 
 # EX02-D · Drafting｜模板
@@ -37,7 +37,7 @@ updated: "2026-12-13"
 
 > Statement of Claim
 
-变化：题目要求写完整诉讼标题时，在上面加：IN THE DISTRICT COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION / CIVIL ACTION NO. [ ] OF [年份] / BETWEEN / [原告全名] Plaintiff / and / [被告全名] Defendant。原讼法庭改为 IN THE HIGH COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION / COURT OF FIRST INSTANCE / ACTION NO. [ ] OF [年份]。
+变化：题目要求写完整诉讼标题时，在上面加：IN THE DISTRICT COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION / CIVIL ACTION NO. [ ] OF [年份] / BETWEEN / [原告全名] Plaintiff / and / [被告全名] Defendant。原讼法庭改为 IN THE HIGH COURT OF THE HONG KONG SPECIAL ADMINISTRATIVE REGION / COURT OF FIRST INSTANCE / ACTION NO. [ ] OF [年份]。可以按结构设少量节标题：本届 Drafting Review 官方成稿用 Parties、The Agreement、Events after the Agreement、Breach of the Agreement、Events after the Breach of the Agreement、Loss and Damage 六个节标题；不要逐段设标题。<small style="opacity: 0.55">〔📄SOC3 p.1–p.4〕</small>
 
 **第 1 段　原告**
 
@@ -45,7 +45,7 @@ updated: "2026-12-13"
 
 > 1. The Plaintiff is and was at all material times [原告身份，例如 the owner of (物业地址) (the “Property”) / a lifestyle influencer / a company incorporated in Hong Kong carrying on the business of (业务)].
 
-变化：原告是公司时写 "a limited company incorporated in Hong Kong carrying on the business of …"；原告的物业或营业地点后文要反复提到的，在这里定义，例如 (the “House”)。
+变化：原告是公司时写 "a limited company incorporated in Hong Kong carrying on the business of …"；原告的物业或营业地点后文要反复提到的，在这里定义，例如 (the “House”)。当事人和代表被告订约的人可合并在一段，仿官方成稿写成 "1. At all material times, 1.1. the Plaintiff is, and was, [原告身份]. 1.2. the Defendant is, and was, [被告身份]. 1.3. [姓名] (“[简称]”) is, and was, the [职位] of the Defendant, with authority to act for and on behalf of the Defendant."<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **第 2 段　被告**
 
@@ -61,7 +61,7 @@ updated: "2026-12-13"
 
 > 3. By a written agreement dated [签约日期] made between the Plaintiff and the Defendant (the “Agreement”), the Defendant agreed, in the course of its business, to [被告承诺做的事，例如 design, supply and install a wedding backdrop / perform renovation works to the House] (the “[Goods／Works]”) for a total price of HK$[价款].
 
-变化：口头合约改为 "By an oral agreement (the “Agreement”) made between the Plaintiff and the Defendant at a meeting held at [地点] on or about [日期]"；订约日期不确定写 "on or about"；原告经代理人订约，在 "the Plaintiff" 后加 "acting by [her／its] agent, [姓名],"；在香港订约而后面要写 O.11 誓章的，写明 "made in Hong Kong"。
+变化：口头合约改为 "By an oral agreement (the “Agreement”) made between the Plaintiff and the Defendant at a meeting held at [地点] on or about [日期]"；订约日期不确定写 "on or about"；原告经代理人订约，在 "the Plaintiff" 后加 "acting by [her／its] agent, [姓名],"；在香港订约而后面要写 O.11 誓章的，写明 "made in Hong Kong"。书面合约由被告代表签订的，官方成稿写 "On [日期], the Plaintiff entered into a written agreement with [代表] on behalf of the Defendant, whereby the Defendant, in the course of its business, agreed to [义务] by [时间] for the sum of HK$[价款] (the “Agreement”)."<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **第 4 段　被告订约前已知悉的特殊情况**
 
@@ -69,7 +69,7 @@ updated: "2026-12-13"
 
 > 4. Before entering into the Agreement, on or about [日期] the Plaintiff informed the Defendant [orally／by email] that [用途或特殊情况，例如 the Plaintiff intended to let the House to a tenant who would move in by (日期) / the backdrop was required for the Plaintiff’s wedding on (日期) and for promotional content in return for (利益)].
 
-变化：没有特殊用途或特殊损失（例如单纯追讨货款），删去本段。
+变化：没有特殊用途或特殊损失（例如单纯追讨货款），删去本段。官方成稿的写法："Prior to entering into the Agreement, on [日期], the Plaintiff in [方式，例如 a Zoom meeting] with [代表] of the Defendant expressly made known to [代表] of the Defendant that [情况]"，其下分项写告知的内容。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **第 5 段　明示条款**
 
@@ -79,7 +79,7 @@ updated: "2026-12-13"
 > 5.1. the Defendant would [主要义务，例如 complete the Works by (日期) / deliver and install the Goods at (地点) by (时间及日期)] [, time being of the essence]; 
 > 5.2. the Plaintiff would pay the price as follows: HK$[订金] [时间], and the balance of HK$[余款] [时间].
 
-变化：口头合约写 "At [the Meeting], the Plaintiff and the Defendant orally agreed the following express terms of the Agreement:"；书面合约可写 "By clause [ ] of the Agreement"；有法律选择、违约金等与申索有关的条款，加 5.3。
+变化：口头合约写 "At [the Meeting], the Plaintiff and the Defendant orally agreed the following express terms of the Agreement:"；书面合约可写 "By clause [ ] of the Agreement"；有法律选择、违约金等与申索有关的条款，加 5.3。官方成稿的书面合约写 "The Agreement contained the following express terms:"。<small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
 **第 6 段　默示条款（备位）**
 
@@ -90,7 +90,7 @@ updated: "2026-12-13"
 > 6.2. pursuant to section 16(3) of the Sale of Goods Ordinance (Cap. 26), the [Goods] would be reasonably fit for the purpose made known to the Defendant as pleaded in paragraph 4 above, the Plaintiff having relied on the Defendant’s skill and judgment; 
 > 6.3. pursuant to section 5 of the Supply of Services (Implied Terms) Ordinance (Cap. 457), the Defendant would carry out the [installation／Works] with reasonable care and skill.
 
-变化：纯服务合约（装修、维修）删 6.1、6.2；没有约定完成日期的，改写 "pursuant to section 6 of the Supply of Services (Implied Terms) Ordinance (Cap. 457), the Defendant would complete the Works within a reasonable time, and in all the circumstances a reasonable time was not more than [期间]"；纯货品买卖删 6.3；没有告知特殊用途的删 6.2；单纯追讨已到期货款，整段删去。
+变化：纯服务合约（装修、维修）删 6.1、6.2；没有约定完成日期的，改写 "pursuant to section 6 of the Supply of Services (Implied Terms) Ordinance (Cap. 457), the Defendant would complete the Works within a reasonable time, and in all the circumstances a reasonable time was not more than [期间]"；纯货品买卖删 6.3；没有告知特殊用途的删 6.2；单纯追讨已到期货款，整段删去。货品连安装的官方写法分两段引出："Further, the Agreement contained the following implied conditions:"（s.16(2)、(3) SOGO）与 "Further, the Agreement contained the following implied term:"（s.5 SSITO）；官方成稿另在 implied term 项下写入原告订约后提出的管辖内容（¶6.2 "the Courts of Hong Kong shall have jurisdiction over any dispute controversy or claim arising out of the Agreement"），法律依据存疑，见 EX01-D 第一节第 6 段与 D01 O-D01-9。<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
 
 **第 7 段　原告的履行**
 
@@ -106,7 +106,7 @@ updated: "2026-12-13"
 
 > 8. In reliance on the Defendant’s agreement to [主要义务] by [日期], on [日期] the Plaintiff [原告所做的安排，例如 entered into a written provisional tenancy agreement with (第三方) (“(简称)”) whereby (简称) agreed to rent the House from (日期) at a monthly rental of HK$(金额), and paid an estate agency fee of HK$(金额)].
 
-变化：没有这类安排，删去本段；被告已交货或已开始履行，加一句 "On [日期] the Defendant [delivered and installed the Goods／commenced the Works]."。
+变化：没有这类安排，删去本段；被告已交货或已开始履行，加一句 "On [日期] the Defendant [delivered and installed the Goods／commenced the Works]."。官方成稿的写法："On the Wedding Day, the Defendant delivered, installed and set up the Wedding Backdrop at the Rosewood Grand Ballroom by 10am."<small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
 
 **第 9 段　违约**
 
@@ -118,7 +118,7 @@ updated: "2026-12-13"
 > (a) [第一项具体事实，例如 At about 12.30 p.m. on (日期), the centrepiece of the Goods came apart and fell during the ceremony.] 
 > (b) [第二项具体事实]
 
-变化：迟延或不交付，写 "Despite repeated requests and demands by the Plaintiff, the Defendant failed to [complete the Works／deliver the Goods] until [日期]／to date."，Particulars 可省略；追讨货款写 "In breach of the Agreement, the Defendant has failed to pay the sum of HK$[金额], which fell due on [到期日]."
+变化：迟延或不交付，写 "Despite repeated requests and demands by the Plaintiff, the Defendant failed to [complete the Works／deliver the Goods] until [日期]／to date."，Particulars 可省略；追讨货款写 "In breach of the Agreement, the Defendant has failed to pay the sum of HK$[金额], which fell due on [到期日]."违反两类默示条款的，分两段写、各附 PARTICULARS OF BREACH："In breach of the implied conditions of the Agreement as pleaded in paragraphs [ ] above, the [Goods] [was／were] not of merchantable quality and/or reasonably fit for [用途]." 与 "In breach of the implied term of the Agreement as pleaded in paragraph [ ] above, the Defendant did not [义务] with reasonable care and skill."；不清楚的技术原因写方括号。<small style="opacity: 0.55">〔📄SOC3 p.2〕〔📄SOC3 p.3〕</small>
 
 **第 10 段　违约后果与原告的应对**
 
@@ -126,7 +126,7 @@ updated: "2026-12-13"
 
 > 10. On or about [日期], when it became clear that the Defendant could not [履行义务], the Plaintiff [原告的应对，例如 agreed with (第三方) to terminate the provisional tenancy agreement by refunding the deposit of HK$(金额) and paying compensation of HK$(金额)].
 
-变化：违约使原告失去合约的实质全部利益、要求退还订金的，改写 "The Defendant’s breach deprived the Plaintiff of substantially the whole benefit of the Agreement. By [方式，例如 a letter dated (日期)] the Plaintiff accepted the Defendant’s repudiation of the Agreement and terminated it."；题目没说是否已表示接受，写 "[confirm with the client whether and how acceptance was communicated]"。
+变化：违约使原告失去合约的实质全部利益、要求退还订金的，改写 "The Defendant’s breach deprived the Plaintiff of substantially the whole benefit of the Agreement. By [方式，例如 a letter dated (日期)] the Plaintiff accepted the Defendant’s repudiation of the Agreement and terminated it."；题目没说是否已表示接受，写 "[confirm with the client whether and how acceptance was communicated]"。官方成稿的写法："On [date], the Plaintiff [by letter or email], accepted the Defendant’s repudiation and terminated the Agreement."，放在违约后果各项之后。<small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
 
 **第 11 段　减损**
 
@@ -149,7 +149,7 @@ updated: "2026-12-13"
 > (4) Less: balance of the contract price withheld by the Plaintiff (HK$[金额]) 
 > Total: HK$[合计]
 
-变化：退还订金写 "(1) Refund of the deposit paid: HK$[金额]"；损失存在但不能计算，写 "(5) Loss of [利益], particulars of which will be provided [upon receipt of the client’s instructions]."；追讨货款不需要本段 Particulars，改写 "The said sum of HK$[金额] remains due and owing."。
+变化：退还订金写 "(1) Refund of the deposit paid: HK$[金额]"；损失存在但不能计算，写 "(5) Loss of [利益], particulars of which will be provided [upon receipt of the client’s instructions]."；追讨货款不需要本段 Particulars，改写 "The said sum of HK$[金额] remains due and owing."。退还订金与损害赔偿并存时，仿官方成稿分两项："By reason of the matters pleaded above, the Plaintiff 13.1. claims a refund of the Deposit under the Agreement; and 13.2. has suffered loss and damages as follows:"，再列 Items／Description／HK$ 三栏表，未定额的项目及合计写 [?]。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **第 13 段　利息**
 
@@ -157,7 +157,7 @@ updated: "2026-12-13"
 
 > 13. The Plaintiff further claims interest on such sums as are awarded by the Court at such rate and for such period as the Court thinks fit pursuant to section 49 of the District Court Ordinance (Cap. 336).
 
-变化：原讼法庭改为 "section 48 of the High Court Ordinance (Cap. 4)"；合约另有利息条款，加 "The Plaintiff further claims contractual interest at the rate of [ ]% per annum from [日期] pursuant to clause [ ] of the Agreement."。
+变化：原讼法庭改为 "section 48 of the High Court Ordinance (Cap. 4)"；合约另有利息条款，加 "The Plaintiff further claims contractual interest at the rate of [ ]% per annum from [日期] pursuant to clause [ ] of the Agreement."。官方成稿的措辞："The Plaintiff further claims from the Defendant interest on any amount found due to the Plaintiff at such rate and for such period as the Court deems fit pursuant to section 49 of the District Court Ordinance (Cap.336)."<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **第 14 段　区域法院管辖**
 
@@ -165,7 +165,7 @@ updated: "2026-12-13"
 
 > 14. The relief sought falls within the jurisdiction of the District Court, and section 32 of the District Court Ordinance (Cap. 336) applies to this case.
 
-变化：原讼法庭案件删去本段。
+变化：原讼法庭案件删去本段。本届 Drafting Review 官方成稿（附连令状、区院）没有写本段；写与不写两说并列，见 D01 O-D01-1。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **祈求**
 
@@ -177,7 +177,7 @@ updated: "2026-12-13"
 > (3) Interest pursuant to section 49 of the District Court Ordinance (Cap. 336); and 
 > (4) Costs.
 
-变化：只有不定额损失，删 (1)；原讼法庭的利息改为 section 48 of the High Court Ordinance (Cap. 4)；有合约利息的，在 (3) 写 "Contractual interest at [ ]% per annum, alternatively interest pursuant to …"。
+变化：只有不定额损失，删 (1)；原讼法庭的利息改为 section 48 of the High Court Ordinance (Cap. 4)；有合约利息的，在 (3) 写 "Contractual interest at [ ]% per annum, alternatively interest pursuant to …"。官方成稿："AND THE PLAINTIFF THEREFORE CLAIMS: (1) HK$380,000; (2) Damages; (3) Interest; and (4) Costs."<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **日期、律师行与 Statement of Truth**
 
@@ -192,11 +192,11 @@ updated: "2026-12-13"
 > [原告全名] 
 > Date: ____________________
 
-变化：原告是公司，改为 "The Plaintiff believes that the facts stated in this Statement of Claim are true." 并由高级职员签署："[签署人姓名], [职位，例如 Director], for and on behalf of the Plaintiff"。
+变化：原告是公司，改为 "The Plaintiff believes that the facts stated in this Statement of Claim are true." 并由高级职员签署："[签署人姓名], [职位，例如 Director], for and on behalf of the Plaintiff"。自然人也可写 "I, [原告全名], believe that the facts stated in this Statement of Claim are true."（官方成稿）。<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 **写完核对**：人名和定义（the Agreement、the Goods／Works）全文一致；只写事实，没有「收据」「电邮」等证据词；题目没有的信息都已放进方括号；段号和交叉引用已重新顺排；法院、利息条文和第 14 段管辖声明相互对应。
 
-**依据**　段落结构依本届 SG3 官方范本；各段写法依 D01 评分标准。<small style="opacity: 0.55">〔📄SG3SD p.1〕〔📄SG3SD p.2〕〔📄SG3SD p.3〕〔D01 L80 "**按题面定版式**"〕〔D01 L82 "**简短交代当事人和必要背景**"〕〔D01 L83 "**合约本身的五项 material facts**"〕〔D01 L84 "**倚赖法定默示条款时"〕〔D01 L85 "**重要条款**"〕〔D01 L87 "**被告的知悉**"〕〔D01 L88 "**订约后的重要事件**"〕〔D01 L89 "**违约要写 particulars**"〕〔D01 L90 "**违约后的重要事件**"〕〔D01 L91 "**损失**"〕〔D01 L92 "**利息**"〕〔D01 L93 "**区院管辖陈述**"〕〔D01 L94 "**Prayer**"〕〔D01 L95 "**Statement of Truth**"〕〔D01 L100 "**题面没有的事实用方括号，不编造**"〕</small>
+**依据**　段落结构依本届 SG3 官方范本；各段写法依 D01 评分标准。<small style="opacity: 0.55">〔📄SG3SD p.1〕〔📄SG3SD p.2〕〔📄SG3SD p.3〕〔D01 L80 "**按题面定版式**"〕〔D01 L82 "**简短交代当事人和必要背景**"〕〔D01 L83 "**合约本身的五项 material facts**"〕〔D01 L84 "**倚赖法定默示条款时"〕〔D01 L85 "**重要条款**"〕〔D01 L87 "**被告的知悉**"〕〔D01 L88 "**订约后的重要事件**"〕〔D01 L89 "**违约要写 particulars**"〕〔D01 L90 "**违约后的重要事件**"〕〔D01 L91 "**损失**"〕〔D01 L92 "**利息**"〕〔D01 L93 "**区院管辖陈述**"〕〔D01 L94 "**Prayer**"〕〔D01 L95 "**Statement of Truth**"〕〔D01 L100 "**题面没有的事实用方括号，不编造**"〕</small>货品连安装、订金与损害赔偿并存的写法另依本届 Drafting Review 官方成稿。<small style="opacity: 0.55">〔📄SOC3 p.1–p.4〕</small>
 
 
 ## 二、誓章与确认书的共同格式
@@ -1838,6 +1838,7 @@ updated: "2026-12-13"
 > | SG8SA | 7. Sample Draft Affirmation.pdf | 本届讲义 | 2026-27 |
 > | PD112 | PD11.2 Mareva Hong Kong Assets Standard Form.md | 库外法源 | 2026-27 |
 > | SG3SD | 5. Sample Draft Statement of Claim.pdf | 本届官方 | 2026-27 |
+> | SOC3 | 3. Sample Statement of Claim for Drafting Examination Aug 2025.pdf（Drafting Review 官方成稿；同目录有 MD 阅读版） | 本届官方 | 2026-27 |
 > | S7AS | SG7 Pink Sheet - Sample Affirmation of Service.md | 本届官方 | 2026-27 |
 > | S7SS | SG7 Pink Sheet - Sample Affidavit for Substituted Service and Draft Order.md | 本届官方 | 2026-27 |
 > | WPD | Drafting - Worked Papers.md | 凝结层 | 2026-27 |

@@ -317,6 +317,7 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 **答题块 G1｜诉答关闭至 CMS**（本卡 0B.2 每一步交什么文书；考试时在 EX01-K 同号子题下抄写）
 
 **判断次序**
+- 先定诉答关闭日（看 C1），日期怎么数看 B8
 - 诉答关闭后第一步：28 日内提交并送达排期问卷，适用时连同调解证明书（抄 G1-1）；提交前各方先就指示和时间表商议，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
 - 各方对指示都同意吗？
  - 都同意 → 在 PD 5.2 第 13 段所定的较早期限前提交同意传票（抄 G1-2）；整段答案见下方范文「全同意」
@@ -354,6 +355,14 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 - 未回复不属全体同意。
 - CMS 留至少 14 日回院，order nisi 作出后 14 日内申请变更，否则转正。<small style="opacity: 0.55">〔CO11 L228–L246 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
 
+**所需文件**（「CMS／排期前须交什么文件」题逐份列，每份写期限；漏交后果见末行）
+
+1. **排期问卷（timetabling questionnaire）**：诉答关闭后 28 日内提交并送达；提交前须先与对方商议指示与时间表，但不得因此延迟提交（抄 G1-1、G1-6）。
+2. **调解证明书（mediation certificate）**：适用时随排期问卷一并提交。
+3. **同意传票（consent summons）**：各方对指示全部同意时，在 PD 5.2 第 13 段所定较早期限前提交（抄 G1-2）。
+4. **案件管理传票（case management summons）**：有分歧或有人未交问卷时，原告在收到全部问卷或期限届满（取较早者）后 14 日内发出，回讯日至少相隔 14 日；传票须列明已同意的指示及各方对未同意事项的建议（抄 G1-3、G1-4、G1-7）。
+5. 漏交后果：原告不交问卷也不取传票的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
+
 **范文**
 
 **【问卷】**
@@ -378,7 +387,7 @@ P should issue the CMS by [各触发日加14日中的较早日] under para.16. A
 - 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
 - 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
 
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1、文件清单（list of documents）的交换期限与）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1、文件清单「list of documents」的交换期限与）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block G1 -->
 
 ### 0B.3 法院收到问卷后的两种处置与"同意≠批准"
@@ -698,6 +707,20 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 - 讼费：申请延期的一方通常付对方的讼费，即使对方反对失败（抄 G3-13）；对方不合理地拒绝同意的，可被剥夺讼费或要付讼费（抄 G3-14）
 - 其他：令状有效期的延长只在特殊情况下（抄 G3-10）；含 unless order 的命令要尽快拟定（抄 G3-11）
 
+**答题框架**（「延期申请会否获准」题整段写，先分里程碑与否）
+
+【非里程碑延期】
+
+> The application is likely to succeed. The extension sought is only [28] days, the breach can be cured before [关键日期] and the trial date is not affected; under O.3 r.5 the court may grant where justice requires. In support: the application was made promptly upon [发现困难], the party's past compliance record is [记录], the prejudice to the respondent is limited and can be compensated in costs, and a staged compliance schedule is proposed ([分阶段安排]). The court commonly grants with an unless order taking immediate effect; the applicant should expect to pay the costs of the application in any event.
+
+【里程碑延期】
+
+> The application faces a high threshold: moving a milestone date ([CMC／PTR／trial]) requires exceptional circumstances, and the applicant must show why no shorter extension or alternative arrangement can preserve the date. Late instructions from the client do not amount to exceptional circumstances. Here [对照事实]. The parties cannot agree a milestone change between themselves.
+
+【反对一方】
+
+> Mere busyness or vague assertions of difficulty carry no weight; the opponent should test the explanation, the past record and the prejudice, but unreasonable refusal to consent may itself be penalised in costs.
+
 **题面信号**：对方请求延期，或己方来不及在期限内完成，审期已定。
 
 **规则要点**
@@ -730,12 +753,9 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 - G3-R1　The parties cannot move it by agreement. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
 
 **期限句**
-- G3-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G3-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G3-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
-- G3-T4　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
-- G3-T5　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
-- G3-T6　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
+- G3-T1　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
+- G3-T2　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
+- G3-T3　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
 
 **常见错误**
 - CMC、PTR、trial 或固定审期只能由法院按 exceptional circumstances 改动。
@@ -1084,11 +1104,6 @@ setting down（排期开审）是把案件从「准备中」正式登记为「�
 - G6-6　An application to determine a preliminary issue should be flagged and made as soon as possible because delay may lead the court to refuse to hear it. <small style="opacity: 0.55">〔CL15 L156 "Any application for determination of a"〕</small>
 - G6-7　If the plaintiff does not set down within the fixed period, the defendant may set down or apply to dismiss the action for want of prosecution (O.34 r.2(2)). <small style="opacity: 0.55">〔CL15 L190 "Where the plaintiff does not, within"〕</small>
 - G6-8　If unnecessary bundles are lodged, material parts are not identified, or necessary agreed facts or expert materials are absent, the court may adjourn the trial on its own motion (Ma Man Chun v Fu Ka Engineering & Construction Ltd). <small style="opacity: 0.55">〔CL15 L244 "If the court finds that there were"〕</small>
-
-**期限句**
-- G6-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G6-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G6-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
 
 **常见错误**
 - PD 5.6 通常开审前至少 72 小时交审讯册，核排除日及个别方向。
@@ -1793,3 +1808,5 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 > - 图示调整（2026-12-13）：删除 0H 时限倒排单线图；图中「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 9 个答题块（G9–G8），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 G1 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 期限句普查（2026-12-17）：删除 G3（普通延期与里程碑）和 G6（PTR 与审讯文件）中排期问卷、案件管理传票、暂准命令三句无关的期限句；G3 余下三句 O.3 r.2 通则依次改号。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。

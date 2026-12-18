@@ -4,14 +4,14 @@ description: "Drafting 往届实作：从客户资料到英文成稿的完整过
 cohort: "2026-27"
 type: condensation
 card: "DA"
-updated: "2026-12-13"
+updated: "2026-12-18"
 ---
 
 # Drafting｜从客户资料到英文成稿
 
 双卷总索引 · 考试安排 · 往届口径冲突
 
-**使用方式**　先读每题委托范围。01、02、03、04、07 是依题纸、课堂骨架及讲评编写的学习稿。05、06 复用本库两份 SG 定稿并剔除交件名单。所列证物号属于各案，不能跨案沿用。
+**使用方式**　先读每题委托范围。01A 照录本届 Drafting Review 官方成稿；01B、02、03、04、07 是依题纸、课堂骨架及讲评编写的学习稿。05、06 复用本库两份 SG 定稿并剔除交件名单。所列证物号属于各案，不能跨案沿用。
 
 | 题目 | 对应 EX01-D 规则与 EX02-D 模板 |
 | --- | --- |
@@ -28,61 +28,190 @@ updated: "2026-12-13"
 
 ## 01A · 合约 SoC｜Evelyn Chong
 
-本届复习课以往届 2025 年 8 月卷示范。以下按讲师区院选择及附连 writ 的要求组织。案卷只有 8 月 14 日建议加入管辖条款的邮件，未见同意，故另题以在港订约及违约为主。第 9 条选择香港法。第 6 条只处理客户取消，须与因对方根本违约而终止分开。付款凭据及场地发票分别在第 10、6 页。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.2·往届仅参考〕〔📄OLD-P25-08 p.3·往届仅参考〕〔📄OLD-P25-08 p.4·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕〔📄OLD-P25-08 p.6·往届仅参考〕〔📄OLD-P25-08 p.7·往届仅参考〕〔📄OLD-P25-08 p.10·往届仅参考〕〔📄OLD-P25-08 p.11·往届仅参考〕〔DS L63–L115 "Introduction to parties and necessary background"〕〔DS L117–L173 "P paid HK$380,000 to D on 28 August 2024"〕〔DS L34–L45 "MikimotoBride, across 3 months from the Wedding Day, Mikimoto would offer P a Mikimoto Bow"〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕〔DR L852–L864 "Claim for interest. So what we are claiming is very likely under 3 million."〕</small>
+本题照录本届 Drafting Review 发布的官方成稿；方括号是成稿原有的待定事实（[date]、[Mok]、[?] 等），考试时同样写成方括号取指示。<small style="opacity: 0.55">〔📄SOC3 p.1–p.4〕</small> 题面要求起草附连令状的 SoC 及境外送达誓章。<small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.2·往届仅参考〕</small> 对照案卷时注意三点：合约第 9 条选择香港法，成稿没有写入；第 6 条只处理客户取消，与因被告根本违约而终止是两回事；8 月 14 日的管辖建议在卷中未见被告回复，成稿仍在 ¶6.2 写入，讲师的理由是防备对方争议管辖，法律依据存疑（见 D01 O-D01-9）。付款凭据及场地发票分别在卷第 10、6 页，属证据，不写进 SoC。<small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.5·往届仅参考〕〔📄OLD-P25-08 p.6·往届仅参考〕〔📄OLD-P25-08 p.7·往届仅参考〕〔📄OLD-P25-08 p.10·往届仅参考〕</small>
 
-**STATEMENT OF CLAIM**
+Sample draft Statement of Claim endorsed on the Writ
 
-1. The Plaintiff, Evelyn Chong, is a lifestyle influencer specialising in luxury jewellery. The Defendant, Bespoke Wedding Avenue Limited, is a company incorporated in Japan which designs, supplies and installs bespoke wedding backdrops. Joanne Mok was its managing director and acted with its authority. <small style="opacity: 0.55">〔DS L65–L69 "P: Evelyn Chong, a lifestyle influencer focusing on luxury jewellery brands"〕</small>
+**Statement of Claim**
 
-2. On or about 5 August 2024 the Plaintiff informed the Defendant that she required a backdrop displaying genuine Mikimoto pearls for her wedding and for promotional recordings. She explained that featuring the centrepiece in ten Instagram Reels during the three months following her wedding would earn her a Mikimoto Bow Charm Pearl Necklace worth HK$85,800. She also explained that a recording featuring the backdrop would enable her to collaborate with Les Nereides Paris. <small style="opacity: 0.55">〔DS L105–L114 "May be pleaded between Steps 1 and 2, or Steps 2 and 3, introduced with"〕</small>
+**Parties**
 
-3. By a written agreement made in Hong Kong on 13 August 2024, the Defendant agreed in the course of its business to design, manufacture, deliver and install the backdrop at the Rosewood Grand Ballroom for HK$480,000. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.4·往届仅参考〕</small>
+1. At all material times,
 
-4. Clause 9 provided for Hong Kong law. The backdrop was to include a hanging ribbon centrepiece embedded with genuine Mikimoto pearls. It was to be ready by 10 a.m. on 14 February 2025. A deposit of HK$380,000 was payable within 14 days of the agreement and the balance of HK$100,000 within seven days after the wedding. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.4·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕</small>
+1.1. the Plaintiff is, and was, an influencer focusing on luxury jewellery brands.
 
-5. The Plaintiff relied on the Defendant’s skill and judgment. It was an implied condition under sections 16(2) and (3) of the Sale of Goods Ordinance (Cap. 26) that the backdrop would be of merchantable quality and reasonably fit for the purposes in paragraph 2. It was an implied term under section 5 of the Supply of Services (Implied Terms) Ordinance (Cap. 457) that the installation would be carried out with reasonable care and skill. <small style="opacity: 0.55">〔DS L95–L101 "s.16(2) SOGO (Cap.26): the Wedding Backdrop would be of merchantable quality"〕</small>
+1.2. the Defendant is, and was, a company incorporated in Japan, carrying on the business of designing, manufacturing and setting up bespoke wedding backdrops.
 
-6. The Plaintiff paid HK$380,000 on 28 August 2024. The Defendant set up the backdrop shortly before 10 a.m. on 14 February 2025. <small style="opacity: 0.55">〔DS L115–L120 "Material events after the contract"〕</small>
+1.3. Joanne Mok (“Mok”) is, and was, the Managing Director of the Defendant, with authority to act for and on behalf of the Defendant. <small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
-7. In breach of the implied conditions the centrepiece could not remain intact during ordinary display. Further or alternatively, the Defendant failed to secure it with reasonable care and skill. <small style="opacity: 0.55">〔DS L121–L130 "Breached the implied conditions under ss.16(2) and 16(3) SOGO: the Wedding Backdrop was not of"〕</small>
+**The Agreement**
 
-**PARTICULARS**
+2. On 13th August 2024, the Plaintiff entered into a written agreement with Mok on behalf of the Defendant, whereby the Defendant, in the course of its business, agreed to design, manufacture, produce, supply, deliver, set up and install a bespoke wedding backdrop at the Grand Ballroom of the Rosewood Hotel situated at Victoria Dockside, 18 Salisbury Road, Tsim Sha Tsui, Kowloon, Hong Kong (the “Rosewood Grand Ballroom”) by 10am on 14th February 2025 (the “Wedding Day”) for the sum of HK$480,000 (the “Agreement”). <small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
-(a) At about 12.30 p.m., before the display was unveiled, the centrepiece collapsed, broke into segments and scattered pearls across the ballroom.
+3. Prior to entering into the Agreement, on 5th August 2024, the Plaintiff in a Zoom meeting with [Mok] of the Defendant expressly made known to [Mok] of the Defendant that the Plaintiff was an influencer focusing on luxury jewellery brands and she had an agreement with:
 
-(b) The arrangement failed to support the centrepiece throughout the wedding. The Defendant’s staff were unable to reattach the segments. <small style="opacity: 0.55">〔DS L41–L43 "D set up the wedding backdrop with the Centrepiece at the Rosewood Grand Ballroom. The"〕</small>
+3.1. Mikimoto (HK) Limited, a company that sells cultured pearls jewellery, whereby she would create and post 10 Instagram Reels on her Instagram account featuring a wedding backdrop with a centrepiece embedded with genuine Mikimoto pearls across 3 months from the Wedding Day for a Mikimoto bow charm pearl necklace at the retail price of HK$85,800 (the “Pearl Necklace”).
 
-8. The breach deprived the Plaintiff of substantially the whole benefit of this time-specific agreement. She accepted the repudiation by [confirm how and when acceptance was communicated]. The Plaintiff claims repayment of the HK$380,000 deposit. She has not paid the balance. <small style="opacity: 0.55">〔DS L141–L145 "how and when? check with client"〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕</small>
+3.2. Les Nereides Paris, a company that sells jewellery with floral themes, whereby there would be a collaboration between the two, provided that the Plaintiff featured in her Instagram Reels [a wedding backdrop embedded with genuine Mikimoto pearls] (the “Collaboration”). <small style="opacity: 0.55">〔📄SOC3 p.1〕</small>
 
-9. Nobody had photographed the centrepiece before the collapse. The planned photography session was cancelled. The Plaintiff could not produce the recordings and lost both benefits described in paragraph 2. Rosewood had to clean the ballroom and one of its angel ornaments was broken. <small style="opacity: 0.55">〔DS L132–L141 "On the Wedding Day, during the marching-in of P and the groom, the Centrepiece, which"〕</small>
+4. The Agreement contained the following express terms:
+
+4.1. the Defendant to design, manufacture and produce a wedding backdrop (the “Wedding Backdrop”) to include a hanging ribbon centrepiece embedded with genuine Mikimoto pearls (the “Centrepiece”);
+
+4.2. the Wedding Backdrop to be delivered to, set up and installed at the Rosewood Grand Ballroom by 10am on the Wedding Day;
+
+4.3. the Plaintiff to pay the Defendant a deposit in the sum of HK$380,000 (the “Deposit”) within 14 days of the date of the Agreement; and
+
+4.4. the Plaintiff to pay the Defendant the remaining balance of HK$100,000 within 7 days after the Wedding Day. <small style="opacity: 0.55">〔📄SOC3 p.1〕〔📄SOC3 p.2〕</small>
+
+5. Further, the Agreement contained the following implied conditions:
+
+5.1. the Wedding Backdrop would be of merchantable quality under section 16(2) of the Sale of Goods Ordinance (Cap.26); and
+
+5.2. the Wedding Backdrop would be reasonably fit for the purpose of being a wedding backdrop for photo shooting under section 16(3) of the Sale of Goods Ordinance (Cap.26). <small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
+6. Further, the Agreement contained the following implied term:
+
+6.1. the Defendant would install and set up the Wedding Backdrop with reasonable care and skill under section 5 of the Supply of Services (Implied Terms) Ordinance (Cap.457); and
+
+6.2. the Courts of Hong Kong shall have jurisdiction over any dispute controversy or claim arising out of the Agreement. <small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
+**Events after the Agreement**
+
+7. On 28th August 2024, the Plaintiff paid the Deposit to the Defendant pursuant to the Agreement. <small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
+8. On the Wedding Day, the Defendant delivered, installed and set up the Wedding Backdrop at the Rosewood Grand Ballroom by 10am. <small style="opacity: 0.55">〔📄SOC3 p.2〕</small>
+
+**Breach of the Agreement**
+
+9. In breach of the implied conditions of the Agreement as pleaded in paragraphs 5.1 and 5.2 above, the Wedding Backdrop was not of merchantable quality and/or reasonably fit for purpose of being a wedding backdrop for photo shooting.
+
+**PARTICULARS OF BREACH**
+
+9.1. The Centrepiece [could not bear its own weight, including the Mikimoto pearls];
+
+9.2. The Centrepiece [was not securely fixed and was unsafe as a hanging installation]; and
+
+9.3. The Centrepiece failed to stay intact for the duration of the Plaintiff’s wedding on the Wedding Day, and collapsed and broke into multiple segments within about 2 to 3 hours of being installed and set-up. <small style="opacity: 0.55">〔📄SOC3 p.2〕〔📄SOC3 p.3〕</small>
+
+10. In breach of the implied term of the Agreement as pleaded in paragraph 6.1 above, the Defendant did not install and set up the Wedding Backdrop with reasonable care and skill.
+
+**PARTICULARS OF BREACH**
+
+10.1. [The fixing, hanging points or joints of the Centrepiece were not securely assembled or properly fastened]; and
+
+10.2. Failing to check, test, inspect and ensure that the Centrepiece could stay intact for the duration of the Plaintiff’s wedding as part of the Wedding Backdrop for photo shooting. <small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
+
+**Events after the Breach of the Agreement**
+
+11. As a result of the Defendant’s breaches referred to in paragraphs 9 and 10 above, on the Wedding Day,
+
+11.1. during the marching-in of the Plaintiff and the groom, the Centrepiece, which was behind curtains in the Rosewood Grand Ballroom and was only to be revealed after the Plaintiff and the groom had completed their marching-in, collapsed and broke into multiple segments (the “Incident”);
+
+11.2. no one, including the Plaintiff, took pictures and/or videos of the Centrepiece before it collapsed as pleaded in paragraph 11.1 above, as a result of which the Plaintiff was unable to create Instagram Reels of the Centrepiece featuring genuine Mikimoto pearls and, in turn, lost the Pearl Necklace and the Collaboration;
+
+11.3. the photo-shooting session with the Plaintiff’s guests and the Wedding Backdrop was cancelled;
+
+11.4. the Rosewood Hotel had to arrange emergency cleaning of the Rosewood Grand Ballroom as a result of the Incident; and
+
+11.5. An angel ornament of Rosewood Hotel was broken due to the Incident. <small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
+
+12. On [date], the Plaintiff [by letter or email], accepted the Defendant’s repudiation and terminated the Agreement. <small style="opacity: 0.55">〔📄SOC3 p.3〕</small>
+
+**Loss and Damage**
+
+13. By reason of the matters pleaded above, the Plaintiff
+
+13.1. claims a refund of the Deposit under the Agreement; and
+
+13.2. has suffered loss and damages as follows:
 
 **PARTICULARS OF LOSS AND DAMAGE**
 
-(a) Emergency cleaning charges, HK$20,000.
+| Items | Description | HK$ |
+|---|---|---:|
+| 1. | Emergency cleaning costs by the Rosewood Hotel | 20,000 |
+| 2. | Compensation to the Rosewood Hotel for the damaged angel ornament | 72,000 |
+| 3. | Loss of the Pearl Necklace | 85,800 |
+| 4. | Loss of the Collaboration | [?] |
+| | **Total:** | **[?]** |
 
-(b) Compensation for the broken ornament, HK$72,000. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.6·往届仅参考〕</small>
+<small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
-(c) Loss of the pearl necklace, HK$85,800.
+14. The Plaintiff further claims from the Defendant interest on any amount found due to the Plaintiff at such rate and for such period as the Court deems fit pursuant to section 49 of the District Court Ordinance (Cap.336). <small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
-(d) Loss of the collaboration, particulars of value to follow [obtain the commercial terms]. <small style="opacity: 0.55">〔DS L151–L155 "compensation to Rosewood for the broken angel ornament: HK$72,000"〕</small>
+**AND THE PLAINTIFF THEREFORE CLAIMS:**
 
-10. The relief claimed falls within section 32 of the District Court Ordinance (Cap. 336). <small style="opacity: 0.55">〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔DR L852–L859 "Claim for interest. So what we are claiming is very likely under 3 million."〕</small>
+(1) HK$380,000; (2) Damages; (3) Interest; and (4) Costs. <small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
-**AND THE PLAINTIFF CLAIMS**
-
-(1) HK$380,000. (2) Damages. (3) Interest on the sum and damages under section 49 of the District Court Ordinance (Cap. 336). (4) Costs. <small style="opacity: 0.55">〔DS L157–L169 "Discretionary interest under s.49 DCO (Cap.336) on the sum of HK$380,000 and on the damages"〕</small>
-
-Dated 14 March 2025
+Dated this day of 202.
 
 Spring, Autumn and Winter, Solicitors for the Plaintiff
 
-**STATEMENT OF TRUTH**
+**Statement of Truth**
 
-I believe that the facts stated in this Statement of Claim are true.
+I, Evelyn Chong, believe that the facts stated in this Statement of Claim are true.
 
-Signed: Evelyn Chong Dated: [date of signature] <small style="opacity: 0.55">〔L5 L478–L484 "May either be signed by the party or his legal representative: O 41A r 3(1)(b)."〕</small>
+Signed:　　　Date: <small style="opacity: 0.55">〔📄SOC3 p.4〕</small>
 
 对应 EX01-D：EX01-D 第一节 合约 Statement of Claim
+
+> [!note]- 已撤回的本库自拟稿（2026-12-17 版；2026-12-18 改为照录官方成稿后不再使用）
+> 下列为改前全文，原样保留作修订记录。与官方成稿的主要差异：两类默示条款的违约合并为一段、一组 particulars；知悉并入第 2、5 段；多写第 9 条香港法及 s.32 DCO 管辖陈述；利息只写在祈求；未写管辖内容。改前备份：`_workspace/backup-2026-12-18-drafting-official-soc/`。
+>
+> 本届复习课以往届 2025 年 8 月卷示范。以下按讲师区院选择及附连 writ 的要求组织。案卷只有 8 月 14 日建议加入管辖条款的邮件，未见同意，故另题以在港订约及违约为主。第 9 条选择香港法。第 6 条只处理客户取消，须与因对方根本违约而终止分开。付款凭据及场地发票分别在第 10、6 页。 <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.2·往届仅参考〕〔📄OLD-P25-08 p.3·往届仅参考〕〔📄OLD-P25-08 p.4·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕〔📄OLD-P25-08 p.6·往届仅参考〕〔📄OLD-P25-08 p.7·往届仅参考〕〔📄OLD-P25-08 p.10·往届仅参考〕〔📄OLD-P25-08 p.11·往届仅参考〕〔DS L63–L115 "Introduction to parties and necessary background"〕〔DS L117–L173 "P paid HK$380,000 to D on 28 August 2024"〕〔DS L34–L45 "MikimotoBride, across 3 months from the Wedding Day, Mikimoto would offer P a Mikimoto Bow"〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕〔DR L852–L864 "Claim for interest. So what we are claiming is very likely under 3 million."〕</small>
+>
+> **STATEMENT OF CLAIM**
+>
+> 1. The Plaintiff, Evelyn Chong, is a lifestyle influencer specialising in luxury jewellery. The Defendant, Bespoke Wedding Avenue Limited, is a company incorporated in Japan which designs, supplies and installs bespoke wedding backdrops. Joanne Mok was its managing director and acted with its authority. <small style="opacity: 0.55">〔DS L65–L69 "P: Evelyn Chong, a lifestyle influencer focusing on luxury jewellery brands"〕</small>
+>
+> 2. On or about 5 August 2024 the Plaintiff informed the Defendant that she required a backdrop displaying genuine Mikimoto pearls for her wedding and for promotional recordings. She explained that featuring the centrepiece in ten Instagram Reels during the three months following her wedding would earn her a Mikimoto Bow Charm Pearl Necklace worth HK$85,800. She also explained that a recording featuring the backdrop would enable her to collaborate with Les Nereides Paris. <small style="opacity: 0.55">〔DS L105–L114 "May be pleaded between Steps 1 and 2, or Steps 2 and 3, introduced with"〕</small>
+>
+> 3. By a written agreement made in Hong Kong on 13 August 2024, the Defendant agreed in the course of its business to design, manufacture, deliver and install the backdrop at the Rosewood Grand Ballroom for HK$480,000. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.4·往届仅参考〕</small>
+>
+> 4. Clause 9 provided for Hong Kong law. The backdrop was to include a hanging ribbon centrepiece embedded with genuine Mikimoto pearls. It was to be ready by 10 a.m. on 14 February 2025. A deposit of HK$380,000 was payable within 14 days of the agreement and the balance of HK$100,000 within seven days after the wedding. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.4·往届仅参考〕〔📄OLD-P25-08 p.5·往届仅参考〕</small>
+>
+> 5. The Plaintiff relied on the Defendant’s skill and judgment. It was an implied condition under sections 16(2) and (3) of the Sale of Goods Ordinance (Cap. 26) that the backdrop would be of merchantable quality and reasonably fit for the purposes in paragraph 2. It was an implied term under section 5 of the Supply of Services (Implied Terms) Ordinance (Cap. 457) that the installation would be carried out with reasonable care and skill. <small style="opacity: 0.55">〔DS L95–L101 "s.16(2) SOGO (Cap.26): the Wedding Backdrop would be of merchantable quality"〕</small>
+>
+> 6. The Plaintiff paid HK$380,000 on 28 August 2024. The Defendant set up the backdrop shortly before 10 a.m. on 14 February 2025. <small style="opacity: 0.55">〔DS L115–L120 "Material events after the contract"〕</small>
+>
+> 7. In breach of the implied conditions the centrepiece could not remain intact during ordinary display. Further or alternatively, the Defendant failed to secure it with reasonable care and skill. <small style="opacity: 0.55">〔DS L121–L130 "Breached the implied conditions under ss.16(2) and 16(3) SOGO: the Wedding Backdrop was not of"〕</small>
+>
+> **PARTICULARS**
+>
+> (a) At about 12.30 p.m., before the display was unveiled, the centrepiece collapsed, broke into segments and scattered pearls across the ballroom.
+>
+> (b) The arrangement failed to support the centrepiece throughout the wedding. The Defendant’s staff were unable to reattach the segments. <small style="opacity: 0.55">〔DS L41–L43 "D set up the wedding backdrop with the Centrepiece at the Rosewood Grand Ballroom. The"〕</small>
+>
+> 8. The breach deprived the Plaintiff of substantially the whole benefit of this time-specific agreement. She accepted the repudiation by [confirm how and when acceptance was communicated]. The Plaintiff claims repayment of the HK$380,000 deposit. She has not paid the balance. <small style="opacity: 0.55">〔DS L141–L145 "how and when? check with client"〕〔DR L561–L594 "And then the bridge. Right. The bridge is easy. The centerpiece basically collapsed and broken"〕</small>
+>
+> 9. Nobody had photographed the centrepiece before the collapse. The planned photography session was cancelled. The Plaintiff could not produce the recordings and lost both benefits described in paragraph 2. Rosewood had to clean the ballroom and one of its angel ornaments was broken. <small style="opacity: 0.55">〔DS L132–L141 "On the Wedding Day, during the marching-in of P and the groom, the Centrepiece, which"〕</small>
+>
+> **PARTICULARS OF LOSS AND DAMAGE**
+>
+> (a) Emergency cleaning charges, HK$20,000.
+>
+> (b) Compensation for the broken ornament, HK$72,000. <small style="opacity: 0.55">往届对照 · 〔📄OLD-P25-08 p.6·往届仅参考〕</small>
+>
+> (c) Loss of the pearl necklace, HK$85,800.
+>
+> (d) Loss of the collaboration, particulars of value to follow [obtain the commercial terms]. <small style="opacity: 0.55">〔DS L151–L155 "compensation to Rosewood for the broken angel ornament: HK$72,000"〕</small>
+>
+> 10. The relief claimed falls within section 32 of the District Court Ordinance (Cap. 336). <small style="opacity: 0.55">〔L5 L476 "For District Court actions, paragraph 4 of the Practice Direction 27 provides that “All writs"〕〔DR L852–L859 "Claim for interest. So what we are claiming is very likely under 3 million."〕</small>
+>
+> **AND THE PLAINTIFF CLAIMS**
+>
+> (1) HK$380,000. (2) Damages. (3) Interest on the sum and damages under section 49 of the District Court Ordinance (Cap. 336). (4) Costs. <small style="opacity: 0.55">〔DS L157–L169 "Discretionary interest under s.49 DCO (Cap.336) on the sum of HK$380,000 and on the damages"〕</small>
+>
+> Dated 14 March 2025
+>
+> Spring, Autumn and Winter, Solicitors for the Plaintiff
+>
+> **STATEMENT OF TRUTH**
+>
+> I believe that the facts stated in this Statement of Claim are true.
+>
+> Signed: Evelyn Chong Dated: [date of signature] <small style="opacity: 0.55">〔L5 L478–L484 "May either be signed by the party or his legal representative: O 41A r 3(1)(b)."〕</small>
 
 ## 01B · 同案 O.11｜仅写 Step 4
 
@@ -682,6 +811,7 @@ Filed on behalf of the 2nd Defendant. <small style="opacity: 0.55">〔📄MKY16 
 > | OLD-DR26 | 9. Review of Exam Paper (Jan 2026).md | 往届官方 | 2025-26 |
 > | OLD-P25-08 | 4. PCLL Civil Litigation - Drafting Examination - Aug 2025 (Final).pdf | 往届官方 | 2024-25 |
 > | OLD-P26-01 | 10. Civil Litigation Drafting Exam Paper (Jan 2026) (FINAL) as at 10.01.2026.pdf | 往届官方 | 2025-26 |
+> | SOC3 | 3. Sample Statement of Claim for Drafting Examination Aug 2025.pdf（Drafting Review 官方成稿；同目录有 MD 阅读版） | 本届官方 | 2026-27 |
 > | S4 | SG4 Pink Sheet - Sample Skeletal Plan.md | 本届官方 | 2026-27 |
 > | S4A | SG4 Pink Sheet - Sample Dramatis Personae, Chronology, 5-Level Case Analysis & Succinct Summary.md | 本届官方 | 2026-27 |
 > | S8 | SG8 Pink Sheet - Sample Basic Structure (Mareva Affidavit).md | 本届官方 | 2026-27 |

@@ -286,7 +286,7 @@ flowchart TD
 | **O.3 r.5**<br>期间延展与缩短 | 法院可随时命令延展（甚至逾期后追溯延展）；**诉答文书期限可由双方当事人书面同意延展，无需法庭命令**。 | 双方律师签订 consent letter 延期提交 Defence 28 天。 | <br><br>。 <small style="opacity: 0.55">〔LG3R L80 "The Court may, on such terms as it thinks just, by order extend or abridge the period"〕〔LG3R L82 "although the application for extension is not made until after the expiration of that period"〕〔LG3R L84 "may be extended by consent (given in writing) without an order of the Court being made for that purpose"〕</small> |
 | **O.3 r.6**<br>沉寂一年后复动 | 诉讼沉寂（Inactivity）满 1 年以上，任何一方欲采取下一步骤，必须向对方发出 **不少于 1 个月的复动通知（Notice of Intention to Proceed）**。 | 发出传票但未获任何命令不构成“诉讼步骤”。 | <br>。 <small style="opacity: 0.55">〔LG3R L90 "not less than one month’s notice of his intention to proceed"〕〔LG3R L92 "A summons on which no order was made is not a proceeding for the purposes of this rule"〕</small> |
 
-**总表索引**：算错 AOS 或其他期限（误用 ≤7 日剔除、把普通工作日当假日、误以为暑期 AOS 暂停）的后果链归并 [0J 后果总表](#0j-程序失误及其后果) 行 9；暑期休庭与「附 SOC 令状 AOS 不暂停」的耦合见 [送达如何牵动缺席判决、抗辩期与管辖异议](#送达如何牵动缺席判决抗辩期与管辖异议)「日数计算 × 暑期休庭」行。
+**总表索引**：算错 AOS 或其他期限（误用 ≤7 日剔除、把普通工作日当假日、对附有申索陈述书的令状误以为暑期 AOS 暂停）的后果链归并 [0J 后果总表](#0j-程序失误及其后果) 行 9；暑期休庭与「附 SOC 令状 AOS 不暂停」的耦合见 [送达如何牵动缺席判决、抗辩期与管辖异议](#送达如何牵动缺席判决抗辩期与管辖异议)「日数计算 × 暑期休庭」行。
 
 ---
 
@@ -381,9 +381,16 @@ flowchart TD
 - B4-6　Service by posting or letterbox insertion is valid only if the defendant is within the jurisdiction at the time of service (Barclays Bank of Swaziland v Hahn). <small style="opacity: 0.55">〔CFR L15 "unless the defendant is within the jurisdiction at the time of service"〕</small> <small style="opacity: 0.55">〔LG3V L263 "NOTE: service is not valid if at the"〕</small>
 
 **期限句**
-- B4-T1　Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. ( 35 of 1998 s. 5 ; 18 of 2016 s. 5 ) <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>　Master 期限表「O.3 r.2／Cap.1 s.71」行（期限表；算日按 Master「算日方法」八步）
-- B4-T2　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
-- B4-T3　Master 期限表「公司 s.827」行（期限表；算日按 Master「算日方法」八步）：Cap.622 s.827／PD 19.2；挂号第 4、平邮第 2 工作日的推定 合规留置通常按当日；邮寄按具体路径；别套 O.10 的 7 日 <small style="opacity: 0.55">〔M1 L54 "公司 s.827"〕</small>
+- B4-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
+- B4-T2　Master 期限表「公司 s.827」行（期限表；算日按 Master「算日方法」八步）：Cap.622 s.827／PD 19.2；挂号第 4、平邮第 2 工作日的推定 合规留置通常按当日；邮寄按具体路径；别套 O.10 的 7 日 <small style="opacity: 0.55">〔M1 L54 "公司 s.827"〕</small>
+
+**需索资料**（「送达是否有效／还需什么资料」题逐项写，每项给两种结果）
+
+- [被告首次知悉令状的时间与地点]：在香港且能证明日期 → 以实际知悉日为送达日（抄 B4-3、B4-5）；无证据 → 推定第七日不变。
+- [被告在寄发或投入当日是否身在香港]：在港 → 送达有效；不在港且其后在港也未见到令状 → 送达无效，须重新送达（抄 B4-6）。
+- [邮件是否被退回]：未退回 → 支持推定送达；已退回 → 推翻推定的有力证据。
+- [被告是否已认收送达]：已认收 → 以认收日为送达日（抄 B4-1）；未认收 → 走推定日路径。
+- [原告能否证明更早的实际送达]：能 → 用更早日期起算（抄 B4-4）；不能 → 维持推定日。
 
 **范文**
 
@@ -415,16 +422,19 @@ flowchart TD
  - 须在聆讯前若干日送达 → 从聆讯日倒数，宁早勿迟（抄 B8-4）
 - 案件在高等法院、期间跨 8 月吗？
  - 暑期规则只适用于高等法院，不适用于区域法院（抄 B8-7）；法院可以命令照常计算（抄 B8-8）
+ - 诉答文书的送达、存档、修改期间 → 8 月不计（抄 B8-9）
+ - 其他不超过一个月的期间（例如传票通知期、上诉通知）→ 8 月同样不计（抄 B8-10）
+ - 认收期限：令状附有申索陈述书的，照常计算；一般背书令状的，8 月不计（抄 B8-11）
 
 **题面信号**：题面出现 within、after、before、clear days、周末、公众假期、八月、恶劣天气。
 
 **规则要点**
 - 期间在 7 日或以下的，排除其间的指明日子（周六、周日、公众假期等）；超过 7 日的照常连续计算。<small style="opacity: 0.55">〔O3 L29 "being a period of 7 days or less"〕</small>
 - 须在法院办事处做的事，期限届满日办事处不开门的，可在下一个开门日做（O.3 r.4；Cap. 1 s.71(1A)）。<small style="opacity: 0.55">〔CO03 L273 "O.3 r.4 / Cap.1 s.71(1A)"〕</small>
-- 高等法院诉答文书的送达、存档与修改期间不计 8 月 1 日至 31 日；认收期限不因 8 月暂停。<small style="opacity: 0.55">〔CO03 L286 "暑期休庭（Summer Vacation）"〕〔CO03 L1488 "暑期对附 SOC 令状的 AOS 不暂停"〕</small>
+- 高等法院诉答文书的送达、存档与修改期间不计 8 月 1 日至 31 日；其他不超过一个月的期间（例如传票、上诉通知）亦不计 8 月（HCO s.31(1)）；附有申索陈述书的令状，认收期限不因 8 月延长，一般背书令状的认收期限则不计 8 月（按 s.31(1) 但书的反面推论，讲义未直接写明）。<small style="opacity: 0.55">〔CO03 L286 "暑期休庭（Summer Vacation）"〕〔LG3V L227 "What about the filing of other documents"〕〔LG3R L160 "nothing in this section shall be deemed to extend the time for entering appearance"〕</small>
 - 认收期限届满而被告未认收的，原告先核送达是否有效、案卷状态和 O.13 的条件，再于届满后申请缺席判决。<small style="opacity: 0.55">〔CO03 L230 "被告逾期未交 AOS 时，原告先核送达"〕</small>
 
-**常见问题与往届**：对 14 日认收期限也排除周末；把 8 月休庭期套用到认收期限。
+**常见问题与往届**：对 14 日认收期限也排除周末；不看令状是否附有申索陈述书，就把 8 月休庭期一律套用或一律不套用到认收期限。
 
 **给分句**
 - B8-1　The trigger is [event] on [date]. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
@@ -435,6 +445,9 @@ flowchart TD
 - B8-6　A document other than an originating process served on a specified day or after 4 p.m. on a business day is deemed served on the next day that is not a specified day (O.65 r.7). <small style="opacity: 0.55">〔LG3V L523 "A document (besides a writ or other"〕</small>
 - B8-7　The summer vacation rule applies only to the High Court and not to the District Court. <small style="opacity: 0.55">〔LG3V L229 "Summer Vacation only applies to the"〕</small>
 - B8-8　The court may direct that time run during the summer vacation under O.3 r.3 and HCO s.31(1). <small style="opacity: 0.55">〔LG3V L231 "Court may direct time to run during"〕</small>
+- B8-9　In the High Court, unless the court otherwise directs, the Summer Vacation (1 to 31 August) is excluded in reckoning any period for serving, filing or amending a pleading (O.3 r.3). <small style="opacity: 0.55">〔LG3R L56 "the period of the Summer Vacation shall be excluded"〕</small>
+- B8-10　Under HCO s.31(1), where a period not exceeding one month is allowed for doing an act or taking a proceeding, such as serving a summons or a notice of appeal, the days in the Summer Vacation are not counted unless the court otherwise directs. <small style="opacity: 0.55">〔LG3V L227 "What about the filing of other documents such as notice of appeal or issuing a summons"〕</small><small style="opacity: 0.55">〔LG3R L158 "any period not exceeding one month is appointed or allowed"〕</small>
+- B8-11　The proviso to HCO s.31(1) does not extend the time for acknowledging service of a writ endorsed with a statement of claim; where the writ is generally indorsed, the August days are not counted in the fourteen-day period. <small style="opacity: 0.55">〔LG3R L160 "nothing in this section shall be deemed to extend the time for entering appearance"〕</small>
 
 **后果句**
 - B8-R1　Exclude that day under O.3 r.2 unless the applicable rule includes it. <small style="opacity: 0.55">〔O3 L19–L60 "Reckoning periods of time (O. 3, r. 2)"〕〔LG3V L225–L231 "r.3: for serving, filing or amending pleadings, the counting of days excludes the Court’s summer"〕</small>
@@ -730,6 +743,12 @@ flowchart TD
  - 命令写明文件、地址、具体步骤和推定送达日（抄 B5-4）；保存每一步的证据（抄 B5-5）
 - 法院也可以免除亲自送达的要求（抄 B5-10）
 
+**程序步骤框架**（「怎样替代送达／为何申请被驳回」题按步编号写）
+
+【替代送达申请】
+
+> (1) Show first that service by ordinary means is impracticable: [多次上门不遇／多方查询无果的具体尝试]. (2) If the defendant is known to be outside Hong Kong, substituted service is generally refused — the proper route is leave for service out of the jurisdiction under O.11 (see B6), unless he left Hong Kong to evade service. (3) Apply by ex parte summons under O.65 r.4 with an affidavit and a draft order. (4) Propose a method likely to bring the proceedings to the defendant's attention: [他回复过的电邮或电话／最后为人所知的地址], explaining the link between him and the account or address. (5) The draft order must specify the documents, the address or account, the exact steps and the deemed date of service; keep evidence of every step taken. (6) For recovery of unoccupied premises, leave may be sought to affix the writ at a conspicuous part of the property.
+
 **题面信号**：多次上门不遇；被告仍用同一电话、WhatsApp 或电邮回复。
 
 **规则要点**
@@ -752,8 +771,7 @@ flowchart TD
 - B5-10　The court may dispense with a requirement for personal service (O.65 r.1(2)). <small style="opacity: 0.55">〔LG3V L359 "Court may dispense with the requirement"〕</small>
 
 **期限句**
-- B5-T1　the date of service shall, unless the contrary is shown, be deemed to be the seventh day (ignoring Order 3, rule 2(5) ) after the date on which the copy was sent to, or as the case may be, inserted through the letter box for, the address in question; <small style="opacity: 0.55">〔R10 L25 "the date of service shall, unless the contrary is shown, be"〕</small>　Master 期限表「O.10 邮寄／信箱」行（期限表；算日按 Master「算日方法」八步）
-- B5-T2　Master 期限表「替代或域外送达」行（期限表；算日按 Master「算日方法」八步）：O.65 r.4／O.11；按 leave 和 order 的实际条款 先核 gateway、实体门槛、适当法院及当地法；替代方式的 deemed date 按命令 <small style="opacity: 0.55">〔M1 L55 "替代或域外送达"〕</small>
+- B5-T1　Master 期限表「替代或域外送达」行（期限表；算日按 Master「算日方法」八步）：O.65 r.4／O.11；按 leave 和 order 的实际条款 先核 gateway、实体门槛、适当法院及当地法；替代方式的 deemed date 按命令 <small style="opacity: 0.55">〔M1 L55 "替代或域外送达"〕</small>
 
 **范文**
 
@@ -858,6 +876,16 @@ flowchart TD
  - 其他地方 → 不得违反当地法律；按当地法律送达的，不必亲自送达（抄 B6-12）
 - 事先没有取得许可就送达了 → 有充分理由时，法院可追溯给予许可（抄 B6-13）
 
+**程序步骤框架**（「怎样向境外被告送达」题按步编号写）
+
+【申请许可境外送达】
+
+> (1) Apply for leave to serve the writ out of the jurisdiction, proving three matters: the claim falls within a head of O.11 r.1(1) ([适用项]); there is a serious issue to be tried; and Hong Kong is clearly the appropriate forum. (2) Support with evidence of the defendant's whereabouts and give full and frank disclosure of the opposing arguments. (3) Obtain directions on the method of service, translation and the time for acknowledgment. (4) For service in the Mainland, lodge the request and documents at the Registry under O.11 r.5A with a certified Chinese translation; elsewhere, comply with the local law of the place of service. (5) If service was effected without prior leave, apply for retrospective leave showing good reason. A contractual method of service abroad does not dispense with O.11 leave.
+
+【被告在港有订约代理人】
+
+> Alternatively, apply for leave to serve the agent in Hong Kong who contracted on the defendant's behalf; the order must fix the time for acknowledgment, and the order and writ must be sent to the defendant abroad.
+
 **题面信号**：被告是境外公司或身在境外；合约在港订立或在港违约；需追加外地当事人。
 
 **规则要点**
@@ -888,9 +916,6 @@ flowchart TD
 - B6-13　If a writ is served out without prior leave, the court may grant retrospective leave under O.2 r.1 to cure the irregularity where good cause is shown (China Medical Technologies Inc v Paul Weiss). <small style="opacity: 0.55">〔LG3V L631 "If P served a writ out of jurisdiction"〕</small>
 *期限与程序*
 - B6-14　A person who wishes to serve a writ in the Mainland under O.11 r.5A must lodge in the Registry a request for such service, together with two copies of the writ and two additional copies for the person to be served. <small style="opacity: 0.55">〔R11 L128 "must lodge in the Registry a request for such service"〕</small>
-
-**期限句**
-- B6-T1　Master 期限表「管辖权异议」行（期限表；算日按 Master「算日方法」八步）：O.12 r.8：Defence 时限内申请 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 <small style="opacity: 0.55">〔M1 L57 "管辖权异议"〕</small>
 
 **范文**
 
@@ -1085,8 +1110,9 @@ flowchart TD
 
 **判断次序**
 - 认收期限是哪天？
- - 本地送达 → 送达后 14 日，包括送达当日（抄 B7-4）
- - 境外送达 → 按许可命令所定的期限（抄 B7-5）
+ - 本地送达 → 送达后 14 日，包括送达当日（抄 B7-4）；送达日看 B4，日期怎么数看 B8
+ - 高等法院、期间跨 8 月 → 令状附有申索陈述书的，认收期限照常计算；一般背书令状的，8 月不计（看 B8）
+ - 境外送达 → 按许可命令所定的期限（抄 B7-5）；境外送达的许可和方式看 B6
  - 逾期认收 → 抗辩期限不因此延长（抄 B7-11）
 - 被告不想在香港应讼吗？
  - 是 → 先认收并表明拟抗辩（抄 B7-1），在抗辩期限内依 O.12 r.8 以传票加誓章申请（抄 B7-2、B7-12），期间不要就实质问题答辩（抄 B7-3）
@@ -1240,7 +1266,7 @@ flowchart TD
 | 6 | 未先取 O.11 许可即域外送达：疏忽或侥幸直接向境外被告送达 | 【自动后果】严重程序瑕疵——管辖权基础崩塌：无许可的域外送达不构成对人管辖的程序系属。【救济门槛】唯一补救：O.2 r.1 追溯许可（retrospective leave），须证 good cause shown，属裁量不保证获准（*China Medical v Paul Weiss*）。 <small style="opacity: 0.55">〔LG3V L537 "Generally, leave is required to serve writ out of jurisdiction"；LG3V L631 "the court is empowered to grant retrospective leave under O.2 r.1 to rectify the irregularity, if good cause is shown"；LG3R L462 "Service of a writ out of the jurisdiction is permissible without the leave of the Court"〕</small> |
 | 7 | AOS 逾期未交：域内送达日＋13（共 14 日含送达日）届满未认收；域外按命令所定期限届满未认收 | 【制裁暴露】原告有权依 O.13／O.13A 申请默认判决（入口见 [2.1 送达与认收程序流转](#21-送达与认收程序流转service--aos-progression) 送达与认收程序流转；规则主体在 LG06 卡）。【追加后果】逾期补交 AOS **不顺延**抗辩期限（O.12 r.6(2)，见相邻程序节）。【举证负担】原告方须先证送达有效（行 1–6 全链），否则所取 DJ 属 irregular（行 1–3）。 <small style="opacity: 0.55">〔LG3A L74 "fourteen days after service of the writ (including the day of service)"；LG3A L76 "the time limited under Order 10, rule 2(2), Order 11, rule 1(3), or Order 11, rule 4(4)"；LG3R L718 "(a) in the case of a writ served within the jurisdiction … to that time as so extended"；LG3R L720 "(b) in the case of a writ served out of the jurisdiction"〕</small> |
 | 8 | 拟异议但未在抗辩期内作r8申请：未按规则申请或异议程序逾期 | 【自动后果】视为服从香港管辖，管辖权异议失权（往届 2023 Jan Q1b 官方点名扣分区；误引 O.12 r.7 同被点名）。【救济门槛】仅余 O.21 r.1 经法庭许可撤回认收（r.8(7) 但书）——须经许可，非自由撤回。 <small style="opacity: 0.55">〔LG3R L776 "A defendant who makes an application under paragraph (1) or (2) shall not be treated as having submitted to the jurisdiction of the court"；LG3R L780 "unless the acknowledgment is withdrawn by leave of the Court under Order 21, rule 1"；📄OLD-23J p.1 "Wrong application of O.12 r.7 – O.12 r.8(6),(7)" ·往届仅参考；MATRIX L99 "另外考生常错用 O.12 r.7，应为 O.12 r.8(6)、(7)"〕</small> |
-| 9 | 算错 AOS 或其他期限：误用 ≤7 日剔除规则、把普通工作日当假日、误以为暑期 AOS 暂停 | 【自动后果】期限错位与逾期：AOS、默认判决及抗辩书期限连环错位（[0C 时间计算与 deemed service](#0c-时间计算与-deemed-service) 首句「算错一日即导致后续连环错位与逾期」）。【举证负担】教师明示考期间计算及假期处理——写得出具体到期日才算完成，只答「14 日内」不算数。 <small style="opacity: 0.55">〔LG3V L197–L201 "if the period is 7 days or less … General holidays (i.e. Sunday and public holidays)"；LG3V L211–L223 "arrange for inspection within 7 days from exchange of list of documents … = 12 October"；LG3R L160 "nothing in this section shall be deemed to extend the time for entering appearance to any writ endorsed with a statement of claim"；CAP-C3 L286 "Please bring a standard calendar"〕</small> |
+| 9 | 算错 AOS 或其他期限：误用 ≤7 日剔除规则、把普通工作日当假日、对附有申索陈述书的令状误以为暑期 AOS 暂停 | 【自动后果】期限错位与逾期：AOS、默认判决及抗辩书期限连环错位（[0C 时间计算与 deemed service](#0c-时间计算与-deemed-service) 首句「算错一日即导致后续连环错位与逾期」）。【举证负担】教师明示考期间计算及假期处理——写得出具体到期日才算完成，只答「14 日内」不算数。 <small style="opacity: 0.55">〔LG3V L197–L201 "if the period is 7 days or less … General holidays (i.e. Sunday and public holidays)"；LG3V L211–L223 "arrange for inspection within 7 days from exchange of list of documents … = 12 October"；LG3R L160 "nothing in this section shall be deemed to extend the time for entering appearance to any writ endorsed with a statement of claim"；CAP-C3 L286 "Please bring a standard calendar"〕</small> |
 | 10 | 收回土地诉讼只做入口张贴而省却对被告的送达：把 r.4(2) 张贴当成替代送达；或未许可径贴 | 【自动后果】张贴系「in addition to, and not in substitution for」其他送达方式，单独张贴不生效（[5.1 历年真题考核要点与标准答题路径](#51-历年真题考核要点与标准答题路径past-paper-in-depth-analysis) 2025 Aug Q1b 张贴大门应置不顾同例）。【救济门槛】r.4(1) 追认须法庭 satisfied 两前提（无人占有＋无法以其他方式送达）。 <small style="opacity: 0.55">〔LG3R L232 "in addition to, and not in substitution for any other mode of service"；LG3R L228 "if satisfied on an ex parte application that no person appears to be in possession of the premises or land"；OLD-25S L26 "Posting up the Writ is not a proper method of service and should be ignored [2]" ·往届仅参考〕</small> |
 | 11 | O.10 r.2 代理送达获准后，未把令状与命令挂号寄海外被告：只送达在港代理人，漏掉条文要求的后续寄送 | 【自动后果】库内无明文 → open 块 O-N1（条文用 must，但库内未载违反的明文后果）。【规则面】法庭命令会限定 AOS 期限，令状与命令副本须邮寄域外被告。 <small style="opacity: 0.55">〔LG3R L208 "must limit a time within which the defendant must acknowledge service"；LG3R L210 "a copy of the order and of the writ must be sent by post to the defendant at his address out of the jurisdiction"〕</small> |
 | 12 | 公司送达 covering letter 未注明所采方法：公函没写走 s.827 还是 O.10 r.1(2)／O.65 r.3 | 【自动后果】无明文制裁——讲义写法为 good practice（非强制）。【实务后果】推定送达日锁定争议（第 7 日 vs 留置当日 vs PD 19.2 第 4·第 2 工作日之争，[5.1 历年真题考核要点与标准答题路径](#51-历年真题考核要点与标准答题路径past-paper-in-depth-analysis) 2025 Aug Q1b 即此型冲突的土壤）。 <small style="opacity: 0.55">〔LG3V L407 "To avoid confusion, it is good practice to indicate the method of service in the covering letter"〕</small> |
@@ -1798,3 +1824,5 @@ flowchart TD
 > - 图示调整（2026-12-13）：删除 0H 时限倒排单线图、常见错误思维导图、2.1 与 0B 流程图重合的状态图；本卡地图改为按考试问题分流的判断图。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 9 个答题块（B1–B9），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 B7 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 暑期规则与期限句普查（2026-12-17）：B8 新增给分句 B8-9 至 B8-11，并在判断次序中写明：诉答期间不计 8 月（O.3 r.3）；其他不超过一个月的期间亦不计 8 月（HCO s.31(1)，本届 LG3 讲义 L227）；附有申索陈述书的令状，认收期限不因 8 月延长，一般背书令状则不计 8 月（s.31(1) 但书，LG3 参考法规 L160）。B7 判断次序补同一条件；B8 规则要点、常见问题及第 288 行、第 1266 行原写「认收期限不因 8 月暂停」或「误以为暑期 AOS 暂停」，一律加上「附有申索陈述书」的条件；B8 规则要点原引注 CO03 L1488 无法核对，改引本届讲义和参考法规。期限句普查删除 B4（O.3 r.2(5) 排除指明日子，与 O.10 第 7 日推定明文不适用该排除相冲突）、B5（O.10 第 7 日，替代送达以命令为准）、B6（管辖权异议，属 B7）各一句，余下句号依次改号。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。

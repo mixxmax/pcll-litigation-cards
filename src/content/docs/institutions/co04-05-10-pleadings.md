@@ -3,7 +3,7 @@ title: "CO04-05-10 · 诉答文书、抗辩、反申索与第三方程序"
 description: "香港民事诉讼诉答文书起草、真实陈述书、抗辩与反申索、修改与剔除及第三方程序"
 cohort: 2026-27
 type: condensation-primary
-updated: '2026-12-09'
+updated: '2026-12-18'
 涵盖LG:
 - LG4
 - LG5
@@ -24,7 +24,7 @@ source_state: 2026-12-09第二轮补入2022-01至2026-01讲评、字幕、评分
 本轮更新: 2026-12-09制度主题重构；第二轮补吸收往届讲评、评分口径与练习映射；骨架步数仍并列、不选边
 material_snapshot: '2026-10-23'
 enrichment_snapshot: '2026-10-23'
-enriched: "2026-12-09"
+enriched: "2026-12-18"
 status: 2026-12-09第二轮；往届讲评与评分口径已补入制度节；骨架步数并列不选边
 preservation: 独有规则、例外、案例、出处及未决保留；去重和位置对照见本次迁移记录
 LG课表安排:
@@ -166,7 +166,7 @@ flowchart TD
 | Defence | 回应P的实质指称，并写D拟依赖的积极案件；Admit／deny／not admit如何逐项分开。 <small style="opacity: 0.55">〔N10 L128 "respond to P’s claim and to state D’s case"〕</small> |
 | Indemnity | 请求全部弥偿，须有合同、法例或其他权源；不是把100%字样写进通知就产生权利。 <small style="opacity: 0.55">〔N10 L538 "A right to indemnity exists where"〕</small> |
 | Contribution | 就同一损害寻求分担，具体比例依适用法律和裁判；核各方对同一损害的责任。 <small style="opacity: 0.55">〔N10 L550 "any person liable in respect of any damage"〕</small> |
-| Third party notice | D针对尚非当事人者发出的O.16通知；O.16r.1三入口、许可、送达和directions。 <small style="opacity: 0.55">〔R10 L146 "a person not already a party to the action"〕</small> |
+| Third party notice | D针对尚非当事人者发出的O.16通知；O.16 r.1三入口、许可、送达和directions。 <small style="opacity: 0.55">〔R10 L146 "a person not already a party to the action"〕</small> |
 | Contribution notice | 依O.16r.8向已在案一方提出适用的请求或争点；先核是否应循counterclaim；名称不把救济限于分担。 <small style="opacity: 0.55">〔N10 L570 "If D intends to make a claim against another party"〕</small> |
 
 
@@ -175,9 +175,9 @@ flowchart TD
 - **事实而非法律（Facts, not law）**：原告陈述事实后可指出法律结论，但不能以法律名词代替事实。例如：仅写「被告违反注意义务构成过失」而未写明被告具体超速、闯红灯等驾驶事实，属瑕疵诉状。
 
 
-### 1.1 诉状不是证据清单，也不是法律论文
+### 0B.1 诉状不是证据清单，也不是法律论文
 
-诉状确定审讯争点，让对方知道要回应的案件。O.18 r.7(1)要求简要陈述material facts，而非证明它们的证据；r.11容许法律论点，但不能以法律标签取代事实。 <small style="opacity: 0.55">〔LG4V L168 "define real issues between the parties in advance of trial"〕〔LG4V L260 "Every pleading must contain only a statement in a summary"〕〔LG4V L280 "raising a point of law (permissible), e.g.:"〕</small>
+**诉状确定审讯争点，让对方知道要回应的案件。**O.18 r.7(1)要求简要陈述material facts，而非证明它们的证据；r.11容许法律论点，但不能以法律标签取代事实。 <small style="opacity: 0.55">〔LG4V L168 "define real issues between the parties in advance of trial"〕〔LG4V L260 "Every pleading must contain only a statement in a summary"〕〔LG4V L280 "raising a point of law (permissible), e.g.:"〕</small>
 
 **自拟对照**：合同成立的主张应说明何人于何时以什么方式达成何种约定；“有一张发票”只是证据线索。“被告疏忽”是结论，需要写明支持义务、违反、因果及损害的事实。LG5字幕特别用invoice与material facts区分第四、第五层，帮助避免把案卷抄成诉状。 <small style="opacity: 0.55">〔LG5V L280 "The material facts relating to the contract generally include:"〕〔CAP-C5 L739 "Okay. Now the fourth column is material facts okay."〕</small>
 
@@ -190,9 +190,11 @@ flowchart TD
 
 对应规则见O.18及讲义的material facts、particulars和relief部分；本表是起草分工。 <small style="opacity: 0.55">〔LG4V L260 "Every pleading must contain only a statement in a summary"〕〔LG4V L354 "Tip: give it anyway to avoid subsequent application from other"〕〔LG4V L460 "A statement of claim must state “the relief or remedy"〕</small>
 
-> **不做后果点题**：本节失误（要件缺失、证据混入正文、须具体主张事项未具体主张）的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 1–3。
+> **不做后果点题**：本节失误（要件缺失、证据混入正文、须具体主张事项未具体主张）的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 1–3。
 
-### 1.2 三层案情，别把证据写作事实
+### 0B.2 三层案情，别把证据写作事实
+
+**案情分三层：法律诉因或救济、支持各要件的 material facts、证明事实的证据来源；起草诉状时只把必要的事实与须陈述的法律论点写入，证据不写入。** 分层筛选的过程如下图。
 
 ```mermaid
 flowchart TD
@@ -216,9 +218,9 @@ flowchart TD
 | 损失及求偿 | unliquidated damages按heads列金额、估算与必要扣减；fixed debt明确本金。 | 发票或报价要分actualoutlay／未来估算，不能把已付款与可索赔混写。 <small style="opacity: 0.55">〔LG5V L356 "Should distinguish between liquidated claims and unliquidated damages."〕</small> |
 | 刑事裁断 | 若拟依犯罪定罪，写罪名、日期、法院及与民事争点的关系。 | 不能从定罪直接推出全部民事义务或损失；SG04刑案角色以现案原件为准。 <small style="opacity: 0.55">〔CAP-C4 L2272 "the court which made the conviction and the issue"〕</small> |
 
-### 1.3 诉答的作用：界定争点、防止审讯突袭、划定审判范围
+### 0B.3 诉答的作用：界定争点、防止审讯突袭、划定审判范围
 
-诉答文书（Pleadings）不是走过场的文书，它划定双方在审讯中可以争议的范围，并让对方有公平的机会应答。具体有三项作用：
+**诉答文书（Pleadings）不是走过场的文书，它划定双方在审讯中可以争议的范围，并让对方有公平的机会应答。**具体有三项作用：
 
 1. **界定真实争议争点（Defining Real Issues in Dispute）**： <small style="opacity: 0.55">〔LG4V L168 "define real issues between the parties in advance of trial"〕</small>
  - 诉答的首要功能是在正式开庭审讯前，将双方庞杂的事实与法律主张提炼为精准的争议争点（Issues）。法庭与当事人均受制于诉答界定的范围，法庭**无权裁决任何当事人未在诉答中主张的救济（Relief）或事实**（*Belmont Finance Corp v Williams Furniture*）。 <small style="opacity: 0.55">〔LG4V L464 "the Court cannot grant relief which has not been claimed at all"〕</small>
@@ -227,7 +229,7 @@ flowchart TD
 3. **决定文件披露与案件管理的范围（Limiting Discovery & Driving CMS）**： <small style="opacity: 0.55">〔LG4V L178 "limit the generality of discovery required"〕</small>
  - 决定后续文件开示（Discovery - LG8）范围的唯一法定基准就是诉答文书（*Peruvian Guano* 测试要求文件必须与“诉答所界定的争点”相关）。诉答完结（Close of Pleadings）更是触发后续案件管理里程碑时钟的总开关。 <small style="opacity: 0.55">〔LG8V L20 "discover documents relevant to the disputes as revealed from the pleadings"；LG8V L20 "the Peruvian Guano test … Compagnie Financiere du Pacifique v Peruvian Guano Co"〕〔LG4V L697 "14 days after the service of the reply … close of pleadings (O.18 r.20(1))"；LG8V L25 "within 14 days of the close of the pleadings"〕</small>
 
-> **并入补充（2026-10-10，原 Supplement [1.3 诉答的作用](#13-诉答的作用界定争点防止审讯突袭划定审判范围)）**：Pleadings 把故事压成有法律意义的争议范围，并给对方公平应答机会；它应说明构成请求或抗辩的必要事实，证据如何证明另作准备。第三方程序和反申索还决定争议由哪些人、在什么关系下共同解决（操作层见 5.1，规则出处见 [2.5 本届规则速查表](#25-本届规则速查表) 表与 [4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立)）。
+Pleadings 把故事压成有法律意义的争议范围，并给对方公平应答机会；它应说明构成请求或抗辩的必要事实，证据如何证明另作准备。第三方程序和反申索还决定争议由哪些人、在什么关系下共同解决（操作层见 0F.1，规则出处见 [0C.5 本届规则速查表](#0c5-本届规则速查表) 表与 [0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)）。
 
 > **Exam / Drafting Formulation:** "The pleading states the material facts necessary to establish the cause of action, without pleading the evidence by which those facts will be proved."
 
@@ -235,16 +237,18 @@ flowchart TD
 
 **所处阶段**： 写什么已经清楚（[0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界)），现在的压力是「什么时候必须交出哪份文书」：SOC、Defence、Reply 各有法定期限，算错一天可能被对方申请缺席判决或被催告。**本节内容**： 本节把诉答当成一条时间线管理：从 AOS 起算 SOC 的 14 天，到 Defence 的 28 天（高院要扣掉 8 月暑期休庭、区院不停钟），再到 O.18 r.20 的 close of pleadings——诉答一关闭，披露与案件管理的时钟立刻开动。**易混淆的程序**： 送达与 AOS 的日数计算规则在 CO03；缺席判决的要件与撤销在 CO06-09，本卡只负责诉答侧的起算点与完结时点。 <small style="opacity: 0.55">〔LG4V L697 "14 days after the service of the reply … close of pleadings (O.18 r.20(1))"；LG8V L25 "within 14 days of the close of the pleadings"〕</small>
 
-### 2.1 时间与草稿：一般令状不产生永久保密
+### 0C.1 时间与草稿：一般令状不产生永久保密
 
-LG4讲授一般endorsement（随后另送SoC）及特别endorsement（SoC随writ），AOS含送达日；Defence期限按AOS的**法定期限**和SoC送达两锚取较后+28日，提早实际fileAOS不提前其法定锚。没有Reply时常依规则28日close；有Reply／Defence to Counterclaim时依相应14日close，但法院命令／特殊程序须先核。此为课堂日历演练，不能不看规则和节假日直接加日期。 <small style="opacity: 0.55">〔CAP-C4 L979 "even if the defendant file the AOS earlier"〕〔CAP-C4 L1282 "whichever is the later."〕</small>
+**Defence 的期限由认收期限与 SoC 送达两个锚点中较后者起算 28 日，提早认收不提前期限。** LG4 讲授一般背书（general endorsement，随后另行送达 SoC）与特别背书（special endorsement，SoC 随令状）之别；认收期限包含送达日。Defence 的期限按认收的法定期限和 SoC 送达两个锚点取较后者加 28 日，被告提早实际递交认收书并不提前其法定锚点。没有 Reply 时，诉答通常依规则在 Defence 后 28 日完结；有 Reply 或 Defence to Counterclaim 时按相应的 14 日完结，但法院命令或特殊程序可能改变，须先核实。这是课堂日历演练的规则，不能不看规则和节假日直接加日期。 <small style="opacity: 0.55">〔CAP-C4 L979 "even if the defendant file the AOS earlier"〕〔CAP-C4 L1282 "whichever is the later."〕</small>
 
-一般endorsement可在临近时效时以摘要先签发，但随后SoC仍须按程序送；“避免公众见到商业秘密”的课堂动机不等于免于最终plead materialfacts或获得永久保密。需另核真正有权申请的保密方向，不能靠writ类型许诺。 <small style="opacity: 0.55">〔CAP-C4 L679 "there's less information."〕</small>
+**一般背书令状可以先发后补，但不产生永久保密。** 临近时效时，可以用摘要式的一般背书先签发令状，但随后的 SoC 仍须按程序送达；课堂上「避免公众见到商业秘密」的动机不等于免于最终 plead material facts，也不等于获得永久保密。真正有权申请的保密方向须另行核实，不能靠令状类型许诺。 <small style="opacity: 0.55">〔CAP-C4 L679 "there's less information."〕</small>
 
-### 2.2 诉答各阶段与法定期限（Pleadings Timeline & Milestones）
-本节流程见 [2.6 诉答生命周期、时限表与诉答完结（O.18 r.1–r](#26-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31) 的流程图（两图内容重合，保留规则号更全的一张）。
+### 0C.2 诉答各阶段与法定期限（Pleadings Timeline & Milestones）
+**本节流程见 [0C.6 诉答生命周期、时限表与诉答完结（O.18 r.1–r.5A, r.20 &amp; HCO s.31）](#0c6-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31) 的流程图（两图内容重合，保留规则号更全的一张）。**
 
-### 2.3 诉答必须遵守的四项规则
+### 0C.3 诉答必须遵守的四项规则
+
+**诉答文书受四项强制性规则约束：只陈述实质事实、逐项回应、不得前后不一致、按期限完结。** 四项规则的内容、依据与具体要求如下表。
 
 | 规则 | 内容 | 法定依据 | 具体要求与触发条件 | 底层材料出处 |
 | --- | --- | --- | --- | --- |
@@ -253,9 +257,9 @@ LG4讲授一般endorsement（随后另送SoC）及特别endorsement（SoC随writ
 | **规则三** | **不得提出与先前诉答不一致的主张** | O.18 r.10(1) / r.12A<br>O.41A RHC | **严禁在后续诉答或修改中提出与先前诉答「不一致」之主张**；按 *Goldon Investment*，「不一致」指**新的事实或不同的事实（new or different），无须达到互相排斥（no need to be mutually exclusive）**；例外：有合理依据且以替代表述提出（O.18 r.12A、r.10(2)），或依 O.20 申请许可修改先前诉答（r.10(2)）。文书必须经由具名授权人士签署真实陈述书（Statement of Truth），虚假陈述构成藐视法庭罪。 | <br><br>。 <small style="opacity: 0.55">〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"；LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"〕〔LG4V L438 "reasonable grounds for so doing and the allegations are made in the alternative"；LG4V L454 "apply for “leave to amend previous pleading” under O.20"〕〔LG4V L222 "Every pleading must be verified by a Statement of Truth"；LG4V L232 "The person signing must state his/her office or position in the Statement of Truth"；LG4V L254 "if made a false statement = contempt of court"〕</small> |
 | **规则四** | **诉答何时完结，以及完结后进入哪些程序（Close of Pleadings）** | O.18 r.20<br>O.18 r.2 / r.3 | 诉答在送达 Reply 后 **14 天**（或无 Reply 时送达 Defence 后 **28 天**）自动完结。该时点触发相应案件管理与披露程序；它不使事实争议永远不可修改，之后拟改诉答须按O.20取得适当许可并满足相关条件。 | <br>。 <small style="opacity: 0.55">〔LG4V L697 "14 days after the service of the reply … close of pleadings (O.18 r.20(1))"；LG4V L691 "28 days after service of the defence (and counterclaim)"〕〔LG4V L690 "D to serve defence (and counterclaim) within 28 days"；LG4V L692 "P to serve reply and/or defence to counterclaim within 28 days"〕</small> |
 
-### 2.4 从接案到诉答完结：每一步由什么触发、律师做什么、产出什么文书
+### 0C.4 从接案到诉答完结：每一步由什么触发、律师做什么、产出什么文书
 
-> 本节按时间顺序列出各步骤；每一步的法律条件见 [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文) 与 [2.5 本届规则速查表](#25-本届规则速查表) 速查表，不能仅凭步骤次序推定程序已完成。
+> 本节按时间顺序列出各步骤；每一步的法律条件见 [0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文) 与 [0C.5 本届规则速查表](#0c5-本届规则速查表) 速查表，不能仅凭步骤次序推定程序已完成。
 
 1. 接案后，律师以客户目标确定各方身份、诉因、抗辩和救济。用人物表和时间轴为每项要件列事实及证据来源，形成起草底稿。 <small style="opacity: 0.55">〔LG5V L156 "When using the above tools, you should bear in mind"；CL1 L193 "Students will learn how to prepare a List of Persons"〕</small>
 2. 完成要件与事实核对后，律师把 material facts 与必要 particulars 写入 SoC，并补齐 prayer 和 statement of truth。证明这些事实的证据另存证据档案。 <small style="opacity: 0.55">〔LG4V L260 "Every pleading must contain only a statement in a summary form of the material facts"；LG4V L340 "[E]very pleading must contain the necessary particulars of any claim, defence or other matter pleaded"〕</small>
@@ -264,9 +268,9 @@ LG4讲授一般endorsement（随后另送SoC）及特别endorsement（SoC随writ
 5. 收到修订稿或 particulars 请求后，律师重新检查争点及应答期限。需要回应 amended pleading 或申请 disallow 时，分别核 O.20 的适用 14 日窗口。 <small style="opacity: 0.55">〔LG4V L534 "Within 14 days of being served with an amended pleading, the other party can apply to disallow the amendment"；LG4V L536 "amend, the original pleading is taken to be in answer"〕</small>
 6. 发现文书遗漏必要事实时，先核能否补 particulars 或按 O.20 修改。若缺陷符合 O.18 r.19 的独立门槛，才提出 striking out。 <small style="opacity: 0.55">〔LG4V L656 "order a strike out on its own motion or an"；LG4V L548 "The Court may at any stage of the proceedings allow any party to amend his pleadings … as may be just"〕</small>
 
-### 2.5 本届规则速查表
+### 0C.5 本届规则速查表
 
-> 本表自原 Supplement [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文)「本届规则与操作边界」并入，为规则节点级速查；展开的程序细节、例外与后果在 [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文) 各操作要点，时限集中在 [2.6 诉答生命周期、时限表与诉答完结](#26-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)，后果链集中在 [9.1 环节×不做后果链×依据总表](#91-环节不做后果链依据总表)。
+**本表是规则节点级速查。** 展开的程序细节、例外与后果在 [0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文) 各操作要点，时限集中在 [0C.6 诉答生命周期、时限表与诉答完结](#0c6-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)，后果链集中在 [0J.1 环节×不做后果链×依据总表](#0j1-环节不做后果链依据总表)。
 
 | 规则节点 | 凝结后的规则或边界 | 明确出处 |
 | --- | --- | --- |
@@ -290,9 +294,9 @@ LG4讲授一般endorsement（随后另送SoC）及特别endorsement（SoC随writ
 | 时效后的修订 | 逾相关时效后修订一般受限制；须逐项检查本届讲义的例外，不概括成绝无可能。 | <small style="opacity: 0.55">〔LG4V L588 "Generally speaking, an amendment after the expiry of the"〕</small> |
 | strike-out | 法庭可按规则主动或经当事人申请剔除。 | <small style="opacity: 0.55">〔LG4V L656 "order a strike out on its own motion or an"〕</small> |
 
-### 2.6 诉答生命周期、时限表与诉答完结（O.18 r.1–r.5A, r.20 & HCO s.31）
+### 0C.6 诉答生命周期、时限表与诉答完结（O.18 r.1–r.5A, r.20 & HCO s.31）
 
-这张图回答「谁在什么时候必须交什么」：从令状送达起，AOS、SOC、Defence、Reply 的时钟依次开动，高院的 8 月暑期休庭会把诉答算日整个暂停（区院没有暑期休庭），最后在 O.18 r.20 的节点自动关闭诉答、开启披露与案件管理的时钟。**易错点：**提早实际交 AOS 不提前法定锚点——Defence 期限按「SOC 送达」与「AOS 期限届满」两者中较后者起算；逐列依据见下面的速查表。 <small style="opacity: 0.55">〔CAP-C4 L979 "even if the defendant file the AOS earlier"；LG4V L690 "D to serve defence (and counterclaim) within 28 days of being served statement of claim"〕</small>
+**这张图回答「谁在什么时候必须交什么」：从令状送达起，AOS、SOC、Defence、Reply 的时钟依次开动，高院的 8 月暑期休庭会把诉答算日整个暂停（区院没有暑期休庭），最后在 O.18 r.20 的节点自动关闭诉答、开启披露与案件管理的时钟。****易错点：**提早实际交 AOS 不提前法定锚点——Defence 期限按「SOC 送达」与「AOS 期限届满」两者中较后者起算；逐列依据见下面的速查表。 <small style="opacity: 0.55">〔CAP-C4 L979 "even if the defendant file the AOS earlier"；LG4V L690 "D to serve defence (and counterclaim) within 28 days of being served statement of claim"〕</small>
 
 ```mermaid
 flowchart TD
@@ -318,7 +322,6 @@ flowchart TD
  CloseCheck -->|"送达了 Reply / Defence to CC"| Close14["【Close of Pleadings 诉答完结】<br>送达 Reply（或没有 Reply 时的 Defence to Counterclaim）后第 14 日完结<br>[O.18 r.20(1)(a)]"]
 ```
 
-> **出处订正（附录 G 轻项）**：上图 Freeze 节点与本节标题中的 **HCO s.31**（及 O.3 r.3 暑期休庭规则）**出处在本届 LG3 讲义，不在 LG4**——见 LG3 讲义 L225（诉答之送达、递呈、修改不计休庭期，1–31 八月：RHC O.3 r.3 及 O.64 r.1 & O.1 r.4）、L227（s.31(1) HCO：其他不超过一个月之期限同样不计算休庭期）、L229（区域法院无暑期休庭）、L231（法庭可指示休庭期间继续计算）。LG4 讲义就 HCO 只论及 s.48（利息）。本节标题按本库「不改既有标题」的约定未改，仅在此订正出处。 <small style="opacity: 0.55">〔LG3V L225 "for serving, filing or amending pleadings, the counting of days excludes the Court’s summer vacation"；LG3V L225 "(i.e. 1-31 August: RHC O.64 r.1 & O. 1 r. 4)"〕〔LG3V L227 "any period not exceeding 1 month is allowed … the Summer Vacation is not counted"〕〔LG3V L229 "there is NO SUMMER VACATION in the District Court"〕〔LG3V L231 "Court may direct time to run during Summer Vacation"〕〔LG4V L338 "interest under section 48 of the High Court Ordinance"〕</small>
 
 #### 诉答全周期时限与法定规程速查表
 
@@ -336,7 +339,7 @@ Set 1 Question Bank 的时间表示例把没有 Reply 时的 close of pleadings 
 
 本届 SG09 Q3 的两条送达时间线 分别算至 Reply、close、披露及 TQ。2026-11-18 同步：正文日期表改为已核定的 r.20(1)(a)–(b)。
 
-> **不做后果点题**：误算 8 月暑期休庭、逾期不服 Defence 的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 7–8。
+> **不做后果点题**：误算 8 月暑期休庭、逾期不服 Defence 的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 7–8。
 
 > **Exam / Drafting Formulation:** "The Defence must be served within 28 days after the later of service of the Statement of Claim and expiry of the acknowledgment period."
 
@@ -356,7 +359,20 @@ Set 1 Question Bank 的时间表示例把没有 Reply 时的 close of pleadings 
 - 诉状的其他要求
  - 要有真实性陈述：没有的，法院可命令补上或剔除（抄 C1-10、C1-11）；虚假陈述可构成藐视法庭（抄 C1-12）
  - 法律推定的事实、由对方举证的事实不必陈述（抄 C1-8）；没有申索的济助，法院不能判给（抄 C1-13）
-- 日期怎么数看 B8
+- 认收期限看 B7，日期怎么数看 B8
+
+**期限速查**（题型2 先把诉状对号，再查本行，最后按 Master 算日方法逐日算）
+
+| 诉状 | 期限规则 | 起算点 |
+| --- | --- | --- |
+| 申索陈述书（一般背书令状） | 14 日 | 被告送达拟抗辩通知；已随令状送达则无需再送 |
+| 抗辩书 | 28 日，取较迟者 | 认收期限届满／申索陈述书送达 |
+| 反申索 | 随抗辩书一并送达 | — |
+| 反申索抗辩书 | 28 日 | 反申索送达 |
+| 诉答关闭（有 Reply 或反申索抗辩书） | 14 日后关闭 | 该份送达 |
+| 诉答关闭（两者皆无） | 28 日后关闭 | 抗辩书送达 |
+
+抗辩书其后修订的：原告可在修订送达后 14 日内送达或修订 Reply；28 日是否重算无明文，按较早日期安排并在答案写明两种算法。每份诉状须有真实性陈述，缺失可命令补上或剔除。算出的日期须覆核 Master「算日方法」的顺延规则。
 
 **题面信号**：一般背书令状，实际认收早于最后期限，后来又有反申索。
 
@@ -423,23 +439,23 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 
 ## 0D. Statement of Claim 起草
 
-**所处阶段**： 事实已按 [0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界) 分层核对、时限已按 [0C 诉答时序、期限与 close of pl](#0c-诉答时序期限与-close-of-pleadings) 算清（一般背书令状下收到 AOS 后 14 天内），轮到原告动笔写第一份正式诉答文书。**本节内容**： Statement of Claim 把原告的每个诉因从头写到尾：当事人与身份→合同或义务如何形成→对方如何违约→损失与因果→请求什么救济，目标是让对方「看得懂、答得了」。**易混淆的程序**： SOC 是进攻文书，被告如何逐段拆解回应（Defence）在 [0E Defence、逐项回应与 Reply](#0e-defence逐项回应与-reply)——两份文书是同一场攻防的两面，结构相似但写作立场相反；[3.1 SoC从五层分析转成完整稿件](#31-soc从五层分析转成完整稿件) 讲从分析到成稿的顺序，[3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 逐项列起草要求与范例。 <small style="opacity: 0.55">〔LG4V L689 "P serves statement of claim within 14 days of D giving notice of intention to defend"〕</small>
+**所处阶段**： 事实已按 [0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界) 分层核对、时限已按 [0C 诉答时序、期限与 close of pl](#0c-诉答时序期限与-close-of-pleadings) 算清（一般背书令状下收到 AOS 后 14 天内），轮到原告动笔写第一份正式诉答文书。**本节内容**： Statement of Claim 把原告的每个诉因从头写到尾：当事人与身份→合同或义务如何形成→对方如何违约→损失与因果→请求什么救济，目标是让对方「看得懂、答得了」。**易混淆的程序**： SOC 是进攻文书，被告如何逐段拆解回应（Defence）在 [0E Defence、逐项回应与 Reply](#0e-defence逐项回应与-reply)——两份文书是同一场攻防的两面，结构相似但写作立场相反；[0D.1 SoC从五层分析转成完整稿件](#0d1-soc从五层分析转成完整稿件) 讲从分析到成稿的顺序，[0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 逐项列起草要求与范例。 <small style="opacity: 0.55">〔LG4V L689 "P serves statement of claim within 14 days of D giving notice of intention to defend"〕</small>
 
-### 3.1 SoC从五层分析转成完整稿件
+### 0D.1 SoC从五层分析转成完整稿件
 
-先完成人物表、时间轴和五层分析，再作骨架；不要先挑“看起来类似”的范本，再硬塞客户姓名。LG5明确工具应灵活运用，不存在唯一固定措辞。 <small style="opacity: 0.55">〔LG5V L156 "When using the above tools, you should bear in mind"〕〔CL1 L193 "Students will learn how to prepare a List of Persons"〕</small>
+**先完成人物表、时间轴和五层分析，再作骨架；不要先挑“看起来类似”的范本，再硬塞客户姓名。**LG5明确工具应灵活运用，不存在唯一固定措辞。 <small style="opacity: 0.55">〔LG5V L156 "When using the above tools, you should bear in mind"〕〔CL1 L193 "Students will learn how to prepare a List of Persons"〕</small>
 
-**合同请求的分析顺序**：当事人及相关身份→合同形成及条款→履行/违约→损失与因果→请求。这是分析顺序，不是分段编号；编号以 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 所引 Appendix 6 与 SG3 Pink Sheet 的 11 步为准。全部或部分口头合同时，说明口头部分何时、何地、由谁、如何成立；依文件或谈话时，通常概述法律效果，不逐字搬全文。 <small style="opacity: 0.55">〔LG5V L268 "Basic Structure for a Contractual Claim"〕〔LG4V L298 "briefly state (i.e. summarize) the effect of a document or"〕</small>
+**合同请求的分析顺序**：当事人及相关身份→合同形成及条款→履行/违约→损失与因果→请求。这是分析顺序，不是分段编号；编号以 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 所引 Appendix 6 与 SG3 Pink Sheet 的 11 步为准。全部或部分口头合同时，说明口头部分何时、何地、由谁、如何成立；依文件或谈话时，通常概述法律效果，不逐字搬全文。 <small style="opacity: 0.55">〔LG5V L268 "Basic Structure for a Contractual Claim"〕〔LG4V L298 "briefly state (i.e. summarize) the effect of a document or"〕</small>
 
 **损失段落**：把直接损失与进一步利润损失分开。后者尤其要说明为何该违约造成其他业务损失，不能只写一个总额就认为因果链完成。金额未能确认要回取资料，不能把估计写成确定支出。 <small style="opacity: 0.55">〔LG4V L362 "e.g. in a contract claim, it is necessary for the"〕〔CL1 L473 "Contents (40%) Explains on whose behalf the firm is instructed."〕</small>
 
 **Prayer核对**：请求应由正文支持；SoC所诉诉因须与generally endorsed writ或相同/包含/部分相同的事实关系相符，并记writ签发日。不能在Prayer第一次突然请求没有事实基础的救济。 <small style="opacity: 0.55">〔LG4V L460 "A statement of claim must state “the relief or remedy"〕</small>
 
-> **不做后果点题**：漏要件／利息只写 Prayer／人身伤害漏附医疗报告与 SSD／particulars 超 3 folios 未分离附件的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 1–3、18–20。
+> **不做后果点题**：漏要件／利息只写 Prayer／人身伤害漏附医疗报告与 SSD／particulars 超 3 folios 未分离附件的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 1–3、18–20。
 
-### 3.2 申索陈述书（SOC）逐项起草要求与范例（O.18 r.6, r.7, r.15 & O.41A）
+### 0D.2 申索陈述书（SOC）逐项起草要求与范例（O.18 r.6, r.7, r.15 & O.41A）
 
-**和 [3.1 SoC从五层分析转成完整稿件](#31-soc从五层分析转成完整稿件) 怎么分工？** [3.1 SoC从五层分析转成完整稿件](#31-soc从五层分析转成完整稿件) 讲从分析到成稿的顺序（先人物表、时间轴、五层分析，再搭骨架）；本节登记五层分析、本届各份骨架清单的步数、利息位置与真实陈述书由谁签。**为什么不能提笔就写？** 直接抄案卷会把证据当事实写进 SOC（[0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界) 的分水岭）；漏写一个要件，对方就能申请剔除（O.18 r.19(1)(a)），或让你在自己的简易判决申请里被卡住（[8.5 深度剖析清单](#85-深度剖析清单) 清单 3）。**一个最容易丢分的区分：**约定利息计入管辖额且必须写进正文；法定裁量利息是否计入管辖额，本届讲义无正面明文，见本节第 3 项的待核标注。写正文或只写 Prayer，仅就裁量利息的位置而言皆可。 <small style="opacity: 0.55">〔LG5V L128 "drafting pleadings (Level 4 material facts, which must cover all Level 3 legal ingredients)"〕</small>
+**和 [0D.1 SoC从五层分析转成完整稿件](#0d1-soc从五层分析转成完整稿件) 怎么分工？** [0D.1 SoC从五层分析转成完整稿件](#0d1-soc从五层分析转成完整稿件) 讲从分析到成稿的顺序（先人物表、时间轴、五层分析，再搭骨架）；本节登记五层分析、本届各份骨架清单的步数、利息位置与真实陈述书由谁签。**为什么不能提笔就写？** 直接抄案卷会把证据当事实写进 SOC（[0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界) 的分水岭）；漏写一个要件，对方就能申请剔除（O.18 r.19(1)(a)），或让你在自己的简易判决申请里被卡住（[0G.11 深度剖析清单](#0g11-深度剖析清单) 清单 3）。**一个最容易丢分的区分：**约定利息计入管辖额且必须写进正文；法定裁量利息是否计入管辖额，本届讲义无正面明文，见本节第 3 项的待核标注。写正文或只写 Prayer，仅就裁量利息的位置而言皆可。 <small style="opacity: 0.55">〔LG5V L128 "drafting pleadings (Level 4 material facts, which must cover all Level 3 legal ingredients)"〕</small>
 
 #### 1. 5-Level Case Analysis（五层案件分析法）
 
@@ -454,7 +470,7 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 
 #### 2. SoC 骨架步数：本届讲义、Pink Sheet 与其他清单并列
 
-本卡旧稿把合同与侵权压进同一张七步图，并在 [0K.1 SG03](#0K.1%20SG03%EF%BC%9ADrafting%20Statement%20of%20Claim%20I%20(Contract)%EF%BC%88%E5%95%86%E4%B8%9A%E4%B9%B0%E5%8D%96/%E6%9C%8D%E5%8A%A1%E5%90%88%E5%90%8C%E7%B4%A2%E8%B5%94%E8%B5%B7%E8%8D%89%E5%AE%9E%E6%88%98%EF%BC%89) 另列一份七步清单。两份都对不上本届任何一份原件的编号。下列清单种类不同，步数也不同，并列登记，不把一份改写成另一份。句式、标点与标题数量不在本卡展开。
+**SoC 骨架不存在唯一标准步数，本届讲义、Pink Sheet 与其他清单并列登记，不把一份改写成另一份。**下列清单种类不同、步数也不同：组成块、起草工序与分段骨架是三套不同口径。合同案的分段骨架另见 [0K.1 SG03](#0k1-sg03drafting-statement-of-claim-i-contract商业买卖服务合同索赔起草实战)。句式、标点与标题数量的细则不在本卡展开。
 
 → 文书层：合同 Statement of Claim 的句式、标点与标题数量（见 D01）
 
@@ -515,19 +531,19 @@ Pink Sheet 印刷细节按原件保留，不在本卡改正：SG3 Step 1 街名�
  - **恶意与心智状态（O.18 r.12(1)(b)）**：主张恶意（Malice）或欺诈意图虽可以作为事实陈述，但必须明确列出据以推断该心智状态的基础事实。 <small style="opacity: 0.55">〔LG4V L348 "when relying on an allegation of any condition of the mind of any person"〕</small>
  - **人身伤害诉讼法定强制附连物（O.18 r.12(1A)–(1C)）**：送达人身伤害 SOC 时，**必须强制随附医疗报告（Medical Report）及特别损害赔偿陈述书（Statement of Special Damages）**，列出确切医疗开支、误工损失及未来照护花费，否则面临被要求补正或剔除的程序风险。 <small style="opacity: 0.55">〔LG5V L458 "attach the medical report(s) relied upon and file a statement of special damages"〕</small>
 
-> **不做后果点题**：SoC 漏要件、证据混入正文、须具体主张事项漏主张、particulars 超 3 folios 未分离附件、利息只写 Prayer、漏附医疗报告与 SSD 的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 1–3、18–20。
+> **不做后果点题**：SoC 漏要件、证据混入正文、须具体主张事项漏主张、particulars 超 3 folios 未分离附件、利息只写 Prayer、漏附医疗报告与 SSD 的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 1–3、18–20。
 
 > **Exam / Drafting Formulation:** "By reason of the matters pleaded above, the Defendant is liable to the Plaintiff for [relief]."
 
 ## 0E. Defence、逐项回应与 Reply
 
-**所处阶段**： 原告的 SOC 已经送达（[0D Statement of Claim 起](#0d-statement-of-claim-起草) 的产物），Defence 的 28 天时钟已经开动（[0C 诉答时序、期限与 close of pl](#0c-诉答时序期限与-close-of-pleadings) 的算法），被告现在必须逐段决定：哪些承认、哪些否认、哪些说不掌握。**本节内容**： Defence 同时做两件事：对 SOC 的每项事实指控给出回应（admit／deny／not admit，即 traverse），并写明被告自己依赖的积极案情——只否认不写版本，审讯时就不能就相反事实举证。**易混淆的程序**： 回应与反击是两回事：要抵钱或反告，走 [0F Set-off、Counterclaim](#0f-set-offcounterclaim-与-third-party-proceedings) 的 set-off／counterclaim；原告对 Defence 的回应叫 Reply，只在有新积极事实要反驳抗辩时才需要（[4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立)）。**沉默的代价：**该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，争点当场消失。 <small style="opacity: 0.55">〔CL10 L131 "The main functions of a Defence are to respond to"；LG4V L476 "Every allegation of fact … is deemed to be admitted in the defence unless it is expressly denied"〕</small>
+**所处阶段**： 原告的 SOC 已经送达（[0D Statement of Claim 起](#0d-statement-of-claim-起草) 的产物），Defence 的 28 天时钟已经开动（[0C 诉答时序、期限与 close of pl](#0c-诉答时序期限与-close-of-pleadings) 的算法），被告现在必须逐段决定：哪些承认、哪些否认、哪些说不掌握。**本节内容**： Defence 同时做两件事：对 SOC 的每项事实指控给出回应（admit／deny／not admit，即 traverse），并写明被告自己依赖的积极案情——只否认不写版本，审讯时就不能就相反事实举证。**易混淆的程序**： 回应与反击是两回事：要抵钱或反告，走 [0F Set-off、Counterclaim](#0f-set-offcounterclaim-与-third-party-proceedings) 的 set-off／counterclaim；原告对 Defence 的回应叫 Reply，只在有新积极事实要反驳抗辩时才需要（[0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)）。**沉默的代价：**该否认而不否认的指称，按 O.18 r.13(1) 直接推定为承认，争点当场消失。 <small style="opacity: 0.55">〔CL10 L131 "The main functions of a Defence are to respond to"；LG4V L476 "Every allegation of fact … is deemed to be admitted in the defence unless it is expressly denied"〕</small>
 
 **原选择图的免责承认示例。** 承认违约事实，但提出时效、不可抗力、欺诈或挫败；这些属于原卡的分类提示，所依赖的积极事实仍须具体写出，不代表任何一项免责在本案已经成立。 <small style="opacity: 0.55">〔LG4V L320 "Matters to be pleaded specifically"〕</small>
 
-### 4.1 从收到SoC到逐项回应
+### 0E.1 从收到SoC到逐项回应
 
-Defence有两件事同时要做：回应P的每个重要指称，及写D自己的material facts。先核送达、AOS意图及O.18r.2时钟；通常为AOS期限后或SoC送达后28天取较后，但O.14／O.12r.8程序和法院命令可能改变，不能机械由实际提早认收日计算。 <small style="opacity: 0.55">〔R10 L94 "whichever is the later."〕〔R10 L96 "If a summons under Order 14"〕</small>
+**Defence 同时承担两项任务：逐项回应原告的每项重要指称，并写出被告自己的 material facts。** 起草前先核实送达情况、认收意图及 O.18 r.2 的期限时钟：通常为认收期限后或 SoC 送达后 28 天，两者取较后；但 O.14、O.12 r.8 等程序和法院命令可能改变期限，不能机械地按实际提早的认收日计算。 <small style="opacity: 0.55">〔R10 L94 "whichever is the later."〕〔R10 L96 "If a summons under Order 14"〕</small>
 
 | 对一项指称的真实认识 | 正确动作 | 随后要写什么／后果 |
 | --- | --- | --- |
@@ -539,7 +555,9 @@ Defence有两件事同时要做：回应P的每个重要指称，及写D自己�
 
 2022-01 起草讲评的 Basic Response（往届仅参考）把上述三分用在具体段落上：当事人描述可以 admit；所有权与市值因被告不知道而 not admit；被告是否受邀属于其本人所知，不是 non-admission 的对象，事实不清先取指示。每次否认都要给理由。过失整段 deny，不必逐条回应 particulars；损失则否认过失与因果关系，数额 not admit。案外之人被指为造成损害的人时，学生提出发 third party notice 时，导师口头肯定该方向（"very good"），并称少有人想到加入该第三人；字幕未见给分表述。往届 LG 笔记同样写明，除非要对某项 particular 提出积极案情，否则不必逐条回应 Statement of Claim 里的 Particulars。幻灯写 “No need”；字幕把同一句拆成两行，不读成相反规则。 <small style="opacity: 0.55">〔OLD-22RV L143 "No need to respond to individual particulars" ·往届仅参考〕〔PAN22 L451 "I don't think this is a matter for non admission" ·往届仅参考〕〔PAN22 L493 "Give a reason for denial" ·往届仅参考〕〔PAN22 L562 "deny negligence, deny causation, not admit" ·往届仅参考〕〔PAN22 L421 "issuing a third party notice against the plaintiff's daughter" ·往届仅参考〕〔SET3-10 L73 "no need for D to respond specifically to each" ·往届仅参考〕</small>
 
-### 4.2 Summary、Basic Response与正式稿的转换
+### 0E.2 Summary、Basic Response与正式稿的转换
+
+**从客户指示到正式 Defence 经过四层产物：Summary 定调、Basic Response 逐项表态、Defence 成稿、必要时加反申索。** 每层各有功能与禁忌，不能跳层也不能以一层代替另一层。
 
 ```mermaid
 flowchart LR
@@ -554,20 +572,22 @@ flowchart LR
 | --- | --- | --- |
 | Succinct Summary | 约1–2句突出D的主要抗辩及是否有反诉；不是每段SoC各写一篇。 <small style="opacity: 0.55">〔N10 L367 "in 1-2 sentences"〕〔T10 L1303 "it is in relation to the whole statement of claim"〕</small> | 不放全部时间轴、证据和情绪性指控。 |
 | Basic Response | 每个SoC段／子项：admit／deny／not admit、D版本、支持来源、需取指示。 <small style="opacity: 0.55">〔N10 L371 "Basic response to the Statement of Claim"〕</small> | 不是只填一个“Deny”而不说否认什么。 |
-| Defence | 按SoC顺序回应，补全部需依赖的合同条款与积极事实；编号、标题、签署及StatementofTruth。 <small style="opacity: 0.55">〔T10 L1135 "address the whole statement of claim in the order"〕〔T10 L1045 "you need a statement of truth."〕</small> | 不把客户口述原样写成affidavit；不堆证据或法律辩论。 |
-| Counterclaim | 像mini-SoC：支持请求的事实／义务／违约或其他诉因／损失与救济，可精确重复Defence已写的相关段。 <small style="opacity: 0.55">〔T10 L1156 "counterclaim, plead it as if it's like a mini statement of claim."〕</small> | 不能只有一句“counterclaims3m”而无请求基础。 |
+| Defence | 按SoC顺序回应，补全部需依赖的合同条款与积极事实；编号、标题、签署及Statement of Truth。 <small style="opacity: 0.55">〔T10 L1135 "address the whole statement of claim in the order"〕〔T10 L1045 "you need a statement of truth."〕</small> | 不把客户口述原样写成affidavit；不堆证据或法律辩论。 |
+| Counterclaim | 像mini-SoC：支持请求的事实／义务／违约或其他诉因／损失与救济，可精确重复Defence已写的相关段。 <small style="opacity: 0.55">〔T10 L1156 "counterclaim, plead it as if it's like a mini statement of claim."〕</small> | 不能只有一句“counterclaims 3m”而无请求基础。 |
 
-### 4.3 课堂例子怎样应用而不混入SG案情
+### 0E.3 课堂例子怎样应用而不混入SG案情
+
+**课堂例子只借方法，不把例题事实当作本届案情。** 每个例子的真正训练点与可复用表达如下，引用时须核对本案指示。
 
 | 课堂例子 | 真正训练点 | 可复用表达 |
 | --- | --- | --- |
-| MitsubishiSpacewagon一句合同 | 同一句可拆成合同、日期、主体、货物、价款等不同事实；客户可能只争其中一项。 <small style="opacity: 0.55">〔T10 L400 "This can be broken into two for a purchase"〕</small> | “Save that [admitted facts], paragraphN is denied. The Defendant avers that…”；必须跟真实指示，不是固定套句。 |
+| Mitsubishi Spacewagon一句合同 | 同一句可拆成合同、日期、主体、货物、价款等不同事实；客户可能只争其中一项。 <small style="opacity: 0.55">〔T10 L400 "This can be broken into two for a purchase"〕</small> | “Save that [admitted facts], paragraph N is denied. The Defendant avers that…”；必须跟真实指示，不是固定套句。 |
 | MoGu情景A：案发时在Thailand | 在Thailand是实质事实，护照显示是证明材料；猜测P因妹妹约会而陷害不进入pleading。 <small style="opacity: 0.55">〔T10 L1231 "my passport shows that that is a piece of evidence"〕</small> | “It is denied that D entered… At the material time D was in Thailand.” |
 | 情景B：获准入内并取合伙账簿 | 承认进门，否认无授权；写P开门同意；否认拿全部财物，写只拿合伙2023年度账簿。PPT48–49修正Notes年份。 <small style="opacity: 0.55">〔📄P10 Slide 48–49〕</small> | 把entry／authority／ownership／amount分别回应；不是整个指称全部否认。 |
-| Shameless／MoGu／RoseDawson钻石 | 披露主事人的代理身份、真实日期、deposit100,000而非168,000、交货一周内而非指定日分别回应。 <small style="opacity: 0.55">〔N10 L417 "an agent for a disclosed principal"〕〔T10 L1507 "we say the payment is $100,000."〕</small> | 有不同日期或付款方式，就精确写不同之处；不要无差别重述P原句。 |
-| PanAsiaPackaging课堂练习 | 合同条件、交付状态、通知条款、仓库因素、损失及未付价款各有位置。 <small style="opacity: 0.55">〔N10 L508 "Plaintiff failed to notify PAPL of any defects"〕</small> | 只借方法；其14日缺陷通知条款、54,500invoice不是Friendly／Buymore事实。 |
+| Shameless／MoGu／Rose Dawson钻石 | 披露主事人的代理身份、真实日期、deposit 100,000而非168,000、交货一周内而非指定日分别回应。 <small style="opacity: 0.55">〔N10 L417 "an agent for a disclosed principal"〕〔T10 L1507 "we say the payment is $100,000."〕</small> | 有不同日期或付款方式，就精确写不同之处；不要无差别重述P原句。 |
+| Pan Asia Packaging课堂练习 | 合同条件、交付状态、通知条款、仓库因素、损失及未付价款各有位置。 <small style="opacity: 0.55">〔N10 L508 "Plaintiff failed to notify PAPL of any defects"〕</small> | 只借方法；其14日缺陷通知条款、54,500 invoice不是Friendly／Buymore事实。 |
 
-### 4.4 Reply的必要性与争点默示成立
+### 0E.4 Reply的必要性与争点默示成立
 
 **Defence及抵销的共同规则已在本章及第5章集中；本节保留Reply的独有条件。**
 
@@ -576,14 +596,14 @@ flowchart LR
  - ✅ **权威规则（O.18 r.14）**：若原告仅是不接受 Defence 的抗辩理由，**完全无需送达 Reply**，法律自动适用**争点默示成立（Implied Joinder of Issue）**，视同原告对 Defence 全部事实不予承认（Non-admission）。 <small style="opacity: 0.55">〔LG4V L512 "if all that the plaintiff wants to do is not admit everything in the defence, there is no need to serve a reply"；LG4V L510 "joinder of issue = a non-admission of every material allegation of fact made in the pleading"；📄OLD-24JM p.4 "Implied joinder of issues sufficient to disagree with the allegations … in the Defence" ·往届仅参考〕</small>
  - ⚠️ **唯一必须送达 Reply 的情形**：被告在 Defence 中提出了免责承认（Confession & Avoidance，如时效届满或欺诈），原告欲提出**新的积极事实反驳该抗辩**（例如依据 Limitation Ordinance s.23(3) 证明被告曾书面确认债务、重新起算时效）。注：讲义原文只作「matters to be pleaded specifically」，「Confession & Avoidance」是便于理解的分类标签，非讲义原文用词。 <small style="opacity: 0.55">〔MATRIX L107 "implied joinder of issues 已足够，除非有新的积极主张"；LG4V L320 "Matters to be pleaded specifically"；LG4V L322 "allegation of fraud (O.18 r.8(1))"；LG4V L328 "defence of limitation period (O.18 r.12(1)(a))"〕〔❓「Limitation Ordinance s.23(3) 书面确认债务重新起算时效」库内仅 06 Base Exam Notes／00 Official Templates／Civ Lit MARKING.md L16 提及，该文件夹届别未标·待核〕</small>
 
-> **不做后果点题**：traverse 失败即推定自认、只笼统否认即禁传反证、无新事实滥交 Reply 拖延完结、前后不一致主张不得修改的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 4–6、16。
+> **不做后果点题**：traverse 失败即推定自认、只笼统否认即禁传反证、无新事实滥交 Reply 拖延完结、前后不一致主张不得修改的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 4–6、16。
 
 
 
 
 #### O.18 r.13 逐项抗辩与承认/否认规则
 
-这段规则回答一个实务问题：收到 SOC 后，每一段到底要写什么、漏写会怎样。**为什么不回应代价这么大？** O.18 r.13(1) 把「没有明确否认或不承认」直接推定为承认——漏答一段重要指称，争点当场消失，审讯时连争辩的机会都没有。**deny 与 not admit 怎么选？** 知道对方说错了就 deny 并给出自己的事实版本；只是无法核实才 not admit、要求对方举证；笼统一句「否认」而不说明理由，等于没答。**与后文的关系：**r.13(6) 保存条款、particulars 的回应方式与限时技巧在 [12.5 r.13](#12.5%20r.13(6)%E4%BF%9D%E5%AD%98%E6%9D%A1%E6%AC%BE%E5%8F%8Aparticulars)–[12.7 教授的实务限时技巧](#127-教授的实务限时技巧) 展开。 <small style="opacity: 0.55">〔LG4V L476 "Every allegation of fact made in the statement of claim"；R10 L112 "state his reasons for doing so"〕</small>
+这段规则回答一个实务问题：收到 SOC 后，每一段到底要写什么、漏写会怎样。**为什么不回应代价这么大？** O.18 r.13(1) 把「没有明确否认或不承认」直接推定为承认——漏答一段重要指称，争点当场消失，审讯时连争辩的机会都没有。**deny 与 not admit 怎么选？** 知道对方说错了就 deny 并给出自己的事实版本；只是无法核实才 not admit、要求对方举证；笼统一句「否认」而不说明理由，等于没答。**与后文的关系：**r.13(6) 保存条款、particulars 的回应方式与限时技巧在 [0E.5 r.13](#0e5-r136保存条款及particulars)–[0E.7 教授的实务限时技巧](#0e7-教授的实务限时技巧) 展开。 <small style="opacity: 0.55">〔LG4V L476 "Every allegation of fact made in the statement of claim"；R10 L112 "state his reasons for doing so"〕</small>
 - **严禁笼统否认（No general denial）**：被告必须对原告 SoC 中的每一项重要指控作出具体回应：承认（Admit）、否认（Deny）或不予置评（Do not admit / Require plaintiff to prove）。
 - **未否认即推定承认（Deemed admission under O.18 r.13(1)）**：除损害赔偿金额依 O.18 r.13(4) 自动视为存疑（Put in issue without denial）外，任何在抗辩书中未被具体否认的实质事实，依法律推定一律视为被告已经承认！
 - **说明具体理由（Specific traverse）**：若否认某项事实，被告须给出自己的事实版本，不能仅简单写「否认原告第 5 段」。
@@ -649,29 +669,29 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 **连带考点**：C4 第三方与分担（2024-07 Q1）；L6 境外存款与集体清偿（2024-07 Q1）
 <!-- END:answer-block C2 -->
 
-### 12.5 r.13(6)保存条款及particulars
+### 0E.5 r.13(6)保存条款及particulars
 
-未直接处理某项指称，但Defence已说明与该争点有关的本方案件性质，r.13(6)可使该项仍需证明。教授将其称为saving provision，同时要求审慎律师仍具体回应重要事项。清扫句不能挽救重要指称的全部遗漏。 <small style="opacity: 0.55">〔R10 L120 "the nature of his case in relation to the issue"〕〔T10 L163 "as prudent lawyers"〕〔N10 L246 "cannot rely on a general traverse"〕</small>
+**未在 Defence 中直接回应的指称，可能因「保存条款」而仍然有待证明。** O.18 r.13(6) 规定：即使被告没有明确否认或不承认某项指称，只要 Defence 已经说明与该争点有关的本方案件性质（the nature of his case in relation to the issue），该项指称不视为自认，审讯时仍须由原告证明。教授称这为 saving provision，但要求审慎的律师仍应具体回应重要事项；一句笼统的清扫式否认挽救不了重要指称的全部遗漏。 <small style="opacity: 0.55">〔R10 L120 "the nature of his case in relation to the issue"〕〔T10 L163 "as prudent lawyers"〕〔N10 L246 "cannot rely on a general traverse"〕</small>
 
-对particulars通常无须把每项支持细节逐字复制否认，回应主指称即可；如D要就某项提出积极不同事实，则应写出。不要由这个规则跳到“损失可以一律不回应”。r.13(4)在本届Reference载为废除；赔偿额自动否认的旧卡说法已经撤回。 <small style="opacity: 0.55">〔N10 L174 "The specific traverse requirement does not apply to Particulars"〕〔R10 L108 "(4) (Repealed)"〕</small>
+**对 particulars 不要求逐项复制否认，但积极事实必须写出。** 对方在 particulars 中列出的支持细节，通常无须逐字复述否认，回应主指称即可；如果被告要就某一事项提出自己的积极事实版本，则必须具体写出。不要从这条规则跳到「损失可以一律不回应」的错误结论：r.13(4) 的赔偿额自动否认特例已在本届 Reference 中载明废除，旧卡「赔偿额自动否认」的说法已经撤回。 <small style="opacity: 0.55">〔N10 L174 "The specific traverse requirement does not apply to Particulars"〕〔R10 L108 "(4) (Repealed)"〕</small>
 
-### 12.6 不是每次否认都要发明另一套故事
+### 0E.6 不是每次否认都要发明另一套故事
 
-教授说，单纯“D breached the contract”一类在给定指示中只能答yes／no的结论性指称，可能没有额外事实可以加。要确保真正有的支持事实已进入稿件，而非为满足格式捏造事实；对自己能确定是否违约的事项通常不使用不知情式non-admission。 <small style="opacity: 0.55">〔T10 L478 "there could be no other possibilities."〕〔T10 L475 "In that case, then you would just address it"〕</small>
+**结论性指称提不出额外事实时，直接否认即可，不要为凑格式捏造事实。** 教授说明：对「D breached the contract」一类在给定指示中只能回答是或否的结论性指称，可能确实没有额外事实可加。正确做法是确保真实存在的支持事实都已写入稿件，而不是为满足格式要求编造事实；对自己能够确定是否违约的事项，通常不应使用不知情式的 non-admission。 <small style="opacity: 0.55">〔T10 L478 "there could be no other possibilities."〕〔T10 L475 "In that case, then you would just address it"〕</small>
 
-### 12.7 教授的实务限时技巧
+### 0E.7 教授的实务限时技巧
 
-正常课前准备仍制作完整BasicResponse。面谈或考试时间紧时，可在SoC上圈出每个指称，旁边标admit／deny／not admit；否认旁写积极版本，再转正式稿。这个技巧用来保留判断结构，不允许省掉必要核实。 <small style="opacity: 0.55">〔T10 L1417 "circle and then write, admit circle and then write, deny, not admit."〕〔T10 L1423 "when I'm actually seeing the client"〕</small>
+**时间紧迫时可以用圈注法保留判断结构，但不能省掉必要核实。** 正常课前准备仍应制作完整的 Basic Response。面谈或考试时间紧迫时，可以在 SoC 上圈出每项指称，在旁边标注 admit／deny／not admit，否认项旁写上积极版本，再转成正式稿。这个技巧只用来保留判断结构，不允许因此省掉必要的事实核实。 <small style="opacity: 0.55">〔T10 L1417 "circle and then write, admit circle and then write, deny, not admit."〕〔T10 L1423 "when I'm actually seeing the client"〕</small>
 
 ## 0F. Set-off、Counterclaim 与 Third Party Proceedings
 
-**所处阶段**： Defence 的骨架已经成型（[0E Defence、逐项回应与 Reply](#0e-defence逐项回应与-reply)），被告现在要决定三件事：能不能把对方的申索抵掉、要不要反过来告原告、要不要把案外人拉进来一起算账。**本节内容**： 本节把被告的三条「反击通道」一次讲清：set-off 是盾——用自己对原告的金钱债权把原告获判金额抵减；counterclaim 是矛——另立一个独立诉讼向原告索赔，与 Defence 合并在同一份文书；third party notice（TPN）是 sideways——按 O.16 把尚非当事人的第三人拉进程序，向其追偿或共同确定争点。**易混淆的程序**： set-off 与 counterclaim 最易混：抵销资格受 O.18 r.17 及液体债务／关联性／合同排除条款限制，反诉只要求独立诉因（O.15 r.2）；DCC 针对原告，TPN 针对尚非当事人的人（[6.1 O.16入口、实体基础及许可](#61-o16入口实体基础及许可)）。 <small style="opacity: 0.55">〔CL10 L321 "A set-off is where D has a claim"；CL10 L515 "Where D believes that another person should be liable for"〕</small>
+**所处阶段**： Defence 的骨架已经成型（[0E Defence、逐项回应与 Reply](#0e-defence逐项回应与-reply)），被告现在要决定三件事：能不能把对方的申索抵掉、要不要反过来告原告、要不要把案外人拉进来一起算账。**本节内容**： 本节把被告的三条「反击通道」一次讲清：set-off 是盾——用自己对原告的金钱债权把原告获判金额抵减；counterclaim 是矛——另立一个独立诉讼向原告索赔，与 Defence 合并在同一份文书；third party notice（TPN）是 sideways——按 O.16 把尚非当事人的第三人拉进程序，向其追偿或共同确定争点。**易混淆的程序**： set-off 与 counterclaim 最易混：抵销资格受 O.18 r.17 及液体债务／关联性／合同排除条款限制，反诉只要求独立诉因（O.15 r.2）；DCC 针对原告，TPN 针对尚非当事人的人（[0F.5 O.16入口、实体基础及许可](#0f5-o16入口实体基础及许可)）。 <small style="opacity: 0.55">〔CL10 L321 "A set-off is where D has a claim"；CL10 L515 "Where D believes that another person should be liable for"〕</small>
 
-### 5.1 Set-off与counterclaim：先核实体资格再谈合并
+### 0F.1 Set-off与counterclaim：先核实体资格再谈合并
 
-先想清楚你要什么：只是把对方获判的金额减下来（盾），还是要在减完之外积极收回一笔钱（矛）？前者核 set-off 资格，后者必须 counterclaim；资格不满足时仍可另行反诉，只是不能扣住应付金额。下面一张表把各条抵销路径的门槛、边界与实战结果逐项拆开。
+**先想清楚你要什么：只是把对方获判的金额减下来（盾），还是要在减完之外积极收回一笔钱（矛）？前者核 set-off 资格，后者必须 counterclaim；资格不满足时仍可另行反诉，只是不能扣住应付金额。**下面一张表把各条抵销路径的门槛、边界与实战结果逐项拆开。
 
-O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的抗辩，无论是否另加counterclaim；它不把每项counterclaim自动变成可抵销项目。课堂新PPT29–32明确补了Notes没有的区分。 <small style="opacity: 0.55">〔R10 L128 "whether or not it is also added as a counterclaim"〕〔T10 L883 "this is not in your lecture note."〕〔📄P10 Slide 29–32〕</small>
+O.18 r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的抗辩，无论是否另加counterclaim；它不把每项counterclaim自动变成可抵销项目。课堂新PPT29–32明确补了Notes没有的区分。 <small style="opacity: 0.55">〔R10 L128 "whether or not it is also added as a counterclaim"〕〔T10 L883 "this is not in your lecture note."〕〔📄P10 Slide 29–32〕</small>
 
 | 路径 | 关键门槛／边界 | 结果与本案实战 |
 | --- | --- | --- |
@@ -680,7 +700,7 @@ O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的�
 | 合同排除set-off | 核是否有清楚、无歧义排除抵销的付款条款及其适用范围。PPT例为freeandclear、withoutdeductionorwithholding条款。 <small style="opacity: 0.55">〔📄P10 Slide 32〕</small> | 可能只能counterclaim而不能扣住应付金额；先读合同全文。 |
 | 非金钱救济／unliquidated请求 | 如只求injunction／specificperformance，不能据此当已确定金钱债权作legalset-off；unliquidated damages须另核equitable条件。 <small style="opacity: 0.55">〔📄P10 Slide 30〕</small> | 反申索的范围比抵销广，程序允许不等于实体抵销权成立。 |
 
-课堂PPT列WongWaiKuen／Polygon、Alco／Akai、Ridge／GoldenCastle及Karpax／Yasmine作例。这里用其教学要旨；尚未把未另取得的判词冒充已全文核读，拟作真实提交的authority时另核判词及适用范围。 <small style="opacity: 0.55">〔📄P10 Slide 30–31〕</small>
+课堂PPT列Wong Wai Kuen／Polygon、Alco／Akai、Ridge／Golden Castle及Karpax／Yasmine作例。这里用其教学要旨；尚未把未另取得的判词冒充已全文核读，拟作真实提交的authority时另核判词及适用范围。 <small style="opacity: 0.55">〔📄P10 Slide 30–31〕</small>
 
 <!-- BEGIN:answer-block C3 -->
 **答题块 C3｜抵销与反申索**（本卡 5.1 Set-off与counterclaim；考试时在 EX01-K 同号子题下抄写）
@@ -713,7 +733,7 @@ O.18r.17允许把合资格的金钱交叉请求作为P全部或部分索赔的�
 
 **常见错误**
 - 单纯反申索未必阻却 O.14。
-- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1506–L1521 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+- 说明净额、额外付款请求和为何申请 stay。<small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1571–L1572 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **范文**
 
@@ -732,7 +752,7 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 <small style="opacity: 0.55">〔O15 L26–L34 "Counterclaim against plaintiff (O. 15, r. 2)"〕〔CL9 L230–L247 "it is trite law that a cheque, like any other bill of exchange, is to"〕</small>
 
 
-> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1506–L1521 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
+> **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis. <small style="opacity: 0.55">〔CO04 L666–L698 "0F. Set-off、Counterclaim 与 Third P"〕〔CO06 L1571–L1572 "（往届学生稿依 White Book 与判例整理，往届仅参考）：(i"〕</small>
 
 **往届考法**
 - 2023-07 Q4：追加追偿与晚接受须独立答。本届改编的上诉问另查 M2。 <small style="opacity: 0.55">〔PPC L36 "2023-07 Q4"·往届仅参考〕</small>
@@ -740,23 +760,23 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 **连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2023-07 Q4）；C4 第三方与分担（2023-07 Q4）；I3 接受、撤回及提款（2023-07 Q4）；Master「算日方法」
 <!-- END:answer-block C3 -->
 
-### 5.2 Counterclaim与额外当事人
+### 0F.2 Counterclaim与额外当事人
 
-O.15r.2把counterclaim当独立诉讼：D角色成为反诉原告；主诉获得判决、stay、discontinuance或dismissal不当然使它结束。往届 LG10 讲义写明，主申索被驳回或中止时，counterclaim 仍有自己的生命（O.15 r.2(3)）（往届仅参考）。和解时要核是否一并处理counterclaim，不能仅因“主案settled”便推定权利放弃。 <small style="opacity: 0.55">〔R10 L26 "A counterclaim may be proceeded with notwithstanding"〕〔T10 L739 "unless the parties have agreed or by settlement"〕〔OLD-LG10 L329 "the Counterclaim has its own life (O.15 r.2(3))" ·往届仅参考〕</small>
+**反申索是独立于主诉的诉讼，主诉终结不当然使它消灭。** O.15 r.2 把 counterclaim 当作独立诉讼处理：被告在反申索中的角色等同于原告；主诉获得判决、中止（stay）、撤回（discontinuance）或驳回（dismissal）都不当然使反申索终结。往届 LG10 讲义写明，主申索被驳回或中止时，counterclaim 仍有自己的生命（O.15 r.2(3)）（往届仅参考）。和解时要核实反申索是否一并处理， <small style="opacity: 0.55">〔R10 L26 "A counterclaim may be proceeded with notwithstanding"〕〔T10 L739 "unless the parties have agreed or by settlement"〕〔OLD-LG10 L329 "the Counterclaim has its own life (O.15 r.2(3))" ·往届仅参考〕</small>
 
-O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与反诉subjectmatter或原诉subjectmatter的法定联系；不是为了向任何第三人追任何另一交易，都能加进来。向新加入者送达的文件、盖印反诉及Form14按r.3(2)处理。 <small style="opacity: 0.55">〔R10 L34 "Where a defendant joins a person as a party against whom he makes a counterclaim"〕〔T10 L796 "I need to first make a counterclaim against the plaintiff."〕</small>
+**把额外当事人拉进反申索，前提是被告先对原告有反申索。** O.15 r.3 先要求被告对原告有 counterclaim，再看额外人的责任或救济与反诉 subject matter 或原诉 subject matter 之间的法定联系；不是为了向任何第三人追讨任何另一宗交易，都能把人加进来。向新加入者送达的文件、盖印反诉及 Form 14 按 r.3(2) 处理。 <small style="opacity: 0.55">〔R10 L34 "Where a defendant joins a person as a party against whom he makes a counterclaim"〕〔T10 L796 "I need to first make a counterclaim against the plaintiff."〕</small>
 
 | D要向谁主张 | 先问什么 | 适用程序 |
 | --- | --- | --- |
-| P | 有没有独立请求及完整诉因／救济 | O15r2 Counterclaim。 |
-| 另一现有当事人 | 已对P反诉且满足O15r3吗 | 能按counterclaim提出时，O16r8(2)排除以contributionnotice取代。 <small style="opacity: 0.55">〔R10 L246 "that claim could be made by him by counterclaim"〕</small> |
-| 尚非当事人 | 满足O15r3额外counterclaim条件，或O16r1哪个入口 | 不能只看“在不在案”便略过O15r3；按所选路径各核许可／送达。 <small style="opacity: 0.55">〔R10 L32 "whether or not a party to the action"〕</small> |
+| P | 有没有独立请求及完整诉因／救济 | O.15 r.2 Counterclaim。 |
+| 另一现有当事人 | 已对P反诉且满足O15r3吗 | 能按counterclaim提出时，O.16 r.8(2)排除以contributionnotice取代。 <small style="opacity: 0.55">〔R10 L246 "that claim could be made by him by counterclaim"〕</small> |
+| 尚非当事人 | 满足O15r3额外counterclaim条件，或O.16 r.1哪个入口 | 不能只看“在不在案”便略过O15r3；按所选路径各核许可／送达。 <small style="opacity: 0.55">〔R10 L32 "whether or not a party to the action"〕</small> |
 
 
 
-### 6. 第三方通知、送达、directions与追偿
+### 0F.3 第三方通知、送达、directions与追偿
 
-**所处阶段**： 被告已在 Defence 中摆出己方案件（[4.1 从收到SoC到逐项回应](#41-从收到soc到逐项回应)），并认为真正的责任人是案外的某个人——例如上游供应商或另一肇事司机。**第三方通知（TPN）的作用**： 它让被告按 O.16 把这个人拉进同一诉讼：发出并送达通知、第三人认收（AOS）、法庭 directions，最后法院可在主案中一并处理被告与第三人之间的追偿。**和 counterclaim（DCC）怎么区分？** 反诉告的是原告本人；TPN 只能发给尚非当事人的人，且必须先满足 O.16 r.1 的三类实体入口之一——对已在案的其他当事人要用 contribution notice（O.16 r.8），不是因为「他也有错」就能发通知。 <small style="opacity: 0.55">〔R10 L146 "a person not already a party to the action"；R10 L246 "that claim could be made by him by counterclaim"〕</small>
+**所处阶段**： 被告已在 Defence 中摆出己方案件（[0E.1 从收到SoC到逐项回应](#0e1-从收到soc到逐项回应)），并认为真正的责任人是案外的某个人——例如上游供应商或另一肇事司机。**第三方通知（TPN）的作用**： 它让被告按 O.16 把这个人拉进同一诉讼：发出并送达通知、第三人认收（AOS）、法庭 directions，最后法院可在主案中一并处理被告与第三人之间的追偿。**和 counterclaim（DCC）怎么区分？** 反诉告的是原告本人；TPN 只能发给尚非当事人的人，且必须先满足 O.16 r.1 的三类实体入口之一——对已在案的其他当事人要用 contribution notice（O.16 r.8），不是因为「他也有错」就能发通知。 <small style="opacity: 0.55">〔R10 L146 "a person not already a party to the action"；R10 L246 "that claim could be made by him by counterclaim"〕</small>
 
 **原告直接请求与加入当事人的边界。** 已在诉讼中的一方与尚非当事人的第三人，所需通知不同；若对现有一方的请求能以counterclaim提出，要检查O.16 r.8(2)。原告希望直接向第三人求救济，亦不能仅因被告已发TPN就视为原告也已起诉，须考虑加入为被告。2025-01 知识卷讲评把同一边界用在题目上（往届仅参考）：第三方程序只存在于发出通知的被告与第三方之间；原告若要向该第三方求偿，应修改令状将其加为被告。 <small style="opacity: 0.55">〔CL10 L557 "It is also possible that TP might in turn wish"〕〔CL10 L599 "Therefore if P wishes to obtain relief from a third"〕〔AN10 L52 "P applies to join the Third Party as a defendant (D2) under O.15 r.6(2)."〕〔PAN25K L274 "in relation to the third party proceedings, it is only against rainbow and easy test" ·往届仅参考〕〔PAN25K L277 "he should amend the writ to add easy test" ·往届仅参考〕</small>
 
@@ -792,6 +812,14 @@ O.15r.3先要求D有对P的counterclaim，再看额外人的责任／救济与�
 - 若甲不负责任，原告可能一无所获。
 - 分担与全额弥偿分开证明。<small style="opacity: 0.55">〔CO04 L759–L815 "被告已在 Defence 中摆出己方案件"〕</small>
 
+**需索资料**（「第三人责任路径／还需什么资料」题逐项写，每项给两种结果）
+
+- [原告对第三人有无独立诉因]：有 → 把第三人加为被告直接求判（抄 C9-1）；无 → 第三方程序只在被告与第三人间存在，原告不能借此直接取判（抄 C9-6）。
+- [第三人是否已为本案当事人]：是 → 只能用反申索追究；否 → 可走第三方通知。
+- [主案损害与第三人所致是否同一损害]：同一 → 可依 Cap.377 分担；不同 → 分担不成立。
+- [合同链条中有无明示弥偿条款]：有 → 合同弥偿路径更直接；无 → 靠法定分担。
+- [第三人违约或疏忽的证据（检测报告、通讯记录）]：齐备 → 支持加入或发通知；缺 → 先取证再定路径。
+
 **范文**
 
 **【原告要直接赔偿】**
@@ -813,17 +841,19 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 **连带考点**：B4 推定送达日与反证（2025-01 Q1）；B5 替代送达（2025-01 Q1）；B8 期限计算（期限计算）；C4 第三方与分担（制造商、分包商、检验机构、共同侵权人、原告想直接向被告提出的第三方追偿）；D1 未认收与不拟抗辩（2025-01 Q1）；Master「算日方法」
 <!-- END:answer-block C9 -->
 
-### 12.9 结果算式与起草位置
+### 0F.4 结果算式与起草位置
 
-假设法院确认P获判1m、D可抵销／反诉3m，则净额可能为D2m；仅pleadset-off不能由此直接拿到2m付款判决。真正数额、是否同一债务及费用仍由各请求成立与法院命令决定；这个算式是本卡演示，不是SG给定判决。O.15r.2(4)允许净额判决，保留费用裁量。 <small style="opacity: 0.55">〔R10 L28 "the Court may give judgment for the balance"〕</small>
+**抵销只减额，反申索才能拿回净差额。** 假设法院确认原告获判 100 万、被告可抵销或反申索 300 万，净额可能是被告反而应收 200 万；但仅 plead set-off 拿不到这 200 万的付款判决——抵销只是抗辩，最多把原告的请求归零。真正的数额、是否同一债务以及费用，仍由各请求是否成立和法院命令决定；这个算式只是本卡的演示，不是 SG 题面的给定判决。O.15 r.2(4) 允许法院就余额作出判决，并保留费用裁量。 <small style="opacity: 0.55">〔R10 L28 "the Court may give judgment for the balance"〕</small>
 
 如counterclaim也符合set-off，在Defence末、Counterclaim标题前，可写：
 
 > Further or alternatively, the Defendant seeks to set off such amount as may be awarded upon its Counterclaim in reduction or extinction of the Plaintiff’s claim.
 
-这是措辞示范，必须先核抵销资格。然后Counterclaim仍写完整基础，不能仅在Defence抵销句复制请求总额。 <small style="opacity: 0.55">〔N10 L337 "it is generally advisable for the defendant to plead both"〕〔T10 L862 "at the conclusion of the defense and before the counterclaim"〕</small>
+**抵销句只是备选措辞，反申索仍须写出完整基础。** 上面这句是措辞示范，使用前先核抵销资格是否成立。其后 Counterclaim 部分仍须完整写出诉因基础，不能只在 Defence 的抵销句里复制请求总额了事。 <small style="opacity: 0.55">〔N10 L337 "it is generally advisable for the defendant to plead both"〕〔T10 L862 "at the conclusion of the defense and before the counterclaim"〕</small>
 
-### 6.1 O.16入口、实体基础及许可
+### 0F.5 O.16入口、实体基础及许可
+
+**第三方程序的入口由两道关卡控制：时间上须在送达 Defence 之前发出通知，实体上须落入 O.16 r.1(1) 列明的基础。** 下图与下文按次序展开各关卡。
 
 ```mermaid
 flowchart TD
@@ -839,11 +869,11 @@ flowchart TD
  H --> I[另核发出许可和境外送达许可]
 ```
 
-| O16r1入口 | 必须说明的联系 | 不要偷换 |
+| O.16 r.1入口 | 必须说明的联系 | 不要偷换 |
 | --- | --- | --- |
 | (1)(a) contribution／indemnity | 另有可追偿权源；contribution须核同一损害责任。 <small style="opacity: 0.55">〔R10 L146 "any contribution or indemnity"〕</small> | 供应商可能有错，不自动等于对D弥偿全部P请求。 |
-| (1)(b) relief／remedy | 与原subjectmatter有关／连接，且与P某项救济实质相同。 <small style="opacity: 0.55">〔R10 L148 "and substantially the same as some relief or remedy claimed by the plaintiff"〕</small> | 不能只说“都与公司有关”。 |
-| (1)(c) question／issue | 有关／连接原subjectmatter的问题须在P／D之外与第三人共同确定。 <small style="opacity: 0.55">〔R10 L150 "should be determined not only as between the plaintiff and the defendant"〕</small> | 通知需清楚陈述究竟要判什么问题。 |
+| (1)(b) relief／remedy | 与原subject matter有关／连接，且与P某项救济实质相同。 <small style="opacity: 0.55">〔R10 L148 "and substantially the same as some relief or remedy claimed by the plaintiff"〕</small> | 不能只说“都与公司有关”。 |
+| (1)(c) question／issue | 有关／连接原subject matter的问题须在P／D之外与第三人共同确定。 <small style="opacity: 0.55">〔R10 L150 "should be determined not only as between the plaintiff and the defendant"〕</small> | 通知需清楚陈述究竟要判什么问题。 |
 
 届别未标的 Civ Lit MARKING 有一道边界题（往届仅参考，不替代上表三入口）：被告对案外人的请求若是另一份合同的违约，与本诉不是同一事实，笔记认为不落入 O.16 r.1；被告对原告没有 counterclaim 时，也不能只为把案外人拉进来而写 counterclaim。笔记给出的出路是另诉再申请合并。 <small style="opacity: 0.55">〔MARK L20 "Third Party Proceedings NOT POSSIBLE" ·往届仅参考〕〔MARK L20 "Neither ground in O.16 r.1 applies" ·往届仅参考〕〔MARK L20 "D2 has no counterclaim against P" ·往届仅参考〕〔MARK L20 "commence a separate action against Y" ·往届仅参考〕</small>
 
@@ -868,6 +898,12 @@ flowchart TD
 - 结果
  - 原告的申索失败 → 只为转嫁责任的第三方申索可能失去意义（抄 C4-15）
  - 执行：被告先清偿原告的判决，才能对第三方执行，法院许可的除外（抄 C4-10）；讼费由法院酌情（抄 C4-9）
+
+**程序步骤框架**（「怎样发第三方通知／分担责任」题按步编号写）
+
+【被告对案外人发第三方通知】
+
+> (1) Identify the basis under O.16 r.1: contribution or indemnity — state the substantive right ([明示弥偿条款／《民事责任（分担）条例》第 3 条]) and that both are liable for the same damage; or relief substantially the same as claimed by the plaintiff; or a common question to be determined. (2) Issue the third party notice: if before service of the defence in a writ action, no leave is required; otherwise apply for leave with evidence explaining the claim and the timing. (3) Serve the notice with the pleadings on the third party; for service out of the jurisdiction obtain separate leave. (4) If the third party intends to defend, apply for directions on the common issues and apportionment; if he does not, he is deemed to admit the claim in the notice and is bound by the judgment. (5) Note for the answer: the third party procedure only governs contribution as between defendant and third party — it cannot give the plaintiff a direct judgment against the third party; for that the plaintiff must join him as a defendant. <small style="opacity: 0.55">〔R10 L146 "any contribution or indemnity"〕〔R10 L148 "and substantially the same as some relief or remedy claimed by the plaintiff"〕</small>
 
 **题面信号**：被告承认可能有责，制造商、分包商或共同侵权人也有责任。
 
@@ -934,7 +970,9 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 **连带考点**：B6 境外送达（境外送达＋认收＋抗辩期限＋第三方通知）；B7 认收送达与管辖权异议（境外送达＋认收＋抗辩期限＋第三方通知）；B8 期限计算（期限计算）；C1 诉答期限与关闭（2023-07 Q4、境外送达＋认收＋抗辩期限＋第三方通知）；C2 逐段回应与 Reply（2024-07 Q1）；C3 抵销与反申索（2023-07 Q4）；C9 直接被告与第三方（制造商、分包商、检验机构、共同侵权人、原告想直接向被告提出的第三方追偿）；C10 第三方通知后的程序（第三方通知、第三方是否出庭、被告要第三人承担责任、境外送达＋认收＋抗辩期限＋第三）；E3 命令、和解及执行措辞（2022-08 Q3）；F7 新证人与传闻（2026-01 Q3）；F8 专家与第二意见（2026-01 Q3）；I3 接受、撤回及提款（2023-07 Q4）；J3 讼费基础及即时评定（子题内引用）；L6 境外存款与集体清偿（2024-07 Q1）；Master「算日方法」
 <!-- END:answer-block C4 -->
 
-### 6.2 通知、送达、AOS与directions
+### 0F.6 通知、送达、AOS与directions
+
+**第三方通知发出后，各环节有固定的行为要求与期限，不履行各有具体后果。** 下表逐环节对照。
 
 | 环节 | 必须做什么 | 产物／不做后果 |
 | --- | --- | --- |
@@ -943,7 +981,7 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 | Service包 | notice附原writ／originatingsummons、已送达pleadings及适当Form14AOS；准许令可另定issue期限。 <small style="opacity: 0.55">〔R10 L34 "a form of acknowledgment of service in Form No. 14"〕</small> | 不只把notice单独发出便称完成有效送达。 |
 | 境外对象 | r3(4)使相关O6／10／11／12／75规则适用，并有必要／适当第三人的O11安排。 <small style="opacity: 0.55">〔R10 L186 "Provided that in the application of Order 11"〕</small> | O16无需issueleave不等于O11无需serveoutleave。 |
 | TP表示抗辩 | D须以summons向所有其他当事人送达并申请directions。 <small style="opacity: 0.55">〔R10 L190 "by summons to be served on all the other parties to the action"〕</small> | 不能假定普通Defence／CMS时间表自动完整套用。 |
-| D没送directions summons | TP可在给intentiontodefend后不少于7天申请directions或撤销notice。 <small style="opacity: 0.55">〔R10 L192 "not earlier than 7 days after giving notice of intention to defend"〕</small> | 现有当事人r8情形另见14日替代窗口。 |
+| D没送directions summons | TP可在给intention to defend后不少于7天申请directions或撤销notice。 <small style="opacity: 0.55">〔R10 L192 "not earlier than 7 days after giving notice of intention to defend"〕</small> | 现有当事人r8情形另见14日替代窗口。 |
 | Court directions | 可依已建立责任判决、命争点以适当方式审理，或终止TP程序；可定参与主案和受约束范围，亦可变更。 <small style="opacity: 0.55">〔R10 L206 "may be varied or rescinded by the Court at any time."〕</small> | directions不是仅订日期，而是把双方责任／审理和程序接上。 |
 
 <!-- BEGIN:answer-block C10 -->
@@ -996,7 +1034,9 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
 **连带考点**：B6 境外送达（境外送达＋认收＋抗辩期限＋第三方通知）；B7 认收送达与管辖权异议（境外送达＋认收＋抗辩期限＋第三方通知）；C1 诉答期限与关闭（境外送达＋认收＋抗辩期限＋第三方通知）；C4 第三方与分担（第三方通知、第三方是否出庭、被告要第三人承担责任、境外送达＋认收＋抗辩期限＋第三）；J3 讼费基础及即时评定（子题内引用）
 <!-- END:answer-block C10 -->
 
-### 6.3 Default、判决、独立性与执行
+### 0F.7 Default、判决、独立性与执行
+
+**第三方程序启动后，第三方可能回应、缺席或被作出判决，各种走向的程序后果与补救各不相同。** 下表按状态对照。
 
 | 状态 | 法律／程序后果 | 关键限制与补救 |
 | --- | --- | --- |
@@ -1016,32 +1056,36 @@ On receipt of the indication dated [第三方表示抗辩日期], D should seek 
  ① 补偿或分担（Contribution or Indemnity，如保证人追偿或侵权连带责任人分担）；
  ② 相同或实质关联救济（Relief substantially the same as that claimed by plaintiff）；
  ③ 共同问题需一并裁决（Question or issue should be determined between all parties）。
-- **发出令状前置（O.16 r.1(2)）**：被告必须在送达 Defence 之前向法庭发出第三方通知（O.16 r.1(2) 原文 before serving his defence；2026-12-16 更正，原写「之前或同时」）（Third Party Notice），逾期须向法庭申请许可。第三方在被送达后享有与被告完全相同的认收和答辩权利。〔D-TPBEFORE〕
+- **发出令状前置（O.16 r.1(2)）**：被告必须在送达 Defence 之前向法庭发出第三方通知（O.16 r.1(2) 原文 before serving his defence）（Third Party Notice），逾期须向法庭申请许可。第三方在被送达后享有与被告完全相同的认收和答辩权利。〔D-TPBEFORE〕
 
 > **Exam / Drafting Formulation:** "The Defendant counterclaims against the Plaintiff for [relief] arising from [material facts]."
 
-### 12.10 发出许可的精确时间点
+### 0F.8 发出许可的精确时间点
 
-O16r1(2)的免许可条件是**writ action＋issue notice早于serve Defence**；AOS中已表明intentiontodefend是r1(1)前提。不要把“issue”与“serve”互换，也不要把法院未来可能准许解释成当然准许。 <small style="opacity: 0.55">〔R10 L154 "he issues the notice before serving his defence on the plaintiff."〕〔📄P10 Slide 63〕</small>
+**令状诉讼中，在送达 Defence 之前发出第三方通知可免许可。** O.16 r.1(2) 的免许可条件是：writ action 且被告在 serve Defence 之前 issue 通知；被告在认收书中已表明 intention to defend 则是 r.1(1) 的前提。注意「issue」（发出）与「serve」（送达）不能互换，也不要把法院将来可能准许解释成当然准许。 <small style="opacity: 0.55">〔R10 L154 "he issues the notice before serving his defence on the plaintiff."〕〔📄P10 Slide 63〕</small>
 
-需要许可时，r2(1)允许exparte申请，法院可指示发summons；r2(2)要求誓章写明P请求、主案阶段、D请求／争点及事实、TP姓名地址。课堂Notes简写“expartebysummons”应按Reference完整规则读，不把每次申请形式写死。 <small style="opacity: 0.55">〔R10 L160 "Application for leave to issue a third party notice may be made ex parte"〕〔R10 L162 "An application for leave to issue a third party notice must be supported by an affidavit"〕</small>
+**需要许可时以 ex parte 申请为主，誓章内容法定。** r.2(1) 允许以 ex parte 方式申请许可，法院也可以指示发出 summons；r.2(2) 要求支持誓章写明原告的请求、主案所处阶段、被告对第三方的请求或争点及其事实基础、第三方的姓名与地址。课堂笔记的简写「ex parte by summons」应按 Reference 的完整规则理解，不要把每次申请的形式写死。 <small style="opacity: 0.55">〔R10 L160 "Application for leave to issue a third party notice may be made ex parte"〕〔R10 L162 "An application for leave to issue a third party notice must be supported by an affidavit"〕</small>
 
-### 12.11 两种notice起草密度
+### 0F.9 两种notice起草密度
 
-教授允许：（1）先按generalendorsement密度概述，再申请directions订独立SoC；或（2）notice已按SoC充分plead，再请其在TP程序中standasSoC。取舍看已有资料和欲省的重复文件；第二种不能省掉实质事实和救济基础。 <small style="opacity: 0.55">〔T10 L2332 "ask for directions to file an actual statement of claim"〕〔T10 L2338 "the third party notice stand as the statement of claim"〕</small>
+**第三方通知的起草密度有两种可行做法。** 教授允许两种做法：（1）先按 general endorsement 的密度概述请求，再申请 directions 命令提交独立的 Statement of Claim；或（2）通知本身已按 SoC 标准充分 plead，再申请让它在第三方程序中 stand as SoC。取舍取决于已有资料和想省掉的重复文件；第二种做法不能省掉实质事实和救济基础。 <small style="opacity: 0.55">〔T10 L2332 "ask for directions to file an actual statement of claim"〕〔T10 L2338 "the third party notice stand as the statement of claim"〕</small>
 
-Form20示例AOS为14天并含送达日；境外或特定命令不可机械复制本地14天。 <small style="opacity: 0.55">〔R10 L616 "within [14 days] after service of this notice on you, counting the day of service"〕</small>
+**Form 20 的 14 天期限只是本地示例，不能机械复制。** Form 20 示例的认收期限为 14 天且计入送达日；境外送达或特定命令下的期限不同，不可机械照搬本地 14 天。 <small style="opacity: 0.55">〔R10 L616 "within [14 days] after service of this notice on you, counting the day of service"〕</small>
 
-### 12.12 O16r8与r9
+### 0F.10 O.16 r.8与r9
+
+**O.16 的后段规则处理四类延伸情形：已在案当事人、第四方、分担提议与反申索中的第三方。** 各类的对象、条件与期限窗口不同，不能互相套用。
 
 | 对象／下一层 | 条件与程序 | 窗口及边界 |
 | --- | --- | --- |
-| 已在案者r8 | 满足r8(1)请求／问题可发notice，一般无需leave；如能循counterclaim则先从r8(2)处理。 <small style="opacity: 0.55">〔R10 L246 "that claim could be made by him by counterclaim"〕</small> | 已acknowledgeservice或本就是P者无须重复AOS；r4(2)替代为服务notice后14天。 <small style="opacity: 0.55">〔R10 L250 "14 days after service of the notice on him"〕</small> |
-| TP再向第四方r9 | 按修改后的O16再次适用；不能直接套D在serveDefence前的时点。 <small style="opacity: 0.55">〔R10 L254 "Where a defendant has served a third party notice and the third party makes such a claim"〕</small> | writ案，TP在其AOS期限后14日届满前issue可免r9leave；否则核许可。 <small style="opacity: 0.55">〔R10 L258 "before the expiration of 14 days after the time limited for acknowledging service"〕</small> |
-| contribution offer r10 | 无损抗辩的书面分担提议，原则上在责任／金额决定前不向审讯法官展示。 <small style="opacity: 0.55">〔R10 L262 "until after all questions of liability and amount of debt or damages have been decided"〕</small> | 分开审理责任后决定该项费用时，r10(2)有可提是否作出及日期而非金额的特定例外。 <small style="opacity: 0.55">〔R10 L264 "the date (but not the amount)"〕</small> |
-| counterclaim对应的TP r11 | O16按反诉subjectmatter及调换后的P／D角色适用。 <small style="opacity: 0.55">〔R10 L24 "as if the person making the counterclaim were the plaintiff"〕</small> | 不是反诉一出现便免去TP请求的实体与程序条件。 |
+| 已在案当事人（r.8） | 对已在案一方，符合 r.8(1) 的请求或问题可以 contribution notice 提出，一般无须许可；但该请求若能以反申索提出，应先按 r.8(2) 循反申索处理。 <small style="opacity: 0.55">〔R10 L246 "that claim could be made by him by counterclaim"〕</small> | 已认收送达或本身就是原告的一方无须重复认收；其地位按 r.4(2) 处理，期限为通知送达后 14 天。 <small style="opacity: 0.55">〔R10 L250 "14 days after service of the notice on him"〕</small> |
+| 第三方再向第四方（r.9） | 第三方发出通知后，O.16 按修改后的适用范围再次适用于第四方程序；不能直接套用被告在 serve Defence 之前的时点。 <small style="opacity: 0.55">〔R10 L254 "Where a defendant has served a third party notice and the third party makes such a claim"〕</small> | 令状诉讼中，第三方在其认收期限届满后 14 日内 issue 通知可免 r.9 许可；否则须申请许可。 <small style="opacity: 0.55">〔R10 L258 "before the expiration of 14 days after the time limited for acknowledging service"〕</small> |
+| 分担提议（r.10） | 一方可以作出无损抗辩的书面分担提议；原则上在责任与金额决定之前，不向审讯法官披露。 <small style="opacity: 0.55">〔R10 L262 "until after all questions of liability and amount of debt or damages have been decided"〕</small> | 分开审理责任后决定该项费用时有特定例外：r.10(2) 允许提出提议是否作出及作出日期，但不包括金额。 <small style="opacity: 0.55">〔R10 L264 "the date (but not the amount)"〕</small> |
+| 反申索中的第三方（r.11） | 反申索出现时，O.16 按反申索的 subject matter 及调换后的原告／被告角色适用。 <small style="opacity: 0.55">〔R10 L24 "as if the person making the counterclaim were the plaintiff"〕</small> | 反申索的出现并不免去第三方请求的实体与程序条件。 |
 
-### 12.13 教授课堂三车例
+### 0F.11 教授课堂三车例
+
+**本节用教授课堂的三车例子说明第三方程序在具体案情中的适用。** 先看图，再逐步展开。
 
 ```mermaid
 flowchart LR
@@ -1053,7 +1097,7 @@ flowchart LR
  P2 -.若求对lorry直接救济须另核joinder.-> L2
 ```
 
-这是教授口头illustration，不是SG06的事实。车在程序内外不同，选的notice不同；P的直接请求仍要join。 <small style="opacity: 0.55">〔T10 L2173 "the first defendant, being the van driver, would issue a contribution notice"〕〔T10 L2197 "because the lorry driver is not a party to the proceedings"〕</small>
+**同一个三车事故，因当事人在程序内外位置不同而适用不同通知。** 这是教授的口头示例，不是 SG06 的题面事实：车在程序内还是程序外，决定选用哪种通知；原告要取得对某人的直接救济，仍须将其加入为被告。 <small style="opacity: 0.55">〔T10 L2173 "the first defendant, being the van driver, would issue a contribution notice"〕〔T10 L2197 "because the lorry driver is not a party to the proceedings"〕</small>
 
 讲师课后发的补充讲义把这个例子写成书面版，并补上“什么时候该反申索而不是发分担通知”。〔AN10 L14 "Here are some additional notes on the issues of a) when to make a counterclaim and when to issue a contribution notice"〕
 
@@ -1068,17 +1112,17 @@ flowchart LR
 
 **判断顺序**（补充讲义的两步）：先看 O.16 r.8(1)——D 是否认为另一现有当事人应分担或弥偿、或须负与 P 所求实质相同的济助、或有相关问题须一并决定；再看 O.16 r.8(2)——D 能否以反申索提出。能否反申索要回到 O.15 r.3(1)：D 必须先对 P 有反申索，并指称另一人（不论是否已是当事人）与 P 一同就反申索标的对其负责，或须负与原标的相关的济助。**D 对 P 没有反申索，对他人的请求就不能是反申索，只能是分担通知（或第三方通知）。**〔AN10 L66 "Under Order 16 Rule 8(2), if D can make a counterclaim"〕〔AN10 L81 "If D does not have a counterclaim against P"〕
 
-### 12.14 费用风险
+### 0F.12 费用风险
 
-O16可减少多重诉讼和相反裁断，但不让D无根据牵连他人。费用有裁量：主诉P败不必然令P承担所有TP费用；若D的TP请求误导／不合理，D可能自己付。第三方费用与主案胜败要分别判断。 <small style="opacity: 0.55">〔N10 L596 "misguided or not really arguable"〕〔N10 L594 "The court has power to make any order as to costs"〕</small>
+**第三方程序减少多重诉讼，但费用上不排除滥用牵连的风险。** O.16 可以减少多重诉讼和相互矛盾的裁断，但不允许被告无根据地牵连他人。费用由法院裁量：主诉讼中原告败诉不必然由原告承担全部第三方程序费用；如果被告的第三方请求误导或无理据，被告可能须自行承担。第三方费用与主案胜败要分别判断。 <small style="opacity: 0.55">〔N10 L596 "misguided or not really arguable"〕〔N10 L594 "The court has power to make any order as to costs"〕</small>
 
 ## 0G. F&BP、amendment 与 strike-out
 
-**所处阶段**： 双方诉答都已交付，开始互相挑毛病：对方的指控含糊、自己的文书要改、对方的诉答可能根本立不住。**本节内容**： 本节是诉答阶段的三件修复与对抗工具：F&BP——让对方把含糊处说清（O.18 r.12）；amendment——修改自己的诉答（O.20）；strike-out——申请法院剔除对方的诉答（O.18 r.19）。**易混淆的程序**： 三条路解决三种问题，不能互相替代：指控「看不懂」先走 F&BP；「法律上毫无胜算」才评估剔除（[7.1 请求Further and Better](#71-请求further-and-better-particulars还是申请剔除)）；修自己文书是 amendment，剔对方文书是 strike-out（[7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈)）。F&BP 问的是「你的诉答主张什么事实」；要证明文件走 discovery（CO08）。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"；LG4V L654 "the Court’s power to strike out is “drastic”, to be used “sparingly”, and only in “plain and obvious” cases"〕</small>
+**所处阶段**： 双方诉答都已交付，开始互相挑毛病：对方的指控含糊、自己的文书要改、对方的诉答可能根本立不住。**本节内容**： 本节是诉答阶段的三件修复与对抗工具：F&BP——让对方把含糊处说清（O.18 r.12）；amendment——修改自己的诉答（O.20）；strike-out——申请法院剔除对方的诉答（O.18 r.19）。**易混淆的程序**： 三条路解决三种问题，不能互相替代：指控「看不懂」先走 F&BP；「法律上毫无胜算」才评估剔除（[0G.1 请求Further and Better](#0g1-请求further-and-better-particulars还是申请剔除)）；修自己文书是 amendment，剔对方文书是 strike-out（[0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈)）。F&BP 问的是「你的诉答主张什么事实」；要证明文件走 discovery（CO08）。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"；LG4V L654 "the Court’s power to strike out is “drastic”, to be used “sparingly”, and only in “plain and obvious” cases"〕</small>
 
-### 7.1 请求Further and Better Particulars还是申请剔除
+### 0G.1 请求Further and Better Particulars还是申请剔除
 
-若问题是指控不清楚，先辨明需要对方说明的具体事实，以便知道应答案件；F&BPs不应成为提前索取全部证据的替代程序。若问题是没有可成立的诉因/抗辩、明显无理或滥用程序，才另按strike-out的相应ground分析。 <small style="opacity: 0.55">〔LG4V L394 "example: if D is convicted of the criminal offence of"〕〔LG4V L628 "in other words, “the legal basis of the claim is"〕</small>
+**若问题是指控不清楚，先辨明需要对方说明的具体事实，以便知道应答案件；F&BPs不应成为提前索取全部证据的替代程序。**若问题是没有可成立的诉因/抗辩、明显无理或滥用程序，才另按strike-out的相应ground分析。 <small style="opacity: 0.55">〔LG4V L394 "example: if D is convicted of the criminal offence of"〕〔LG4V L628 "in other words, “the legal basis of the claim is"〕</small>
 
 2024-01 起草卷讲评把这一分界说成失分点（往届仅参考）：Further and Better Particulars 要的是诉答里缺失的 material facts，不是证明案件的证据；答案若在索取证据，不得分。口头协议应请求何时、何地、如何订立；讲者指向 O.18 r.12 对口头谈话 particulars 的要求。边缘事项即使是事实，也要能说明为公正处理或节省费用所必要。抗辩只逐段回应、不写积极案情，讲者称该 Defence 不能通过；违约用 deny，损失用 not admit；已有 counterclaim 仍须另行 plead set-off。紧接 set-off 提醒的 “totally irrelevant” 一句转写含混，不采用为通则。2023-07 起草评分表同样把协议是口头还是书面、违约如何发生列为可请求的 particulars（往届仅参考）。 <small style="opacity: 0.55">〔PAN24D L199 "asking for material facts which are missing" ·往届仅参考〕〔PAN24D L202 "not to ask for evidence to prove your case" ·往届仅参考〕〔PAN24D L232 "pleading an oral agreement, you should plead particulars" ·往届仅参考〕〔PAN24D L235 "when, where, how it was made" ·往届仅参考〕〔PAN24D L295 "particulars of oral conversation" ·往届仅参考〕〔PAN24D L211 "necessary for disposing fairly of the course of matter or saving costs" ·往届仅参考〕〔PAN24D L415 "there is no positive defense. You will fail the defense" ·往届仅参考〕〔PAN24D L430 "don't admit the loss and damage" ·往届仅参考〕〔PAN24D L436 "Remember to plead the defense of set off" ·往届仅参考〕〔📄OLD-23DM p.3 "whether it was oral or written" ·往届仅参考〕〔📄OLD-23DM p.3 "particulars of breach" ·往届仅参考〕</small>
 
@@ -1086,36 +1130,38 @@ O16可减少多重诉讼和相反裁断，但不让D无根据牵连他人。费�
 
 剔除属严厉、谨慎、plain and obvious的手段；法律问题高度依赖尚待查明的事实，不宜凭看似薄弱就立即剔除。讲义另要求申请人至少在聆讯前五个clear working days向对方说明大体理由。 <small style="opacity: 0.55">〔LG4V L630 "no striking out where the legal viability of the cause"〕〔LG4V L654 "the general principle: the Court’s power to strike out is"〕</small>
 
-> **不做后果点题**：F&BP 未先函件催告可被拒、命令不遵从的递进制裁、（a）ground 附誓章即程序违法、未早 5 个整工作日通知理由的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 9–10、14–15。
+> **不做后果点题**：F&BP 未先函件催告可被拒、命令不遵从的递进制裁、（a）ground 附誓章即程序违法、未早 5 个整工作日通知理由的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 9–10、14–15。
 
-### 7.2 修订：不是发现错误就直接改Word
+### 0G.2 修订：不是发现错误就直接改Word
 
-先确定是否可以无许可修订、已过哪个程序节点、是否已用过相应机会、是否各方同意；不能只看案件还未审讯就假定自由修改。无许可修订后的对方亦有申请disallow的路径，讲义记收到修订诉状后14日；费用通常由修订者承担，但法庭可另作命令。 <small style="opacity: 0.55">〔LG4V L514 "PART H: Amendment of Pleadings"〕</small>
+**先确定是否可以无许可修订、已过哪个程序节点、是否已用过相应机会、是否各方同意；不能只看案件还未审讯就假定自由修改。**无许可修订后的对方亦有申请disallow的路径，讲义记收到修订诉状后14日；费用通常由修订者承担，但法庭可另作命令。 <small style="opacity: 0.55">〔LG4V L514 "PART H: Amendment of Pleadings"〕</small>
 
 需许可时，用summons、draft amended pleading及需要的affidavit说明：修改什么、为何现在提出、是否改变案件、对方如何回应、对既定审期的影响。法院希望真正争议得到处理，但现代case management下拖延导致的系统及对方损害不一定可以用讼费弥补。 <small style="opacity: 0.55">〔LG4V L550 "“as may be just” i.e. the Court has discretion and"〕</small>
 
 时效后修订更要分清：更正真正误称且身份无合理疑问、改变诉讼身份、加入或替代源于相同/实质相同事实的新诉因，各有条件。它们不是“同一案件就一律可以追溯”的规则。 <small style="opacity: 0.55">〔LG4V L586 "Applicant to Amend After Expiry of Limitation Period"〕</small>
 
-复习练习 Set 2 有三问落在本卡，文件没有官方答案（往届仅参考）。失实陈述未写何时、何地、如何作出，按本届规则先发函请求 particulars，不把题目里的例子写成新清单。Defence 否认失实陈述并依赖招股书时，是否必须 Reply，仍看有没有新的积极案情；没有则不必送达 Reply。加入 deceit：Defence 尚未送达、诉答未完结时，可在 close of pleadings 之前无许可修改一次；时效已过则另走时效后修改的条件。Set 2 里的 Small Island 时限问与 [10.1 历年真题标准考核点深度拆解](#101-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 的 2023 Jul Q4 是同一题，不另算日期。 <small style="opacity: 0.55">〔PQ2 L74 "does not set out the details of the alleged misrepresentation" ·往届仅参考〕〔PQ2 L76 "Does Richard Wong need to file a Reply" ·往届仅参考〕〔PQ2 L78 "the limitation period for the deceit claim has expired" ·往届仅参考〕〔LG4V L402 "further and better particulars"〕〔LG4V L512 "there is no need to serve a reply"〕〔LG4V L528 "before the close of pleadings"〕〔LG4V L586 "Applicant to Amend After Expiry of Limitation Period"〕</small>
+复习练习 Set 2 有三问落在本卡，文件没有官方答案（往届仅参考）。失实陈述未写何时、何地、如何作出，按本届规则先发函请求 particulars，不把题目里的例子写成新清单。Defence 否认失实陈述并依赖招股书时，是否必须 Reply，仍看有没有新的积极案情；没有则不必送达 Reply。加入 deceit：Defence 尚未送达、诉答未完结时，可在 close of pleadings 之前无许可修改一次；时效已过则另走时效后修改的条件。Set 2 里的 Small Island 时限问与 [0K.6 历年真题标准考核点深度拆解](#0k6-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 的 2023 Jul Q4 是同一题，不另算日期。 <small style="opacity: 0.55">〔PQ2 L74 "does not set out the details of the alleged misrepresentation" ·往届仅参考〕〔PQ2 L76 "Does Richard Wong need to file a Reply" ·往届仅参考〕〔PQ2 L78 "the limitation period for the deceit claim has expired" ·往届仅参考〕〔LG4V L402 "further and better particulars"〕〔LG4V L512 "there is no need to serve a reply"〕〔LG4V L528 "before the close of pleadings"〕〔LG4V L586 "Applicant to Amend After Expiry of Limitation Period"〕</small>
 
 **自拟例子**：公司名拼错但始终明确针对同一法人，与发现应起诉另一家公司不同；第二种不能只给申请标题写“clerical correction”。先核对主体、已诉事实及时效影响，再选正确申请。 <small style="opacity: 0.55">〔LG4V L592 "“correct the name of a party”"〕</small>
 
-> **不做后果点题**：无许可机会用毕／完结后擅自改、收到修改稿 14 日不回应、时效后硬加新诉因、前后不一致主张的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 11–13、16。
+> **不做后果点题**：无许可机会用毕／完结后擅自改、收到修改稿 14 日不回应、时效后硬加新诉因、前后不一致主张的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 11–13、16。
 
-### 7.3 可改、不该机械拒改及如何处理对方不清楚
+### 0G.3 可改、不该机械拒改及如何处理对方不清楚
+
+**修改权的边界由三条规则合成：自行修改的次数与截止节点、须许可修改的裁量原则、以及对方诉答不清楚时的处理次序。** 下表按问题对照规则、课堂技术与必要限制。
 
 | 问题 | 规则与课堂技术 | 必要限制 |
 | --- | --- | --- |
 | 自行改 | 一次、close前，送amended pleading；相关费用通常自己负担。 | 不是“只有首次可改”，close后仍有agreement／leave通道。 <small style="opacity: 0.55">〔R20 L43 "amend any pleading of his once at any time before"〕</small> |
-| 双方同意 | O20r12书面同意任何阶段可改，但加／删／换当事人不适用该免申请路。 | 法院文书与送达仍按实际程序；同意不救所有过期法定缺陷。 <small style="opacity: 0.55">〔R20 L113 "shall not have effect in relation to an amendment which consists"〕</small> |
-| 法院许可 | O20r5在程序各阶段有裁量；越近trial，新案及不能以费用弥补的损害越重。 | 讲师口语“很晚通常不准”不是绝对法条；要看fair disposal、成本及其他方实际机会。 <small style="opacity: 0.55">〔R20 L71 "at any stage of the proceedings allow the plaintiff"〕</small> |
-| 超过时效 | O20r5(2)门先核与诉讼同一基本事实、身份真误或capacity等列明条件及“just”。 | 不能只凭“诚实／just”四字跨时效加任意新诉因。 <small style="opacity: 0.55">〔R20 L79 "arises out of the same facts or substantially the same facts"〕</small> |
+| 双方同意 | O.20 r.12书面同意任何阶段可改，但加／删／换当事人不适用该免申请路。 | 法院文书与送达仍按实际程序；同意不救所有过期法定缺陷。 <small style="opacity: 0.55">〔R20 L113 "shall not have effect in relation to an amendment which consists"〕</small> |
+| 法院许可 | O.20 r.5在程序各阶段有裁量；越近trial，新案及不能以费用弥补的损害越重。 | 讲师口语“很晚通常不准”不是绝对法条；要看fair disposal、成本及其他方实际机会。 <small style="opacity: 0.55">〔R20 L71 "at any stage of the proceedings allow the plaintiff"〕</small> |
+| 超过时效 | O.20 r.5(2)门先核与诉讼同一基本事实、身份真误或capacity等列明条件及“just”。 | 不能只凭“诚实／just”四字跨时效加任意新诉因。 <small style="opacity: 0.55">〔R20 L79 "arises out of the same facts or substantially the same facts"〕</small> |
 | F&BP | 先具体letter问哪项material particular缺，遭拒且确为公正处理或省费所必要时再求命令。 | 不是一有证据争议就向对方索出所有证据；违令的strikingout等须法院酌命。 <small style="opacity: 0.55">〔CAP-C4 L2335 "you should first, by way of letter, request"〕</small> |
-| O18r19剔除 | 无合理诉因／抗辩、vexatious、embarrassment、abuse分开；plainandobvious及lastresort。 | r19(1)(a)只看pleading，不能用外部誓章偷补；其他理由按适用证据程序。 <small style="opacity: 0.55">〔CAP-C5 L235 "only in plain and obvious cases."〕</small> |
+| O.18 r.19剔除 | 无合理诉因／抗辩、vexatious、embarrassment、abuse分开；plainandobvious及lastresort。 | r19(1)(a)只看pleading，不能用外部誓章偷补；其他理由按适用证据程序。 <small style="opacity: 0.55">〔CAP-C5 L235 "only in plain and obvious cases."〕</small> |
 
-### 7.4 进一步及更详细详情（F&BP - O.18 r.12）
+### 0G.4 进一步及更详细详情（F&BP - O.18 r.12）
 
-F&BP 的制度目的只有一个：让对方把诉答里已经主张、但没说清的内容说清楚，让你知道该怎么应答。**和 discovery 怎么分？** F&BP 问「你的诉答到底在主张什么事实」，discovery（CO08）要「证明这些事实的文件」——用 F&BP 向对方索取证据是程序误用，法庭不会支持。**为什么必须先发函再申请？** 跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping*）；下图从函件、传票到制裁的递进路径，每一步的规则与判例都在下面的速查表里。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"；LG4V L412 "the court may refuse such an application if there was no prior request by letter"〕</small>
+**F&BP 的制度目的只有一个：让对方把诉答里已经主张、但没说清的内容说清楚，让你知道该怎么应答。****和 discovery 怎么分？** F&BP 问「你的诉答到底在主张什么事实」，discovery（CO08）要「证明这些事实的文件」——用 F&BP 向对方索取证据是程序误用，法庭不会支持。**为什么必须先发函再申请？** 跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping*）；下图从函件、传票到制裁的递进路径，每一步的规则与判例都在下面的速查表里。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"；LG4V L412 "the court may refuse such an application if there was no prior request by letter"〕</small>
 
 ```mermaid
 flowchart TD
@@ -1142,11 +1188,11 @@ flowchart TD
 | --- | --- | --- | --- |
 | **必须附细节事项** | O.18 r.12(1) | 欺诈、蓄意、违反信托、不当影响、特殊损害赔偿、违约/过失细节**必须在诉状中载明**。 | <br><br>。 <small style="opacity: 0.55">〔LG4V L340 "[E]very pleading must contain the necessary particulars of any claim, defence or other matter pleaded"；LG4V L346 "when relying on an allegation of misrepresentation, fraud, breach of trust, wilful default or undue influence"〕〔LG4V L356 "when claiming for damages including mitigation and the amount of damages"；LG4V L358 "when claiming for special, but not of general, damages"〕〔LG4V L364–L370 "common situations where details should be given … breach of contract … negligence … loss and damage … agreements"〕</small> |
 | **细节过长须另附清单** | O.18 r.12(2) | 债务、费用或损失细节超过 **3 folios（216 字）** 时，**必须以独立附件（Separate Document）形式送达**并在正文中注明。 | <small style="opacity: 0.55">〔LG4V L374 "particulars of debts, expenses or damages … must be set out in a separate document referred to in the pleading"；LG4V L376 "“3 folios” = 216 words, counting any figure such as a price or a date as a single word"〕</small> |
-| **信函前置程序（酌情后果）** | O.18 r.12(6)<br>*Law Wing Ping v Prudential Insurance Co Ltd* [2018] HKCU 242, [2018] HKCFI 113（para 42–44） | 讲义原文：「the court **may refuse** such an application if there was no prior request by letter」——即**未经先行函件催告即径发传票者，法庭可（酌情）拒绝该申请**，非一律驳回。⚠️ 原卡写作「法院将直接驳回申请或判处申请人承担讼费」已订正；讼费后果一节库内无出处（L402 仅言应先以函件请求、L412 仅言法庭可拒绝申请），未予保留。 | <br>。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"〕〔LG4V L412 "the court may refuse such an application if there was no prior request by letter"；LG4V L412 "Law Wing Ping v Prudential Insurance Co Ltd [2018] HKCU 242"〕</small> |
+| **信函前置程序（酌情后果）** | O.18 r.12(6)<br>*Law Wing Ping v Prudential Insurance Co Ltd* [2018] HKCU 242, [2018] HKCFI 113（para 42–44） | 讲义原文：「the court **may refuse** such an application if there was no prior request by letter」——即**未经先行函件催告即径发传票者，法庭可（酌情）拒绝该申请**，非一律驳回。 | <br>。 <small style="opacity: 0.55">〔LG4V L402 "you should first by way of letter request the other side to provide you further and better particulars"〕〔LG4V L412 "the court may refuse such an application if there was no prior request by letter"；LG4V L412 "Law Wing Ping v Prudential Insurance Co Ltd [2018] HKCU 242"〕</small> |
 | **法庭裁决标准** | O.18 r.12(3B)<br>*Well Joint Trading* | 申请人不仅要证明请求项具有**相关性（Relevant）**，更必须证明对**公正解决案件或节省讼费具有“必要性”（Necessary）**。 | <br>。 <small style="opacity: 0.55">〔LG4V L406 "the order is necessary either for disposing fairly of the cause or matter or for saving costs"；LG4V L408 "party seeking has to show the particulars are not only relevant but that the order is necessary"〕〔LG4V L408 "Well Joint Trading Ltd v Chiu Chung Chiu [2012] HKCU 1422"；LG4V L410 "a decision of this nature ‘is an exercise of judicial discretion’"〕</small> |
 | **时机限制** | O.18 r.12(5) | 被告在送达 Defence 之前原则上不得申请 F&BP，**除非 SOC 瑕疵严重至被告根本无法撰写抗辩书**。 | <small style="opacity: 0.55">〔LG4V L698 "further and better particulars will not normally be made prior to service of the defence … necessary or desirable to enable the defendant to plead"〕</small> |
 
-> **不做后果点题**：未先函件催告即发传票可被酌情拒绝、命令不遵从的递进制裁（unless→禁证→剔除）归并 [3.6 总表](#91-环节不做后果链依据总表) 行 9–10。
+> **不做后果点题**：未先函件催告即发传票可被酌情拒绝、命令不遵从的递进制裁（unless→禁证→剔除）归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 9–10。
 
 <!-- BEGIN:answer-block C5 -->
 **答题块 C5｜详情与剔除**（本卡 7.4 进一步及更详细详情；考试时在 EX01-K 同号子题下抄写）
@@ -1204,9 +1250,9 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 **连带考点**：C7 剔除与滥用（对方诉状含糊或不成立）
 <!-- END:answer-block C5 -->
 
-### 7.5 诉答修改（O.20）与剔除诉答（O.18 r.19）终极博弈
+### 0G.5 诉答修改（O.20）与剔除诉答（O.18 r.19）终极博弈
 
-这一节把两条线放进同一张图对照：**修改（O.20）**解决「我方文书有错或有新事实要补」，**剔除（O.18 r.19）**解决「对方文书立不住」。**分界线在哪？** 动自己的文书走左边——先看是否还在无许可窗口（close 前一次）、时效过没过；动对方文书走右边——选对四类 ground，且 (a) 类严禁附誓章证据。**两边共同的时间敌人：**修改越晚，对方越难准备、既定审期可能被取消（*Subba Alvin*）；剔除则受 plain and obvious 严苛测试约束，不是「觉得对方理亏」就能动。 <small style="opacity: 0.55">〔LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"；LG4V L562 "Subba Alvin v Houng Kee (Asia) Ltd [2012] 4 HKLRD 640"〕</small>
+**这一节把两条线放进同一张图对照：**修改（O.20）**解决「我方文书有错或有新事实要补」，**剔除（O.18 r.19）**解决「对方文书立不住」。****分界线在哪？** 动自己的文书走左边——先看是否还在无许可窗口（close 前一次）、时效过没过；动对方文书走右边——选对四类 ground，且 (a) 类严禁附誓章证据。**两边共同的时间敌人：**修改越晚，对方越难准备、既定审期可能被取消（*Subba Alvin*）；剔除则受 plain and obvious 严苛测试约束，不是「觉得对方理亏」就能动。 <small style="opacity: 0.55">〔LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"；LG4V L562 "Subba Alvin v Houng Kee (Asia) Ltd [2012] 4 HKLRD 640"〕</small>
 
 ```mermaid
 flowchart TD
@@ -1249,7 +1295,7 @@ flowchart TD
 
 ---
 
-> **[7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈) 不做后果点题**：无许可机会用毕／完结后擅自改、收到修改稿 14 日不回应、时效后硬改、（a）ground 附誓章、未早 5 个整工作日通知理由的代价归并 [3.6 总表](#91-环节不做后果链依据总表) 行 11–15。
+> **[0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈) 不做后果点题**：无许可机会用毕／完结后擅自改、收到修改稿 14 日不回应、时效后硬改、（a）ground 附誓章、未早 5 个整工作日通知理由的代价归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 11–15。
 
 
 
@@ -1274,6 +1320,10 @@ flowchart TD
  - 是 → 要说明与原有事实重叠（抄 C6-2、C6-3）；整段答案见下方范文「另加已过时效诉因」
  - 更改身份（抄 C6-6）或更正当事人名称（抄 C6-8）另有条件
 - 讼费和手续：提出承担修改引起的讼费，送达标明修改的版本，并附真实性陈述（抄 C6-4）；通常的讼费命令见 C6-10
+
+**程序步骤框架**（「怎样修改诉状加入新内容」题按步编号写）
+
+> (1) Check whether pleadings have closed: if not closed and this is the first amendment, amend and serve without leave. (2) If closed, apply by summons for leave, exhibiting the draft amended pleading and evidence explaining the delay ([时间解释]). (3) The court generally allows amendments so that the real controversy is tried, unless the prejudice cannot be compensated in costs or directions — e.g. requiring the opponent to prepare afresh or vacating the trial date. (4) The amendment must not be inconsistent with the earlier pleading: a new or different fact may be pleaded in the alternative, but a contradictory one may not. (5) If the new cause of action is time-barred, show that it arises out of substantially the same facts as those already pleaded. (6) Offer to pay the costs occasioned by the amendment, serve the amended version showing the alterations, and include a fresh statement of truth. (7) Then re-make any dependent application on the amended pleading — e.g. a summary judgment summons must be based on the amended statement of claim, since an affidavit cannot cure an omission in the pleading itself.
 
 **题面信号**：加诉欺诈、改当事人、临近审讯才发现新版本。
 
@@ -1357,10 +1407,6 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 **后果句**
 - C7-R1　Seek striking out under O.18 r.19(1)(a) only if the case fails even taking the pleaded facts at their highest. <small style="opacity: 0.55">〔O18 L237–L250 "Striking out pleadings and indorsements (O. 18, r. 19)"〕</small>
 
-**期限句**
-- C7-T1　Unless the Court gives leave to the contrary or a statement of claim is indorsed on the writ , the plaintiff must serve a statement of claim on the defendant or, if there are two or more defendants, on each defendant, and must do so either when the writ is served on that defendant or at any time after service of the writ but before the expiration of 14 days after that defendant gives notice of int <small style="opacity: 0.55">〔R18 L16 "Unless the Court gives leave to the contrary or a statement"〕</small>　Master 期限表「SoC」行（期限表；算日按 Master「算日方法」八步）
-- C7-T2　the period for service of his defence or amended defence, as the case may be, shall be either the period fixed by or under these rules for service of his defence or a period of 14 days after the amended statement of claim is served on him, whichever expires later. <small style="opacity: 0.55">〔R20 L48 "the period for service of his defence or amended defence, as"〕</small>　Master 期限表「Amendment」行（期限表；算日按 Master「算日方法」八步）
-
 **常见错误**
 - 有可信事实争议须审讯。
 - 可补救时要求限期修订。
@@ -1415,6 +1461,14 @@ Seek particulars or a properly limited amendment. The court should not decide th
 - 其他认收修改先求许可。
 - 入判后走 D3。<small style="opacity: 0.55">〔CO04 L1118–L1161 "跳过函件催告径行传票申请，法庭可以拒绝（*Law Wing Ping"〕</small>
 
+**需索资料**（「令状／认收写错怎么改＋还需什么资料」题逐项写，每项给两种结果）
+
+- [令状是否已送达]：未送达 → 一次修订即可；已送达 → 修订后的令状须再送达每名被告（抄 C8-2）。
+- [要改的是地址、当事人还是身份]：地址等小错 → 一次免费修订（抄 C8-1）；替换当事人或更改身份 → 另一程序（抄 C8-3）。
+- [一次免费修订是否已用掉]：未用 → 无须许可；已用 → 须申请许可。
+- [要改的是否认收意向]：错误认收 → 依 r.2 重新提交（抄 C8-4）；由不抗辩转抗辩 → 须在判决前且须许可（抄 C8-5）。
+- [判决是否已取得]：已取得 → 修改认收本身不能除去判决，须另走撤销程序；未取得 → 仍可按上路径改。
+
 **范文**
 
 **【只改地址】**
@@ -1440,30 +1494,33 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 **连带考点**：C6 修改与过时效（己方诉状要改、改地址与加诉因）；D3 撤销缺席判决（子题内引用）；F8 专家与第二意见（2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3）
 <!-- END:answer-block C8 -->
 
-### 8. 质量核查、常见错误与快速检查
-### 8.1 完稿质量与失败补救
+### 0G.6 质量核查、常见错误与快速检查
 
-把稿件从头到尾做三次不同阅读：第一次只查诉因要件和事实；第二次只查回应、请求及前后矛盾；第三次查名称、日期、金额、编号和Statement of Truth。公司签署还要核对适当高级人员与授权，不能让格式正确掩盖事实未经确认。 <small style="opacity: 0.55">〔LG4V L230 "if the party is a corporation, signed by a person"〕〔LG4V L260 "Every pleading must contain only a statement in a summary"〕〔CL10 L131 "The main functions of a Defence are to respond to"〕</small>
+**本节汇总完稿后的核查与补救：0G.7 讲三次阅读法与失败补救，0G.9、0G.10 逐项核对常见错误，0G.12 是考前速查页。**
+
+### 0G.7 完稿质量与失败补救
+
+**把稿件从头到尾做三次不同阅读：第一次只查诉因要件和事实；第二次只查回应、请求及前后矛盾；第三次查名称、日期、金额、编号和Statement of Truth。**公司签署还要核对适当高级人员与授权，不能让格式正确掩盖事实未经确认。 <small style="opacity: 0.55">〔LG4V L230 "if the party is a corporation, signed by a person"〕〔LG4V L260 "Every pleading must contain only a statement in a summary"〕〔CL10 L131 "The main functions of a Defence are to respond to"〕</small>
 
 如客户后来补充改变核心事实，应更新分析并考虑正式修订，不在另一份证人陈述里暗改诉讼立场。合法alternative pleading与对已知亲历事实任意给出互不相容版本不同；讲义特以签没签合同的矛盾说明此点。 <small style="opacity: 0.55">〔LG4V L432 "No: matters pleaded cannot be inconsistent with what had been"〕</small>
 
 **材料边界**：LG10在本届Moodle发布，正文保留较早教学年份及示例日期；据本届发布使用其程序内容，但示例不是当前SG客户事实。LG4、LG5书面材料和字幕相互配合，课堂可直接使用的本届答案仍在各SG入口。
 
-> **不做后果点题**：SoT 未签／签错人／漏核修改稿的代价（命令补正→剔除→藐视）归并 [3.6 总表](#91-环节不做后果链依据总表) 行 17。
+> **不做后果点题**：SoT 未签／签错人／漏核修改稿的代价（命令补正→剔除→藐视）归并 [0J.1 总表](#0j1-环节不做后果链依据总表) 行 17。
 
-### 8.2 Drafting Guide与字幕误识别
+### 0G.8 Drafting Guide与字幕误识别
 
-LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%、Contents40%、Overall30%。检查顺序为①所有要件可持续；②每项重要事实与必要particulars；③结构与格式／SoT；④数字与定义不自相矛盾；⑤再读语言是否简明中性。最终题面及评分条件仍以本届官方要求为准，别把旧示范当唯一可接受模板。 <small style="opacity: 0.55">〔CAP-C5 L1768 "mark your homework according to this drafting guide"〕〔CAP-C5 L1810 "Make sure it's consistent."〕</small>
+**LG5明确作业和drafting paper以Pleadings Drafting Guide核：Presentation 30%、Contents 40%、Overall 30%。**检查顺序为①所有要件可持续；②每项重要事实与必要particulars；③结构与格式／SoT；④数字与定义不自相矛盾；⑤再读语言是否简明中性。最终题面及评分条件仍以本届官方要求为准，别把旧示范当唯一可接受模板。 <small style="opacity: 0.55">〔CAP-C5 L1768 "mark your homework according to this drafting guide"〕〔CAP-C5 L1810 "Make sure it's consistent."〕</small>
 
 **明确的字幕错误**：LG5多次把需法院评定的金额转成“liquidated damages”，本届书面大纲L264、L356、L368明确写**unliquidated damages**。固定债额是liquidated demand；需评定的损失是unliquidated damages。跟书面讲义及示范净稿，不复制ASR漏掉的“un”。 <small style="opacity: 0.55">〔LG5V L356 "Should distinguish between liquidated claims and unliquidated damages."〕</small>
 
 课堂示范两案里出现的公司／金额／日期与SG03、SG04、SG05题面不同，只取起草方法。若题面不给具体修理完毕日或利润数额，用方括号明确向客户索取哪一信息与会影响哪个段落，不填一个看似真实的模拟数。 <small style="opacity: 0.55">〔CAP-C5 L3130 "ask for further instructions from client"〕</small>
 
-**做错的后果**：缺少 material fact，诉因可能被剔除；只写证据，对方不知道须回应哪些事实；算错期限，可能被入缺席判决或须另行申请延期；迟延修订而未附条件，对方无法充分答复，审讯期可能因此失去；把ASR“liquidated”照抄→求偿种类及relief错误。分别回§12.1、CO06、CO11的救济卡，不能用一条笼统“技术缺陷无大碍”解决。
+**做错的后果**：缺少 material fact，诉因可能被剔除；只写证据，对方不知道须回应哪些事实；算错期限，可能被入缺席判决或须另行申请延期；迟延修订而未附条件，对方无法充分答复，审讯期可能因此失去；把ASR“liquidated”照抄→求偿种类及relief错误。求偿种类与救济的错误应分别回 CO06、CO11 相关卡片核查，不能用一条笼统的「技术缺陷无大碍」解决。
 
-### 8.3 起草与回应的逐项核对表
+### 0G.9 起草与回应的逐项核对表
 
-> 本表自原规范结构并入，与 [2.2 诉答各阶段与法定期限](#22-诉答各阶段与法定期限pleadings-timeline--milestones) 诉答阶段流转、[2.3 诉答必须遵守的四项规则](#23-诉答必须遵守的四项规则) 四项规则互补：流程图看程序推进，四项规则看诉答要求，本表看起草与回应时逐项核对的动作。**核查目的**：将讲义规则转化为实务可操作检查步骤；法定条件见 [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文) 各操作要点，本表记录信息输入、准入要件及未通过时的补救动作。
+**本表与 [0C.2 诉答各阶段与法定期限](#0c2-诉答各阶段与法定期限pleadings-timeline--milestones) 诉答阶段流转、[0C.3 诉答必须遵守的四项规则](#0c3-诉答必须遵守的四项规则) 四项规则互补：流程图看程序推进，四项规则看诉答要求，本表看起草与回应时逐项核对的动作。** 核查目的：将讲义规则转化为实务可操作检查步骤；法定条件见 [0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文) 各操作要点，本表记录信息输入、准入要件及未通过时的补救动作。
 
 | 核对对象 | 要核对的问题 | 不符合时怎么办 |
 | --- | --- | --- |
@@ -1472,15 +1529,17 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 | 当事人网络 | 请求针对 P 还是其他人 | 不要把 set-off 与第三方追偿互换 |
 | 修订状态 | 新旧文件和回复是否对应 | 更新证据清单和对方应答，而非仅改标题 |
 
-### 8.4 常见错误及其后果（Common Traps）
-依据历年考评报告（Examiner's Mark Sheets）与实务司法判例，总结下列诉答文书极易失分的重大陷阱：
+### 0G.10 常见错误及其后果（Common Traps）
+**历年考评报告与实务判例指向同一批高频失分陷阱，考前应逐项自查。** 以下按陷阱类型列出错误形态、后果与依据。
 
-### 8.5 深度剖析清单
+### 0G.11 深度剖析清单
+
+**下列清单按真题扣分点逐项剖析典型错误的事实、错误形态与正确做法。**
 
 1. **【修改主张与既有诉答「不一致」被拒（2024 Jan Q5b 官方点名扣分区）】** ⚠️ `MATRIX` 此处写作「互相矛盾」，与本届讲义 L434「不一致即新事实或不同事实，无须互斥」不符；本卡以本届讲义为答案，矩阵卡本身的同步改写不在本卡改造范围内： <small style="opacity: 0.55">〔MATRIX L109 "新论点与现有抗辩在事实上互相矛盾（如车速前后不一致）时不得修改"；📄OLD-24JM p.4 "Cannot amend Defence [1]" ·往届仅参考〕〔D-MATRIXINC〕</small>
  - **考题实际事实**（2024 JAN 试卷 Q5·往届仅参考）：被告 Chang 在 Defence 中主张其驾车时**正遵守 50 km/h 车速上限**，且行人 Wang 冲出路旁过于突然、任何合理驾驶者均无法回避；其后 Chang 在网上发现一段讨论该区意外的视频，主张**该路段因路面设计车辆不可能超过 30 km/h**、且任何车辆都无法避开冲出之行人，遂问可否把该论点加入 Defence 并披露该视频。 <small style="opacity: 0.55">〔📄OLD-24J p.7 "even though Chang was driving at the speed limit of 50 km/h … no reasonable driver could have avoided the accident" ·往届仅参考；📄OLD-24J p.7 "cars could not have driven more than 30 km/h on the road because of the road layout" ·往届仅参考；📄OLD-24J p.7 "Chang now asks you whether she can also include this argument in the Defence … and disclose the video as part of the evidence" ·往届仅参考〕</small>
  - ❌ **致命错误**：以为只要付讼费就能随意修改。讼费补偿只是「无不公」检验的一环，修改仍须过「不损害对方」这一关。 <small style="opacity: 0.55">〔LG4V L558 "there is no injustice to the other party if he can be compensated by appropriate orders as to costs"；LG4V L556 "the Court should generally allow the amendment unless it will prejudice the other party"〕</small>
- - ✅ **结论与检验标准**：往届 mark sheet Q5(b) 给分点为「Cannot amend Defence；O.18 r.12A；The new argument is factually inconsistent with existing plea in the Defence, as the speed was different」——**不得修改**这一结论不变，但**检验标准须按本届讲义订正**：O.18 r.10(1) 禁止提出与先前诉答不一致之主张，而按 *Goldon Investment Ltd v NPH International Holdings Ltd* HCA 5457/1999（Ma J; 07.06.2002）**「inconsistent」即 new or different（新的事实或不同的事实），无须达到互相排斥（no need to be mutually exclusive）**。故「50 km/h」与「不可能超过 30 km/h」虽非逻辑互斥，只须属**不同事实**即已构成不一致。 <small style="opacity: 0.55">〔📄OLD-24JM p.4 "Cannot amend Defence [1] … The new argument is factually inconsistent with existing plea in the … Defence, as the speed was different" ·往届仅参考；📄OLD-24JM p.4 "O.18 r.12A [1]" ·往届仅参考〕〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"〕〔LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"；LG4V L434 "Goldon Investment Ltd v NPH International Holdings Ltd HCA 5457/1999 (Ma J; 07.06.2002)"〕</small>
+ - **检验标准以本届讲义为准：「不一致」指新事实或不同的事实，无须互相排斥。** 往届 mark sheet Q5(b) 给分点为「Cannot amend Defence；O.18 r.12A；The new argument is factually inconsistent with existing plea in the Defence, as the speed was different」——结论仍是**不得修改**，理由是 O.18 r.10(1) 禁止提出与先前诉答不一致之主张，而按 *Goldon Investment Ltd v NPH International Holdings Ltd* HCA 5457/1999（Ma J; 07.06.2002）**「inconsistent」即 new or different（新的事实或不同的事实），无须达到互相排斥（no need to be mutually exclusive）**。故「50 km/h」与「不可能超过 30 km/h」虽非逻辑互斥，只须属**不同事实**即已构成不一致。 <small style="opacity: 0.55">〔📄OLD-24JM p.4 "Cannot amend Defence [1] … The new argument is factually inconsistent with existing plea in the … Defence, as the speed was different" ·往届仅参考；📄OLD-24JM p.4 "O.18 r.12A [1]" ·往届仅参考〕〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"〕〔LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"；LG4V L434 "Goldon Investment Ltd v NPH International Holdings Ltd HCA 5457/1999 (Ma J; 07.06.2002)"〕</small>
  - 出路：① 有合理依据且以**替代方式（in the alternative）**陈述时，O.18 r.12A／r.10(2) 容许不一致主张；② 否则须依 **O.20 申请许可修改先前诉答**（r.10(2)）。往届 mark sheet 备注：亦就有「申请许可呈交关于车速之专家证据」给分。 <small style="opacity: 0.55">〔LG4V L438 "reasonable grounds for so doing and the allegations are made in the alternative"；LG4V L454 "apply for “leave to amend previous pleading” under O.20"〕〔📄OLD-24JM p.4 "Marks are also given suggesting that leave should be applied to adduce expert evidence on speed" ·往届仅参考〕</small>
  - 视频部分（往届 mark sheet Q5(b)）：**无须披露**——不满足 *Peruvian Guano* 测试，因与**诉答所显示之争点**不具相关性。 <small style="opacity: 0.55">〔LG8V L20 "discover documents relevant to the disputes as revealed from the pleadings"；📄OLD-24JM p.4 "Not necessary to disclose video [1]" ·往届仅参考；📄OLD-24JM p.4 "Does not satisfy the Peruvian Guano test as not relevant to the … dispute as revealed by the pleadings" ·往届仅参考〕</small>
 2. **【Reply 滥用与诉答完结时点误判（2024 Jan Q5a 官方点名扣分区）】**： <small style="opacity: 0.55">〔MATRIX L107 "常见错误是认为不同意 Defence 就必须提交 Reply"；📄OLD-24J p.7 "Did Wang need to file a Reply?" ·往届仅参考〕</small>
@@ -1493,7 +1552,9 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 4. **【O.18 r.19(1)(a) 剔除申请不得提交誓章证据的规则】**： <small style="opacity: 0.55">〔LG4V L664 "issue an Inter-partes Summons without an affidavit"〕</small>
  - 依据 O.18 r.19(2)，以“无合理诉讼因由”（No reasonable cause of action）为由申请剔除时，**绝对禁止向法庭递交任何誓章证据**！法官只能阅读诉答文书本身。若律师随传票附上厚厚的证人誓章，将直接导致申请因程序违法被法庭斥责。 <small style="opacity: 0.55">〔LG4V L664 "no evidence admissible to show why the action discloses no reasonable cause of action or defence"；LG4V L664 "judged by reference to the pleadings alone"；LG4V L626 "it “discloses no reasonable cause of action or defence” (O.18 r.19(1)(a))"〕</small>
 
-### 8.6 一页极速记忆与速查公式（One-Page Exam Cheat Sheet）
+### 0G.12 一页极速记忆与速查公式（One-Page Exam Cheat Sheet）
+
+**本页是考前速查，把各环节的核心规则、期限与后果压缩为记忆公式。**
 
 ```text
 ====================================================================================================
@@ -1511,7 +1572,7 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 【起草时必须遵守的四项规则】
  1. 事实非证据 : 只写 Material Facts，绝不写 Evidence 与 Legal Arguments（O.18 r.7(1)）。
  2. 强制特辩项 : 欺诈、时效、非法性、抵销、未尽减损义务必须白纸黑字写明（O.18 r.8）。
- 3. 重要事实未traverse有推定自认风险（O.18r.13(1)、(3)），须核r.13(6)；**损害赔偿额不是依据已废除r.13(4)自动否认**。〔CL10R L102 "Subject to paragraph (6)"〕〔CL10R L108 "(4) (Repealed)"〕
+ 3. 重要事实未traverse有推定自认风险（O.18 r.13(1)、(3)），须核r.13(6)；**损害赔偿额不是依据已废除r.13(4)自动否认**。〔CL10R L102 "Subject to paragraph (6)"〕〔CL10R L108 "(4) (Repealed)"〕
  4. 真实陈述书 : 诉状、修改稿、F&BP 必须签署 Statement of Truth（O.41A，违者藐视法庭）。
 
 【动态攻防三绝招】
@@ -1519,7 +1580,6 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
  • 诉答修改 : 完结前自行改 1 次（O.20 r.3）；时效后仅限三例外（改名/改身份/相同事实新诉由）。
  • 剔除诉答 : Plain & Obvious 测试；【致命考点】r.19(1)(a) 无诉因严禁呈交誓章证据！
 
-【2026-09-28 订正补记（见 §12.4 修订日志）】
  • 不一致检验 : O.18 r.10(1) 禁止提出与先前诉答不一致之主张；「不一致」指新事实或不同事实，无须互斥（Goldon, LG4 L434）。
  • F&BP 前置 : 未先行函件催告者，法庭 may refuse（酌情拒绝），非一律驳回（LG4 L412）。
  • 休庭出处 : O.3 r.3 与 HCO s.31(1) 之依据在 LG3 L225–231，不在 LG4；区院无暑期休庭（L229）。
@@ -1529,7 +1589,9 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 > **Exam / Drafting Formulation:** "The impugned pleading discloses no reasonable cause of action and should be struck out under O.18 r.19(1)(a)."
 
-### 12.8 起草质量检查：presentation／content／overall
+### 0G.13 起草质量检查：presentation／content／overall
+
+**完稿质量按 presentation、content、overall 三个维度检查，各有具体检查点与常见扣分风险。** 对照如下表。
 
 | 维度 | 具体检查 | 常见扣分风险 |
 | --- | --- | --- |
@@ -1539,7 +1601,7 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
 
-**所处阶段**： 规则都清楚了（[0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界)–[0G F&BP、amendment 与 str](#0g-fbpamendment-与-strike-out)），现在要把全部动作排成一张按日期倒推的操作单：哪天必须交什么、交之前备齐哪些文件。**本节内容**： 把每份文书（writ／SOC／Defence／Reply／TPN）的期限从目标日倒排成日历动作，并列出每一步的文书包；每一步的法律条件回到 [0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界)–[0G F&BP、amendment 与 str](#0g-fbpamendment-与-strike-out) 对应小节，做错的后果在 [0J 程序失误及其后果](#0j-程序失误及其后果) 总表。**易混淆的程序**： 这里只是操作排程，不新增规则；期限的法定依据见 [2.6 诉答生命周期、时限表与诉答完结](#26-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31) 速查表，法院命令优先于普通规则。
+**所处阶段**： 规则都清楚了（[0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界)–[0G F&BP、amendment 与 str](#0g-fbpamendment-与-strike-out)），现在要把全部动作排成一张按日期倒推的操作单：哪天必须交什么、交之前备齐哪些文件。**本节内容**： 把每份文书（writ／SOC／Defence／Reply／TPN）的期限从目标日倒排成日历动作，并列出每一步的文书包；每一步的法律条件回到 [0B 诉答功能、material facts ](#0b-诉答功能material-facts-与证据边界)–[0G F&BP、amendment 与 str](#0g-fbpamendment-与-strike-out) 对应小节，做错的后果在 [0J 程序失误及其后果](#0j-程序失误及其后果) 总表。**易混淆的程序**： 这里只是操作排程，不新增规则；期限的法定依据见 [0C.6 诉答生命周期、时限表与诉答完结](#0c6-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31) 速查表，法院命令优先于普通规则。
 
 先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。先从目标日期倒排；确定日期后，按下表顺序办理。
 
@@ -1575,18 +1637,20 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 ## 0J. 程序失误及其后果
 
-**所处阶段**： 前面各节都在讲「该怎么做」，本节把另一面集中起来：不做、做错、做晚了会发生什么，对方和法院会怎么利用这个失误。**本节内容**： [9.1 环节×不做后果链×依据总表](#91-环节不做后果链依据总表) 总表逐行列出 20 多个失误点的自动后果、制裁暴露、举证负担与救济门槛，并指回对应章节；库内没有明文后果的项目如实标注「库内无明文」并登记文末 open 块，不臆造。**怎么用？** 起草或核对前按表逐行自查；表内行号就是正文的回点。
+**所处阶段**： 前面各节都在讲「该怎么做」，本节把另一面集中起来：不做、做错、做晚了会发生什么，对方和法院会怎么利用这个失误。**本节内容**： [0J.1 环节×不做后果链×依据总表](#0j1-环节不做后果链依据总表) 总表逐行列出 20 多个失误点的自动后果、制裁暴露、举证负担与救济门槛，并指回对应章节；库内没有明文后果的项目如实标注「库内无明文」并登记文末 open 块，不臆造。**怎么用？** 起草或核对前按表逐行自查；表内行号就是正文的回点。
 
-### 9.1 环节×不做后果链×依据总表
+### 0J.1 环节×不做后果链×依据总表
 
-> 对应主规范 §18.6：把"不做／逾期／做错会怎样"集中在一张总表，正文各环节以其行号回点（1.1→行 1–3；3.1→行 1–3、18–20；4.1→行 4–5；7.1→行 9–10、14–15；7.2→行 11–13、16；8.1→行 17；[2.6 诉答生命周期、时限表与诉答完结](#26-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)→行 7–8；[3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)→行 1–3、18–20；[4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立)→行 4–6、16；[7.4 进一步及更详细详情](#74-进一步及更详细详情fbp---o18-r12)→行 9–10；[7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈)→行 11–15；本卡地图流程图的出错环节同此）。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利程序；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽或补救。库内材料未写后果者如实标"库内无明文"并登记文末 open 块（O-P1–O-P3），不臆造。
+**本表集中登记各环节不做、逾期或做错的后果及依据，正文各环节以行号回点本表。**
+
+> 对应主规范 §18.6：把"不做／逾期／做错会怎样"集中在一张总表，正文各环节以其行号回点（0B.1→行 1–3；0D.1→行 1–3、18–20；0E.1→行 4–5；0G.1→行 9–10、14–15；0G.2→行 11–13、16；0G.7→行 17；[0C.6 诉答生命周期、时限表与诉答完结](#0c6-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)→行 7–8；[0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)→行 1–3、18–20；[0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)→行 4–6、16；[0G.4 进一步及更详细详情](#0g4-进一步及更详细详情fbp---o18-r12)→行 9–10；[0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈)→行 11–15；本卡地图流程图的出错环节同此）。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利程序；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽或补救。库内材料未写后果者如实标"库内无明文"并登记文末 open 块（O-P1–O-P3），不臆造。
 
 | # | 失误 | 后果及下一步 |
 | --- | --- | --- |
-| 1 | 起草 SoC：漏写诉因要件或 material facts：要件不齐的 SOC 已送达 | 【制裁暴露】O.14 简易判决拿不到——不完整 SOC 上不能取得简易判决，应撤回传票、改完再申请（*Wong Chow Hoi Sze Elsie* 路径，见 [8.4 常见错误及其后果](#84-常见错误及其后果common-traps) 清单 3）；同一缺口同时构成 O.18 r.19(1)(a) 剔除暴露面。【救济门槛】诉答完结前可依 O.20 r.3(1) 无许可自改一次。 <small style="opacity: 0.55">〔📄OLD-25JM p.4 "summary judgment cannot be obtained on an incomplete statement of claim" ·往届仅参考；LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"；LG4V L628 "the legal basis of the claim is unarguable or almost incontestably bad"〕</small> |
+| 1 | 起草 SoC：漏写诉因要件或 material facts：要件不齐的 SOC 已送达 | 【制裁暴露】O.14 简易判决拿不到——不完整 SOC 上不能取得简易判决，应撤回传票、改完再申请（*Wong Chow Hoi Sze Elsie* 路径，见 [0G.10 常见错误及其后果](#0g10-常见错误及其后果common-traps) 清单 3）；同一缺口同时构成 O.18 r.19(1)(a) 剔除暴露面。【救济门槛】诉答完结前可依 O.20 r.3(1) 无许可自改一次。 <small style="opacity: 0.55">〔📄OLD-25JM p.4 "summary judgment cannot be obtained on an incomplete statement of claim" ·往届仅参考；LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"；LG4V L628 "the legal basis of the claim is unarguable or almost incontestably bad"〕</small> |
 | 2 | 起草 SoC：把证据／法律论证写进正文：正文混入证据或论辩 | 【制裁暴露·评分面】本届 Pleadings Drafting Guide：Contents 40% 要求列齐支持要件的全部 material facts 并排除证据与无关事实；【规则面】违反 O.18 r.7(1)，可落入 r.19(1)(c)「妨碍、尴尬或延误公平审讯」的剔除评价面。 <small style="opacity: 0.55">〔WC5 L519–L522 "Contents (40%) Sets out all material facts supporting"；WC5 L530 "Excludes evidence and immaterial facts"；LG4V L268 "do NOT plead evidence that use to prove material facts"；LG4V L646 "it may “prejudice, embarrass or delay the fair trial of the action”"〕</small> |
 | 3 | 须具体主张事项未具体主张（欺诈／时效／非法性／抵销／定罪）：该事项在诉答中缺席 | 【自动后果】未 plead 的事实审讯时原则上不得举证（tie the hands）；拟依赖刑事定罪而不按 O.18 r.7A(1) plead 意图与相关争点，s.62 EO 的推定助力用不上。【举证负担】事后再补只能走修改，回到行 11–13 的许可与时效门槛。 <small style="opacity: 0.55">〔LG4V L180 "tie the hands of the parties as to the cases they are going to run at trial"；LG4V L320 "Matters to be pleaded specifically"；LG4V L380–L386 "notice of the party’s intention must be pleaded with particulars of … the issue in the proceedings to which the conviction is relevant"〕</small> |
-| 4 | Defence：对 SOC 事实指控未明确否认或不承认（traverse 失败）：沉默或遗漏的指称 | 【自动后果】O.18 r.13 推定自认，争点当场消失——毋须对方再证；须另核r.13(6)保存条款是否适用；原r.13(4)赔偿额自动否认说法已撤回，具体见[4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立)。 <small style="opacity: 0.55">〔LG4V L476 "Every allegation of fact … is deemed to be admitted in the defence unless it is expressly denied"〕</small> |
+| 4 | Defence：对 SOC 事实指控未明确否认或不承认（traverse 失败）：沉默或遗漏的指称 | 【自动后果】O.18 r.13 推定自认，争点当场消失——毋须对方再证；须另核r.13(6)保存条款是否适用；原r.13(4)赔偿额自动否认说法已撤回，具体见[0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)。 <small style="opacity: 0.55">〔LG4V L476 "Every allegation of fact … is deemed to be admitted in the defence unless it is expressly denied"〕</small> |
 | 5 | Defence：只笼统否认、不写己方积极案情：有相反版本却未 plead | 【举证负担反噬】审讯时不得传召与原告版本相反事实的证据——否认写了、故事没了。 <small style="opacity: 0.55">〔LG4V L482 "otherwise, not entitled to call evidence of fact contrary to the plaintiff’s contention"〕</small> |
 | 6 | 仅不同意 Defence 就交 Reply：无新积极事实的 Reply 已送达 | 【自动后果】争点默示成立（O.18 r.14）本就足够，Reply 把完结点从 Defence 后 28 日推到 Reply 后 14 日——无谓拖延诉答完结与后续时钟；「构成滥用程序」的定性库内无明文（既有待核项，见 open 块）。 <small style="opacity: 0.55">〔LG4V L512 "if all that the plaintiff wants to do is not admit everything in the defence, there is no need to serve a reply"；LG4V L697 "14 days after the service of the reply … close of pleadings (O.18 r.20(1))"〕</small> |
 | 7 | 误算 8 月暑期休庭（高院案件）：按连续日数算 14／28 日期限 | 【自动后果】高院 8 月 1–31 日不计入诉答送达／递呈／修改天数，时限全盘顺延；误套即逾期或误催。区院无暑期休庭，两套日历不可互抄。 <small style="opacity: 0.55">〔LG3V L225 "for serving, filing or amending pleadings, the counting of days excludes the Court’s summer vacation"；LG3V L229 "there is NO SUMMER VACATION in the District Court"〕</small> |
@@ -1601,8 +1665,8 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 | 16 | 修改或答辩中提出与先前诉答不一致的主张：新事实或不同事实即构成（无须互斥，*Goldon*） | 【制裁暴露】不得修改加入（2024 Jan Q5b 官方给分点）；出路只有两条：有合理依据且以 in the alternative 提出（O.18 r.12A／r.10(2)），或依 O.20 申请许可修改先前诉答。 <small style="opacity: 0.55">〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"；LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"；📄OLD-24JM p.4 "Cannot amend Defence [1]" ·往届仅参考〕</small> |
 | 17 | SoT 未签／签错人／修改稿与 F&BP 漏核：文书未经真实陈述书核实 | 【制裁暴露·递进】法院命令补正（O.41A r.8）→ 仍不补正可剔除（O.41A r.6）；虚假陈述即藐视法庭（O.41A r.9(1)），律师代签明知虚假同罪；修改稿与 F&BP 同样须核（O.20 r.13）；法人须高级人员签署并注明职位。 <small style="opacity: 0.55">〔LG4V L250 "if not = Court order to verify document by Statement of Truth (O.41A r.8)"；LG4V L252 "if not = struck out (O.41A r.6)"；LG4V L254 "if made a false statement = contempt of court"；LG4V L616 "Amendments to pleadings and to further and better particulars of pleadings must be verified by a statement of truth"〕</small> |
 | 18 | particulars 超 3 folios 未以独立附件送达：超长清单直接堆在正文 | 【规则要求】超过 3 folios（216 字，数字／日期各算一词）必须以独立附件形式送达并在正文注明；不遵的直接制裁库内无明文（登记 open 块 O-P1）。 <small style="opacity: 0.55">〔LG4V L374 "particulars of debts, expenses or damages … must be set out in a separate document referred to in the pleading"；LG4V L376 "“3 folios” = 216 words, counting any figure such as a price or a date as a single word"〕</small> |
-| 19 | 约定利息等请求只写 Prayer 未写正文：利息依据缺席于正文 | 【规则要求】合同利息等请求的事实与依据必须写进正文，不能只放祈求救济段；漏写的直接后果库内无明文（登记 open 块 O-P3），但管辖额计算联动是实后果（约定利息计入，见 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 与 [10.1 历年真题标准考核点深度拆解](#101-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 2023 Jul 行）。 <small style="opacity: 0.55">〔LG5V L362 "all other claims for interest … must be pleaded in the body of the pleading and not only in the prayer"；LG4V L338 "claim for interest under section 48 of the High Court Ordinance / section 49 of the District Court Ordinance"〕</small> |
-| 20 | 人身伤害 SoC 未随附医疗报告＋特别损害赔偿陈述书：法定附连物缺失 | 【制裁暴露】O.18 r.12(1A)–(1C) 强制随附；缺失面临被要求补正或剔除的程序风险（[3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 第 4 项）。 <small style="opacity: 0.55">〔LG5V L458 "attach the medical report(s) relied upon and file a statement of special damages"〕</small> |
+| 19 | 约定利息等请求只写 Prayer 未写正文：利息依据缺席于正文 | 【规则要求】合同利息等请求的事实与依据必须写进正文，不能只放祈求救济段；漏写的直接后果库内无明文（登记 open 块 O-P3），但管辖额计算联动是实后果（约定利息计入，见 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 与 [0K.6 历年真题标准考核点深度拆解](#0k6-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 2023 Jul 行）。 <small style="opacity: 0.55">〔LG5V L362 "all other claims for interest … must be pleaded in the body of the pleading and not only in the prayer"；LG4V L338 "claim for interest under section 48 of the High Court Ordinance / section 49 of the District Court Ordinance"〕</small> |
+| 20 | 人身伤害 SoC 未随附医疗报告＋特别损害赔偿陈述书：法定附连物缺失 | 【制裁暴露】O.18 r.12(1A)–(1C) 强制随附；缺失面临被要求补正或剔除的程序风险（[0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 第 4 项）。 <small style="opacity: 0.55">〔LG5V L458 "attach the medical report(s) relied upon and file a statement of special damages"〕</small> |
 | 诉答与第三方程序 1 | 时限／AOS | 可能defaultjudgment；提早实际AOS不改变一般Defence锚点。先核送达和命令，不能为了TPN任由主案Defence逾期。 <small style="opacity: 0.55">〔R10 L94 "whichever is the later."〕</small> |
 | 诉答与第三方程序 2 | Specifictraverse | 重要事实可能被视为承认；generaldenial不救核心遗漏。逐项响应，并核r13(6)真实适用；必要时依法修改，不说已close便永远不可改。 <small style="opacity: 0.55">〔R10 L106 "a general denial of such allegations"〕</small> |
 | 诉答与第三方程序 3 | set-off资格 | crossclaim存在仍可能不能扣P应收款。核liquidated／mutuality或equitableconnection以及合同排除。 <small style="opacity: 0.55">〔📄P10 Slide 30–32〕</small> |
@@ -1611,9 +1675,9 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 | 诉答与第三方程序 6 | TPdefault／反向default | 可能承认并被约束，也可能被适当判决。看r5触发、范围和撤销／变更；不是忽视文件。 <small style="opacity: 0.55">〔R10 L218 "set aside or vary a judgment entered"〕</small> |
 | 诉答与第三方程序 7 | 追偿执行 | 有判决却未必能先收TP的钱。同一债务责任先履行，或取得r7(2)leave；不能给客户先收TP的保证。 <small style="opacity: 0.55">〔R10 L228 "until that liability has been discharged."〕</small> |
 
-**使用说法**：每行均可在本卡相应小节展开——行 1–3 回到 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)／1.1–3.1，行 4–6 回到 [4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立)／4.1，行 7–8 回到 [2.6 诉答生命周期、时限表与诉答完结](#26-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)，行 9–10 回到 [7.4 进一步及更详细详情](#74-进一步及更详细详情fbp---o18-r12)／7.1，行 11–13、16 回到 [7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈)／7.2，行 14–15 回到 [7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈)／7.1，行 17 回到 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)／8.1，行 18–20 回到 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)。三处"库内无明文"已登记文末 open 块 O-P1–O-P3，不臆造。
+**使用说法**：每行均可在本卡相应小节展开——行 1–3 回到 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)／0B.1–0D.1，行 4–6 回到 [0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)／0E.1，行 7–8 回到 [0C.6 诉答生命周期、时限表与诉答完结](#0c6-诉答生命周期时限表与诉答完结o18-r1r5a-r20--hco-s31)，行 9–10 回到 [0G.4 进一步及更详细详情](#0g4-进一步及更详细详情fbp---o18-r12)／0G.1，行 11–13、16 回到 [0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈)／0G.2，行 14–15 回到 [0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈)／0G.1，行 17 回到 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)／0G.7，行 18–20 回到 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a)。三处"库内无明文"已登记文末 open 块 O-P1–O-P3，不臆造。
 
-### 9.2 环节、不做后果与补救
+### 0J.2 环节、不做后果与补救
 
 相关后果见本节总表的「诉答与第三方程序」行。
 
@@ -1621,9 +1685,11 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 **本届 SG10 完整应用：** Q3。
 
-**所处阶段**： 规则卡到此收口，下面把本届 SG03–SG06 四场小课的具体题目与本卡章节对接——从「懂规则」到「会做题」。**本节内容**： 每场 SG 给三样东西：法律关系与争点拆解、答题／起草要件写入位置、导师课堂讲法与考场上不能出错之处；[10.1 历年真题标准考核点深度拆解](#101-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 的真题解析表再往届回看同一考点的出法。**易混淆的程序**： 完整可交的答案、Word 与课堂稿在各 SG 文件夹（链接在各小节内），本节只做「知识→题目」的映射，不替代 SG 答案本身。
+**所处阶段**： 规则卡到此收口，下面把本届 SG03–SG06 四场小课的具体题目与本卡章节对接——从「懂规则」到「会做题」。**本节内容**： 每场 SG 给三样东西：法律关系与争点拆解、答题／起草要件写入位置、导师课堂讲法与考场上不能出错之处；[0K.6 历年真题标准考核点深度拆解](#0k6-历年真题标准考核点深度拆解past-paper-in-depth-analysis) 的真题解析表再往届回看同一考点的出法。**易混淆的程序**： 完整可交的答案、Word 与课堂稿在各 SG 文件夹（链接在各小节内），本节只做「知识→题目」的映射，不替代 SG 答案本身。
 
 ### 0K.1 SG03：Drafting Statement of Claim I (Contract)（商业买卖/服务合同索赔起草实战）
+
+**本节把 SG03 的练习映射到本卡规则：程序时限与修改适用 0C、0G 各节，起草要求适用 0D。**
 
 #### 1. 法律关系与核心争点拆解
 - **合同索赔五层架构**：原告与被告签约主体资格 → 合同成立（订立方式、明确条款与默示条款） → 原告已履行条件（Conditions precedent） → 被告违约行为（违约事实、迟延、拒付或瑕疵） → 因果关系与损失明细（Loss and Damage）。
@@ -1631,7 +1697,7 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 #### 2. 答题/起草要件映射与操作位置
 
-合同 SoC 的分段编号以 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 的 LG5 Appendix 6 与 SG3 Pink Sheet 十一行为准。本节旧列的七步清单已撤回。句式不在本卡展开。
+合同 SoC 的分段编号以 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 的 LG5 Appendix 6 与 SG3 Pink Sheet 十一行为准。本节旧列的七步清单已撤回。句式不在本卡展开。
 
 → 文书层：合同 Statement of Claim 成稿（见 D01）
 
@@ -1641,7 +1707,7 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 
 本案 reply 于 5 月 20 日送达后，close of pleadings 为 14 日后的 6 月 3 日。转录里的 "40 days" 是 "14 days" 的误听，不采用 40 日。 <small style="opacity: 0.55">〔SG3EX L112 "14 days after service of the reply"〕</small>
 
-完结前改正日期的操作顺序，教授讲的是：拟备修订稿；第一次修改用红色（录音转写 "Practice Direction 19.12"，编号存疑；本卡 [7.5 诉答修改](#75-诉答修改o20与剔除诉答o18-r19终极博弈) 已按讲义记 PD 19.1 §2，不把 19.12 写成规则）；批注 amended on［日期］ pursuant to Order 20 rule 3；重新以 statement of truth 核实。学生说保留旧的 statement of truth、新的以红色放在下面，教授回答 "Yeah" 并让学生自己查，这是教授认可学生的说法，不是教授逐项讲授。存档与送达都要做，学生常漏存档。 <small style="opacity: 0.55">〔SG3EX L151 "Practice Direct in 19.12"〕〔SG3EX L152 "pursuant to Order 20 Rule Three"〕〔SG3EX L153 "Verify by statement of truth"〕〔SG3EX L154 "Don't forget to file it in the court"〕</small>
+完结前改正日期的操作顺序，教授讲的是：拟备修订稿；第一次修改用红色（录音转写 "Practice Direction 19.12"，编号存疑；本卡 [0G.5 诉答修改](#0g5-诉答修改o20与剔除诉答o18-r19终极博弈) 已按讲义记 PD 19.1 §2，不把 19.12 写成规则）；批注 amended on［日期］ pursuant to Order 20 rule 3；重新以 statement of truth 核实。学生说保留旧的 statement of truth、新的以红色放在下面，教授回答 "Yeah" 并让学生自己查，这是教授认可学生的说法，不是教授逐项讲授。存档与送达都要做，学生常漏存档。 <small style="opacity: 0.55">〔SG3EX L151 "Practice Direct in 19.12"〕〔SG3EX L152 "pursuant to Order 20 Rule Three"〕〔SG3EX L153 "Verify by statement of truth"〕〔SG3EX L154 "Don't forget to file it in the court"〕</small>
 
 > **Exam / Drafting Formulation:** "The Defendant breached clause [X] by failing to [obligation] by [date]."
 
@@ -1651,6 +1717,8 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 ---
 
 ### 0K.2 SG04：Aurora Artworks 漏水案与诉状起草
+
+**本节把 SG04 的案卷与练习映射到本卡规则：过失细目与定罪争点的诉答处理分别适用 0B、0E 各节。**
 
 #### 1. 法律关系与核心争点拆解
 
@@ -1663,7 +1731,7 @@ LG5明确作业和draftingpaper以Pleadings Drafting Guide核：Presentation30%�
 > **Exam / Drafting Formulation:** "The Defendant owed the Plaintiff a duty to take reasonable care to prevent water escaping into the premises below."
 
 #### 3. 导师课堂讲法与考场上不能出错之处（Tutor’s Takeaways）
-SG04 的两个 Exercise 使用不同案卷。旧有交通事故、人身伤害报告和定罪例子保留在审计区；Aurora 的 pleading 只列本案已给事实和财物损害。分段编号用 [3.2 申索陈述书](#32-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 的九步，不用已撤回的七步图。
+SG04 的两个 Exercise 使用不同案卷。旧有交通事故、人身伤害报告和定罪例子保留在审计区；Aurora 的 pleading 只列本案已给事实和财物损害。分段编号用 [0D.2 申索陈述书](#0d2-申索陈述书soc逐项起草要求与范例o18-r6-r7-r15--o41a) 的九步，不用已撤回的七步图。
 
 SG08 课前讲评的是已交的 negligence SoC，飞书转写质量差，下列只记黄色块已整理的要点，并保留转写质量限制。事故段要写出行为、水如何穿过楼板、对 "the Incident" 的定义，以及事发时第二被告正在执行职务。归责句用短句即可，particulars 必须对得上事故事实。损失段用结果把各项损失接上事故；书籍损失要先写书籍位于 jacuzzi 上方。申索须写明是哪一名被告。 <small style="opacity: 0.55">〔SG8DK L24 "质量明显低于其他各课"〕〔SG8DK L31 "in the course of employment"〕〔SG8DK L32 "the Incident was caused by the negligence of the first defendant"〕〔SG8DK L33 "书籍摆放位置正在 Jacuzzi 上方"〕〔SG8DK L34 "须写清是哪一名被告"〕</small>
 
@@ -1674,6 +1742,8 @@ SG08 课前讲评的是已交的 negligence SoC，飞书转写质量差，下列
 2026-11-15 Tracy Cheung 的 SG4 批改封面（学生 Max Sun，组 77，导师 TC）是单页扫描件，没有文字层。读图所见：Presentation、Contents、Overall 三栏圈选 Competent。印刷标准包括写明全部诉因要件的 material facts、按 O.18 r.12 给必要 particulars、写明救济、处理 O.18 rr.7、7A、8 所要求的事项，并排除证据与不重要事实。手写批注要求对照 Sample SoC 第 9 段，把漏水事故之后的 material facts 与经过写进诉状。更简洁、减少标题属于写法。 <small style="opacity: 0.55">〔📄MK4 p.1〕</small>
 
 ### 0K.3 SG05：Drafting Defence & Counterclaim（抗辩、反申索、抵销及逐项否认答辩实操）
+
+**本节把 SG05 的抗辩、反申索及第三方文书练习映射到本卡规则：逐项回应适用 0E，反申索与第三方程序适用 0F。**
 
 #### 1. 法律关系与核心争点拆解
 - **防御与反击双轨结构**：
@@ -1703,11 +1773,13 @@ Succinct Summary 与 Basic Response 是起草前的两件工具：两句说明�
 
 ---
 
-### 12.15 对现SG05答案的回查结果
+### 0K.5 对现SG05答案的回查结果
 
-LG10课堂指出interest可由全案否认的性质及r13(6)覆盖，但单独回应也不错误；故现DCC明确否认P的interestentitlement可保留。课堂还纠正counterclaim不一定set-off，现案同合同／同身份的资格理由应补进核对表；不能把一般“都可抵”当标准。 <small style="opacity: 0.55">〔T10 L619 "But if you do address it it's not incorrect."〕〔📄P10 Slide 29–32〕</small>
+**利息请求可以单独回应，也可以由全案否认覆盖，二者皆不算错。** LG10 课堂指出，interest 可由全案否认的性质及 r.13(6) 覆盖，但单独回应也不错误；故现 DCC 明确否认原告的 interest entitlement 可以保留。课堂还纠正 counterclaim 不一定伴随 set-off，现案同合同、同身份的资格理由应补进核对表；不能把一般性的「都可抵」当作标准。 <small style="opacity: 0.55">〔T10 L619 "But if you do address it it's not incorrect."〕〔📄P10 Slide 29–32〕</small>
 
 ### 0K.4 SG06：Third Party Notice & Joinder of Parties（第三方通知、贡献补偿与管辖权协调）
+
+**本节把 SG06 的第三方通知与合并当事人练习映射到本卡规则：适用 0F 各节。**
 
 #### 1. 法律关系与核心争点拆解
 - **追索与分担三角关系**：原告 → 被告 → 第三方。被告向第三方主张完全赔偿（Indemnity）或共同侵权责任分担（Contribution under *Civil Liability (Contribution) Ordinance* Cap. 377）。
@@ -1724,106 +1796,102 @@ LG10课堂指出interest可由全案否认的性质及r13(6)覆盖，但单独�
 
 ---
 
-#### 课堂实务演练要点精炼（自原第 10 节归拢）：
-#### 10.1 历年真题标准考核点深度拆解（Past Paper In-Depth Analysis）
+#### 课堂实务演练要点精炼
+#### 0K.6 历年真题标准考核点深度拆解（Past Paper In-Depth Analysis）
 
 | 考卷年份与题号 | 核心案情事实与模板 | 涉及考点 | 标准踩分点与解题路径 |
 | --- | --- | --- | --- |
-| **2024 Jan Q5a / Q5b**<br>（往届卷宗，仅参考）。 <small style="opacity: 0.55">〔MATRIX L107 "常见错误是认为不同意 Defence 就必须提交 Reply"；MATRIX L109 "新论点与现有抗辩在事实上互相矛盾（如车速前后不一致）时不得修改"〕〔D-MATRIXINC〕</small> | Chang v Wang 交通事故人身伤害案（半山区）：Defence 主张被告正以 **50 km/h 车速上限** driving、行人冲出过突然无法回避；事后被告发现网上片段称**该路段因路面设计不可能超过 30 km/h**、任何车辆均无法避开冲出之行人，欲把该论点加入 Defence 并披露该片段。 <small style="opacity: 0.55">〔📄OLD-24J p.7 "even though Chang was driving at the speed limit of 50 km/h … no reasonable driver could have avoided the accident" ·往届仅参考〕</small> | (1) Reply 的必要性；<br>(2) O.18 r.10(1)／r.12A 不一致修改禁止（*Goldon* 检验标准） | 1. 无需送达 Reply——O.18 r.14(1) 争点默示成立（往届 mark sheet Q5(a) 给分点即「No」，原告无新积极案情）；<br>2. **不能修改 Defence**：新论点与既有诉答「事实上不一致（车速不同）」——⚠️ 检验标准按本届讲义订正：不一致只须 new or different，无须互相排斥；<br>3. 出路：有合理依据且以 in the alternative 提出（O.18 r.12A、r.10(2)），或依 O.20 **申请许可**修改先前诉答（mark sheet 备注亦就「申请许可呈交车速专家证据」给分）；<br>4. 该网上片段**无须披露**——与诉答所示争点不相关，不符 *Peruvian Guano* 测试。 <small style="opacity: 0.55">〔LG4V L508 "if no reply is served by the plaintiff, there is an implied joinder of issue on the defence"〕〔📄OLD-24JM p.4 "No [1] … As there is no further positive case to be adduced by Wang" ·往届仅参考；📄OLD-24JM p.4 "Implied joinder of issues sufficient to disagree with the allegations … in the Defence" ·往届仅参考〕〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"；LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"；📄OLD-24JM p.4 "The new argument is factually inconsistent with existing plea in the … Defence, as the speed was different" ·往届仅参考〕〔📄OLD-24JM p.4 "Marks are also given suggesting that leave should be applied to adduce expert evidence on speed" ·往届仅参考；LG4V L548 "The Court may at any stage of the proceedings allow any party to amend his pleadings … as may be just"〕〔LG8V L20 "discover documents relevant to the disputes as revealed from the pleadings"；📄OLD-24JM p.4 "Does not satisfy the Peruvian Guano test as not relevant to the … dispute as revealed by the pleadings" ·往届仅参考〕</small> |
+| **2024 Jan Q5a / Q5b**<br>（往届卷宗，仅参考）。 <small style="opacity: 0.55">〔MATRIX L107 "常见错误是认为不同意 Defence 就必须提交 Reply"；MATRIX L109 "新论点与现有抗辩在事实上互相矛盾（如车速前后不一致）时不得修改"〕〔D-MATRIXINC〕</small> | Chang v Wang 交通事故人身伤害案（半山区）：Defence 主张被告正以 **50 km/h 车速上限** driving、行人冲出过突然无法回避；事后被告发现网上片段称**该路段因路面设计不可能超过 30 km/h**、任何车辆均无法避开冲出之行人，欲把该论点加入 Defence 并披露该片段。 <small style="opacity: 0.55">〔📄OLD-24J p.7 "even though Chang was driving at the speed limit of 50 km/h … no reasonable driver could have avoided the accident" ·往届仅参考〕</small> | (1) Reply 的必要性；<br>(2) O.18 r.10(1)／r.12A 不一致修改禁止（*Goldon* 检验标准） | 1. 无需送达 Reply——O.18 r.14(1) 争点默示成立（往届 mark sheet Q5(a) 给分点即「No」，原告无新积极案情）；<br>2. **不能修改 Defence**：新论点与既有诉答「事实上不一致（车速不同）」——检验标准按本届讲义：不一致只须 new or different，无须互相排斥；<br>3. 出路：有合理依据且以 in the alternative 提出（O.18 r.12A、r.10(2)），或依 O.20 **申请许可**修改先前诉答（mark sheet 备注亦就「申请许可呈交车速专家证据」给分）；<br>4. 该网上片段**无须披露**——与诉答所示争点不相关，不符 *Peruvian Guano* 测试。 <small style="opacity: 0.55">〔LG4V L508 "if no reply is served by the plaintiff, there is an implied joinder of issue on the defence"〕〔📄OLD-24JM p.4 "No [1] … As there is no further positive case to be adduced by Wang" ·往届仅参考；📄OLD-24JM p.4 "Implied joinder of issues sufficient to disagree with the allegations … in the Defence" ·往届仅参考〕〔LG4V L432 "matters pleaded cannot be inconsistent with what had been pleaded in previous pleadings"；LG4V L434 "“inconsistent” = new or different, no need to be mutually exclusive"；📄OLD-24JM p.4 "The new argument is factually inconsistent with existing plea in the … Defence, as the speed was different" ·往届仅参考〕〔📄OLD-24JM p.4 "Marks are also given suggesting that leave should be applied to adduce expert evidence on speed" ·往届仅参考；LG4V L548 "The Court may at any stage of the proceedings allow any party to amend his pleadings … as may be just"〕〔LG8V L20 "discover documents relevant to the disputes as revealed from the pleadings"；📄OLD-24JM p.4 "Does not satisfy the Peruvian Guano test as not relevant to the … dispute as revealed by the pleadings" ·往届仅参考〕</small> |
 | **2025 Jan Q4a**<br>（往届卷宗，仅参考） | 原告提起简易判决（O.14），被告在誓章中指出原告 SOC 漏写了合同交付条款。 | 简易判决遇瑕疵 SOC 的程序救济策略 | 1. 援引 *Wong Chow Hoi Sze Elsie*，不可在 O.14 听审中硬撑；<br>2. 撤回 O.14 传票；<br>3. 依据 O.20 r.3(1) 无需法庭许可修改 SOC；<br>4. 送达 Amended SOC 后重新申请 O.14。 <small style="opacity: 0.55">〔LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"〕〔📄OLD-25JM p.4 "Royal should withdraw the summary judgment summons [2] because summary judgment cannot be obtained on an incomplete statement of claim" ·往届仅参考；📄OLD-25JM p.4 "After withdrawal, Royal can amend the statement of claim without leave before pleadings are deemed to be closed (O.20 r.3)" ·往届仅参考〕</small> |
 | **2023 Jul Q3(a)**<br>（往届卷宗，仅参考） | Mandy Wong 诉 Trisha Tsang 借款案：借出 HK$2,500,000，**约定年利率 10%**、3 年后一次性还本付息，期满分文未还；问应在哪个法院起诉（5 分）。 <small style="opacity: 0.55">〔📄OLD-23L p.3 "she lent Trisha $2.5 million on the latter’s request, at an agreed interest rate of 10% per year" ·往届仅参考；📄OLD-23L p.3 "At which court should Mandy sue Trisha? Please explain your answer." ·往届仅参考〕</small> | 利息是否计入法院管辖额（DCO s.32 与 CFI 之分界）；约定利息之起草位置（「法定利息不计入」一面上文已标 ⚠️：本届讲义无正面明文，库内仅往届补考卷答案载之）。 <small style="opacity: 0.55">〔MATRIX L67 "合约利息计入、法定利息不计入"；OLD-25K L50 "The contract interest will be taken into account" ·往届仅参考；OLD-25K L52 "interest under the DCO/HCO will not be taken into account" ·往届仅参考〕</small> | 1. mark sheet 给分点：**约定利息属合约性质，计算管辖额时一并计入**——利息约 HK$750,000，合共约 HK$3.25m，**超出区域法院管辖限额 → 须于高等法院原讼法庭起诉**；<br>2. 起草面：**约定利息**所依赖之事实与计算基准必须写入**正文**（不能只写在 Prayer）；<br>3. 法定裁量利息（s.48 HCO／s.49 DCO）与约定利息须分别写明（仅主张法定裁量利息时，写正文或只写 Prayer 皆可）。 <small style="opacity: 0.55">〔📄OLD-23LM p.1 "Parties agreed interests at the rate of 10% per year. This is contractual which will be taken into" ·往届仅参考；📄OLD-23LM p.2 "account when considering jurisdiction." ·往届仅参考；📄OLD-23LM p.2 "the total interest payable is around 750k, so the total claim is for around 3.25m (2.5m + 0.75m)" ·往届仅参考；📄OLD-23LM p.2 "which exceeds District Court's jurisdiction [3]" ·往届仅参考〕〔LG5V L362 "all other claims for interest … must be pleaded in the body of the pleading and not only in the prayer"；LG4V L338 "claim for interest under section 48 of the High Court Ordinance / section 49 of the District Court Ordinance"〕〔LG5V L360 "some practitioners prefer to set it out only in the prayer. Both are acceptable"；LG5V L360 "Prague Enterprises Ltd v Chan Miu Cheung [1994] 3 HKC 175, CA"〕</small> |
 | **2023 Jul Q4(a)–(c)**<br>（往届卷宗，仅参考） | Small Island Ltd 诉 Bespoke Plaque Ltd：500 块 Magna Carta 纪念牌面片脱落；2022-06-10（周五）于**区域法院**发出并送达一般背书令状，被告 2022-06-16 存档 AOS 并拟抗辩，另反索加急运费 HK$100,000。 <small style="opacity: 0.55">〔📄OLD-23L p.4 "Small Island commenced a claim at the District Court against Bespoke on 10 June 2022 (Friday)" ·往届仅参考；📄OLD-23L p.4 "Bespoke filed and served its Acknowledgement of Service on 16 June 2022 (Thursday)" ·往届仅参考；📄OLD-23L p.4 "the face plate of all of the 500 plaques came off from the wooden shields" ·往届仅参考；📄OLD-23L p.5 "an extra HK$100,000.00 in delivery charges, payable on delivery of the plaques" ·往届仅参考；📄OLD-23L p.4 "Question 4 (30 marks)" ·往届仅参考〕</small> | 区院诉答时限表（O.18 r.1／r.2(1)／r.3(4)）；O.29 r.2 保存待检验；O.22 逾期接受 sanctioned payment 之讼费 | 1. Q4(a)：S/C 须于 A/S 存档后 14 天内（**2022-06-30**）；D&CC 取「送达 S/C 后 28 天」与「AOS 期限届满后 28 天」之**较后者**（07-28 与 07-21 → **2022-07-28**）；Plaintiff 之 Defence to Counterclaim 于送达 D&CC 后 28 天（**2022-08-25**），均须非假日；<br>2. **区院无暑期休庭**，8 月不停钟；<br>3. Q4(b)：依 **O.29 r.2** 申请保存涉案纪念牌以待 Inspection／examination，并就交付时之品质申请呈交专家证据；<br>4. Q4(c)：**O.22 r.15(3)** 之考量与 rr.23(2)-(6) 相若（*Or Siu Lung v Fu Hong Home*）→ 分段时间之讼费判令与利息。 <small style="opacity: 0.55">〔📄OLD-23L p.5 "When will Small Island and Bespoke have to file their respective pleadings" ·往届仅参考；📄OLD-23LM p.2 "Small Island would have to file the Statement of Claim before the expiration of 14 days after … the filing of A/S: O.18 r.1" ·往届仅参考；📄OLD-23LM p.2 "So the deadline to file S/C is 30 June 2022 (Thursday), provided that it is not a public holiday" ·往届仅参考〕〔📄OLD-23LM p.2 "within 28 days of being served the S/C or (ii) within 28 days after the last day for filing of the A/S: O.18 r.2(1)" ·往届仅参考；📄OLD-23LM p.2 "So the deadline to file D&CC is the later of (i) 28 July 2022, or (ii) 21 July 2022" ·往届仅参考；LG4V L690 "D to serve defence (and counterclaim) within 28 days"；LG4V L691 "28 days after service of the defence (and counterclaim)"〕〔📄OLD-23LM p.2 "Small Island would have to file a Defence to Counterclaim within 28 days of being served … with the D&CC: O.18 r.3(4)" ·往届仅参考；📄OLD-23LM p.2 "So the deadline to file the Defence to Counterclaim is 25 August 2022 (Thursday)" ·往届仅参考；LG4V L692 "P to serve reply and/or defence to counterclaim within 28 days"〕〔LG3V L229 "there is NO SUMMER VACATION in the District Court"；LG3V L225 "for serving, filing or amending pleadings, the counting of days excludes the Court’s summer vacation … 1-31 August"〕〔📄OLD-23LM p.2 "Apply for preservation of the plaques under O.29 r.2 pending inspection and examination" ·往届仅参考〕〔📄OLD-23LM p.2 "The court’s consideration under O.22 r.15(3) should be similar to O.22 rr.23(2)-(6): Or Siu Lung" ·往届仅参考；📄OLD-23LM p.2 "Costs to Small Island up to 18 May 2023 [3] … Costs to Bespoke on indemnity basis from 19 May 2023 to 5 June" ·往届仅参考〕</small> |
 
-> **脚注（2023 Jul 题号订正，附录 G 第 12 项）**：原表把「Small Island 货物买卖＋利息起草／合同利息计入 CFI 门槛」挂在 **Q2 与 Q4** 名下。据往届（2023 JUL）入库之试卷与 mark sheet 原文：**利息计入管辖额是 Q3(a)（Mandy v Trisha）**；**Q4（Small Island）考的是区院诉答时限、O.29 r.2 保全与 O.22 讼费**，与利息起草无关；**Q2**（Wong 诉 In-Vogue 漏水案）考 CMC 后租金证据之取得方式（单一联合专家或双方协议租金）与证人陈述书延期（非里程碑日期），亦与本卡诉答主题无关，故自本表移出，仅在此留痕。 <small style="opacity: 0.55">〔📄OLD-23L p.3 "Question 3 (15 marks)" ·往届仅参考；📄OLD-23L p.3 "At which court should Mandy sue Trisha? Please explain your answer." ·往届仅参考〕〔📄OLD-23L p.4 "Question 4 (30 marks)" ·往届仅参考；📄OLD-23LM p.2 "Apply for preservation of the plaques under O.29 r.2 pending inspection and examination" ·往届仅参考〕〔📄OLD-23L p.3 "What is/are the possible way(s) the parties may adduce evidence on the … monthly rental of the house during the 3-month delay" ·往届仅参考〕</small>
 
-#### 10.2 小组研讨（SG）实战映射指南
+#### 0K.7 小组研讨（SG）实战映射指南
 
-- **SG03（Drafting SoC I – Contract）**（活动计划 2026-09-22 到库，材料说明见 [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文) 溯源表 `SG3AP` 行）。 <small style="opacity: 0.55">〔SG3AP L16 "Group Format : Small Group (SG3)"〕〔SG3AP L23 "applying the procedural timelines relevant to pleadings"〕〔SG3AP L25 "applying the procedure in relation to the amendment of pleadings"〕</small>
+- **SG03（Drafting SoC I – Contract）**（活动计划 2026-09-22 到库，材料说明见 [0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文) 溯源表 `SG3AP` 行）。 <small style="opacity: 0.55">〔SG3AP L16 "Group Format : Small Group (SG3)"〕〔SG3AP L23 "applying the procedural timelines relevant to pleadings"〕〔SG3AP L25 "applying the procedure in relation to the amendment of pleadings"〕</small>
  - 官方计划：SG3 Activity Plan（docx 原件，99 Mirror） · 同件 md 转本（99 Mirror） · SG03 Classroom & Desk
  - **Exercise 1（程序应用题：Collectors Corner Ltd 诉 Milliontech Vending Ltd）**——区院合同货价 HK$1,000,000 之买卖（40 部售卡机， clause 4 交货期、clause 7 指定「Model CD-9」派卡组件），适用《区域法院规则》(RDC)： <small style="opacity: 0.55">〔SG3AP L101 "Milliontech agreed to manufacture and deliver to Collectors 40 automated trading card game vending kiosks … for a total price of HK$1,000,000"〕〔SG3AP L109 "clause 4 of the Agreement required delivery of the Kiosks “on or before 19 January 2026” rather than “19 December 2025”"〕〔SG3AP L111 "the dispensing units fitted to all 40 Kiosks were “Model CD-7” units … and not the “Model CD-9” units specified in clause 7"〕〔SG3AP L121 "Step | Rule (RDC) | Time limit | Last day | Actual date |"〕〔SG3AP L105 "Collectors issued a generally endorsed writ against Milliontech claiming damages for breach of the Agreement"〕〔SG3AP L41 "Draft a simple Statement of Claim on a contractual claim in an organized manner for the client"〕</small>
  - 考**自令状送达至诉答完结之时限表**（O.12 r.5、O.18 r.1／r.2(1)／r.3(4)／r.20），逐步骤列出规则、最后期限日与实际日期。 <small style="opacity: 0.55">〔SG3AP L117 "for each procedural step from service of the writ to the close of pleadings, (i) the rule which fixes the time limit"〕〔LG4V L690 "D to serve defence (and counterclaim) within 28 days"；LG4V L691 "28 days after service of the defence (and counterclaim)"；LG4V L692 "P to serve reply and/or defence to counterclaim within 28 days"；LG4V L697 "14 days after the service of the reply … close of pleadings (O.18 r.20(1))"〕</small>
  - 考**完结前之无须许可修改**（2026-06-01 发现把交货期「19 December 2025」误写为「19 January 2026」→ O.20 r.3(1)），修改稿须经**真实陈述书**核实（O.20 r.13），对方得于 14 天内依 O.20 r.4 申请撤销该修改。 <small style="opacity: 0.55">〔SG3AP L127 "Advise your supervising partner how the Statement of Claim can be corrected on Monday 1 June 2026"〕〔LG4V L528 "A party may, without the leave of the Court, amend any pleading of his once at any time before the close of pleadings"〕〔SG3AP L129 "Must the corrected Statement of Claim in 2(a) above be verified by a Statement of Truth?"〕〔LG4V L616 "Amendments to pleadings and to further and better particulars of pleadings must be verified by a statement of truth"〕〔SG3AP L131 "State (i) the form which Milliontech may take in response to the corrected Statement of Claim and the last day for taking it"〕〔LG4V L534 "Within 14 days of being served with an amended pleading, the other party can apply to disallow the amendment"〕</small>
  - 考**完结后之重大实质修改**（2026-07-08 方知全部 40 部装的是「Model CD-7」→ 须传票**申请法庭许可**，O.20 r.5，裁量原则 *Ketteman*，并须说明文件、支持证据、聆讯处与讼费归属）。 <small style="opacity: 0.55">〔LG4V L548 "The Court may at any stage of the proceedings allow any party to amend his pleadings … as may be just"；LG4V L550 "the Court has discretion and is guided by the following principles under Ketteman v Hansel Properties Ltd [1987] AC 189, 212F"〕〔SG3AP L135 "If any application to the Court is required, describe the form of the application, the documents which must accompany it"〕〔SG3AP L25 "applying the procedure in relation to the amendment of pleadings"〕</small>
- - **Exercise 2（起草题：Ng Ho Choi 房屋装修延误索赔）**——为客户端 Ng Ho Choi 就装修判头 Mo See Chun 之延误与失质起草合同 SoC（✅ **当事人身份订正**：原卡写作「为客户端 Mo See Chun」，据本届 AP，Mo See Chun 是被诉之装修判头，客户是 Ng Ho Choi）；官方工具：Dramatis Personae、Chronology、5-Level Case Analysis、Succinct Summary、Skeletal Plan（附录 A），并依附录 B「Pleadings Drafting Guide」自查；AP 并预告 sample draft 于 2026-10-12（周一）5:30pm 上 Moodle——该 LG5 范本即本届官方「2. LG5 Sample drafts」：合同案 *To Tung Restaurant Limited*与疏忽案 *Lost Treasures*。 <small style="opacity: 0.55">〔SG3AP L137 "Exercise 2: Drafting a Statement of Claim"〕〔SG3AP L139 "He enlisted the services of Mo See Chun, a building contractor trading in the name of Mo See Chun Construction, to do the renovation works"〕〔SG3AP L29 "To encourage students to adopt the following tools in preparation of drafting a Statement of Claim"〕〔SG3AP L79–L85 "Dramatis Personae … Succinct summary"〕〔SG3AP L39 "Skeletal Plan (following the basic structure)"〕〔SG3AP L87 "Students form sub-groups of 2–3 to discuss and prepare a Skeletal Plan"〕〔SG3AP L87 "Appendix A is a template of a Skeletal Plan for the Statement of Claim"〕〔SG3AP L93 "Tutor discusses with students the criteria set out in the Pleadings Drafting Guide at Appendix B"〕〔SG3AP L95 "A sample draft Statement of Claim will be posted on Moodle at 5:30 p.m. on Monday 12 October 2026"〕〔SG3AP L49 "Review the sample drafts for Exercises 1 and 2 under LG5"〕〔LG5S L19 "Plaintiff (“P”) – To Tung Restaurant Limited"〕〔LG5S L285 "owner of Lost Treasures Antique Shop"〕</small>
+ - **Exercise 2（起草题：Ng Ho Choi 房屋装修延误索赔）**——为客户端 Ng Ho Choi 就装修判头 Mo See Chun 之延误与失质起草合同 SoC；据本届 AP，Mo See Chun 是被诉的装修判头，客户是 Ng Ho Choi；官方工具：Dramatis Personae、Chronology、5-Level Case Analysis、Succinct Summary、Skeletal Plan（附录 A），并依附录 B「Pleadings Drafting Guide」自查；AP 并预告 sample draft 于 2026-10-12（周一）5:30pm 上 Moodle——该 LG5 范本即本届官方「2. LG5 Sample drafts」：合同案 *To Tung Restaurant Limited*与疏忽案 *Lost Treasures*。 <small style="opacity: 0.55">〔SG3AP L137 "Exercise 2: Drafting a Statement of Claim"〕〔SG3AP L139 "He enlisted the services of Mo See Chun, a building contractor trading in the name of Mo See Chun Construction, to do the renovation works"〕〔SG3AP L29 "To encourage students to adopt the following tools in preparation of drafting a Statement of Claim"〕〔SG3AP L79–L85 "Dramatis Personae … Succinct summary"〕〔SG3AP L39 "Skeletal Plan (following the basic structure)"〕〔SG3AP L87 "Students form sub-groups of 2–3 to discuss and prepare a Skeletal Plan"〕〔SG3AP L87 "Appendix A is a template of a Skeletal Plan for the Statement of Claim"〕〔SG3AP L93 "Tutor discusses with students the criteria set out in the Pleadings Drafting Guide at Appendix B"〕〔SG3AP L95 "A sample draft Statement of Claim will be posted on Moodle at 5:30 p.m. on Monday 12 October 2026"〕〔SG3AP L49 "Review the sample drafts for Exercises 1 and 2 under LG5"〕〔LG5S L19 "Plaintiff (“P”) – To Tung Restaurant Limited"〕〔LG5S L285 "owner of Lost Treasures Antique Shop"〕</small>
  - 重点核查（依 AP 事实）：合同订立形式（本案以电话与现场会谈达成、两份 2026-03-02 报价书为书面证据）与「30 March 前完成」这项承诺的**条款地位**；各项损失（退還按金与和解金、代理费差额、租金损失等）须按 O.18 r.12 附细目、逾 3 folios 以独立附件（O.18 r.12(2)）；利息依 s.49 DCO（区院）具体陈述（O.18 r.8(4)）。 <small style="opacity: 0.55">〔SG3AP L153 "I immediately telephoned its proprietor, Mo See Chun, who agreed to meet me to discuss"〕〔SG3AP L143 "2 Quotations both dated 2 March 2026"〕〔SG3AP L155 "all the works had to be completed not later than 30 March"〕〔LG4V L374 "particulars of debts, expenses or damages … must be set out in a separate document referred to in the pleading"；LG4V L376 "“3 folios” = 216 words, counting any figure such as a price or a date as a single word"〕〔LG4V L338 "claim for interest under section 48 of the High Court Ordinance / section 49 of the District Court Ordinance (O.18 r.8(4))"〕</small>
- - ⚠️ **旧映射已过期（2026-09-29 已核实并同步；2026-10-10 引文撤回改引）**：原卡本节写作「将**合同买卖案卷（Batch A）**事实转化为…」。Contract Batch A–C 是 2021-22 的 ATF v Runway Fashion 合同案卷（现为本届 **SG04 Exercise 1** 排期问卷的案卷）；SG03 现行主控所列本届题为 Exercise 1 自动售货机违约案与 Exercise 2 房屋装修延误案，不得以案卷事实替代本届题面。旧稿两处引文（SG3DK L56「不是 SG3 题面」、SG3DK L40「案卷可先读，不把往届题面当本题」）所指的 SG03「01 Desk.md」已于 2026-10 正名合并入「00 Classroom & Desk.md」，该两句原文未随新件保留——**两引文失效、已撤回并改引现行文件**（留痕见 §12.4 第 13 项）。 <small style="opacity: 0.55">〔SG4RS L23 "Contract Case File (HCA 3388/2021, ATF v Runway)"〕〔SG3DK L55 "Collectors Corner v Milliontech"；SG3DK L56 "Ng Ho Choi v Mo See Chun"〕</small>
- - 答案入口：SG03 Classroom & Desk（现行主控：任务总览与入口、题目↔答案精准映射矩阵、双案节点速览；Exercise 1 时限表与程序申请详解见 01 Exercise 1 - Pleadings Timetable & Procedural Applications，Exercise 2 SoC 与案件分析见 02 Exercise 2 - Statement of Claim & Case Analysis；原「Part A／Part B／Part C」结构描述为 2026-09-29 快照，随文件正名作废留痕）
-> **2026-10-06 SG-NAV 映射更新**：以下“SG4 AP尚未入库／Negligence Batch”段保留为历史记录，不再代表本届SG4任务。本届为Contract Timetabling Questionnaire与Aurora SoC两项，已按AP核定并归集成果，见SG4当前任务总览（Classroom & Desk）。
-> 
-> **2026-10-10 链接正名留痕**：上链原指 `00 Classroom.md#本次 SG 任务总览`，文件已正名为 `00 Classroom & Desk.md` 且该锚点标题不存在于现件，已改为指文件本身；现行主控亦载 Assignment 1（Aurora SoC）DDL 2026-10-27 17:30。 <small style="opacity: 0.55">〔SG4CL L40 "本届题目为 Aurora Artworks Limited"〕</small>
+ - ⚠️ **不得以 Contract Batch 案卷事实替代本届 SG03 题面。** Contract Batch A–C 是 2021-22 的 ATF v Runway Fashion 合同案卷，现为本届 SG04 Exercise 1 排期问卷的案卷；SG03 本届题目为 Exercise 1 自动售货机违约案（Collectors Corner 诉 Milliontech）与 Exercise 2 房屋装修延误案（Ng Ho Choi 诉 Mo See Chun）。 <small style="opacity: 0.55">〔SG4RS L23 "Contract Case File (HCA 3388/2021, ATF v Runway)"〕〔SG3DK L55 "Collectors Corner v Milliontech"；SG3DK L56 "Ng Ho Choi v Mo See Chun"〕</small>
+ - 答案入口：SG03 Classroom & Desk（现行主控：任务总览与入口、题目↔答案精准映射矩阵、双案节点速览；Exercise 1 时限表与程序申请详解见 01 Exercise 1 - Pleadings Timetable & Procedural Applications，Exercise 2 SoC 与案件分析见 02 Exercise 2 - Statement of Claim & Case Analysis）
 
 - **SG04（Drafting SoC II – Negligence）**。 <small style="opacity: 0.55">〔SG4AP L90 "Exercise 1: Filling in Timetabling Questionnaire"〕</small>
- - **历史映射已退役（2026-10-06）**：旧稿曾写“本届SG4 AP尚未入库／题面待取得”，并把Negligence Batch A–D接到SG04。当前本届AP明确：Exercise 1为Contract Case File的Timetabling Questionnaire（模拟11 October 2021）；Exercise 2为采用July 2026试题的SoC（模拟20 July 2026），不可用下述Greenhouse案替代。 <small style="opacity: 0.55">〔SG4AP L92 "Assume today is 11 October 2021."；SG4AP L101 "The following is adopted from the July 2026 Drafting Exam Paper."〕</small>
+ - **本届 SG04 任务以 AP 为准。**当前本届AP明确：Exercise 1为Contract Case File的Timetabling Questionnaire（模拟11 October 2021）；Exercise 2为采用July 2026试题的SoC（模拟20 July 2026），不可用下述Greenhouse案替代。 <small style="opacity: 0.55">〔SG4AP L92 "Assume today is 11 October 2021."；SG4AP L101 "The following is adopted from the July 2026 Drafting Exam Paper."〕</small>
  - **原教学案卷例子保留，非本届SG04题面**：Greenhouse Effective Petroleum Co. Ltd 诉 Michael Shu 及 Inn Convenient Co. Ltd，DCCJ 12345/2020，油站车辆撞毁泵与收银机之财产损害案。 <small style="opacity: 0.55">〔📄BATCH-B p.147 "DCCJ 12345/2020"；📄BATCH-B p.147 "GREENHOUSE EFFECTIVE PETROLEUM COMPANY LIMITED … MICHAEL SHU … INN CONVENIENT COMPANY LIMITED"〕〔📄BATCH-A p.3 "A vehicle with licence plate no. GT3194 … lost control when entering the service station and collided into a pump and a cash register, causing severe damage"〕</small>
  - 核心训练——过失细目：见 Batch B 第 147–150 页之起诉状（Negligence Document B73）第 4 段 A／B 部：1st D「雨天驶入油站时车速过快、以 defective tyres 驾驶、无视 Warning Signs、未及时刹车、未留意泵与收银机之位置」；2nd D「未保持车辆处于安全及适合行驶状态、容许 1st D 驾驶装用缺陷轮胎之车辆」。 <small style="opacity: 0.55">〔📄BATCH-B p.147 "Negligence Document B73"〕〔📄BATCH-B p.148 "driving too fast when the Vehicle was turning into the Service Station and when it was raining"；📄BATCH-B p.148 "driving the Vehicle with defective tyres"；📄BATCH-B p.148 "failing to pay any or any sufficient regard to the Warning Signs"；📄BATCH-B p.148 "failing to apply the brake in time or at all so as to avoid the Collision"；📄BATCH-B p.148 "failing to keep any or any proper look out or to heed the presence of the Pump and the Cash Register"〕〔📄BATCH-B p.148 "failing to maintain the Vehicle in safe and roadworthy conditions"；📄BATCH-B p.148 "causing or permitting the 1st Defendant to drive the Vehicle with defective tyres"〕</small>
- - ✅ **刑事定罪部分订正（附录 G 第 10 项）**：本案**没有不小心驾驶之定罪**——Batch A 第 3 页（Document A3 会谈记录）与 Batch C 第 137 页（2nd D 董事誓章）均记载**警方表明不拟以不小心驾驶起诉**；两项实际定罪是《道路交通（车辆构造及保养）规例》(Cap. 374A) **第 121 条**（分别「驾驶」及「准许作驶」不符合该规例第 22(1)(f)(ii) 条之后胎花纹深度不足车辆），2020-04-20 认罪，罚款 HK$800（1st D，STCC 9414/2020）与 HK$2,000（2nd D，STCC 9413/2020）。 <small style="opacity: 0.55">〔📄BATCH-A p.3 "Negligence Document A3"〕〔📄BATCH-A p.3 "the police told Po orally that no prosecution was intended to be lodged against the driver, a Michael Shu, for careless driving"〕〔📄BATCH-C p.137 "The police told me that they did not intend to press charges against the 1st Defendant for careless driving"〕〔📄BATCH-C p.27 "the 1st and 2nd Defendants were prosecuted under Regulation 121 of Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap 374A)"；📄BATCH-C p.27 "for, respectively, driving and permitting to be driven on the road a vehicle which did not comply with section 22(1)(f)(ii) thereof"〕〔📄BATCH-B p.148 "On 20 April 2020 both the 1st and 2nd Defendants pleaded guilty to and were convicted of offences under section 121 of the Regulations"〕〔📄BATCH-C p.27 "The 1st Defendant was convicted upon his guilty plea and was fined HK$800 (Shatin Magistracy Case No. STCC 9414/2020)"；📄BATCH-C p.27 "The 2nd Defendant was also convicted upon its guilty plea and was fined HK$2,000 (Shatin Magistracy Case No. STCC 9413/2020)"〕</small>
+ - **本案没有不小心驾驶的定罪**——Batch A 第 3 页（Document A3 会谈记录）与 Batch C 第 137 页（2nd D 董事誓章）均记载**警方表明不拟以不小心驾驶起诉**；两项实际定罪是《道路交通（车辆构造及保养）规例》(Cap. 374A) **第 121 条**（分别「驾驶」及「准许作驶」不符合该规例第 22(1)(f)(ii) 条之后胎花纹深度不足车辆），2020-04-20 认罪，罚款 HK$800（1st D，STCC 9414/2020）与 HK$2,000（2nd D，STCC 9413/2020）。 <small style="opacity: 0.55">〔📄BATCH-A p.3 "Negligence Document A3"〕〔📄BATCH-A p.3 "the police told Po orally that no prosecution was intended to be lodged against the driver, a Michael Shu, for careless driving"〕〔📄BATCH-C p.137 "The police told me that they did not intend to press charges against the 1st Defendant for careless driving"〕〔📄BATCH-C p.27 "the 1st and 2nd Defendants were prosecuted under Regulation 121 of Road Traffic (Construction and Maintenance of Vehicles) Regulations (Cap 374A)"；📄BATCH-C p.27 "for, respectively, driving and permitting to be driven on the road a vehicle which did not comply with section 22(1)(f)(ii) thereof"〕〔📄BATCH-B p.148 "On 20 April 2020 both the 1st and 2nd Defendants pleaded guilty to and were convicted of offences under section 121 of the Regulations"〕〔📄BATCH-C p.27 "The 1st Defendant was convicted upon his guilty plea and was fined HK$800 (Shatin Magistracy Case No. STCC 9414/2020)"；📄BATCH-C p.27 "The 2nd Defendant was also convicted upon its guilty plea and was fined HK$2,000 (Shatin Magistracy Case No. STCC 9413/2020)"〕</small>
  - 操作要点：**《证据条例》(Cap. 8) s.62(1)–(2)** — 定罪事实如与本民事程序相关即可接纳为证明罪成之证据，且一经证明即推定被告已作出构成该罪之全部行为，除非证明相反；**O.18 r.7A(1)** — 拟依赖某刑事定罪者须在诉答中表明其意图，并列明 (a) 定罪及日期、(b) 作出定罪之法院、(c) 该定罪所关涉之诉讼争点。案卷起诉状第 6 段即把定罪指向第 4(2)、(8)、(9) 段之过失争点；被告抗辩（Batch B 第 155 页第 10 段）则否认定罪与任何争点有关 ⚠️ 两造立场并列，本卡不裁决。 <small style="opacity: 0.55">〔LG4V L390 "the fact of a criminal conviction, if relevant to the civil proceedings, is admissible evidence for proving commission of the offence"；LG4V L392 "conviction proved = defendant committed the offence and all the acts constituting the offence unless the contrary is proved"〕〔LG4V L380–L386 "notice of the party’s intention must be pleaded with particulars of … the issue in the proceedings to which the conviction is relevant"〕〔📄BATCH-B p.148 "The Plaintiff will adduce evidence of the abovementioned convictions as being relevant to the issues of whether the 1st Defendant and/or the 2nd Defendant was/were guilty of negligence as pleaded in paragraph 4(2), paragraph 4(8) and (9)"〕〔📄BATCH-B p.155 "As to paragraph 6, it is denied that the conviction is relevant to any issue raised therein or in the action"；📄BATCH-B p.155 "Paragraph 5 is admitted. The 2nd Defendant pleaded guilty to the offence to avoid trouble and inconvenience"〕〔D-CONVREL〕</small>
 
-- **SG05（Drafting DCC – Contract，本届AP全题已核齐）**：SG05 Classroom & Desk——抗辩、反申索及第三方文书的起草应用，与本卡 4.1–5.1／[4.4 Reply的必要性与争点默示成立](#44-reply的必要性与争点默示成立) 直接对口；材料状态：本届 AP／追加资料未作为完整题面核齐，只作辐射定位（2026-10-01 快照语，沿原 Supplement [1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文)）
+- **SG05（Drafting DCC – Contract，本届AP全题已核齐）**：SG05 Classroom & Desk——抗辩、反申索及第三方文书的起草应用，与本卡 0E.1–0F.1／[0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立) 直接对口
 - **SG06（Civil Procedure 1 (Knowledge)，辐射定位）**：SG06 Classroom & Desk——程序知识应用（诉答时限、修改与剔除为其候选考点）；材料状态同上，只作辐射定位
 
-#### 10.3 A. 覆盖与材料边界
+#### 0K.8 A. 覆盖与材料边界
 
-本卡以 LG10抗辩、反申索及第三方程序；本节代入Friendly／Buymore本届案情，不另建竞争主卡。SG05涵盖Exercise1四题客户问答，Exercise2 Summary、Basic Response及DCC。模拟16July2026，实际课堂22October；不混入LG10其他练习或SG03T-shirts案情。 <small style="opacity: 0.55">〔SG5AP L80 "Today is 16 July 2026."〕〔SG5AP L99 "Ada asks you to prepare for the case"〕</small>
+本卡以 LG10抗辩、反申索及第三方程序；本节代入Friendly／Buymore本届案情，不另建竞争主卡。SG05涵盖Exercise1四题客户问答，Exercise2 Summary、Basic Response及DCC。模拟16 July 2026，实际课堂22 October；不混入LG10其他练习或SG03T-shirts案情。 <small style="opacity: 0.55">〔SG5AP L80 "Today is 16 July 2026."〕〔SG5AP L99 "Ada asks you to prepare for the case"〕</small>
 
 SG05完整课堂入口、角色、答案及Word · 讲师方法、案例应用及材料矩阵
 
-#### 10.4 B. 逐项回应与时限控制
+#### 0K.9 B. 逐项回应与时限控制
 
 | 决策点 | 当前事实 | 步骤、后果及依据 |
 | --- | --- | --- |
-| 已知共同事实 | 合同、deposit3m、29April交付 | Admit；不要不实否认增添证明及费用。 <small style="opacity: 0.55">〔SG5T10 L322 "that the defendant should admit there may be cost consequences"〕</small> |
+| 已知共同事实 | 合同、deposit 3m、29 April交付 | Admit；不要不实否认增添证明及费用。 <small style="opacity: 0.55">〔SG5T10 L322 "that the defendant should admit there may be cost consequences"〕</small> |
 | 真实相反指示 | P称99%，D称FM95最低95%，March改FM99被拒后继续原单 | Deny并写理由／己方版本；不能把整段加not。 <small style="opacity: 0.55">〔SG5AP L130 "Cheryl went for the FM95 mask"〕〔SG5LG10 L166 "state his reasons for doing so"〕</small> |
 | 不掌握对方损失 | 未有仓储发票、金额及期间 | 不承认支出及损失；另否认breach及causation，不把不知写成确定不存在。 <small style="opacity: 0.55">〔SG5LG10 L172 "matters which D has no information or knowledge"〕</small> |
-| 时限到来 | 15July送达Writ＋SoC | AOS包括送达日：15＋13＝28July；Defence28天从其后算，29–31July三天、August排除、1–25Sept二十五天，故25September；实际提早AOS不提前该期限。 <small style="opacity: 0.55">〔LG3V L727 "including the day of service"〕〔LG3V L729 "Service Date + 13"〕〔LG3V L225 "the counting of days excludes the Court’s summer vacation"〕〔SG5LG10 L134 "whichever is the later"〕</small> |
+| 时限到来 | 15 July送达Writ＋SoC | AOS包括送达日：15＋13＝28 July；Defence28天从其后算，29–31 July三天、August排除、1–25Sept二十五天，故25 September；实际提早AOS不提前该期限。 <small style="opacity: 0.55">〔LG3V L727 "including the day of service"〕〔LG3V L729 "Service Date + 13"〕〔LG3V L225 "the counting of days excludes the Court’s summer vacation"〕〔SG5LG10 L134 "whichever is the later"〕</small> |
 
 时限前提为无新命令、延期或改变算法的O14申请；失期会有缺席判决风险。认收、拟延期、已请求、获同意是不同状态。
 
-#### 10.5 C. 从目标倒推程序工具
+#### 0K.10 C. 从目标倒推程序工具
 
 | 目标 | 工具／条件 | 不做的后果与本案应用 |
 | --- | --- | --- |
-| 抵减P获判金额 | O18r17 set-off，有有效金钱请求 | 只防守不能获D付款判决；可与counterclaim并用，不能双收。 <small style="opacity: 0.55">〔SG5LG10 L323 "Under a set-off, the defendant can recover nothing"〕</small> |
-| 收回未付price | O15r2 counterclaim，和Defence同文 | 须有独立合同／履行／到期未付基础；价款 6m 扣除已付定金 3m 后为 3m；P撤诉不自动终结反诉。 <small style="opacity: 0.55">〔SG5LG10 L329 "A Counterclaim is to be treated as an independent action"〕〔SG5LG10 L335 "must be made in the same document"〕</small> |
-| 向supplier追偿 | O16r1且已有intention to defend；须有合同indemnity／same-damage contribution或其他适当基础 | 本writ案在serveDefence前issueTPN无需leave，此后须leave及ex parte summons／affidavit。问题只有假设，不能编supplier或停等主案。 <small style="opacity: 0.55">〔SG5LG10 L614 "issues the third party notice before serving his Defence"〕〔SG5LG10 L616 "ex parte by summons and affidavit"〕</small> |
-| 已在案他方责任 | O16r8，适用时contribution notice；可用counterclaim者从其规定 | 不等同对原告的counterclaim；本案未出现co-defendant。 <small style="opacity: 0.55">〔SG5LG10 L570 "then D should make a counterclaim instead of a contribution notice"〕</small> |
+| 抵减P获判金额 | O.18 r.17 set-off，有有效金钱请求 | 只防守不能获D付款判决；可与counterclaim并用，不能双收。 <small style="opacity: 0.55">〔SG5LG10 L323 "Under a set-off, the defendant can recover nothing"〕</small> |
+| 收回未付price | O.15 r.2 counterclaim，和Defence同文 | 须有独立合同／履行／到期未付基础；价款 6m 扣除已付定金 3m 后为 3m；P撤诉不自动终结反诉。 <small style="opacity: 0.55">〔SG5LG10 L329 "A Counterclaim is to be treated as an independent action"〕〔SG5LG10 L335 "must be made in the same document"〕</small> |
+| 向supplier追偿 | O.16 r.1且已有intention to defend；须有合同indemnity／same-damage contribution或其他适当基础 | 本writ案在serve Defence前issue TPN无需leave，此后须leave及ex parte summons／affidavit。问题只有假设，不能编supplier或停等主案。 <small style="opacity: 0.55">〔SG5LG10 L614 "issues the third party notice before serving his Defence"〕〔SG5LG10 L616 "ex parte by summons and affidavit"〕</small> |
+| 已在案他方责任 | O.16 r.8，适用时contribution notice；可用counterclaim者从其规定 | 不等同对原告的counterclaim；本案未出现co-defendant。 <small style="opacity: 0.55">〔SG5LG10 L570 "then D should make a counterclaim instead of a contribution notice"〕</small> |
 
-#### 10.6 D. 合同争点、拒货及替代后果
+#### 0K.11 D. 合同争点、拒货及替代后果
 
 主位是证明95%真实约定且已经履行：FM95名称／invoice支持，但不能单靠型号证明口头协议；HKlab证明取样质量，不证明当时协议内容或每一盒质量。满足95%即回应己方主张，不主动把98%变成履约标准。（往届仅参考方法及研究线索）。 <small style="opacity: 0.55">〔SG5AP L130 "Cheryl went for the FM95 mask"〕〔SG5OLD L83 "why make it 98 when 95 will do?"·往届仅参考〕</small>
 
-承认1July2026拒货退款信存在，否认其接受毁约的法律效果，理由为没有真实约定下的违约；不能仅因没有律师术语说信必然无效。本届2July已有反驳电话，不套往届“从未回应”推论。 <small style="opacity: 0.55">〔SG5AP L142 "On 2 July 2026, Patricia called Cheryl"〕〔SG5AP L144 "the Company would need to address the claim of repudiation accordingly"〕</small>
+承认1 July 2026拒货退款信存在，否认其接受毁约的法律效果，理由为没有真实约定下的违约；不能仅因没有律师术语说信必然无效。本届2 July已有反驳电话，不套往届“从未回应”推论。 <small style="opacity: 0.55">〔SG5AP L142 "On 2 July 2026, Patricia called Cheryl"〕〔SG5AP L144 "the Company would need to address the claim of repudiation accordingly"〕</small>
 
 备位s37(4)须有经过合理时间保留而未通知拒绝，按s37(5)考虑检查机会；不等于没有搬回货物自动接受。2022→2026实际超过四年，不把案卷概数three years当算式。接受影响拒货，不自动消灭所有违约damages或价款抵减，仍分别查真实条款、违约、损失、因果。完整法源访问与版本限制在SG05Shared分析登记，不称已读2026在线整编全文。（往届仅参考方法及研究线索）。 <small style="opacity: 0.55">〔SG5OLD L30 "s.37(4) SOGO"·往届仅参考〕</small> 已对照库内 Cap.26 条例（Verified Copy，last updated 20.9.2018）p.28 核对：s.37(4) 为经过合理时间保留货物而未通知拒绝即视为接受；s.37(5) 以是否有合理检查机会为考虑因素；s.38 规定买方拒收时不必退回货物，通知拒收即可。<small style="opacity: 0.55">〔📄CAP26 p.28 "after the lapse of a reasonable time he retains the goods"〕〔📄CAP26 p.28 "he is not bound to return them to the seller"〕</small>
 
-#### 10.7 E. 取证、违规后果与补救（Evidence, Sanctions & Relief）
+#### 0K.12 E. 取证、违规后果与补救（Evidence, Sanctions & Relief）
 
 | 想达到的结果 | 倒推需核什么 | 影响的答案／文件 |
 | --- | --- | --- |
-| 证明95%约定 | 现场规格、价格、订单及March通话 | Summary→Basic Response3(4)→DCC[1.1 诉状不是证据清单](#11-诉状不是证据清单也不是法律论文)及违约 |
-| 保留迟延接受备选 | 检查机会、最早异议、修理退货约定、库存 | DCC§12.4、拒货及deposit，不能一并抹去damages |
-| 成立到期3m债权 | 2May与31Mayoverdue notice所写15May的差异、有无延期 | counterclaim及利息；不能发明variation |
+| 证明95%约定 | 现场规格、价格、订单及March通话 | Summary→Basic Response3(4)→DCC[0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文)及违约 |
+| 保留迟延接受备选 | 检查机会、最早异议、修理退货约定、库存 | DCC 中须写明拒货及 deposit 的处理，不能一并抹去 damages |
+| 成立到期3m债权 | 2 May与31Mayoverdue notice所写15 May的差异、有无延期 | counterclaim及利息；不能发明variation |
 | 第三方请求有基础 | supplier身份合同、缺陷、因果及issue时点 | O16许可、Form20／21、directions及独立费用风险 |
 | 可核实并交付的书状 | 公司事实、Patricia权限、日期地址及签名 | Statement of Truth、MD／Word及送达；未确认不称已批准 |
 
-课后取得本届Sample及导师纠正，按“来源确认→本卡规则／适用→答案→Word→核对表”同步。未知只在Basic Response[8.4 常见错误及其后果](#84-常见错误及其后果common-traps)维护主清单，当前是全题已有学习稿，不表示导师认可或提交。
+课后取得本届Sample及导师纠正，按“来源确认→本卡规则／适用→答案→Word→核对表”同步。未知只在Basic Response[0G.10 常见错误及其后果](#0g10-常见错误及其后果common-traps)维护主清单，当前是全题已有学习稿，不表示导师认可或提交。
 
-#### 10.8 SG05与SG06的具体衔接
+#### 0K.13 SG05与SG06的具体衔接
 
 | 本届任务 | 从本卡带走的分析 | 本届事实和未知 |
 | --- | --- | --- |
 | SG05Q2／Exercise2 | 按每项指称回应；合同95%与99%争点；赔偿支出／金额不掌握则不承认；明确可选的积极事实。 <small style="opacity: 0.55">〔AP5 L130 "Cheryl went for the FM95 mask"〕</small> | 合同、deposit、交付已知就承认；报告证明样本质量，不单独证明口头约定内容。 |
 | SG05Q3 | 余额3m是独立反诉；抵销还要有资格，并用不等于双重回收。 <small style="opacity: 0.55">〔AP5 L90 "Can the Company simply treat this as a set-off"〕</small> | 同合同、同公司身份的余额与退款争议须解释为何可用；不能只背shield／sword。 |
-| SG05Q4 | O16writ免issueleave条件；进一步核supplier实体责任。 <small style="opacity: 0.55">〔AP5 L92 "a supplier of the raw materials or by a sub-contractor"〕</small> | 没有具体supplier／合同，不拟造真实TPN；只是程序假设。 |
-| SG06Q1 Walter／Clement | O16r1／r3(4)与O11共同处理；D已giveintention、issue时点、serveoutgateway、权源和最适当法院逐层核。 <small style="opacity: 0.55">〔AP6 L61 "Clement, who is based in Macau"〕</small> | 须问Macau采购合同、representation、约定法律、地址、价款／救济及证据；“O16无需leave”不能包掉境外许可。 |
+| SG05Q4 | O.16 writ免issueleave条件；进一步核supplier实体责任。 <small style="opacity: 0.55">〔AP5 L92 "a supplier of the raw materials or by a sub-contractor"〕</small> | 没有具体supplier／合同，不拟造真实TPN；只是程序假设。 |
+| SG06Q1 Walter／Clement | O.16 r.1／r3(4)与O11共同处理；D已giveintention、issue时点、serveoutgateway、权源和最适当法院逐层核。 <small style="opacity: 0.55">〔AP6 L61 "Clement, who is based in Macau"〕</small> | 须问Macau采购合同、representation、约定法律、地址、价款／救济及证据；“O16无需leave”不能包掉境外许可。 |
 
-#### 10.9 SG06本届应用与校准
+#### 0K.14 SG06本届应用与校准
 
-**本届Walter有两许可及一个实体基础问题。** 先give intention to defend；O16r1(2)以**issue before serving defence**免发出许可，而非“在Defence deadline前”一律免。O16r3(4)把O11适用于TPN，其proviso容许针对本诉necessary／proper party的域外许可，必须论证同一瓶真伪、Clement陈述及联审关系；不因澳门成交就臆造HK contract gateway。 <small style="opacity: 0.55">〔S6-AP L61 "Clement, who is based in Macau"〕〔S6-R16 L25 "he issues the notice before serving his defence"〕〔S6-R16 L54 "leave may be granted to serve a third party notice outside"〕</small>
+**本届Walter有两许可及一个实体基础问题。** 先give intention to defend；O.16 r.1(2)以**issue before serving defence**免发出许可，而非“在Defence deadline前”一律免。O.16 r.3(4)把O11适用于TPN，其proviso容许针对本诉necessary／proper party的域外许可，必须论证同一瓶真伪、Clement陈述及联审关系；不因澳门成交就臆造HK contract gateway。 <small style="opacity: 0.55">〔S6-AP L61 "Clement, who is based in Macau"〕〔S6-R16 L25 "he issues the notice before serving his defence"〕〔S6-R16 L54 "leave may be granted to serve a third party notice outside"〕</small>
 
-O16不创造indemnity。Walter向Clement付300,000、向Ann收800,000、假瓶值20,000需分别分析合同／misrepresentation的rescission、damages与追偿范围；不能自动索Clement800,000。核身份／地址、合同、适用法、原话、交付、鉴定和资产；另依澳门司法渠道办理实际送达，域外AOS按许可令，之后按r4作directions。 <small style="opacity: 0.55">〔S6-AP L59 "bought the flask in question for HK$300,000"〕〔S6-R16 L58 "apply to the Court for directions"〕</small>
+**O.16 只是程序通道，不创造弥偿的实体权利。** Walter 向 Clement 付款 300,000、向 Ann 收款 800,000、涉案假瓶价值 20,000，三笔数额须分别分析：合同是否成立、misrepresentation 的 rescission 与 damages、以及追偿范围；不能当然地向 Clement 索偿 800,000。起草前须核实身份与地址、合同条款、适用法、原话内容、交付经过、鉴定结论和资产状况；实际送达另依澳门司法渠道办理，域外认收按许可令指定的期限，其后按 r.4 申请 directions。 <small style="opacity: 0.55">〔S6-AP L59 "bought the flask in question for HK$300,000"〕〔S6-R16 L58 "apply to the Court for directions"〕</small>
 
-主案Defence仍按8Dec期限准备；“无warranty”不回答是否采纳supplier representation。TPN及送达繁复不自动延展主案期限，必要时有依据申请延长。
+**第三方通知的繁复不自动延展主案期限。** 主案 Defence 仍按 12 月 8 日期限准备；「无 warranty」的表述回答不了是否采纳供应商陈述这一问题。第三方通知及其送达的繁复不自动延展主案期限，必要时须另循依据申请延长。
 
 SG06 课堂补充三点。认收 14 日包含送达当日，教授称为通常不计送达当日这一做法的例外。案情没有给出钟点时，考试考的是按规则数日，不考时刻。对澳门的 Clement 发第三方通知时，O.16 r.3(4) 把通知视为令状，域外送达仍要过 O.11；教授宣读的连接点是 necessary or proper party。 <small style="opacity: 0.55">〔SG6Q1 L23 "This is the exception"〕〔SG6Q1 L25 "ability to count those days"〕〔SG6Q1 L26 "necessary or proper party"〕</small>
 
@@ -1833,7 +1901,6 @@ SG10 Question 3：set-off 写在抗辩正文，counterclaim 在其后另起独�
 
 Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 
-本节为已入库本届AP的应用已并入；规则正文仍在本卡既有深节。旧材料日期及历史快照保留，不把本节学习分析当导师反馈。
 
 
 ### 往届知识卷讲评补读（2026-12-11）
@@ -1934,7 +2001,7 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 > 
 > ### 12.1 从事实到诉状：逐项选择、起草和补救
 > 
-> > 本节为 2026-10-10 自《[LG04-05] Pleadings and Litigation Documents System - Topic Supplement.md》（原址已留重定向存根）**零删减并入**的操作层全文（其 1.1–8.1）；引注码 `CL4`→`LG4V`、`CL5`→`LG5V` 已按本卡图例归并（同一底层文件），`CL10`／`CL1` 已补登本卡图例。各小节末附"不做后果点题"，回点 [§3.6 总表](#91-环节不做后果链依据总表) 行号。下述"学习建模／策略分析"是对已引规则的组织，不是新增法条或本届案情；课堂字幕只作教师解释及核对，ASR 内容与书面规则有别。
+> > 本节为 2026-10-10 自《[LG04-05] Pleadings and Litigation Documents System - Topic Supplement.md》（原址已留重定向存根）**零删减并入**的操作层全文（其 1.1–8.1）；引注码 `CL4`→`LG4V`、`CL5`→`LG5V` 已按本卡图例归并（同一底层文件），`CL10`／`CL1` 已补登本卡图例。各小节末附"不做后果点题"，回点 [§3.6 总表](#9.1%20%E7%8E%AF%E8%8A%82%C3%97%E4%B8%8D%E5%81%9A%E5%90%8E%E6%9E%9C%E9%93%BE%C3%97%E4%BE%9D%E6%8D%AE%E6%80%BB%E8%A1%A8) 行号。下述"学习建模／策略分析"是对已引规则的组织，不是新增法条或本届案情；课堂字幕只作教师解释及核对，ASR 内容与书面规则有别。
 > 
 > ### 12.2 LG4／5整堂字幕：从诉答边界到可交SoC
 > 
@@ -2344,6 +2411,142 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 > - 11.1 诉答与相邻程序的关系（旧节号跳转） → 0F. Set-off、Counterclaim 与 Third Party Proceedings
 > - 11.2 目标倒推：从客户目标倒推诉答工具选择 → 0I. 攻防与执行前核对
 
+> [!note]- 0X 分层重写审计留痕（2026-12-18）
+>
+> **重写范围**：全卡正文按白话黑体句分层重写——12.x 并入段（0E.5–0E.7、0F.4、0F.8–0F.12、0K.5）与各节电报式开头改为完整白话陈述句；编辑叙事、更正按语、并入记事、快照语共 21 处下移本区（见下）；压缩标签与条文号粘连、英文单词粘连、日期粘连排版修正；答题块、速读层、本卡地图、frontmatter 结构、mermaid 实质内容未动。改前备份：`_workspace/backup-2026-12-18-co04-05-10-plain-rewrite/`。
+>
+> **编号对照表**（旧数字编号 → 0X.x；55 个标题，另 `### 6.`、`### 8.` 两个无小数章标题一并并入；`#### 1./2./3.` 模板子标题与预存 0I.x、0K.1–0K.4 不动）：
+>
+> - 1.1 → 0B.1　诉状不是证据清单，也不是法律论文
+> - 1.2 → 0B.2　三层案情，别把证据写作事实
+> - 1.3 → 0B.3　诉答的作用：界定争点、防止审讯突袭、划定审判范围
+> - 2.1 → 0C.1　时间与草稿：一般令状不产生永久保密
+> - 2.2 → 0C.2　诉答各阶段与法定期限（Pleadings Timeline & Milestones）
+> - 2.3 → 0C.3　诉答必须遵守的四项规则
+> - 2.4 → 0C.4　从接案到诉答完结：每一步由什么触发、律师做什么、产出什么文书
+> - 2.5 → 0C.5　本届规则速查表
+> - 2.6 → 0C.6　诉答生命周期、时限表与诉答完结（O.18 r.1–r.5A, r.20 & HCO s.31）
+> - 3.1 → 0D.1　SoC从五层分析转成完整稿件
+> - 3.2 → 0D.2　申索陈述书（SOC）逐项起草要求与范例（O.18 r.6, r.7, r.15 & O.41A）
+> - 4.1 → 0E.1　从收到SoC到逐项回应
+> - 4.2 → 0E.2　Summary、Basic Response与正式稿的转换
+> - 4.3 → 0E.3　课堂例子怎样应用而不混入SG案情
+> - 4.4 → 0E.4　Reply的必要性与争点默示成立
+> - 12.5 → 0E.5　r.13(6)保存条款及particulars
+> - 12.6 → 0E.6　不是每次否认都要发明另一套故事
+> - 12.7 → 0E.7　教授的实务限时技巧
+> - 5.1 → 0F.1　Set-off与counterclaim：先核实体资格再谈合并
+> - 5.2 → 0F.2　Counterclaim与额外当事人
+> - 6. → 0F.3　第三方通知、送达、directions与追偿
+> - 12.9 → 0F.4　结果算式与起草位置
+> - 6.1 → 0F.5　O.16入口、实体基础及许可
+> - 6.2 → 0F.6　通知、送达、AOS与directions
+> - 6.3 → 0F.7　Default、判决、独立性与执行
+> - 12.10 → 0F.8　发出许可的精确时间点
+> - 12.11 → 0F.9　两种notice起草密度
+> - 12.12 → 0F.10　O16r8与r9
+> - 12.13 → 0F.11　教授课堂三车例
+> - 12.14 → 0F.12　费用风险
+> - 7.1 → 0G.1　请求Further and Better Particulars还是申请剔除
+> - 7.2 → 0G.2　修订：不是发现错误就直接改Word
+> - 7.3 → 0G.3　可改、不该机械拒改及如何处理对方不清楚
+> - 7.4 → 0G.4　进一步及更详细详情（F&BP - O.18 r.12）
+> - 7.5 → 0G.5　诉答修改（O.20）与剔除诉答（O.18 r.19）终极博弈
+> - 8. → 0G.6　质量核查、常见错误与快速检查
+> - 8.1 → 0G.7　完稿质量与失败补救
+> - 8.2 → 0G.8　Drafting Guide与字幕误识别
+> - 8.3 → 0G.9　起草与回应的逐项核对表
+> - 8.4 → 0G.10　常见错误及其后果（Common Traps）
+> - 8.5 → 0G.11　深度剖析清单
+> - 8.6 → 0G.12　一页极速记忆与速查公式（One-Page Exam Cheat Sheet）
+> - 12.8 → 0G.13　起草质量检查：presentation／content／overall
+> - 9.1 → 0J.1　环节×不做后果链×依据总表
+> - 9.2 → 0J.2　环节、不做后果与补救
+> - 12.15 → 0K.5　对现SG05答案的回查结果
+> - 10.1 → 0K.6　历年真题标准考核点深度拆解（Past Paper In-Depth Analysis）
+> - 10.2 → 0K.7　小组研讨（SG）实战映射指南
+> - 10.3 → 0K.8　A. 覆盖与材料边界
+> - 10.4 → 0K.9　B. 逐项回应与时限控制
+> - 10.5 → 0K.10　C. 从目标倒推程序工具
+> - 10.6 → 0K.11　D. 合同争点、拒货及替代后果
+> - 10.7 → 0K.12　E. 取证、违规后果与补救（Evidence, Sanctions & Relief）
+> - 10.8 → 0K.13　SG05与SG06的具体衔接
+> - 10.9 → 0K.14　SG06本届应用与校准
+>
+> **编号说明**：0K.5（原 12.15）按预存编号续编规则编为 0K.5，但位置上先于 0K.4（SG06）出现，属位置与编号不完全同序的已知例外；0I 节为 `###` 级（其余 0X 章为 `##` 级），系既有结构，未改。
+>
+> **下移内容（原文照录）**：
+>
+> **【0B.3 节尾「并入补充」框架按语】**
+> > > **并入补充（2026-10-10，原 Supplement [0B.3 诉答的作用](#0b3-诉答的作用界定争点防止审讯突袭划定审判范围)）**：Pleadings 把故事压成有法律意义的争议范围，并给对方公平应答机会；它应说明构成请求或抗辩的必要事实，证据如何证明另作准备。第三方程序和反申索还决定争议由哪些人、在什么关系下共同解决（操作层见 0F.1，规则出处见 [0C.5 本届规则速查表](#0c5-本届规则速查表) 表与 [0E.4 Reply的必要性与争点默示成立](#0e4-reply的必要性与争点默示成立)）。
+>
+> **【0C.6 HCO s.31 出处订正按语】**
+> > > **出处订正（附录 G 轻项）**：上图 Freeze 节点与本节标题中的 **HCO s.31**（及 O.3 r.3 暑期休庭规则）**出处在本届 LG3 讲义，不在 LG4**——见 LG3 讲义 L225（诉答之送达、递呈、修改不计休庭期，1–31 八月：RHC O.3 r.3 及 O.64 r.1 & O.1 r.4）、L227（s.31(1) HCO：其他不超过一个月之期限同样不计算休庭期）、L229（区域法院无暑期休庭）、L231（法庭可指示休庭期间继续计算）。LG4 讲义就 HCO 只论及 s.48（利息）。本节标题按本库「不改既有标题」的约定未改，仅在此订正出处。 <small style="opacity: 0.55">〔LG3V L225 "for serving, filing or amending pleadings, the counting of days excludes the Court’s summer vacation"；LG3V L225 "(i.e. 1-31 August: RHC O.64 r.1 & O. 1 r. 4)"〕〔LG3V L227 "any period not exceeding 1 month is allowed … the Summer Vacation is not counted"〕〔LG3V L229 "there is NO SUMMER VACATION in the District Court"〕〔LG3V L231 "Court may direct time to run during Summer Vacation"〕〔LG4V L338 "interest under section 48 of the High Court Ordinance"〕</small>
+>
+> **【0D.2 旧稿七步图对照按语】**
+> > 本卡旧稿把合同与侵权压进同一张七步图，并在 [0K.1 SG03](#0k1-sg03drafting-statement-of-claim-i-contract商业买卖服务合同索赔起草实战) 另列一份七步清单。两份都对不上本届任何一份原件的编号。下列清单种类不同，步数也不同，并列登记，不把一份改写成另一份。句式、标点与标题数量不在本卡展开。
+>
+> **【0F.5/0F.7 O.16 r.1(2) 更正按语】**
+> > 原句夹注：「O.16 r.1(2) 原文 before serving his defence；2026-12-16 更正，原写『之前或同时』」——本卡曾写作「之前或同时」，2026-12-16 据规则原文更正为「之前」。冲突登记 D-TPBEFORE 已有专条。
+>
+> **【0G.12 速记页「订正补记」标记行】**
+> > 【2026-09-28 订正补记（见 §12.4 修订日志）】
+> > （该行以下四条补记要点为实质内容，已保留在速记页内：不一致检验／F&BP 前置／休庭出处／SG04 定罪。）
+>
+> **【0K 课堂实务演练要点标题「归拢」注】**
+> > #### 课堂实务演练要点精炼（自原第 10 节归拢）：
+>
+> **【0K.6 2023 Jul 题号订正脚注】**
+> > > **脚注（2023 Jul 题号订正，附录 G 第 12 项）**：原表把「Small Island 货物买卖＋利息起草／合同利息计入 CFI 门槛」挂在 **Q2 与 Q4** 名下。据往届（2023 JUL）入库之试卷与 mark sheet 原文：**利息计入管辖额是 Q3(a)（Mandy v Trisha）**；**Q4（Small Island）考的是区院诉答时限、O.29 r.2 保全与 O.22 讼费**，与利息起草无关；**Q2**（Wong 诉 In-Vogue 漏水案）考 CMC 后租金证据之取得方式（单一联合专家或双方协议租金）与证人陈述书延期（非里程碑日期），亦与本卡诉答主题无关，故自本表移出，仅在此留痕。 <small style="opacity: 0.55">〔📄OLD-23L p.3 "Question 3 (15 marks)" ·往届仅参考；📄OLD-23L p.3 "At which court should Mandy sue Trisha? Please explain your answer." ·往届仅参考〕〔📄OLD-23L p.4 "Question 4 (30 marks)" ·往届仅参考；📄OLD-23LM p.2 "Apply for preservation of the plaques under O.29 r.2 pending inspection and examination" ·往届仅参考〕〔📄OLD-23L p.3 "What is/are the possible way(s) the parties may adduce evidence on the … monthly rental of the house during the 3-month delay" ·往届仅参考〕</small>
+>
+> **【0K.1 Exercise 2 当事人身份订正按语】**
+> > 原夹注：「✅ 当事人身份订正：原卡写作『为客户端 Mo See Chun』，据本届 AP，Mo See Chun 是被诉之装修判头，客户是 Ng Ho Choi」——原卡曾把客户与判头身份写反，已据本届 AP 更正。
+>
+> **【0K.1 SG03 旧映射过期按语】**
+> > - ⚠️ **旧映射已过期（2026-09-29 已核实并同步；2026-10-10 引文撤回改引）**：原卡本节写作「将**合同买卖案卷（Batch A）**事实转化为…」。Contract Batch A–C 是 2021-22 的 ATF v Runway Fashion 合同案卷（现为本届 **SG04 Exercise 1** 排期问卷的案卷）；SG03 现行主控所列本届题为 Exercise 1 自动售货机违约案与 Exercise 2 房屋装修延误案，不得以案卷事实替代本届题面。旧稿两处引文（SG3DK L56「不是 SG3 题面」、SG3DK L40「案卷可先读，不把往届题面当本题」）所指的 SG03「01 Desk.md」已于 2026-10 正名合并入「00 Classroom & Desk.md」，该两句原文未随新件保留——**两引文失效、已撤回并改引现行文件**（留痕见 §12.4 第 13 项）。 <small style="opacity: 0.55">〔SG4RS L23 "Contract Case File (HCA 3388/2021, ATF v Runway)"〕〔SG3DK L55 "Collectors Corner v Milliontech"；SG3DK L56 "Ng Ho Choi v Mo See Chun"〕</small>
+>
+> **【0K.1 SG-NAV 映射更新与链接正名留痕】**
+> > > **2026-10-06 SG-NAV 映射更新**：以下“SG4 AP尚未入库／Negligence Batch”段保留为历史记录，不再代表本届SG4任务。本届为Contract Timetabling Questionnaire与Aurora SoC两项，已按AP核定并归集成果，见SG4当前任务总览（Classroom & Desk）。
+> > > 
+> > > **2026-10-10 链接正名留痕**：上链原指 `00 Classroom.md#本次 SG 任务总览`，文件已正名为 `00 Classroom & Desk.md` 且该锚点标题不存在于现件，已改为指文件本身；现行主控亦载 Assignment 1（Aurora SoC）DDL 2026-10-27 17:30。 <small style="opacity: 0.55">〔SG4CL L40 "本届题目为 Aurora Artworks Limited"〕</small>
+>
+> **【0K.2 SG04 历史映射退役按语】**
+> > 原句开头：「历史映射已退役（2026-10-06）：旧稿曾写『本届SG4 AP尚未入库／题面待取得』，并把 Negligence Batch A–D 接到 SG04。」——该映射已作废，正文以本届 AP 为准。
+>
+> **【0K.2 SG04 刑事定罪订正按语】**
+> > 原句开头标记：「✅ 刑事定罪部分订正（附录 G 第 10 项）」——原卡曾误记本案有不小心驾驶定罪，已据案卷订正；订正后内容保留于正文。
+>
+> **【0K.14 节尾并入说明】**
+> > 本节为已入库本届AP的应用已并入；规则正文仍在本卡既有深节。旧材料日期及历史快照保留，不把本节学习分析当导师反馈。
+>
+> **【0K.1 SG03 答案入口行尾快照作废注】**
+> > 原行尾：「；原『Part A／Part B／Part C』结构描述为 2026-09-29 快照，随文件正名作废留痕」——该结构描述已作废，留痕于此。
+>
+> **【0G.8 悬空引用「§12.1」（待核）】**
+> > 原句末尾：「分别回§12.1、CO06、CO11的救济卡，不能用一条笼统『技术缺陷无大碍』解决」。「§12.1」为旧编号引用，本卡现行 12.x 序列只有 12.5–12.15（已改号 0E.5 起），不存在 12.1 节目，疑为已并入之 Topic Supplement 旧文编号，无法还原确指。按语义最近原则删去该引用、保留 CO06／CO11 两卡指引，登记待核。
+>
+> **【0K.13 悬空引用「DCC§12.4」（待核）】**
+> > 原表格行末格：「DCC§12.4、拒货及deposit，不能一并抹去damages」。「§12.4」为旧编号引用，无法还原确指（12.x 序列无 12.4 节）；按语义最近原则改写为直述，登记待核。
+>
+> **【0G.1 信函前置程序旧表述订正按语】**
+> > 原表格格内按语：「⚠️ 原卡写作「法院将直接驳回申请或判处申请人承担讼费」已订正；讼费后果一节库内无出处（L402 仅言应先以函件请求、L412 仅言法庭可拒绝申请），未予保留。」——原卡曾写『法院将直接驳回申请或判处申请人承担讼费』，与讲义 may refuse 的酌情表述不符，已订正；讼费后果库内无出处，未保留。
+>
+> **【0K SG05 行尾材料状态快照语】**
+> > 原行尾：「；材料状态：本届 AP／追加资料未作为完整题面核齐，只作辐射定位（2026-10-01 快照语，沿原 Supplement [0B.1 诉状不是证据清单](#0b1-诉状不是证据清单也不是法律论文)）」——2026-10-01 快照，与句首『本届AP全题已核齐』相矛盾，以句首现行状态为准。
+>
+> **【0G.11 「结论与检验标准」订正框架】**
+> > 原句框架：「✅ 结论与检验标准：……——不得修改这一结论不变，但检验标准须按本届讲义订正：……」——框架为编辑按语，实质检验标准已直述保留。
+>
+> **【0C.5 速查表来源并入注】**
+> > 原块引用开头：「本表自原 Supplement [0B.1 诉状不是证据清单]『本届规则与操作边界』并入」——来源并入记事，导航内容已保留。
+>
+> **【0G.9 核对表来源并入注】**
+> > 原块引用开头：「本表自原规范结构并入」——来源并入记事，导航内容已保留。
+>
+> **机械复核结论（改前备份 vs 现文＋本区碎片）**：答题块 10 块整行集合差异为零；讲义行号引用 899＝887＋12 全数对账；引注标签 865＝856＋9 净差为零（碎片 11 条中 2 条随改写保留在正文，属原样保留的重出）；条文号仅粘连写法规范化重排、无实质减少；斜体判例名零减少；区间 pinpoint 171＝171；卡内锚点连通零断链；跨卡引用（SG03–SG06 Classroom & Desk、01 Document - SoC、EX01-K Rules 等）64 处全部有效，EX01-K 由 compile_blocks.py 重新汇编同步。
+>
+> **遗留待核**：①0G.8 原「§12.1」、0K.13 原「DCC§12.4」两处旧编号引用无法还原确指，已按语义最近原则改写并登记（见上两条碎片）；②0K 区各表内 P／D 简称与紧凑写法保留原状；③速记页（0G.12）内【动态攻防三绝招】【致命考点】等记忆术标记属 cheat sheet compact 格式，保留未改。
+
 > [!note]- 2026-12-13 结构与用语整理（修订记录）
 >
 > - 正文残留的框架词与压缩标签（闸门、暗礁、断点、回数、熔入、回流、主述、落点、接口、红线等）按语境改写；「口径」按语境改为「讲法」「做法」「写法」「说法」或「同一标准」。
@@ -2356,3 +2559,7 @@ Question 1完整答案 · 课堂任务与双时间轴 · Q1材料与法源
 > - 图示调整（2026-12-13）：删除 0H 时限倒排单线图、常见错误思维导图、2.2 与 2.6 流程图重合的状态图；本卡地图改为按考试问题分流的判断图；图中「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 10 个答题块（C1–C8），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 C1 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 期限句普查（2026-12-17）：删除 C7 中与剔除诉状无关的两句期限句（申索陈述书送达期限、修订后的抗辩期限）。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
+> - 分层重写与编号统一（2026-12-18）：按 CO07 样板全卡重写——12.x 并入段与各节电报式文字改为白话黑体陈述句；旧数字编号 55 个标题统一并入 0X.x 体系（对照表见上方「0X 分层重写审计留痕」折叠块）；编辑叙事、更正按语、并入记事 19 处下移审计区原文照录；条文号、英文单词、日期粘连排版修正；答题块整行集合零差异，引注、行号、判例名、区间 pinpoint 复核零缺失；跨卡引用 64 处同步，EX01-K 重新汇编。改前备份：`_workspace/backup-2026-12-18-co04-05-10-plain-rewrite/`。
+> - 行号引注校正（2026-12-18）：0F 节两处引 CO06-09 的行号因该卡同日重写移位，由 L1506–L1521 改为 L1571–L1572（摘录不变，已核对 CO06 现行行）。同日发现本卡答题块内 4 处自引行号（`CO04 L1075–L1110`、`CO04 L1118–L1161`，后者摘录原文已在重写时改写）随本卡重写失效，因答题块须保持原样未改，登记待处理；见 `output/reviews/Civil Litigation Drafting Review Official SoC Sync - 2026-12-18.md`。

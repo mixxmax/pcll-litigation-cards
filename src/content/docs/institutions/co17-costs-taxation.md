@@ -163,7 +163,7 @@ flowchart TD
 - 胜方要不要被削减讼费？
  - 胜方在某个独立争点上失败，并因其行为占用了聆讯时间（抄 J1-R1）→ 把这部分可识别的讼费剔除或分摊，不要逐一数谁赢了几个论点（抄 J1-R2）；整段答案见下方范文「反向削减」
  - 一方不合理地拒绝调解 → 可受讼费后果（抄 J1-4）；但已按协议或指示的最低程度参与，或有合理解释的，不作不利命令（抄 J1-3）
- - 有正式要约或付款的截止日 → 先处理调解和 O.22 的截止日，再提出最终的讼费命令（抄 J1-R3）；O.22 看 I4、I5
+ - 有正式要约或付款的截止日 → 先处理调解和 O.22 的截止日，再提出最终的讼费命令（抄 J1-R3）；有两份以上要约或付款时，先用 I8 找出触发的提议，再看 I4（被告的付款或要约）或 I5（原告的要约）
 - 某些步骤的讼费由特定一方承担
  - 收到承认事实通知后 7 日内不承认，或通知不承认文件 → 付证明该事实或文件的讼费（抄 J1-2）
  - 无须许可的修订 → 修订方承担（抄 J1-5）；申请延长期限 → 申请人承担（抄 J1-6）
@@ -303,6 +303,19 @@ Although [实质胜方] won overall, the separate issue of [独立败诉争点] 
 - 中间申请的讼费怎样判？讼费跟随结果只是选项之一，法院可考虑不合理的行为（抄 J2-5、J2-6）；请求法院宽容的一方一般付讼费，但对方反对不合理的可另作命令（抄 J2-7）
 - 上诉时：把原审聆讯的讼费一并处理（抄 J2-4）
 
+**术语对照表**（「解释这个讼费命令的意思/效果」题直接照行写）
+
+| 命令用语 | 含义与效果 |
+| --- | --- |
+| costs in any event／payable forthwith | 不论诉讼最终结果如何，该方都可取得此项讼费，且不必等审讯结束即可要求支付；赢中间申请想立即取款的，应请求这个用语 |
+| costs in the cause | 该项讼费跟随诉讼最终的讼费命令——最后谁得讼费，谁就得这笔 |
+| plaintiff's costs in the cause | 只有原告最终取得讼费命令时，才连同取回此项讼费；被告最终胜诉则原告取不到 |
+| defendant's costs in the cause | 同上，方向相反 |
+| costs reserved | 留待以后的法官处理；受影响一方应请之后的法官明确作出命令 |
+| no order as to costs | 各方自负该项讼费 |
+
+一般原则：讼费跟随结果是默认但并非必然，法院可考虑双方行为；请求法院宽待的一方（如申请延期）通常付该项讼费。
+
 **题面信号**：客户问今天赢了是否立刻拿钱，后续正审结果相反。
 
 **规则要点**
@@ -395,6 +408,12 @@ P’s costs in the cause give P these costs only if P ultimately obtains the rel
  - 不合理地不遵从即时评定的指示，会影响讼费（抄 J3-11）
  - 争议无法即时公正解决 → 要求正式评定（抄 J3-R1）；整段答案见下方范文「反对高额费用」
 - 大律师证明书：主要看案件的复杂程度是否需要聘请大律师（抄 J3-9）；在内庭法官席前只聘一名大律师的，不需要证明书（抄 J3-10）
+
+**答题框架**（「中间申请讼费怎样处理」题整段写）
+
+【要求或反对即席评定】
+
+> At the end of the interlocutory hearing the parties should apply for summary assessment under PD 14.3, having served a statement of costs setting out attendance, time spent, hourly rates and disbursements. The receiving party must justify any indemnity basis by pointing to something exceptional or unusual in the conduct or nature of the case — want of bona fides is not required, e.g. an appeal devoid of merit. Even on the indemnity basis, costs unreasonably incurred or unreasonable in amount may be disallowed. If the figures cannot be justly resolved summarily, the court should order taxation instead. Unreasonable non-compliance with the summary assessment directions will itself be reflected in costs.
 
 **题面信号**：对方要求 indemnity，客户以为能全数讨回律师费。
 
@@ -580,13 +599,20 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 - J4-11　If the whole bill is not settled within 28 days after service of the objections, the receiving party must file and serve an Application to Set Down a Bill for Taxation (PD 14.3 para.21(2)). <small style="opacity: 0.55">〔LG17MD L626 "In the event that no settlement on the w"〕</small>
 
 **期限句**
-- J4-T1　within 14 days of the date of the direction or order; or <small style="opacity: 0.55">〔R62 L349 "within 14 days of the date of the direction or order; or"〕</small>　Master 期限表「Summary assessment」行（期限表；算日按 Master「算日方法」八步）
-- J4-T2　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
+- J4-T1　The party shall serve a copy of the notice of commencement of taxation and of the bill of costs on every other party entitled to be heard on taxation within 7 days after the notice and the bill of costs were filed in the Court . <small style="opacity: 0.55">〔R62 L525 "The party shall serve a copy of the notice of commencement o"〕</small>　Master 期限表「Taxation」行（期限表；算日按 Master「算日方法」八步）
 
 **常见错误**
 - 书面暂评通常 14 日内申请聆讯。
 - 正式评税后按 r.33 在终证前通常 14 日内向原 Master 复核。
 - 向法官复核一般于 final certificate 签署后 14 日内发传票。<small style="opacity: 0.55">〔CO17 L587–L601 "4.3 O.62A 评税要约"〕〔CO17 L503–L515 "作出后 14 日转为绝对，除非在期内申请聆讯；没有实质改善的申请人可"〕</small>
+
+**需索资料**（「评税中减少支出／还需什么资料」题逐项写，每项给两种结果）
+
+- [开始评定通知书与账单的送达日]：28 日逐项反对期限由此起算（抄 J4-1）；逾期不交反对清单 → 收款方可申请按账单评定（抄 J4-9）。
+- [逐项异议的具体内容]：逐项写明重复工作、适当人员级别、合理时长与建议金额（抄 J4-2）；空泛反对无效。
+- [账单总额]：不超过 HK$200,000 → 可书面 provisional taxation（抄 J4-7）；超过 → 正式聆讯。
+- [谈判进展]：反对清单送达后 28 日内能和解 → 省评税程序（抄 J4-3、J4-11）；不能 → 取评定排期（抄 J4-4）。
+- [是否 provisional assessment]：是且不服 → 14 日内质疑（抄 J4-5）。
 
 **范文**
 
@@ -624,6 +650,7 @@ O.62A 结构类似 O.22，但只用于评税和解，接受期较短——**14 �
 | 收讼费方 | 须以书面 sanctioned offer 作出；写明全部或部分讼费；须写明 14 日后只能在双方同意之后评税讼费的责任及金额、或法院许可下接受 | rr.4–5〔📄PPT17A Slide 9〕〔CAP-C17 L658-L676 "Such offer may be made at any time before the relevant date. Now pay attention to"〕 |
 
 - “relevant date”是书面评税日或排定的评税聆讯日（r.1）；在有关程序中现在或曾经受法援的一方排除在外（r.1(2)）。
+- 受法援一方的讼费责任（Legal Aid Ordinance s.16C：受助原告败诉由署长付讼费；受助被告败诉，署长与受助人通常都无须负担）及受助人胜诉后讼费先归署长（s.18A），规则主述在 CO01 3A；本卡只处理评定程序。
 - 接受付款用 Form 93A，领款用 Form 93B；原则上须在 relevant date 前、作出后 14 日内存档及送达接受通知（rr.13–14）。
 - 接受全部讼费的要约，评税暂缓；可申请执行要约条款而无须另行起诉；只接受部分则该部分暂缓（r.18）。〔📄PPT17A Slide 10〕〔CAP-C17 L807-L850 "you can have to deal with that now or to a rule 18 if a sanctioned offer or"〕
 - 收取方未胜过付款（r.19）、胜过自己的要约（r.20）：除非不公平，适用条文所定的 indemnity、利息及讼费安排。
@@ -1001,3 +1028,6 @@ LG17 于 2026-11-09 授课（FT 9:00–11:00；PT 19:00–21:00，原课表工�
 > - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 7 个答题块（J1–J6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 判断次序前置指引（2026-12-17）：答题块 J1 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 期限句普查（2026-12-17）：删除 J4（正式评税）中的即时评定期限句，余下一句改号。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
+> - 交叉链接（2026-12-18）：§O.62A 段加一行，指向 CO01 3A 的法援讼费规则（LAO s.16C、s.18A）；本卡规则不变。

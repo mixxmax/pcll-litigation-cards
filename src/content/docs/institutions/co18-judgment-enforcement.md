@@ -3,8 +3,8 @@ title: "CO18 · 判决执行与资产追回"
 description: "香港民事判决执行方法、资产调查与追回程序体系"
 cohort: "2026-27"
 type: condensation-primary
-updated: "2026-12-09"
-enriched: "2026-12-09"
+updated: "2026-12-18"
+enriched: "2026-12-18"
 status: "2026-12-09 第二轮：2024-07 Q1(b) 清盘前不追银行存款已写入 §5.5；第一轮已写入 SG09 Q6 与 2023-01、2024-01、2024-07 优先次序、2025-08"
 涵盖LG: ["LG18"]
 关联LG: ["LG6", "LG9", "LG13", "LG17", "LG19"]
@@ -31,7 +31,7 @@ LG课表安排: "2026-11-16 19:00–21:00；原XLSX工作表12!B13:B18；已授�
 | 不管 | 上诉及上诉期间暂缓执行 | CO19 |
 | 不管 | 讼费评定本身（本卡只讲执行程序的讼费归属） | CO17 |
 | 只作入口 | 破产与清盘：本卡只讲它作为执行的替代路线何时值得用 | 本卡 [7 其他手段与集体清偿](#7-其他手段与集体清偿) |
-| 只作入口 | 非金钱判决（土地占有、交付货物、作为或不作为）依 O.45 r.3–r.5 另有执行方式 | 本卡 [1 执行的起点](#1-执行的起点判决不会自动兑现) |
+| 只作入口 | 非金钱判决（土地占有、交付货物、作为或不作为）依 O.45 r.3–r.5 另有执行方式 | 本卡 [1 执行的起点](#1-执行的起点判决不会自动兑现)；awareness matrix 见本卡 [7.2](#72-contempt-与强制性执行awareness-matrix) |
 
 ### 关键术语
 
@@ -176,6 +176,7 @@ flowchart TD
  - 个人 → 考虑 O.49B 及要求出庭的措施（抄 L1-3）；整段答案见下方范文「个人金钱判债」
  - 债务人不遵守分期付款命令 → 可申请监禁最多三个月（Form 105）（抄 L1-6）；监禁不消灭判决债务（抄 L1-5）
 - 不按命令出席讯问 → 可构成藐视并被交付羁押（抄 L1-7）
+ - 交付羁押的程序：先单方取得许可，再以原诉传票申请（抄 L1-11）；整套见本卡 7.2
 - 讯问的讼费：有成果的通常归债权人，没有成果的不作讼费命令（抄 L1-8）；债务人说谎的，债权人可按弥偿基准取回（抄 L1-9）；讼费加入判决债务（抄 L1-10）
 
 **题面信号**：判决未付款，只有董事姓名或怀疑财产转移。
@@ -196,6 +197,7 @@ flowchart TD
 - L1-8　The costs of a productive examination are ordinarily awarded to the judgment creditor, while no order as to costs is made where the examination is unproductive (Trading Consultants). <small style="opacity: 0.55">〔CL18 L83 "no order as to costs"〕</small>
 - L1-9　If the debtor lies at the examination, the judgment creditor may recover costs on an indemnity basis (Hung Kai Finance). <small style="opacity: 0.55">〔CL18 L83 "no order as to costs"〕</small>
 - L1-10　The costs of the examination are added to the judgment debt (Tadashi Furusawa). <small style="opacity: 0.55">〔CL18 L84 "Tadashi Furusawa"〕</small>
+- L1-11　An order of committal requires leave, applied for ex parte to a judge with a statement and an affidavit (O.52 r.2); once leave is granted, the originating summons must be entered for hearing within 14 days and served personally at least 8 clear days before the hearing (O.52 r.3). <small style="opacity: 0.55">〔R52 L21 "No application for an order of committal against any person may be made unless leave"〕〔R52 L38 "at least 8 clear days"〕〔R52 L42 "Unless within 14 days after such leave was granted"〕</small>
 
 **后果句**
 - L1-R1　Check the unsatisfied judgment balance and any actual stay first. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
@@ -204,7 +206,7 @@ flowchart TD
 **常见错误**
 - 公司董事被问不因此成为个人债务人。
 - 缺席或故意规避另查法定措施。
-- 不能从无财产直接推监禁。<small style="opacity: 0.55">〔CO18 L130–L205 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
+- 不能从无财产直接推监禁。<small style="opacity: 0.55">〔CO18 L130–L207 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
 
 **范文**
 
@@ -219,7 +221,7 @@ Consider O.49B as well as O.48. Ask what property and receivables are presently 
 <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
 
 
-> **事实改变时**　Ask what receivables are presently available, their debtor and maturity date. A refusal to answer is a different problem from an inability to pay. <small style="opacity: 0.55">〔CO18 L130–L205 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
+> **事实改变时**　Ask what receivables are presently available, their debtor and maturity date. A refusal to answer is a different problem from an inability to pay. <small style="opacity: 0.55">〔CO18 L130–L207 "终局判决只确定债务人欠债权人多少钱，不会让钱自动到账。债务人不付，债"〕</small>
 <!-- END:answer-block L1 -->
 
 ### 2.2 谁可以被问询：公司的 officer
@@ -360,6 +362,24 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
  - 个人：欠款至少 HK$10,000（抄 L5-8），通常先送达法定要求偿债书，三星期不付再提出呈请（抄 L5-9）
  - 公司：法定要求偿债书至少 HK$10,000，送达注册办事处三星期未清偿，可视为无力偿债（抄 L5-10）
  - 集体清偿程序已经开始 → 先查暂缓、优先次序和提出债权证明的途径，再决定是否继续执行（抄 L5-R1）；整段答案见下方范文「集体程序已开始」
+- 其他手段：普通执行不可行时可申请衡平执行接管人（抄 L5-11）；交付羁押与扣押财产令状只适用于判令指明付款时限的情形，并须亲身送达、附违令后果通知（抄 L5-12）；见本卡 7.1、7.2
+
+**资产手段对照表**（策略题第一步：逐项资产对号，再翻右列子题写程序；本表压缩自本卡第 3 节）
+
+| 资产线索 | 执行手段 | 排除或前提 | 先核实 | 程序子题 |
+| --- | --- | --- | --- | --- |
+| 债务人在港储蓄／往来户口 | garnishee | 透支户、联名户、遗产或信托款不可（*CCIG Credit*） | 账户名义、余额 | L3 |
+| 债务人手中的货物动产、车辆 | fi fa | 第三人业权 → interpleader；押记令不适用于动产 | 货物归属、净值 | L2 |
+| 土地物业 | charging order，再申请售卖 | 无净值、已签出售协议（*Tse Fook Choy, Joey Callan v Kwong On Bank Ltd*）、配偶有附属济助申请（*Harman v Glencross*）→ 不值或受阻 | 按揭余额、净值、是否已售、婚姻状况 | L4 |
+| 证券、私人公司股份 | charging order | 无变现价值则不值 | 持股比例、公司财政 | L4 |
+| 法院存款 | charging order | — | 存款所属案件 | L4 |
+| 合伙或生意店铺 | 先看物业是租是买：租则无产权可押；买则看登记在债务人个人还是合伙名义，个人份额可 charging，合伙财产按合伙规则处理 | 勿跳过名义核查直接申请 | 租约或产权登记、名义比例 | L4 |
+| 店内生财货物 | fi fa（评分表常给替代分） | 同货物行动产 | 归属与估值 | L2 |
+| 海外银行存款 | 原则上不可在港执行 | 先查该行在港分行及债项所在地法能否解除责任（*Société Eram*） | 银行结构、当地法律意见 | L3、L6 |
+| 配偶或董事个人的财产 | 不可 | 判决只及于判定债务人本人 | — | — |
+| 现金流或其他权益 | 评估 receiver | 比较可取金额与委任成本 | 现金流规模 | 本卡第 7 节 |
+
+不知道债务人有什么资产 → 先翻 L1 判后问询，再回本表。<small style="opacity: 0.55">〔CL18 L187 "联名户口不可"〕〔CL18 L188 "活期/储蓄户口（s.21 HCO）可"〕〔CAP-C18 L2780 "So not Vehicles"〕〔CAP-C18 L2798 "in Hong Kong, the answer is no"〕</small>
 
 **题面信号**：多个执行可能同时进行，资产不足，或有外国资产。
 
@@ -378,13 +398,23 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 - L5-8　A common ground for a bankruptcy petition is an unpaid debt of at least HK$10,000 (BO s.6(2)). <small style="opacity: 0.55">〔CL18 L292 "：债权人呈请常见理由——债务"〕</small>
 - L5-9　A bankruptcy petition commonly follows service of a statutory demand and non-payment for three weeks. <small style="opacity: 0.55">〔CL18 L292 "：债权人呈请常见理由——债务"〕</small>
 - L5-10　A company may be deemed unable to pay its debts where a statutory demand for at least HK$10,000 is served at its registered office and not satisfied for three weeks (CWUMPO s.178(1)(a)). <small style="opacity: 0.55">〔CL18 L293 "：常见理由——公司无力偿债（s.177(1)(d) CWUMPO）；定义之一："〕</small>
+- L5-11　A receiver by way of equitable execution may be appointed where execution by ordinary means is impracticable, for example to receive future dividends or rents; the court considers the amount claimed, the amount likely to be obtained by the receiver and the probable costs of the appointment (O.51 r.1; Karaha Bodas). <small style="opacity: 0.55">〔R51 L17 "shall have regard to the amount claimed by the judgment creditor"〕〔OPV L37 "衡平执行接管人三项原则"〕</small>
+- L5-12　Committal and sequestration enforce a money judgment only where it specifies a time for payment (O.45 r.1(1)(e)–(f)); before enforcement the order must be served personally, endorsed with a penal notice (O.45 r.7(2), (4)), and an officer of a company can be committed or have his property sequestrated only if the order was also served on him personally (O.45 r.5(1), r.7(3)). <small style="opacity: 0.55">〔CL18 L107 "仅当判令指明付款时限"〕〔R45 L110 "a copy of the order has been served personally on the person required"〕〔R45 L115 "served personally on the officer against whose property"〕〔R45 L118 "There must be indorsed on the copy of an order"〕</small>
 
 **后果句**
 - L5-R1　If collective insolvency proceedings have intervened, check any stay, priority and proof-of-debt route before incurring more execution costs. <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 
 **常见错误**
 - 不得以破产或清盘迫付有实质争议的债务。
-- 外国资产须向所在地核承认、登记及当地执行。<small style="opacity: 0.55">〔CO18 L328–L349 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L400–L424 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
+- 外国资产须向所在地核承认、登记及当地执行。<small style="opacity: 0.55">〔CO18 L330–L351 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L405–L429 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
+
+**需索资料**（执行策略题逐项写，每项给两种结果）
+
+- [资产登记或账户名义]：债务人单独实益拥有 → 可用对应手段；联名、配偶或第三人名下 → 该手段不可用。
+- [物业估值与按揭余额]：有净值 → charging order 值得做；无净值或已签出售协议 → 不值得，转看其他资产。
+- [银行户口类型]：贷方余额 → garnishee；透支或借方 → 不可 garnishee。
+- [货物是否经营必需]：属债务人生意工具且价值有限 → 豁免或低值；多余存货设备 → fi fa 可变现。
+- [是否已有清盘或破产呈请]：有 → 先查暂缓、优先次序和债权证明，个别执行可能白费；无 → 个别执行可继续。<small style="opacity: 0.55">〔REV47 L1966 "how much equity is left first"·往届仅参考〕〔REV47 L2074 "It depends on the facts"·往届仅参考〕</small>
 
 **范文**
 
@@ -399,9 +429,8 @@ Check the stay, priority and proof-of-debt position before individual execution.
 <small style="opacity: 0.55">〔CL18 L100–L130 "O.45 r.1(1)(f)；O.46 r.5（仅当判令指明付款时限"〕</small>
 
 
-> **事实改变时**　Prioritise recovery after costs and ranking, not the face value of the asset. Avoid further expenditure if a collective process now controls recovery. <small style="opacity: 0.55">〔CO18 L328–L349 "选手段的顺序是：财产是什么 → 属于谁 → 在哪里 → 净值多少。下"〕〔CO18 L400–L424 "法院考虑债权人申索的金额、接管人可能取得的金额，以及委任的成本，决定"〕</small>
 
-**连带考点**：L2 扣押动产（判决后债务人要求暂缓执行、按月分期付款（O.47 r.1））；L4 押记与出售（想执行公司董事或债务人配偶的财产）
+**连带考点**：L2 扣押动产（判决后债务人要求暂缓执行、按月分期付款「O.47 r.1」）；L4 押记与出售（想执行公司董事或债务人配偶的财产）
 <!-- END:answer-block L5 -->
 
 ## 4. Fi fa：扣押并变卖债务人的货物
@@ -460,7 +489,7 @@ fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通�
 
 **常见错误**
 - 第三人主张可触发 interpleader。
-- 债务人以特殊情况或无力一次偿付申请 O.47 stay，提出可靠分期。<small style="opacity: 0.55">〔CO18 L409–L459 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
+- 债务人以特殊情况或无力一次偿付申请 O.47 stay，提出可靠分期。<small style="opacity: 0.55">〔CO18 L414–L464 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
 **范文**
 
@@ -479,9 +508,9 @@ More than six years have passed since [判决日]. Seek leave before issuing the
 <small style="opacity: 0.55">〔O46 L18–L34 "When leave to issue any writ of execution is necessary (O. 46, r. 2)"〕〔O47 L15–L30 "Power to stay execution by writ of fieri facias (O. 47, r. 1)"〕〔CL18 L149–L161 "（s.21C HCO）——bailiff 收到 writ 即取得法律"〕</small>
 
 
-> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L409–L459 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
+> **事实改变时**　If a supplier retained ownership, identify the precise asset and title evidence before giving further seizure instructions. <small style="opacity: 0.55">〔CO18 L414–L464 "fi fa 是向执达吏发出的指示：扣押足以清偿判债的货物，通常以公开"〕〔M1 L103 "记判决或命令日期；判决债时效与 writ 许可另算；先扣已收及核 s"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；L4 押记与出售（合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙经营的铺位及店内货物）；L5 收款策略与竞合（判决后债务人要求暂缓执行、按月分期付款（O.47 r.1））；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；L4 押记与出售（合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙经营的铺位及店内货物）；L5 收款策略与竞合（判决后债务人要求暂缓执行、按月分期付款「O.47 r.1」）；M1 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block L2 -->
 
 ### 4.2 只能扣债务人的货物：所有权与 interpleader
@@ -597,7 +626,7 @@ A（garnishee）欠 B（判定债务人）$100，B 欠 C（判定债权人）$10
 **常见错误**
 - 亲送银行至少早 15 天，自送达约束。
 - 其后至少 7 日再送债务人，且至少在回庭前 7 日。
-- 查联名、透支、抵销及竞争权利。<small style="opacity: 0.55">〔CO18 L530–L581 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
+- 查联名、透支、抵销及竞争权利。<small style="opacity: 0.55">〔CO18 L535–L586 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 
 **范文**
 
@@ -616,7 +645,7 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 <small style="opacity: 0.55">〔O49 L15–L60 "Attachment of debt due to judgment debtor (O. 49, r. 1)"〕</small>
 
 
-> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L530–L581 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
+> **事实改变时**　A transfer record can identify a bank but cannot establish a present credit balance. Check competing title and any right of set-off. <small style="opacity: 0.55">〔CO18 L535–L586 "A（garnishee）欠 B（判定债务人）$100，B 欠 C（判"〕〔D08 L30–L43 "对相关事实有直接知识的人——判定债权人的董事总经理或经办律师"〕</small>
 
 **连带考点**：L4 押记与出售（第三债务人与押记的绝对命令）；L6 境外存款与集体清偿（第三债务人与押记的绝对命令）
 <!-- END:answer-block L3 -->
@@ -729,6 +758,17 @@ The old transfer does not establish a current credit balance. An overdrawn accou
  - 证券：暂准命令后债务人的处置对债权人无效（抄 L4-16）；法院内的款项被押记的，债务人不得处置（抄 L4-17）
  - 申请绝对命令前，处理对其他债权人的不利影响（抄 L4-4）；配偶已就婚姻居所提出附属济助申请的，通常不作绝对命令（抄 L4-12）
 - 要把物业变卖收回款项 → 另以原诉传票加誓章依 O.50 r.9A 申请出售（抄 L4-5）；整段答案见下方范文「接实现步骤」
+ - 共有物业只押记到债务人份额、整幢出售不获准 → 申请衡平执行接管人收取其份额的租金（抄 L4-19）
+
+**答题框架**（「物业/股份能否执行、应否执行」题整段写；资产筛查先看 L5 对照表）
+
+【能否押记＋取决于哪些事实】
+
+> A charging order is available only over the judgment debtor's beneficial interest in land, securities or funds in court, and only for a liquidated sum. Three facts decide whether it is worthwhile: (1) the equity remaining after prior charges — [按揭余额与估值]: if there is no equity the application is pointless; (2) whether the debtor has already contracted to sell — if so the beneficial interest has passed to the purchaser (Tse Fook Choy, Joey Callan v Kwong On Bank Ltd); (3) whether the spouse has applied for ancillary relief over the matrimonial home — an absolute order is usually refused in that case (Harman v Glencross). Interest held on trust for a third party cannot be charged. Further instructions needed: [产权登记与名义], [按揭余额], [婚姻状况与任何附属济助申请].
+
+【程序步骤】
+
+> (1) Apply ex parte under O.50 for an order nisi with an affidavit deposing to the judgment, the amount outstanding, known creditors, the debtor's title and existing charges. (2) Register the order nisi and serve the papers at least 7 days before the hearing; unregistered orders are ineffective against subsequent bona fide purchasers or mortgagees for value. (3) At the hearing address any prejudice to other creditors before the order is made absolute. (4) To realise the security, apply separately by originating summons with affidavit under O.50 r.9A for an order for sale.
 
 **题面信号**：查到楼宇或证券，但有按揭、共同业主或代持；判定债务人与配偶联权共有、已按揭的婚姻居所能否执行。
 
@@ -762,11 +802,13 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 - L4-17　Where money in court is charged, the judgment debtor must not dispose of it (O.50 r.6). <small style="opacity: 0.55">〔CL18 L279 "：债务人不得处分（O.50 r.6）。"〕</small>
 *期限与程序*
 - L4-18　Registration of a charging order over land ceases to have effect after five years but may be renewed from time to time (LRO s.17). <small style="opacity: 0.55">〔CL18 L277 "Si Tou Choi Kam v Wealth Credit Ltd"〕</small>
+*替代途径*
+- L4-19　Where a charging order attaches only to the debtor’s share of co-owned property and a sale of the whole property is not ordered, the creditor may apply for a receiver by way of equitable execution to receive the debtor’s share of the rents and profits (Chan Ching Kit Katherine v Lam Sik Shi). <small style="opacity: 0.55">〔OPV L38 "不能当然取得整幢出售令"〕</small>
 
 **常见错误**
 - 通常至少提前 7 日送达。
 - absolute 是担保，收款仍须另求 sale。
-- 优先权和他人损害影响法院决定。<small style="opacity: 0.55">〔CO18 L660–L693 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
+- 优先权和他人损害影响法院决定。<small style="opacity: 0.55">〔CO18 L665–L698 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
 **范文**
 
@@ -785,7 +827,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 <small style="opacity: 0.55">往届对照 · 〔OLD-R25 L27 "by issuing an originating summons"·往届仅参考〕〔O50 L15–L62 "Order imposing a charge on a beneficial interest (O. 50, r. 1)"〕〔O50 L106–L125 "Enforcement of charging order by sale (O. 50, r. 9A)"〕</small>
 
 
-> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L660–L693 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
+> **事实改变时**　If the prior mortgage consumes the equity, a charging order may yield no economic recovery. Obtain the redemption balance before seeking sale. <small style="opacity: 0.55">〔CO18 L665–L698 "6. Charging order：先设担保，再申请售卖"〕〔D09 L29–L39 "，并说明根据（该卷的推论：消防安全指示只能向业主送达，故判定债务人是"〕</small>
 
 **往届考法**
 - 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
@@ -853,7 +895,15 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 
 **常见错误**
 - 日本定存不能只凭本地分行扣押。
-- 清盘传闻、财困或未落实方案不等于集体清偿已开始或迫在眉睫。<small style="opacity: 0.55">〔CO18 L547–L554 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L643–L658 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+- 清盘传闻、财困或未落实方案不等于集体清偿已开始或迫在眉睫。<small style="opacity: 0.55">〔CO18 L552–L559 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L648–L663 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+
+**需索资料**（「执行境外存款还需什么资料」题逐项写，每项给两种结果）
+
+- [存款银行及分行所在地]：在香港分行且付款可解除债项 → 第三债务人命令可考虑；纯境外分行 → 须专家证据或转当地执行（抄 L6-4、L6-R1）。
+- [管辖该存款的法律下，按香港命令付款能否解除债务]：专家证据肯定 → 继续申请；否定 → 银行有双重支付风险，法院一般不批（抄 L6-R2）。
+- [账户名义与实益拥有]：债务人单独实益拥有 → 可执行；信托、代理或联名持有 → 受阻。
+- [该银行是否在香港经营业务]：是 → 处司法管辖区内；否 → 命令无从对其生效。
+- [债务人公司集体程序状态]：已有清盘呈请 → 执行一般让位集体程序（抄 L6-2）；仅传闻 → 不足阻却绝对命令（抄 L6-R3）。
 
 **范文**
 
@@ -872,7 +922,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.4·往届仅参考〕〔OLD-K24J L535–L562 "Fidelity already owes its suppliers $18 million, and they only have 1 million credit in"·往届仅参考〕</small>
 
 
-> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L547–L554 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L643–L658 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
+> **事实改变时**　If the local branch cannot discharge the foreign debt by paying here, investigate enforcement where the deposit is maintained. <small style="opacity: 0.55">〔CO18 L552–L559 "判例：*Société Eram Shipping Co Ltd v"〕〔CO18 L648–L663 "被告公司向约 60 名香港投资者收款，投资英国房屋，很可能无力偿债。"〕</small>
 
 **往届考法**
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
@@ -880,6 +930,63 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 
 **连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；L3 银行扣债（第三债务人与押记的绝对命令）；L4 押记与出售（第三债务人与押记的绝对命令）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
 <!-- END:answer-block L6 -->
+
+### 7.1 衡平执行接管人（receiver by way of equitable execution）
+
+**本届 LG18 只列出这一手段，没有展开讲授。** 讲义列出 O.45 r.1(1) 七种执行方式后说明只讲前三种（fi fa、garnishee、charging order）；本节依 RHC 文本、HCO s.21L 及判词整理，用来回答「普通执行做不到时还有什么手段」。<small style="opacity: 0.55">〔CL18 L106 "Appointment of receiver"〕〔CL18 L111 "本课只讲前三种"〕〔CAP-C18 L905 "we will only focus on the first three"〕</small>
+
+| 问题 | 规则 | 依据 |
+| --- | --- | --- |
+| 用途 | 普通执行难以触及的收益，例如将来宣派的股息、租金、须经管理才产生的现金流。接管人收取款项用以清偿判债，不取得财产的所有权。 | *Karaha Bodas*；*Chan Ching Kit Katherine*<small style="opacity: 0.55">〔OPV L37 "Karaha Bodas"〕〔OPV L38 "Chan Ching Kit Katherine"〕</small> |
+| 法院权力 | 原讼法庭在公正或便利时可委任接管人（HCO s.21L(1)）；衡平执行接管人的权力及于土地的法定权益，不论该土地是否已被押记令押记（s.21L(5)）。 | <small style="opacity: 0.55">〔CL13 L646 "grant an injunction or appoint a receiver in all cases in which it appears"〕〔CL13 L658 "to appoint a receiver by way of equitable execution shall operate"〕</small> |
+| 裁量因素 | 法院考虑判债人所欠金额、接管人可能取得的金额及委任成本，可先作查询（O.51 r.1）。 | <small style="opacity: 0.55">〔R51 L17 "shall have regard to the amount claimed by the judgment creditor"〕</small> |
+| 判例前提 | 须证明以普通方式执行不可行；判债人对资产不必有法定权益，可就将来才到期的款项委任；须有因财产性质造成、而委任接管人可以克服的执行障碍。 | *Karaha Bodas Co LLC v Perusahaan Pertambangan Minyak Dan Gas Bumi Negara*（Reyes J，HCCT 28/2002；引英国 *Soinco*，只具说服力）<small style="opacity: 0.55">〔OPV L37 "衡平执行接管人三项原则"〕</small> |
+| 程序 | 聆案官可委任（O.51 r.2）；以传票申请，附带禁令可一并申请，紧急时可凭誓章单方申请临时禁令（O.51 r.3、O.30 r.1）；接管人的担保、报酬、送达、账目及缴款入禀按 O.30 rr.2–6。 | <small style="opacity: 0.55">〔R51 L20 "A master shall have power"〕〔R51 L23 "may be made in accordance with Order 30, rule 1"〕〔RO30 L16 "An application for the appointment of a receiver may be made by summons"〕〔RO30 L18 "he may do so ex parte on affidavit"〕〔RO30 L22 "giving of security by the person appointed"〕〔RO30 L32 "submit such accounts"〕</small> |
+| 与 garnishee 的分工 | garnishee 只及现存债项；将来才宣派的股息不能扣押，可委任接管人向有关公司查明并收取。 | *Karaha Bodas*<small style="opacity: 0.55">〔OPV L37 "含股息"〕</small> |
+| 与押记令的分工 | 押记令债权人对共同持有物业只取得债务人份额的衡平权益时，不能当然取得整幢物业的出售令，可申请接管人收取该份额的租金及收益。 | *Chan Ching Kit Katherine v Lam Sik Shi*（Kwan J，[2002] HKCFI 132）<small style="opacity: 0.55">〔OPV L38 "不能当然取得整幢出售令"〕</small> |
+
+### 7.2 Contempt 与强制性执行：awareness matrix
+
+**本课只处理金钱判决；非金钱判决及藐视执行只需知道入口。** 禁制令及 Mareva 违令的实务见 CO13；本节只列考试时需要辨认的规则。<small style="opacity: 0.55">〔CL18 L32 "本课聚焦"〕〔CAP-C18 L80 "we only focus on money judgments"〕</small>
+
+| 判决或命令 | 执行方式 | 关键条件 | 依据 |
+| --- | --- | --- | --- |
+| 金钱判决 | committal；sequestration | 只适用于判令指明付款时限的情形。 | O.45 r.1(1)(e)–(f)<small style="opacity: 0.55">〔CL18 L107 "仅当判令指明付款时限"〕〔CL18 L108 "仅当判令指明付款时限"〕</small> |
+| 交出土地占有 | writ of possession；属 r.5 情形时，committal 或 sequestration | writ of possession 须法院许可（O.88 按揭诉讼除外），并须证明所有实际占有人已获足够通知。 | O.45 r.3<small style="opacity: 0.55">〔R45 L52 "A writ of possession to enforce a judgment or order for the giving of possession"〕〔R45 L54 "every person in actual possession"〕</small> |
+| 交付货物 | 不容许以评定价值代替的：writ of specific delivery；容许的：writ of delivery（货物或其价值） | 判令容许以评定价值代替时，不能以 committal 执行，须另取限时交付的命令。 | O.45 r.4、r.5(3)<small style="opacity: 0.55">〔R45 L61 "writ of specific delivery"〕〔R45 L68 "writ of delivery to recover the goods or their assessed value"〕〔R45 L95 "the alternative of paying the assessed value of the goods, the judgment or order shall not be enforceable by order of committal"〕</small> |
+| 限时作为或不作为 | 经许可的 sequestration；committal；受令人是法团的，可经许可扣押董事或高级人员的财产，或将其交付羁押 | 限时作为的命令被拒绝或忽略，或禁止性命令被违反。 | O.45 r.5(1)<small style="opacity: 0.55">〔R45 L87 "a writ of sequestration against the property of that person"〕〔R45 L89 "against the property of any director or other officer"〕〔R45 L91 "an order of committal against that person or, where that person is a body corporate"〕</small> |
+
+**执行前须送达，并附违令后果通知。** 命令须亲身送达受令人；作为命令须在履行期限届满前送达；对法团的高级人员执行，须另向其本人亲身送达；送达副本须背书违令后果通知（penal notice）。禁止性命令在受令人当时在场或已获通知时，未送达亦可执行；法院也可免除送达（O.45 r.7）。<small style="opacity: 0.55">〔R45 L110 "a copy of the order has been served personally on the person required"〕〔R45 L112 "served before the expiration of the time within which he was required"〕〔R45 L115 "served personally on the officer against whose property"〕〔R45 L118 "There must be indorsed on the copy of an order"〕〔R45 L125 "notwithstanding that service of a copy of the order has not been effected"〕〔R45 L131 "the Court may dispense with service of a copy of an order"〕</small>
+
+**sequestration 与 committal 都要先取得许可。** sequestration 须以传票向法官申请许可，附誓章，亲身送达（可免除），原则上公开聆讯（O.46 r.5）。<small style="opacity: 0.55">〔R46 L57 "an application for leave to issue a writ of sequestration must be made to a judge by summons"〕〔R46 L59 "must be served personally on the person against whose property"〕〔R46 L63 "the application shall be heard in open court"〕</small>committal 须先单方向法官申请许可，附陈述书及事先存档的誓章，并不迟于前一日通知登记官；被拒或附条件的，10 日内可上诉（O.52 r.2）。获许可后以原诉传票申请：14 日内未排期，许可失效；传票须至少 8 个整日前亲身送达，法院可免除送达（O.52 r.3）。聆讯原则上公开进行，被申请人有权口头作证（r.6）；法院可暂缓执行、释放被羁押人，或改判罚款、要求担保（rr.7–9）。命令格式为 Form 85（见 7.3）。<small style="opacity: 0.55">〔R52 L21 "No application for an order of committal against any person may be made unless leave"〕〔R52 L23 "must be made ex parte to a judge"〕〔R52 L25 "not later than the preceding day to the Registrar"〕〔R52 L29 "within 10 days after such order"〕〔R52 L38 "at least 8 clear days"〕〔R52 L42 "Unless within 14 days after such leave was granted"〕〔R52 L44 "must be served personally on the person sought to be committed"〕〔R52 L46 "may dispense with service of the originating summons"〕〔R52 L63 "but, except as aforesaid, the application shall be heard in open court"〕〔R52 L77 "execution of the order of committal shall be suspended"〕〔R52 L83 "discharge him"〕〔R52 L88 "to pay a fine or to give security"〕</small>
+
+**证明标准与心理状态。** 藐视须严格证明；违令证实后，答辩一方须显示违令属偶然、意外或无心（*Kao, Lee & Yip (A Firm) v Donald Koo Hoi-yan*，终审法院）。民事藐视无须证明有意违抗，但须证明受令人知悉构成违令的事实、行为并非意外，并知悉命令及违令后果（*Citybase Property Management Ltd v Kam Kyun Tak*）。<small style="opacity: 0.55">〔OPV L39 "藐视程序须严格证明"〕〔OPV L40 "民事藐视无须证明有意违抗"〕</small>
+
+**公司违令时追究董事有两条路径。** 一是依 O.45 以董事身份执行，须已向其本人亲身送达；二是以其本人知情协助违令追究（*Nicolas Pappadis v Chan Shing Sheung Barry*）。依第一条路径，董事责任不是绝对的：须证明董事完全知悉命令条款、在仍能利用职位促成遵守时已知悉，并知道不利用职位可能遭个人执行（*Fonfair Co Ltd v UDL Management Ltd* 引 *Excel Noble Development Ltd v Wah Nam Group Ltd* [2001] 4 HKC 148）。英国 *AG for Tuvalu v Philatelic Distribution Corp Ltd* 经 *Fonfair* 转引，全文未核。LG13 典据表中的 *Wah Nam Holdings Co Ltd v Excel Noble Development* [2000] 3 HKC 118 是另一判决（承诺赔偿与财力披露），不可混用。<small style="opacity: 0.55">〔OPV L41 "董事被交付羁押的两条路径"〕〔OPV L42 "董事责任非绝对"〕〔OPV L43 "三要件的出处"〕〔OPV L44 "经 Fonfair 判词第 33 段转引"〕</small>
+
+### 7.3 执行及相关程序表格（RHC Appendix A）
+
+**表格编号依 RHC Appendix A 核对；考试一般只需写出高频表格。**
+
+| 表格 | 名称 | 条文 | 本卡位置 |
+| --- | --- | --- | --- |
+| Form 53 | Writ of fieri facias | O.45 r.12 | §4.3 |
+| Form 54 | Writ of fieri facias on order for costs | O.45 r.12 | 只追讨讼费时 |
+| Forms 64、65 | Writ of delivery（交付货物；交付货物或其价值） | O.45 r.12 | 7.2 |
+| Forms 66、66A | Writ of possession（66A 用于 O.113 简易收回土地） | O.45 r.12；O.113 r.7 | 7.2 |
+| Form 67 | Writ of sequestration | O.45 r.12 | 7.2 |
+| Form 75 | Charging order: notice to show cause（即暂准押记令） | O.50 r.1 | §6.2 |
+| Form 76 | Charging order absolute | O.50 r.3 | §6.3 |
+| Form 82 | Summons for appointment of receiver | O.51 r.3 | 7.1 |
+| Form 83 | Order directing summons for appointment of receiver and granting injunction meanwhile | O.51 r.3 | 7.1 |
+| Form 84 | Order appointing receiver by way of equitable execution | O.51 r.1 | 7.1 |
+| Form 85 | Order of committal | O.52 r.1 | 7.2 |
+| Form 102 | Order of issue of warrant of arrest for examination | O.49B r.1 | §2.6 |
+| Form 103 | Order of imprisonment pending further examination | O.49B r.1A | §2.6 |
+| Form 104 | Order for imprisonment for debt | O.49B r.1B（讲义：r.1B(4)） | §2.5 |
+| Form 105 | Application for order for imprisonment in default of payment | O.49B r.1B（讲义：r.1B(5)） | §2.5 |
+
+表格标题依据：<small style="opacity: 0.55">〔RAPPA L12 "No. 53"〕〔RAPPA L13 "No. 54"〕〔RAPPA L17 "No. 64"〕〔RAPPA L18 "No. 65"〕〔RAPPA L19 "No. 66 "〕〔RAPPA L20 "No. 66A"〕〔RAPPA L21 "No. 67"〕〔RAPPA L22 "No. 75"〕〔RAPPA L23 "No. 76"〕〔RAPPA L24 "No. 82"〕〔RAPPA L25 "No. 83"〕〔RAPPA L26 "No. 84"〕〔RAPPA L27 "No. 85"〕〔RAPPA L28 "No. 102"〕〔RAPPA L29 "No. 103"〕〔RAPPA L30 "No. 104"〕〔RAPPA L31 "No. 105"〕〔CL18 L62 "form no.104"〕</small>。Forms 55、58–62（其他 fi fa 变体）在平台文本中未能定位，未列。
 
 ## 8. 后果链总表
 
@@ -990,6 +1097,10 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 
 熔合对照：无旧骨架节可迁。既有 §1–§11 的规则、判例框与引注保留；上表为新增落点。删除为零。
 
+#### 2026-12-18 遗漏知识点补入
+
+新增 7.1 衡平执行接管人（O.51、O.30 rr.1–6、HCO s.21L、*Karaha Bodas*、*Chan Ching Kit Katherine*）、7.2 Contempt 与强制性执行 awareness matrix（O.45 rr.3–5、r.7，O.46 r.5，O.52 rr.2–9，*Kao, Lee & Yip*、*Citybase*、董事两条路径及三要件）、7.3 RHC Appendix A 表格表（补 Form 104 等）；§1「只作入口」行加 7.2 链接；答题块 L1 增 L1-11、L4 增 L4-19、L5 增 L5-11、L5-12 及判断次序分支，EX01-K 经 compile_blocks.py 同步；图例新增 RO30、RAPPA、OPV、CL13。本届 LG18 未展开讲授 7.1、7.2 内容，已在正文标明。改前备份：`_workspace/backup-2026-12-18-omitted-points/pre/`；核验见 `output/reviews/8010 Condensation Gap Review - 2026-12-18.md`。
+
 <!-- BEGIN:cite-legend -->
 > [!info]- 来源图例：身份、届别与可点原件
 >
@@ -1005,6 +1116,10 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 > | R50 | RHC O50.md | 库外法源 | 2026-27 |
 > | R51 | RHC O51.md | 库外法源 | 2026-27 |
 > | R52 | RHC O52.md | 库外法源 | 2026-27 |
+> | RO30 | RHC O30 Receivers（HKLII 2025-10-01） | 库外法源 | 2026-27 |
+> | RAPPA | RHC Appendix A 表格标题摘录（2025-10-01） | 库外法源 | 2026-27 |
+> | OPV | 遗漏知识点核验记录 README（判例核验表） | 本层自拟 | 2026-27 |
+> | CL13 | LG13 - Interlocutory Injunctions, Marevas, APs.md（本届讲义，载 HCO s.21L 全文） | 本届讲义 | 2026-27 |
 > | R88 | RHC O88.md | 库外法源 | 2026-27 |
 > | CL18 | LG18 - Enforcement.md（本届Outline docx＋PPT＋表格中文转写伴生） | 本届讲义 | 2026-27 |
 > | CAP-C18 | 8010_PT_625fb424.md（LG18 PT字幕，2026-11-16，ASR未人工校对） | 本届讲义 | 2026-27 |
