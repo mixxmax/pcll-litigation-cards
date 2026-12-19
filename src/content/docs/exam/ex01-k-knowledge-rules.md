@@ -489,7 +489,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 **判断次序**
 - 简单合同的 6 年时效从哪天起算？从违约日起算，不是从发现损失之日（抄 A2-2）
 - 时效是否已快届满？
- - 有符合 s.23 的书面确认或部分付款 → 时效重新起算（抄 A2-3）；整段答案见下方范文「有符合条件的债项确认」
+ - 有符合 s.23 的书面确认或部分付款 → 时效重新起算，机制先写重新起算规则本身（抄 A2-6），再落到本案确认（抄 A2-3）；整段答案见下方范文「有符合条件的债项确认」
  - 只有来往信件 → 不能停止时效（抄 A2-4）；整段答案见下方范文「简单合同，无新确认」
  - 快到期又没有有效确认 → 马上发出保护性令状（抄 A2-1）；发出后可继续谈判，另行安排送达（抄 A2-5）；整段答案见下方范文「临界且未能确认」
 
@@ -506,6 +506,7 @@ The defendant should be named as [应诉实体全名] trading as [the business n
 - A2-3　Check whether [signed acknowledgment or part payment] relates to a qualifying debt under s.23.
 - A2-4　Correspondence alone does not stop time.
 - A2-5　Continue negotiations after issue and diary service separately.
+- A2-6　Under s.23 of the Limitation Ordinance, if the intended defendant acknowledges the debt, for example by making part payment, time starts to accrue afresh as from the date of acknowledgement.
 
 **常见错误**
 - 不要把催款信当作中止时效。
@@ -1495,7 +1496,8 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 
 **判断次序**
 - 被告想把责任转给谁？
- - 已经是本案当事人、且可以用反申索追究 → 必须用反申索，不能发分担通知（抄 C4-7、C4-11）
+ - 已经是本案当事人、且可以用反申索追究 → 必须用反申索，不能发分担通知（抄 C4-7、C4-11；分拣根据抄 C4-17）
+ - 已经是本案当事人、但请求在结构上不能作反申索（共同被告并未向你提出请求）→ 用 O.16 r.8 通知，无须许可（抄 C4-17）
  - 本案以外的人 → 发第三方通知
  - 依据是什么：合同的明示弥偿，或者《民事责任（分担）条例》第 3 条的分担（抄 C4-1）；双方要对同一损害负责（抄 C4-2）；分担源于公平原则，不是合同（抄 C4-6）
  - 整段答案见下方范文「有明示弥偿」「共同造成同一损害」或「只是不同损害」
@@ -1504,7 +1506,7 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
  - 否则 → 申请许可，附证据说明申索和时间（抄 C4-3）
  - 送达通知和所需诉状，需要境外送达的另取许可（抄 C4-4）；已在主诉讼认收的，不必再认收（抄 C4-14）
 - 第三方回应以后
- - 第三方拟抗辩 → 申请指示，决定共同争点和分摊（抄 C4-5）；原告不是第三方程序的当事人，但法院可命令双方之间的披露（抄 C4-8）
+ - 第三方拟抗辩 → 申请指示，决定共同争点和分摊（抄 C4-5）；原告不是第三方程序的当事人，但法院可命令双方之间的披露（抄 C4-8，拟制根据抄 C4-18）
  - 第三方不拟抗辩 → 视为承认通知中的申索，受判决约束（抄 C4-16）；被告只可就分担申请判决，弥偿判决另依 O.16 r.7（抄 C4-13）
 - 结果
  - 原告的申索失败 → 只为转嫁责任的第三方申索可能失去意义（抄 C4-15）
@@ -1534,10 +1536,12 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 - C4-6　Contribution is founded on general principles of justice and does not spring from contract, although contract may qualify it (Dering v Earl of Winchelsea).
 - C4-7　If the claim against an existing party could be made by counterclaim, the defendant must counterclaim rather than issue a contribution notice (O.16 r.8(2)).
 - C4-8　The plaintiff is not a party to third party proceedings, but the court may order discovery or interrogatories between plaintiff and third party (Eden v Weardale).
+- C4-18　By O.16 r.1(3) the third party is treated as if he had been duly sued in the ordinary way by the defendant, not by the plaintiff; the notice creates no claim between plaintiff and third party.
 - C4-9　The court may make any order as to the costs of third party proceedings as justice requires, normally but not invariably following the event.
 - C4-10　Execution against a third party may not issue until the defendant has satisfied the plaintiff’s judgment, unless the court grants leave (O.16 r.7(2)).
 *条件与测试*
 - C4-11　The choice between counterclaim and contribution notice depends on whether the other party is liable with the plaintiff on the counterclaim or the relief relates to the original subject matter.
+- C4-17　A counterclaim lies only against a plaintiff in the action; a co-defendant has not sued the defendant, so a contribution or indemnity claim against a co-defendant cannot be made by counterclaim and is the typical case for a notice under O.16 r.8.
 *例外*
 - C4-12　A defendant may not issue a third party notice without the leave of the Court unless the action was begun by writ and he issues the notice before serving his defence (O.16 r.1(2)).
 - C4-13　On a third party’s deemed admission the defendant may apply for judgment only for contribution; indemnity judgment is available under O.16 r.7 (O.16 r.5).
@@ -1713,7 +1717,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 
 **判断次序**
 - 要剔除对方的诉状，用哪一项理由？
- - 即使所述事实全部属实也不成立 → 依 O.18 r.19(1)(a)（抄 C7-R1）；这一项不接纳证据（抄 C7-1）；整段答案见下方范文「即使属实也不成立」
+ - 即使所述事实全部属实也不成立 → 依 O.18 r.19(1)(a)（抄 C7-R1，门槛与性质抄 C7-6）；这一项不接纳证据（抄 C7-1）；整段答案见下方范文「即使属实也不成立」
  - 重复诉讼或压迫性的诉状 → 依 (b) 至 (d) 项，附证据（抄 C7-2）；指出先前的裁决和实际的滥用（抄 C7-3）；整段答案见下方范文「重复诉讼」
  - 补充详情或修订就能补救 → 申请较窄的命令，不要以简易方式裁决有争议的事实（抄 C7-4）；整段答案见下方范文「可修补」
 - 程序：聆讯前至少 5 个完整工作日，书面告知对方申请的大致理由（抄 C7-5）
@@ -1731,6 +1735,7 @@ Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The ne
 - C7-3　Identify the earlier determination and the actual abuse.
 - C7-4　If particulars or amendment can cure the defect, seek that narrower order instead of deciding disputed facts summarily.
 - C7-5　An applicant for striking out must write to the respondent with the broad grounds of the intended application at least five clear working days before the hearing (PD 19.1 para.5).
+- C7-6　Striking out is a drastic power to be used sparingly and only in plain and obvious cases: the claim must be hopeless and unsustainable, almost incontestably bad and bound to fail; a slim chance of success is enough to defeat the application.
 
 **后果句**
 - C7-R1　Seek striking out under O.18 r.19(1)(a) only if the case fails even taking the pleaded facts at their highest.
@@ -1828,8 +1833,8 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 **判断次序**
 - 原告想直接向第三人取得判决吗？
  - 是 → 把第三人加为被告（抄 C9-1），陈述其责任、违反和损失，并处理 O.15 的合并条件（抄 C9-2）；法院可在任何阶段加入必要的当事人（抄 C9-5）；整段答案见下方范文「原告要直接赔偿」
- - 否，只是被告想分担 → 被告的第三方通知只保障被告自己的追索（抄 C9-3）；整段答案见下方范文「只为被告分担」
-- 为什么不能只靠第三方通知？第三方程序只在被告与第三方之间，法院不能判第三方向原告赔偿（抄 C9-6）；被告胜诉时，分担申索对原告也没有用（抄 C9-4）
+ - 否，只是被告想分担 → 被告的第三方通知只保障被告自己的追索（抄 C9-3，规则根据抄 C9-7）；整段答案见下方范文「只为被告分担」
+- 为什么不能只靠第三方通知？依 O.16 r.1(3) 的拟制，通知只在被告与第三人之间创设请求，对原告不产生任何请求（抄 C9-7）；依 r.7 法院只能在被告与第三人之间下判，不能判第三方向原告赔偿（抄 C9-8、C9-6）；被告胜诉时，分担申索对原告也没有用（抄 C9-4）；原告即使胜诉，判决仅针对被告，被告无资力时可能一无所获（抄 C9-9）
 
 **情形区分**：原告要直接赔偿；只为被告分担。下面范文按这些情形分段。
 
@@ -1845,6 +1850,9 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 - C9-4　If D defeats P’s claim, a contribution claim by D may achieve nothing for P, even if T’s testing was negligent.
 - C9-5　At any stage the court may order any person who ought to have been joined as a party, or whose presence is necessary to determine all matters in dispute, to be added as a party (O.15 r.6(2)).
 - C9-6　Third party proceedings exist only between the defendant and the third party; the court cannot give judgment for the plaintiff against a third party, so a plaintiff who wants relief against that person must join him as a defendant.
+- C9-7　By O.16 r.1(3), T is treated as if he had been duly sued in the ordinary way by D, not by P; the notice creates a claim between D and T only, and none between P and T.
+- C9-8　Under O.16 r.7 the court may give judgment only for D against T or for T against D, as the nature of the case may require; it cannot enter judgment for P against T.
+- C9-9　Even if P succeeds, his judgment is against D alone; D’s recovery from T belongs to D, and by r.7(2) execution cannot issue without leave until D has discharged his liability to P — if D is impecunious, P’s victory may be empty.
 
 **期限句**
 - C9-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11
@@ -1857,7 +1865,7 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 **需索资料**（「第三人责任路径／还需什么资料」题逐项写，每项给两种结果）
 
 - [原告对第三人有无独立诉因]：有 → 把第三人加为被告直接求判（抄 C9-1）；无 → 第三方程序只在被告与第三人间存在，原告不能借此直接取判（抄 C9-6）。
-- [第三人是否已为本案当事人]：是 → 只能用反申索追究；否 → 可走第三方通知。
+- [第三人是否已为本案当事人]：是 → 按请求对象分拣：对原告的请求能以反申索提出的，用反申索；对共同被告的分担或弥偿请求，用 O.16 r.8 通知（无须许可）。否（案外人）→ 发第三方通知。
 - [主案损害与第三人所致是否同一损害]：同一 → 可依 Cap.377 分担；不同 → 分担不成立。
 - [合同链条中有无明示弥偿条款]：有 → 合同弥偿路径更直接；无 → 靠法定分担。
 - [第三人违约或疏忽的证据（检测报告、通讯记录）]：齐备 → 支持加入或发通知；缺 → 先取证再定路径。
@@ -1866,7 +1874,7 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 
 **【原告要直接赔偿】**
 
-[受害人姓名] should join [拟加入的另一责任人] as an additional defendant and plead an independent cause of action concerning [导致损害的具体产品或服务]. A claim over by [主被告] protects [主被告], not [受害人姓名]. If [主被告] defeats the action, it may leave [受害人姓名] without recovery.
+[受害人姓名] should join [拟加入的另一责任人] as an additional defendant and plead an independent cause of action concerning [导致损害的具体产品或服务]. A claim over by [主被告] protects [主被告], not [受害人姓名]. If [主被告] defeats the action, it may leave [受害人姓名] without recovery. Even if [受害人姓名] succeeds against [主被告], the judgment is against [主被告] alone; if [主被告] cannot pay, recovery under the notice belongs to [主被告], not to [受害人姓名].
 
 **【只为被告分担】**
 
@@ -2709,7 +2717,7 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
  - 一般 → 至少两个完整日，完整日怎么数看 B8（抄 E1-2）；整段答案见下方范文「普通争议申请」
  - O.14 或中期付款 → 至少 10 个完整日（看 D6、D8）；整段答案见下方范文「O.14 或中期付款」
  - 来不及按规定时间通知 → 明确申请缩短期限（抄 E1-R1）；整段答案见下方范文「已经不够时间」
-- 一般有争议的内庭聆讯要准备什么？依 PD 5.4 倒数：申请人 72 小时前交陈词纲要，答辩人 48 小时前（抄 E1-3）；准备聆讯文件册、命令草稿和讼费清单（抄 E1-4）
+- 一般有争议的内庭聆讯要准备什么？先核 PD 5.4 的适用门槛：排期 30 分钟或以上的有争议传票才适用，3 分钟 call over 不适用（抄 E1-9）；适用时依 PD 5.4 倒数：申请人 72 小时前交陈词纲要，答辩人 48 小时前（抄 E1-3）；准备聆讯文件册、命令草稿和讼费清单（抄 E1-4）
 - 其他问题
  - 传票没有正确的旁注 → 登记处可拒绝存档或盖印（抄 E1-7）
  - 对方缺席 → 法院可先要求证明已妥为送达（抄 E1-5）；缺席下作出的命令未完成前，法院可重新聆讯（抄 E1-6）
@@ -2731,6 +2739,7 @@ Available resources total HK$[可动用资金]. On the evidence of inability to 
 - E1-6　If the court proceeded in a party’s absence and the order has not been perfected, it may rehear the summons where just (O.32 r.5(3)).
 - E1-7　Without the correct margin note, the court registry may reject filing or sealing of the summons.
 - E1-8　Once a summons has been heard and dismissed, the unsuccessful applicant may not re-litigate it by filing a fresh summons; the proper course is appeal.
+- E1-9　PD 5.4 applies only to contested interlocutory summonses listed for 30 minutes or more; the ordinary 3-minute call over attracts no skeleton or bundle obligations, and interlocutory injunctions remain governed by PD 5.3.
 
 **后果句**
 - E1-R1　Seek abridgment expressly if proper notice cannot be given.
@@ -6242,7 +6251,7 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
  - 公司 → 依 O.48 申请命令，讯问能解释账目和资产转移的高级人员（抄 L1-1）；写明要出示的簿册，送达命令，在聆案官席前讯问（抄 L1-2）；整段答案见下方范文「公司欠债」
  - 讯问只是为了找出资产，不会令该高级人员对公司债务负个人责任（抄 L1-4、L1-R2）
  - 个人 → 考虑 O.49B 及要求出庭的措施（抄 L1-3）；整段答案见下方范文「个人金钱判债」
- - 债务人不遵守分期付款命令 → 可申请监禁最多三个月（Form 105）（抄 L1-6）；监禁不消灭判决债务（抄 L1-5）
+ - 债务人不遵守分期付款命令 → 可申请监禁最多三个月（Form 105）（抄 L1-6）；监禁不消灭判决债务（抄 L1-5）；门槛三句不可少：只能由债权人申请、法院不主动（抄 L1-12）；排除合理怀疑证明 r.1B(1) 三肢之一（抄 L1-13）；单纯无力清偿不能监禁、推论须唯一合理（抄 L1-14）
 - 不按命令出席讯问 → 可构成藐视并被交付羁押（抄 L1-7）
  - 交付羁押的程序：先单方取得许可，再以原诉传票申请（抄 L1-11）；整套见本卡 7.2
 - 讯问的讼费：有成果的通常归债权人，没有成果的不作讼费命令（抄 L1-8）；债务人说谎的，债权人可按弥偿基准取回（抄 L1-9）；讼费加入判决债务（抄 L1-10）
@@ -6266,6 +6275,9 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 - L1-9　If the debtor lies at the examination, the judgment creditor may recover costs on an indemnity basis (Hung Kai Finance).
 - L1-10　The costs of the examination are added to the judgment debt (Tadashi Furusawa).
 - L1-11　An order of committal requires leave, applied for ex parte to a judge with a statement and an affidavit (O.52 r.2); once leave is granted, the originating summons must be entered for hearing within 14 days and served personally at least 8 clear days before the hearing (O.52 r.3).
+- L1-12　Imprisonment may be ordered only on the judgment creditor’s application and never of the court’s own motion, because the creditor must fund the debtor’s maintenance during imprisonment (Hung Kai Finance).
+- L1-13　The creditor must prove beyond reasonable doubt one of the three alternative limbs of O.49B r.1B(1): ability to pay but failure to do so, disposal of assets to avoid satisfaction, or wilful failure to make a full disclosure (Citibank NA v Chow Tat Sang).
+- L1-14　Imprisonment punishes evasion of the judgment, not poverty: mere inability to pay is never a ground, and an inference of intention must be the only reasonable inference from clearly proved primary facts (Ferryhill; Glory Link).
 
 **后果句**
 - L1-R1　Check the unsatisfied judgment balance and any actual stay first.
@@ -6692,6 +6704,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 
 **判断次序**
 - 聆案官作的是哪一类决定？
+ - 先排陷阱：若决定是司法常务官依 O.5 r.6 或 O.12 r.1 就诉讼代表方式（法团由董事代表出庭）批出、拒绝或撤销许可 → 规则明文不准上诉，两条路都没有，直接答 no appeal lies（抄 M1-8）
  - O.58 r.2 列明的几类（如 O.14 r.6(2) 或 O.36 r.1 下的审讯、评估损害赔偿、O.49B、清盘或破产呈请）→ 上诉到上诉庭，不是内庭法官（抄 M1-6），接着看 M2；整段答案见下方范文「特殊事项」
  - 其他决定 → 不需要许可，直接上诉到内庭法官（抄 M1-1）；整段答案见下方范文「普通 CFI Master」
  - 期限：决定后 14 日内发出通知，发出后 5 日内送达（抄 M1-2）；送达后至少隔两个完整日才聆讯（抄 M1-3）；日期怎么数看 B8
@@ -6713,6 +6726,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 - M1-5　The Judge may consider but is not bound by the Master’s view.
 - M1-6　An appeal from a Master lies to the Court of Appeal, not a judge in chambers, only for the non-interlocutory decisions listed in O.58 r.2: trials under O.14 r.6(2) or O.36 r.1, assessments of damages, O.84A r.3, O.49B, winding-up or bankruptcy petitions and O.17 r.11(2) issues.
 - M1-7　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (O.58 r.1(5)).
+- M1-8　No appeal lies at all from a Registrar’s decision under O.5 r.6 or O.12 r.1 on the mode of representation — whether giving or refusing leave for a director to represent the corporation, or revoking such leave; do not frame it as a 14-day as-of-right appeal.
 
 **后果句**
 - M1-R1　Seek a separate stay and ask expressly for the costs of both hearings.
@@ -6962,7 +6976,7 @@ On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no fur
 > **本块回答**：上诉期间判决要不要暂停执行、逾期上诉怎么办。上诉本身不暂停执行，须另申请暂缓；逾期上诉须先申请延期并解释。
 
 **判断次序**
-- 已经上诉，胜方要执行判决吗？提出上诉本身不暂停执行（抄 M5-1）；要另外尽快申请暂缓（抄 M5-R1）
+- 已经上诉，胜方要执行判决吗？提出上诉本身不暂停执行（抄 M5-1）；要另外尽快申请暂缓（抄 M5-R1）；路径：先向作出命令的聆案官或原审法官申请（抄 M5-8），除非不可能或不切实际否则不得直接向上诉庭申请（抄 M5-9），聆案官拒绝的可就该拒绝上诉至法官（抄 M5-10）
  - 代表申请暂缓的一方 → 至少要有可争辩的上诉（抄 M5-7）；出示财务或资产处置的证据，说明不暂缓的话上诉胜诉也会落空（抄 M5-2）；整段答案见下方范文「要求暂缓」
  - 代表反对的一方 → 把这种损害与胜方享有判决成果的权利相衡量，并要求付款入法院或提供担保（抄 M5-3）；整段答案见下方范文「反对暂缓」
 - 已经过了上诉期限吗？
@@ -6984,6 +6998,9 @@ On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no fur
 - M5-5　If the delay is explained by newly discovered evidence, include the Ladd v Marshall application to adduce that evidence in the same application, because the late discovery is the reason for the delay.
 - M5-6　Where time for appealing a final judgment has expired, apply to the Court of Appeal for an extension of time (O.59 r.15; a past marking scheme describes this as an originating summons to the Court of Appeal seeking leave to appeal out of time), showing good reasons, a reasonable explanation, short delay and no serious prejudice.
 - M5-7　An applicant for a stay pending appeal must demonstrate at least an arguable appeal.
+- M5-8　Apply for the stay in the first instance to the master or judge who made the order: he has heard the argument and can best assess the prospects of the appeal (Source View Development v Café Happy Post).
+- M5-9　Under O.59 r.14(4) an application that may be made either to the court below or to the Court of Appeal must not be made in the first instance to the Court of Appeal, unless special circumstances make it impossible or impracticable to apply to the court below.
+- M5-10　If the master refuses the stay, the refusal may itself be appealed to a judge in chambers under O.58 r.1(1).
 
 **后果句**
 - M5-R1　Apply promptly for a stay pending appeal.

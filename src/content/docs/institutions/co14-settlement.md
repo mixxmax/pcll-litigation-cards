@@ -281,7 +281,7 @@ Confine use to establishing the agreed term [要证明的协议条款]. A separa
 
 **不经许可撤回或终止的期限，由抗辩书送达后起算十四日。** 有多名被告时，原则上以最后一份抗辩书计；有人未答辩而其期限较迟，按 O.21 r.2(3) 核较迟期限。〔R21 L20 "within 14 days after service of the defence"〕〔CAP-C14 L1009-L1015 "So if you have multiple defendants you would look at the latest defense"〕
 
-**超过指定期限或存在法定例外时，撤回或终止必须取得法院许可。** 不属 r.2 时，依 r.3 以传票（或 O.25 r.7 通知）申请许可，法院会一并考虑讼费，可就讼费或再诉附条件。已获中期付款的一方要撤诉、撤反申索或撤某项申索，须依 r.2(2A) 取得其他各方同意或法院许可；撤回已发出的传票须依 r.6 取得许可。〔📄CL14 第119段〕〔R21 L53 "may not withdraw it without the leave"〕
+**超过指定期限或存在法定例外时，撤回或终止必须取得法院许可。** 不属 r.2 时，依 r.3 以传票申请许可；案件管理传票（CMS）已排期的，也可依 O.25 r.7 搭车提出——在 CMS 裁定时间一并申请，并须不迟于该时间前 7 日把列明所求命令的通知送达其他各方 <small style="opacity: 0.55">〔R21 L41 "may be made by summons or by notice under Order 25, rule 7"〕〔R25 L194 "not less than 7 days before the time fixed"〕〔R25 L194 "serve on the other parties a notice specifying"〕</small>，法院会一并考虑讼费，可就讼费或再诉附条件。已获中期付款的一方要撤诉、撤反申索或撤某项申索，须依 r.2(2A) 取得其他各方同意或法院许可；撤回已发出的传票须依 r.6 取得许可。〔📄CL14 第119段〕〔R21 L53 "may not withdraw it without the leave"〕
 
 **撤回或终止诉讼的一方通常须支付对方讼费。** 一般规则：终止者付讼费（*Ta Tung China & Arts v Fontana Restaurant* [1999] 1 HKLRD 404，讲义写法）；例外情况可偏离（*Townmens Investment v Wider River*，HCA 538/2009，讲义写法），法院可收证据，但不应为讼费另开审讯。〔📄CL14 第120段〕〔📄CL14 第121段〕
 
@@ -1203,6 +1203,7 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 > **待核登记。** O.21 r.2(1) 的 filing／service 差异、Tomlin 附表查阅范围、判定利率数字、Quincy 练习日期、PD31 旧卡表述、Calderbank 对非诉讼当事人及仲裁程序的扩展、SG10 条文转写，均已在 open 块登记；本次只把这些考证从正文移出，不作新的实体判断。
 
 ## 修订记录
+- **2026-12-19 逐句可读性复核**：对全卡第 1 至 12 节、速读定位层与答题块逐句精读验证。结论：2026-12-17 分层重写质量经受住句子级检验，正文、表格、判例框与后果链总表全部以完整句行文，本轮零改动。机械复核：引注 500＝500、📄段引 145＝145、small 147/147 零嵌套、答题块 582 行零差异、锚点零断链。备份对照 `_workspace/backup-2026-12-19-sentence-audit-co11-19/`。
 
 - **2026-12-17 正文可读性分层重写**：按 CO07 §0F 样板重写第 1 至 10 节的导语、规则句、主要表格与判例框；段首黑体句改为完整白话句，压缩表达和主要电报式表格改成完整句。O.21 filing／service 差异、Tomlin 附表查阅范围、判定利率数字、Quincy 练习日期、PD31 旧卡表述、Calderbank unsupported 扩展、SG10 条文转写等编辑性考证移至卡尾「分层重写审计留痕」。8 个 answer-block、cite-legend、open、frontmatter 结构、速读定位层、本卡地图、考试用法和既有锚点保持不变。备份：`_workspace/backup-2026-12-17-co14-plain-rewrite/`。机械复核：讲义／幻灯行号引用 325→329、斜体判例名 33→33、条文号 228→232、引注标签 491→499，四类缺失均为 0；增加项来自审计区照录及恢复显式条文挂接。
 - **2026-10-23**：初建预装配稿，依据规则定本与往届材料建立完整框架，登记待授课状态。
@@ -1237,6 +1238,7 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 > | OLD14 | LG14 - O22, Settlement and Discontinuance etc (1).md | 往届官方 | 2025-26 | 和解复杂条款附表应用、O.22 规则架构与 O.21 终止实操 |
 > | R22 | RHC O22.md | 库外法源 | 2026-27 | 高院规则第 22 目：制裁性要约与入庭付款完整条文与后果 |
 > | R21 | RHC O21.md | 库外法源 | 2026-27 | 高院规则第 21 目：撤回与终止诉讼时限、许可与费用 |
+> | R25 | RHC O25.md | 库外法源 | 2026-27 | 高院规则第 21 目：撤回与终止诉讼时限、许可与费用 |
 > | R42 | RHC O42.md | 库外法源 | 2026-27 | 高院规则第 42 目 r.5A：双方同意令（Consent Orders）及限制 |
 > | R62 | RHC O62.md | 库外法源 | 2026-27 | 高院规则第 62 目：诉讼费用裁量、评税基准及 Calderbank 考虑 |
 > | AP6 | 1. SG6 (Civil Procedure 1).md | 本届官方 | 2026-27 | SG06 案情与 Question 3 和解谈判授权与 O.22 实战测试 |
@@ -1326,3 +1328,4 @@ The inseparable requirement for [必须由非当事人履行的事项] could not
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
 > - 判断次序前置指引（2026-12-17）：答题块 I4、I5、I8 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
 > - I8 比较方向更正（2026-12-17）：「填表规则」第 5 条原写「被告付款高过判决额触发 r.23；原告要约不低于判决额触发 r.24」，两半方向均有误，与本卡 6.2、6.3 及 I5 矛盾。改为：被告付款或要约不低于判决额（打平也算）触发 r.23；判决额高过原告要约触发 r.24（打平不触发）。命令段框架「被告付款触发 r.23」的 exceeded 同步改为 was not less than。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
+> - 规则覆盖补写（2026-12-19）：撤回／终止许可行「依 r.3 以传票（或 O.25 r.7 通知）申请许可」未解释 O.25 r.7 通知方式。按审计补写 CMS 搭车机制：案件管理传票已排期的可在该次 CMS 裁定时间一并申请，并须不迟于该时间前 7 日把列明所求命令的通知送达其他各方（引 R21 L41、R25 L194）。图例补 R25。引注零删除、新增 3 条；答题块零改动。

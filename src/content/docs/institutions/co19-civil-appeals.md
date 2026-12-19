@@ -103,7 +103,7 @@ flowchart TD
 | [1. 先画法院路线，再谈胜算](#1-先画法院路线再谈胜算) | M1 聆案官上诉 · M2 CFI 法官与区院上诉 |
 | [2. 时钟：issue、serve、许可各自计算](#2-时钟issueserve许可各自计算) | M1 聆案官上诉 · M2 CFI 法官与区院上诉 · M5 Stay 与逾期 · M6 被上诉人与终审法院 · M8 宣判后未盖印 · M9 许可之后的上诉程序 |
 | [3. 许可门槛与上诉理由](#3-许可门槛与上诉理由) | M3 许可、事实与裁量 |
-| [4. 新证据与新论点：Ladd v Marshall 与 F](#4-新证据与新论点ladd-v-marshall-与-flywin) | M4 新证据与新论点 |
+| [4. 新证据与新论点：Ladd v Marshall 与 Flywin](#4-新证据与新论点ladd-v-marshall-与-flywin) | M4 新证据与新论点 |
 | [5. 暂缓执行：必须另行申请](#5-暂缓执行必须另行申请) | M5 Stay 与逾期 · M7 上诉讼费担保 |
 | [8. 后果链总表](#8-后果链总表) | M6 被上诉人与终审法院 |
 
@@ -116,12 +116,14 @@ flowchart TD
 | 决定 | 上诉到 | 要不要许可 | 依据与提醒 |
 |---|---|---|---|
 | 原讼法庭聆案官的一般决定（诉状、披露、讼费保证等中间决定） | 内庭法官 | 不用，14 日内 as of right；例外 O.5 r.6、O.12 r.1 | 〔R58 L17 "Except as provided by rule 2"〕〔📄PPT19A Slide 4〕 |
-| 聆案官 O.58 r.2 列明的终局类决定：O.14 r.6(2)（双方同意由聆案官审理）、O.37 评估损害、O.84A、O.49B、清盘或破产呈请、O.17 r.11(2) 争点审讯 | 上诉庭 | 不用（终局） | 中间决定除外。〔R58 L28 "other than an interlocutory judgment"〕讲义解释：这些决定都有终局性，例如评估损害是责任确定后的最后一步。〔CAP-C19 L1133 "if the assessment of damages is being appealed against because it's the last step"〕 |
+| 聆案官 O.58 r.2 列明的终局类决定：O.14 r.6(2)（双方同意由聆案官审理）、O.37 评估损害、O.84A（租购或附条件售卖协议诉讼的缺席判决许可申请）、O.49B（判决债务人问询与监禁，机制见 CO18）、清盘或破产呈请、O.17 r.11(2) 争点审讯 | 上诉庭 | 不用（终局） | 中间决定除外。〔R58 L28 "other than an interlocutory judgment"〕〔R84A L12 "Order 84A Actions arising out of Hire-purchase or Conditional Sale Agreements"〕〔R84A L18 "Judgment on failure to give notice of intention to defend or in default of defence"〕讲义解释：这些决定都有终局性，例如评估损害是责任确定后的最后一步。〔CAP-C19 L1133 "if the assessment of damages is being appealed against because it's the last step"〕 |
 | 区域法院聆案官 | 区院法官 | 不用（s.63(1A) DCO） | 14 日内发出通知（讲义引 RDC O.58 r.3）〔📄PPT19A Slide 30〕 |
 | 区域法院法官（中间或终局） | 直接到上诉庭（不经原讼法庭） | 须许可（s.63(1) DCO；s.63A(2) 门槛） | 〔D58 L38 "An application for leave to appeal must be made"〕〔CAP-C19 L1166 "Weirdly, an appeal from a district court judge case does not go to the CFI."〕 |
 | 原讼法庭法官的中间决定 | 上诉庭 | 须许可（s.14AA HCO），可只就个别争点并附条件 | 〔H14A L14 "an interlocutory judgment or order"〕〔📄CL19 p.7〕 |
 | 原讼法庭法官的终局判决 | 上诉庭 | 不用（s.14(1) HCO，as of right），但 s.14(3) 有法定排除（如批准延期的命令、经同意或只涉讼费的命令须许可） | 〔H14 L14 "an appeal shall lie as of right to the Court of Appeal"〕〔📄PPT19A Slide 31〕 |
 | 上诉庭 | 终审法院 | 须许可：s.22(1)(b) 酌情，重大广泛或公众重要性“or otherwise”；s.22(1)(a) 的当然上诉权已废 | 〔C22 L16 "great general or public importance"〕〔C22 L14 "(a) (Repealed 20 of 2014 s. 8 )"〕〔C23 L13 "No appeal shall be admitted unless either"〕（[7 终审法院](#7-终审法院许可担保与程序)） |
+
+**例外两条的内容。** 上表第一行「例外 O.5 r.6、O.12 r.1」指**诉讼代表方式**的决定：O.5 r.6 是「right to sue in person」、O.12 r.1 是「mode of acknowledging service」（本届讲义自注）。两条规则结构平行：个人可以自己或由律师进行诉讼，但**法团必须由律师进行诉讼**，除非获司法常务官许可由一名董事代表——申请须单方面向司法常务官提出、由该董事作誓章支持并述明许可理由，董事会授权决议须作为誓章证物（O.5 r.6(3) 管起诉一侧，O.12 r.1(2A) 管认收送达一侧）。这两类决定之所以不在 as of right 上诉之列，是因为规则明文不准上诉：批出或拒绝许可的命令「No appeal shall lie from an order of the Registrar under paragraph (3) giving or refusing leave」（O.5 r.6(4)；O.12 r.1(2B) 同款），法院其后撤销许可的命令同样「No appeal shall lie from an order of the Court revoking leave given by a Registrar」（O.5 r.6(6)；O.12 r.1(2D) 同款）。考试触发点：题目出现公司要由董事亲自出庭、许可被拒或被撤销，直接答不准上诉，不要按聆案官一般中间决定写 14 日 as of right。 <small style="opacity: 0.55">〔LG19MD L114 "save for the exceptions under O.5, r.6 [right to sue in person] and O.12, r.1 [mode of acknowledging service]"〕〔R5 L20 "shall be made ex parte to a Registrar and supported by an affidavit"〕〔R5 L20 "shall be exhibited to the affidavit"〕〔R5 L20 "No appeal shall lie from an order of the Registrar under paragraph (3) giving or refusing leave"〕〔R5 L20 "No appeal shall lie from an order of the Court revoking leave given by a Registrar"〕〔R12 L25 "No appeal shall lie from an order of the Registrar under paragraph (2A) giving or refusing leave"〕〔R12 L29 "No appeal shall lie from an order of the Court revoking leave given by a Registrar"〕</small>
 
 讲义第 14 段另写“诉讼开始后（审讯中或之后）作出的中间命令上诉至上诉庭、审讯前作出的上诉至内庭法官”，这个说法与 O.58 r.1／r.2 按类别及终局／中间划分的写法不同，本卡按规则写（见 open O-19-3）。〔📄CL19 p.4〕
 
@@ -271,6 +273,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 
 **判断次序**
 - 聆案官作的是哪一类决定？
+ - 先排陷阱：若决定是司法常务官依 O.5 r.6 或 O.12 r.1 就诉讼代表方式（法团由董事代表出庭）批出、拒绝或撤销许可 → 规则明文不准上诉，两条路都没有，直接答 no appeal lies（抄 M1-8）
  - O.58 r.2 列明的几类（如 O.14 r.6(2) 或 O.36 r.1 下的审讯、评估损害赔偿、O.49B、清盘或破产呈请）→ 上诉到上诉庭，不是内庭法官（抄 M1-6），接着看 M2；整段答案见下方范文「特殊事项」
  - 其他决定 → 不需要许可，直接上诉到内庭法官（抄 M1-1）；整段答案见下方范文「普通 CFI Master」
  - 期限：决定后 14 日内发出通知，发出后 5 日内送达（抄 M1-2）；送达后至少隔两个完整日才聆讯（抄 M1-3）；日期怎么数看 B8
@@ -291,6 +294,7 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 - M1-5　The Judge may consider but is not bound by the Master’s view. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-6　An appeal from a Master lies to the Court of Appeal, not a judge in chambers, only for the non-interlocutory decisions listed in O.58 r.2: trials under O.14 r.6(2) or O.36 r.1, assessments of damages, O.84A r.3, O.49B, winding-up or bankruptcy petitions and O.17 r.11(2) issues. <small style="opacity: 0.55">〔R58 L28 "An appeal shall lie to the Court of Appeal from any judgment, order or decision (other than an interlocutory"〕</small>
 - M1-7　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (O.58 r.1(5)). <small style="opacity: 0.55">〔LG19MD L73 "No further evidence (other than"〕</small>
+- M1-8　No appeal lies at all from a Registrar’s decision under O.5 r.6 or O.12 r.1 on the mode of representation — whether giving or refusing leave for a director to represent the corporation, or revoking such leave; do not frame it as a 14-day as-of-right appeal. <small style="opacity: 0.55">〔R5 L20 "No appeal shall lie from an order of the Registrar under paragraph (3) giving or refusing leave"〕〔R12 L25 "No appeal shall lie from an order of the Registrar under paragraph (2A) giving or refusing leave"〕〔LG19MD L114 "save for the exceptions under O.5, r.6 [right to sue in person] and O.12, r.1 [mode of acknowledging service]"〕</small>
 
 **后果句**
 - M1-R1　Seek a separate stay and ask expressly for the costs of both hearings. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
@@ -636,7 +640,7 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
 **答题块 M5｜Stay 与逾期**（本卡 5. 暂缓执行；考试时在 EX01-K 同号子题下抄写）
 
 **判断次序**
-- 已经上诉，胜方要执行判决吗？提出上诉本身不暂停执行（抄 M5-1）；要另外尽快申请暂缓（抄 M5-R1）
+- 已经上诉，胜方要执行判决吗？提出上诉本身不暂停执行（抄 M5-1）；要另外尽快申请暂缓（抄 M5-R1）；路径：先向作出命令的聆案官或原审法官申请（抄 M5-8），除非不可能或不切实际否则不得直接向上诉庭申请（抄 M5-9），聆案官拒绝的可就该拒绝上诉至法官（抄 M5-10）
  - 代表申请暂缓的一方 → 至少要有可争辩的上诉（抄 M5-7）；出示财务或资产处置的证据，说明不暂缓的话上诉胜诉也会落空（抄 M5-2）；整段答案见下方范文「要求暂缓」
  - 代表反对的一方 → 把这种损害与胜方享有判决成果的权利相衡量，并要求付款入法院或提供担保（抄 M5-3）；整段答案见下方范文「反对暂缓」
 - 已经过了上诉期限吗？
@@ -658,6 +662,9 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
 - M5-5　If the delay is explained by newly discovered evidence, include the Ladd v Marshall application to adduce that evidence in the same application, because the late discovery is the reason for the delay. <small style="opacity: 0.55">往届对照 · 〔📄PP2301S p.4·往届仅参考〕</small>
 - M5-6　Where time for appealing a final judgment has expired, apply to the Court of Appeal for an extension of time (O.59 r.15; a past marking scheme describes this as an originating summons to the Court of Appeal seeking leave to appeal out of time), showing good reasons, a reasonable explanation, short delay and no serious prejudice. <small style="opacity: 0.55">〔📄CL19 p.11〕〔CV19-KN L16 "此时门槛不只是 reasonable prospect，而是 real prospect"〕</small><small style="opacity: 0.55">〔R59 L336 "Without prejudice to the power of the Court of Appeal or a s"〕</small>
 - M5-7　An applicant for a stay pending appeal must demonstrate at least an arguable appeal. <small style="opacity: 0.55">〔LG19MD L87 "The appellant must demonstrate that he"〕</small>
+- M5-8　Apply for the stay in the first instance to the master or judge who made the order: he has heard the argument and can best assess the prospects of the appeal (Source View Development v Café Happy Post). <small style="opacity: 0.55">〔CV19-SV L10 "以传票向作出命令的聆案官"〕</small>
+- M5-9　Under O.59 r.14(4) an application that may be made either to the court below or to the Court of Appeal must not be made in the first instance to the Court of Appeal, unless special circumstances make it impossible or impracticable to apply to the court below. <small style="opacity: 0.55">〔R59 L312 "it shall not be made in the first instance to the Court of Appeal"〕〔R59 L312 "impossible or impracticable to apply to the court below"〕</small>
+- M5-10　If the master refuses the stay, the refusal may itself be appealed to a judge in chambers under O.58 r.1(1). <small style="opacity: 0.55">〔CV19-SV L12 "就该拒绝上诉至法官"〕</small>
 
 **后果句**
 - M5-R1　Apply promptly for a stay pending appeal. <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
@@ -755,7 +762,7 @@ Inability to satisfy the entire judgment does not without more establish inabili
 
 **步骤**（讲义第 27 段）：(a) 依 O.59 rr.2A–2C 申请许可；(b) 依 r.3 发出上诉通知；(c) 依 r.4 送达（多数情况判决后 28 日内）；(d) 依 r.5 setting down：向上诉登记处交盖印判决或命令、理由书及两份上诉通知；(e) 送达上诉通知并通知答辩人已 set down；(f) 答辩人可发出答辩人通知；(g) 依 r.6A 申请定聆讯日期；(h) 依 r.9 交 2 或 3 份文件（视合议庭人数）：上诉通知、答辩人通知、补充通知、原审判决、原诉及相关中间程序、诉状、誊本、证物清单、相关文件誓章证物。〔📄CL19 p.10〕
 
-**setting down 之后 4 日内通知答辩人**（O.59 r.5(3)，通常致函）。送达上诉通知却不 set down，答辩人可以传票申请剔除并取讼费——有人提上诉只为挂着拖延，诉讼本身就是商业负担。〔📄CL19 p.12〕〔CAP-C19 L2018 "So you can strike it up from one to prosecution, right?"〕不适格或琐屑无聊的上诉通知，可按 O.18 r.19 同样的标准剔除。〔📄CL19 p.12〕
+**setting down 之后 4 日内通知答辩人**（O.59 r.5(3)，通常致函）。送达上诉通知却不 set down，答辩人可以传票申请剔除并取讼费——有人提上诉只为挂着拖延，诉讼本身就是商业负担。〔📄CL19 p.12〕〔CAP-C19 L2018 "So you can strike it up from one to prosecution, right?"〕不适格或琐屑无聊的上诉通知，可按 O.18 r.19 同样的标准剔除——即该条剔除诉状的标准：无合理诉因或答辩、scandalous／frivolous／vexatious、会妨碍或拖延公平审讯、或以其他方式滥用法院程序。〔📄CL19 p.12〕 <small style="opacity: 0.55">〔R18 L242 "it is scandalous, frivolous or vexatious"〕〔R18 L246 "it is otherwise an abuse of the process of the court"〕</small>
 
 **上诉庭可作的命令。** 维持、改判、撤销、发还或命新审讯，视其权限、错误性质及是否有足够事实而定。新审讯不常见，典型是审讯证据有问题、上诉庭不宜自行就证据下结论。〔CAP-C19 L1472 "So as a result, the appellant might not be asking for complete victory by way of appeal, but let's do the whole thing over again."〕某个程序错误不保证全案重审；*Pang Kam Chuen* 中上诉庭就凭审讯材料自行判决。讼费分原审与上诉两部分处理；O.22 的原审讼费后果与上诉讼费的一般裁量不能混用（CO14、CO17）。
 
@@ -955,6 +962,11 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 
 ## 修订记录
 
+### 2026-12-19 逐句可读性复核
+
+全卡十一节逐句精读验证：正文、期限表、答题块与后果链总表均完整句行文，本轮零改动（与备份的一行差异为此前登记的导航层截断链接修复「Ladd v Marshall 与 F」→「Ladd v Marshall 与 Flywin」）。机械复核：引注 462＝462、small 136/136 零嵌套、答题块 535 行零差异、mermaid 1/1、锚点零断链。
+
+
 ### 2026-12-13 用语清理
 
 框架词节名（第一性原理、控制闸门、顺向推进、反馈机制、横向联动、建模闸门表）与压缩标签（暗礁、红线、铁律、死穴、打法、武器、弹药、兜底、黄金、死线等）改为白话描述，同名锚点全库同步；无出处的速查行标「待核」。见 `_workspace/backup-2026-12-13-plain-language/`，改前备份同目录。
@@ -990,6 +1002,10 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 > | OLD19 | LG19 - Appeals.md | 往届官方 | 2025-26 |
 > | R58 | RHC O58.md | 库外法源 | 2026-27 |
 > | R59 | RHC O59.md | 库外法源 | 2026-27 |
+> | R5 | RHC O5.md | 库外法源 | 2026-27 |
+> | R12 | RHC O12.md | 库外法源 | 2026-27 |
+> | R18 | RHC O18.md | 库外法源 | 2026-27 |
+> | R84A | RHC O84A.md | 库外法源 | 2026-27 |
 > | D58 | RDC O58.md | 库外法源 | 2026-27 |
 > | H14 | Cap4 s14.md | 库外法源 | 2026-27 |
 > | H14A | Cap4 s14AA.md | 库外法源 | 2026-27 |
@@ -1080,3 +1096,6 @@ The Court of Appeal’s refusal of leave to appeal to it is final under s.14AB H
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
 > - 判断次序前置指引（2026-12-17）：答题块 M2、M9 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
 > - 期限句普查（2026-12-17）：删除 M2、M3 中聆案官上诉的 14 日与 5 日期限句（O.58 r.1，只适用于 M1）。答题块只改上述内容；同步修改 `判断次序.json` 和 `build_blocks.py`（新增 B8 手写句及 T_SKIP 排除表，避免重建时重新配上），并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-i8-summer-tlines/`。
+> - 规则覆盖补写（2026-12-19）：§1 上诉路线表第一行「例外 O.5 r.6、O.12 r.1」原只有规则号，没有任何一处说明两条规则的内容。按规则覆盖审计标准补写说明段：例外指向诉讼代表方式的决定（讲义自注 right to sue in person／mode of acknowledging service），法团由董事代表须经司法常务官许可，批拒与撤销许可的命令规则明文不准上诉，故不在 as of right 上诉之列。为此新建库内核验伴生 `RHC O5.md`（HKLII 2026-12-19 读取，最新整合 2025-09-30），图例补 R5、R12 两码。引注零删除、新增 7 条（全部逐字预检命中）；答题块零改动。
+> - 规则覆盖补写（2026-12-19，第二轮）：§1 路线表终局类决定枚举中 O.84A、O.49B 无识别注；setting down 段「可按 O.18 r.19 同样的标准剔除」未述标准内容。补 O.84A（租购或附条件售卖协议诉讼的缺席判决许可申请；为此新建库内核验伴生 `RHC O84A.md`，HKLII 2026-12-19 读取）与 O.49B（判决债务人问询与监禁，机制委托 CO18）识别注；补 O.18 r.19 剔除诉状的四项标准。图例补 R18、R84A。引注零删除、新增 4 条；答题块零改动。
+> - 答题块机制密度修复（2026-12-19）：答题块 M5／M1 普查判定两处真缺口。M5：暂缓申请路径缺失——新增 M5-8（先向作出命令的聆案官或原审申请，Source View）、M5-9（O.59 r.14(4) 不得迳向上诉庭，R59 L312 逐字）、M5-10（聆案官拒绝可就该拒绝上诉至法官，O.58 r.1(1)）；判断次序首分支补路径三抄引。M1：「根本不准上诉」第三情形缺失——新增 M1-8（O.5 r.6／O.12 r.1 代表方式决定批拒与撤销均无上诉权，R5 L20／R12 L25 逐字）；判断次序补陷阱分支。EX01-K 两编译块同步。引注零删除、新增 7 条；改动全部在目标块内；small 142/142。

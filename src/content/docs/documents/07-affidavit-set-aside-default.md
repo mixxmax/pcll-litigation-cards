@@ -63,7 +63,7 @@ LG16 Case Study 1 要求学生在范本上标出：诉讼标题、PD 10.1 背书
 | 判决性质 | 令状送达到公司当时的注册地址，判决合规 | （往届）〔OLD-R24C L88 "they did effect the service of the writ on the registered office of the company."·往届仅参考〕 |
 | 抗辩 | 渗水不是被告造成，是原告台风时没关窗；租约维修责任在原告；否认口头变更；反申索可作抵销 | （往届）〔OLD-R24C L118 "it was the plaintiff who failed to keep the window of the premises closed during a heavy, um, typhoon."·往届仅参考〕 |
 | 常见失分 | 多数未及格答案把合规判决写成不合规；写了抗辩理据仍有分，但先写抗辩、没写完未应诉解释的过不了 | （往届）〔OLD-R24C L178 "most students actually, uh, who failed, deposed that it's an irregular judgment."·往届仅参考〕〔OLD-R24C L187 "did the defense first and did not actually, um, have enough time to complete the question."·往届仅参考〕 |
-| 未应诉 | 注册地址更改通知在令状送达后才提交；依 s.827 送达注册地址并无不当；被告随即找律师 | （往届）〔OLD-R24C L157 "according to section 827, uh, they should actually serve the notice on the registered office address."·往届仅参考〕 |
+| 未应诉 | 注册地址更改通知在令状送达后才提交；即使被告事先已把迁址通知原告，依 s.827 送达注册地址并无不当；被告随即找律师 | （往届）〔OLD-R24C L154 "although, uh, the defendant notified the plaintiff of the intended change of address,"·往届仅参考〕〔OLD-R24C L157 "according to section 827, uh, they should actually serve the notice on the registered office address."·往届仅参考〕 |
 
 ---
 

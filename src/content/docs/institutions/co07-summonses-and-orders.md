@@ -35,7 +35,7 @@ SG06本届关联: "Q1–Q4具体关联见本卡末2026-10-28应用节"
 
 ## 速读定位层
 
-> 本层为 2026-10-10 按主规范 §18.4 新增的开篇导引；具体规则、条件、例外、攻防与全部引注见下方 §0–§7 深节，按本层术语定位后直达。
+> 本层是开篇导引：先按术语定位，再直达下方 0B–0K 各深节的规则、条件、例外、攻防与全部引注。
 
 ### 适用范围
 
@@ -102,10 +102,10 @@ SG06本届关联: "Q1–Q4具体关联见本卡末2026-10-28应用节"
 ```mermaid
 flowchart TD
  Q{"题目问的是什么？"}
- Q -->|"中间申请与命令总框架"| N0["0B. 中间申请、命令与 security "]
- Q -->|"传票怎么起草、送达"| N1["0C. Summons 起草、证据与 2 c"]
- Q -->|"同意令与 Tomlin"| N2["0D. Consent Order 与 To"]
- Q -->|"命令起草与盖印"| N3["0E. Court Order 起草、审批与"]
+ Q -->|"中间申请与命令总框架"| N0["0B. 中间申请、命令与 security for costs 总框架"]
+ Q -->|"传票怎么起草、送达"| N1["0C. Summons 起草、证据与 2 clear days"]
+ Q -->|"同意令与 Tomlin"| N2["0D. Consent Order 与 Tomlin Order"]
+ Q -->|"命令起草与盖印"| N3["0E. Court Order 起草、审批与盖印"]
  Q -->|"讼费担保"| N4["0F. Security for Costs"]
  Q -->|"攻防与常见错误"| N5["0G. 攻防、案例边界与常见错误"]
  Q -.->|"做错了会怎样"| NJ[["0J. 程序失误及其后果"]]
@@ -127,18 +127,18 @@ flowchart TD
 | SG 实务应用 | [0K](#0k-sg-实务应用与导师讲法) |
 
 #### 核心参数与计算方法
-- **双方传票常规排期与送达时限（Inter Partes Summons - O.32 r.3 / PD 5.3）**：必须在聆讯日前不少于 **2 clear days** 送达并向法庭存档； <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO32 L27 "A summons asking only for the extension or abridgement"〕</small></small>
-- **禁制令的 summons day 排期（PD 5.3）**： <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG13 L113 "next earliest Summons Day"〕</small></small>
+- **双方传票常规排期与送达时限（Inter Partes Summons - O.32 r.3 / PD 5.3）**：必须在聆讯日前不少于 **2 clear days** 送达并向法庭存档； <small style="opacity: 0.55">〔RO32 L27 "A summons asking only for the extension or abridgement"〕</small>
+- **禁制令的 summons day 排期（PD 5.3）**： <small style="opacity: 0.55">〔TLG13 L113 "next earliest Summons Day"〕</small>
  ① 课堂算例：若拟在周五 10:00 聆讯，按周二 10:00 倒排通知；遇假期或法院另定日期时重新计算；
  ② Court bundle 至少提前 **24 小时**交付法庭，能提前则提前 48 小时；
  ③ 申请人 Skeleton Argument：聆讯日前第二日（D-2）**09:30 前**；
  ④ 被告回应 Skeleton：聆讯日前第一日（D-1）**14:30 前**。
-- **讼费担保核心事由（Security for Costs - O.23 r.1(1) & Companies Ordinance s.905）**： <small style="opacity: 0.55"><small style="opacity: 0.55">〔RO23 L18 "the plaintiff is ordinarily resident out of the jurisdiction"〕</small></small>
+- **讼费担保核心事由（Security for Costs - O.23 r.1(1) & Companies Ordinance s.905）**： <small style="opacity: 0.55">〔RO23 L18 "the plaintiff is ordinarily resident out of the jurisdiction"〕</small>
  ① (a) 原告通常居于香港域外（Ordinarily resident out of the jurisdiction）；
  ② (b) 名义原告（Nominal plaintiff）；
  ③ (c) 原告地址不详或虚假；
  ④ (d) 原告在诉讼中变更地址以规避后果；
- ⑤ 公司法特别事由（Companies Ordinance s.905）：有令人信服的证据表明原告香港有限公司若败诉将无力支付被告讼费。 <small style="opacity: 0.55"><small style="opacity: 0.55">〔TLG7B L14 "SECURITY FOR COSTS S.905"〕</small></small>
+ ⑤ 公司法特别事由（Companies Ordinance s.905）：有令人信服的证据表明原告香港有限公司若败诉将无力支付被告讼费。 <small style="opacity: 0.55">〔TLG7B L14 "SECURITY FOR COSTS S.905"〕</small>
 - **两阶段判断顺序：先问事由门槛，再问是否公正**：
  第一阶段：是否存在法定门槛事由（Gateway established）；
  第二阶段：命令提供担保在整体考量下是否公正（Just in all circumstances - 审查原告胜诉前景、是否扼杀真实诉求 Stifling genuine claim、被告自身过错等）。
@@ -189,6 +189,7 @@ flowchart TD
 > | R65 | RDC O65 | 库外法源 | 2026-27 | 区院规则一手文本再刊；整合2025-03-28 |
 > | R10 | RDC O10 | 库外法源 | 2026-27 | 区院规则一手文本再刊；整合2025-03-28 |
 > | P111 | PD11.1 - Judiciary Text.md | 库外法源 | 2026-27 |
+> | P54 | PD5.4 - Judiciary Text.md | 库外法源 | 2026-27 |
 > | P27 | PD27 - Judiciary Text.md | 库外法源 | 2026-27 |
 > | S6Q3 | 本届SG06 Question 3（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
 > | S7E2 | 本届SG07 Exercise 2（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
@@ -205,8 +206,8 @@ flowchart TD
 | 本卡章节 | EX01-K 子题 |
 | --- | --- |
 | [0F. Security for Costs 申请与裁量](#0f-security-for-costs-申请与裁量) | D10 诉状本身残缺与有条件许可 · E2 讼费担保 |
-| [0B. 中间申请、命令与 security for cost](#0b-中间申请命令与-security-for-costs-总框架) | E1 普通传票与排期 |
-| [0D. Consent Order 与 Tomlin Ord](#0d-consent-order-与-tomlin-order) | E3 命令、和解及执行措辞 |
+| [0B. 中间申请、命令与 security for costs 总框架](#0b-中间申请命令与-security-for-costs-总框架) | E1 普通传票与排期 |
+| [0D. Consent Order 与 Tomlin Order](#0d-consent-order-与-tomlin-order) | E3 命令、和解及执行措辞 |
 | [0K. SG 实务应用与导师讲法](#0k-sg-实务应用与导师讲法) | M7 上诉讼费担保 |
 
 ## 0B. 中间申请、命令与 security for costs 总框架
@@ -277,7 +278,7 @@ flowchart TD
 
 ### 0B.2 流程图二：讼费担保双轨审查决策树
 
-> 2026-09-27 更正（2026-09-29 复核并补出处）：原图"个人走 O.23、公司走 s.905"的双轨划分有误。O.23 r.1(1)(a) 对个人与公司原告均适用，s.905 仅就公司原告另设一条依据，两者可并列援引。标题保留原文以免断链。 <small style="opacity: 0.55">〔LG7V L1115 "the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1121 "Whether a plaintiff (company) is"；LG7B2 L70 "An overseas companies which is not ordinarily resident in Hong Kong is covered"〕〔LG7V L1096 "This Order is without prejudice to the provisions of any written law"〕</small>
+> **两套依据的正确关系**：O.23 r.1(1)(a) 对个人原告与公司原告均适用；s.905 仅就公司原告另设一条独立依据。境外公司原告可以同时援引两者——两者是并列关系，不是「个人走 O.23、公司走 s.905」的互斥分工。 <small style="opacity: 0.55">〔LG7V L1115 "the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1121 "Whether a plaintiff (company) is"；LG7B2 L70 "An overseas companies which is not ordinarily resident in Hong Kong is covered"〕〔LG7V L1096 "This Order is without prejudice to the provisions of any written law"〕</small>
 
 **图的内容**： 从“被告预判赢了也追不回讼费”出发，先过事由门槛（O.23 四门与 s.905 可并列援引），再进“having regard to all the circumstances”的综合裁量，最后落到判令后的金额、期限、中止与违令处理——每个分支的依据都挂在图后正文与 [0F Security for Costs 申](#0f-security-for-costs-申请与裁量) 各步。 <small style="opacity: 0.55">〔LG7V L1115 "the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1096 "This Order is without prejudice to the provisions of any written law"〕</small>
 
@@ -365,7 +366,7 @@ flowchart TD
 | 核对项 | 触发条件与依据 | 拦截机制（谁会拦下你） | 常见错误与硬性规则 |
 | --- | --- | --- | --- |
 | **条件一：传票送达与 2 Clear Days** | O.32 r.3。 <small style="opacity: 0.55">〔LG7V L78 "A summons asking only for the extension or abridgement of any period of time"；LG7V L114 "A summons must be filed not less than 2 clear days ahead of the date specified for the hearing"〕</small> | Registry 审查送达证书与开庭排期。传票送达必须在聆讯日前**至少整整 2 Clear Days** 送达其他各方（O.3 r.2(4)）。**例外**：仅申请延长或缩短期限的传票，可在聆讯前一日送达（O.32 r.3；LG7V L114 "save for a time summons seeking an extension or abridgement of time which may be served only a day before"）；O.14 传票须 10 clear days。 <small style="opacity: 0.55">〔LG3S L76 "at least that number of days must intervene between the day on which the act is done and that date"〕〔LG7V L78 "may be served on the day before the day specified in the summons for the hearing"〕〔LG7V L114 "most notably a summons for summary judgment which requires not less than 10 clear days before the return date"〕</small> | ⚠️ **首尾两天均严格排除！** 若周五开庭，最迟必须在周二**下午 4 点前**送达（周三、周四为净日；下午 4 点后送达视为次一日送达，O.65 r.7）；若送达不足（Short Service），除非法庭另有命令（O.32 r.3 "unless the Court otherwise orders"，且法庭对此有裁量——裁量因素见 O.62 r.3(2)，其条文出处在本层只有往届讼费讲义转述），聆讯不能照常进行。 <small style="opacity: 0.55">〔LG3V L521 "If served on a specified day or after 4pm O. 65 r. 7"；LG3V L523 "served on a specified day or after 4 p.m. on a business day will be deemed served the next day"〕〔LG7V L78 "except as aforesaid and unless the Court otherwise orders"〕〔OLD-LG17 L288 "which the Court shall take into account in exercise of its discretion under O 62 r 3(2)"·往届仅参考〕〔❓时间传票之「前一日」若恰逢指定日（周末／假期）如何计算，库内无明文·待核，已登记文末 open 块〕</small> |
-| **条件二：聆讯权限与法官分流** | PD 14.2 Part A 与 RHC O.32。 <small style="opacity: 0.55">〔LG7V L841 "Unless otherwise required by the Rules of the High Court or any other enactment"；LG7V L102 "requires all interlocutory applications are to be made by summons to a Master save where to be heard by a Judge"〕</small> | 除规则或其他成文法另有规定外，**所有非正审申请一律以传票向聆案官（Master）提出**（PD 14.2 Part A 第 1 段；另有 PD 5.4 适用），登记处据此排期分流。聆案官内庭传票通常仅列 **3 分钟 call over**，未能于 3 分钟内处理或有争议者押后另定聆讯日并附证据方向（Law Society Circular 03-141）。 <small style="opacity: 0.55">〔LG7V L841 "Practice Direction 5.4 shall apply to such summonses"〕〔LG7V L110 "Inter partes summonses to a Master in chambers are usually listed for 3 minutes only"〕〔LG7V L110 "Pursuant to Law Society Circular 03-141, the parties' solicitors should attempt to agree"〕</small> | ⚠️ 禁制令属**法官**权限：颁发禁制令的权力依 **O.32 r.11(1)(d)** 保留予法官，并依 **O.29 Part I** 排除司法常务官与聆案官；LG7 讲义亦指出 Master 无权处理禁制令，故同意传票不向之提出。延期、文件透露、批注、诉答剔除及 S4C 讼费担保一律依 PD 14.2 Part A 向聆案官提出。 <small style="opacity: 0.55">〔LG13V L78 "The power to grant an injunction resides with a judge as per O 32 r 11(1)(d) and excludes the Registrar and masters"〕〔LG7V L194 "save where a Master has no such jurisdiction to hear the matter such as those relating to injunctions"〕〔❓藐视法庭起诉许可与司法复核属法官专有管辖，LG7／LG13 材料无明文·待核〕〔LG13V L620 "Breach of an injunction is subject to a contempt of Court as per O 52"〕〔LG7V L841 "all interlocutory applications should be made by summons to a Master"〕</small> |
+| **条件二：聆讯权限与法官分流** | PD 14.2 Part A 与 RHC O.32。 <small style="opacity: 0.55">〔LG7V L841 "Unless otherwise required by the Rules of the High Court or any other enactment"；LG7V L102 "requires all interlocutory applications are to be made by summons to a Master save where to be heard by a Judge"〕</small> | 除规则或其他成文法另有规定外，**所有非正审申请一律以传票向聆案官（Master）提出**（PD 14.2 Part A 第 1 段；另有 PD 5.4 适用），登记处据此排期分流。PD 5.4 的规管有排期门槛：只适用于排期 30 分钟或以上的有争议非正审传票（法官审理者，禁制令除外——禁制令归 PD 5.3；聆案官口头审理或书面处理者亦在内），3 分钟 call over 不在其列；范围内的申请每份均须呈交 skeleton argument 与 authorities 清单，申请方至少提前 72 小时向对方送达并向法院存档 hearing bundles、dramatis personae、时序表及 skeleton，对方至少提前 48 小时送达并存档其 skeleton 与清单（周六、周日及公众假期不计）。 <small style="opacity: 0.55">〔P54 L16 "all contested interlocutory summonses listed before a Judge for 30 minutes or more"〕〔P54 L18 "all contested interlocutory summonses listed for more than 30 minutes before a Master"〕〔P54 L102 "Skeleton arguments and lists of authorities must be lodged"〕〔P54 L146 "at least 72 hours before the hearing"〕〔P54 L148 "at least 48 hours before the hearing"〕</small>聆案官内庭传票通常仅列 **3 分钟 call over**，未能于 3 分钟内处理或有争议者押后另定聆讯日并附证据方向（Law Society Circular 03-141）。 <small style="opacity: 0.55">〔LG7V L841 "Practice Direction 5.4 shall apply to such summonses"〕〔LG7V L110 "Inter partes summonses to a Master in chambers are usually listed for 3 minutes only"〕〔LG7V L110 "Pursuant to Law Society Circular 03-141, the parties' solicitors should attempt to agree"〕</small> | ⚠️ 禁制令属**法官**权限：颁发禁制令的权力依 **O.32 r.11(1)(d)** 保留予法官，并依 **O.29 Part I** 排除司法常务官与聆案官；LG7 讲义亦指出 Master 无权处理禁制令，故同意传票不向之提出。延期、文件透露、批注、诉答剔除及 S4C 讼费担保一律依 PD 14.2 Part A 向聆案官提出。 <small style="opacity: 0.55">〔LG13V L78 "The power to grant an injunction resides with a judge as per O 32 r 11(1)(d) and excludes the Registrar and masters"〕〔LG7V L194 "save where a Master has no such jurisdiction to hear the matter such as those relating to injunctions"〕〔❓藐视法庭起诉许可与司法复核属法官专有管辖，LG7／LG13 材料无明文·待核〕〔LG13V L620 "Breach of an injunction is subject to a contempt of Court as per O 52"〕〔LG7V L841 "all interlocutory applications should be made by summons to a Master"〕</small> |
 | **条件三：同意令无须到庭核验** | O.42 r.5A 与 PD 16.1。 <small style="opacity: 0.55">〔LG7V L128 "5A. Consent judgment and orders (O. 42, r. 5A)"；LG7V L130 "where all the parties to a cause or matter are agreed upon the terms"〕</small> | **Consent Order**：属 r.5A(2) 所列类型的判决／命令，按 r.5 程序起草、注明 "By Consent" 并由各方律师背书（r.5A(3)），无须到庭即可盖印（讲义 L178–180）。**Consent Summons**：用于 r.5A 范围以外的事项（如逾时修改诉答、F&BP、文件透露），仍须排 inter partes 聆讯，实务上通常照准并撤销聆讯日期；一般向 Practice Master 提出，Master 无权处理者（如禁制令）除外。 <small style="opacity: 0.55">〔LG7V L168 "it must be drawn up in the terms agreed and expressed as"；LG7V L178 "is within the scope of O 42 r 5A it should be drawn up in accordance with O 42 r 5"〕〔LG7V L188 "A consent summons is used where the terms of settlement fall outside O 42 r 5A"；LG7V L192 "A consent summons requires an inter partes hearing and in practice will normally be approved"〕〔LG7V L194 "a consent summons should be made to the Practice Master with the appropriate reference"〕</small> | ⚠️ r.5A **不适用**：(4) Admiralty 管辖或 Commercial List 的案件；(5) 任何一方为亲身诉讼人（litigant in person）或无行为能力人（person under a disability）。注意："撤销缺席判决"正是 r.5A(2)(b)(v) 所列**适用**事项。 <small style="opacity: 0.55">〔LG7V L170 "This rule shall not apply to any judgment or order in proceedings which are pending in the Admiralty jurisdiction"〕〔LG7V L172 "any of the parties is a litigant in person or a person under a disability"〕〔LG7V L150 "the setting aside of a judgment in default"〕</small> |
 | **条件四：讼费担保法定门槛与扼杀审查** | O.23 r.1 与 Cap. 622 s.905。 <small style="opacity: 0.55">〔LG7V L1083 "Where, on the application of a defendant to an action or other proceeding"；LG7V L1139 "This section applies where"〕</small> | 申请人须先确立法定事由：O.23 r.1(1)(a)–(d)（个人或公司原告通常居于境外等）和／或 s.905（公司原告有可信证据显示无力支付讼费）；二者可并列援引（O.23 r.3）。原告如以"担保将扼杀真实索赔"抗辩，法庭再予审查。 <small style="opacity: 0.55">〔LG7V L1084 "that the plaintiff is ordinarily resident out of the jurisdiction"；LG7V L1085 "is a nominal plaintiff who is suing for the benefit of some other person"；LG7V L1087 "has changed his address during the course of the proceedings with a view to evading the consequences"〕〔LG7V L1141 "a company is a plaintiff in an action or other legal proceedings"；LG7V L1142 "it appears, by credible testimony, to the court having jurisdiction in the matter that there is reason to believe"〕</small> | ⚠️ 实务上通常先发函要求自愿提供担保——此 "usually" 一语出自往届 Set 3 学生笔记；"未发函即受讼费惩罚"只见于上诉阶段 O.59 r.10(5)。原告主张 stifling：O.23 下须坦白财务、有能力而不愿出资者不得主张；s.905 下考虑能否从自身以外筹资等。 <small style="opacity: 0.55">〔OLD-SET3L7 L252 "Usually a demand by letter before the summons is issued"·往届仅参考〕〔LG7V L1179 "The respondent should first write to the appellant seeking security for costs before applying"〕〔LG7V L1169 "it is for the plaintiff to be candid about his financial resources"；LG7V L1169 "if the plaintiff is able but unwilling to fund litigation"〕〔LG7V L1171 "whether the plaintiff company is using its lack of funds as being a form of pressure"〕</small> |
 
@@ -435,7 +436,7 @@ flowchart TD
 
 #### 第三步：严密计算 2 Clear Days 送达规则（O.32 r.3）
 
-算日是本节最容易失分也最容易翻车的一步：算错一天就是 Short Service，除非法庭另有命令或对方放弃，聆讯不得照常进行（后果细节见 [0J.1 不做或做错的后果链总表](#0j1-不做或做错的后果链总表环节后果依据-索引) 总表行 2）。下面把扣除规则合成一个可复算的模型，再做一道实战推演。 <small style="opacity: 0.55">〔LG7V L114 "A summons must be filed not less than 2 clear days ahead of the date specified for the hearing"；LG7V L78 "except as aforesaid and unless the Court otherwise orders"〕</small>
+算日是本节最容易失分也最容易出错的一步：算错一天就是 Short Service，除非法庭另有命令或对方放弃，聆讯不得照常进行（后果细节见 [0J.1 不做或做错的后果链总表](#0j1-不做或做错的后果链总表环节后果依据-索引) 总表行 2）。下面把扣除规则合成一个可复算的模型，再做一道实战推演。 <small style="opacity: 0.55">〔LG7V L114 "A summons must be filed not less than 2 clear days ahead of the date specified for the hearing"；LG7V L78 "except as aforesaid and unless the Court otherwise orders"〕</small>
 
 ```
 【2 Clear Days 计算模型】
@@ -459,37 +460,37 @@ flowchart TD
 
 ### 0C.4 LG7 课堂技术、例外与 SG06 应用
 
-已读本届LG7 PT字幕全部1208条正文，并对照Notes／PPT与O.32／O.23公开再刊。讲师把传票比作案件进程中的“纠偏工具”：先定位争端所处阶段、需何种令及其证据，再分清谁是**申请人**。原告掌握整项诉讼，不代表每份summons必由原告发；被告亦可成为applicant。 <small style="opacity: 0.55">〔CAP-C7 L877 "That party is called the applicant"〕</small>
+讲师把传票比作案件进程中的「纠偏工具」：先定位争端所处的阶段、需要何种命令及其证据，再分清谁是**申请人**（applicant）。原告掌握整项诉讼的推进，不代表每份传票都必须由原告发出；被告同样可以成为申请人。 <small style="opacity: 0.55">〔CAP-C7 L877 "That party is called the applicant"〕</small>
 
 ```mermaid
 flowchart TD
- A[程序碰到具体障碍] --> B[先函议或取对方立场]
- B --> C{能否协议且符合直接consent order范围}
- C -->|可以| D[核O42r5A文件及律师签署]
- C -->|不能直接用| E[O32 summons: marginnote加救济加hear date]
- E --> F[适用时随附affirmation与exhibits]
- F --> G[seal→送达→核2clear days或特别期限]
- G --> H[callover／hearing／必要证据方向]
- H --> I[记法庭实际pronouncement]
- I --> J[按宣读结果准确drawup order及costs]
+ A[程序碰到具体障碍] --> B[先发函协商或了解对方立场]
+ B --> C{能否达成协议且属于可直接作 consent order 的范围}
+ C -->|可以| D[核对 O.42 r.5A 所需文件并由律师签署]
+ C -->|不能直接用| E[起草 O.32 传票：margin note 注明依据、写明所求救济与聆讯日期]
+ E --> F[适用时随附 affirmation 与证物]
+ F --> G[盖印后送达，核对 2 clear days 或特别期限]
+ G --> H[callover／聆讯／必要的证据方向指示]
+ H --> I[记录法庭实际宣读的结果]
+ I --> J[按宣读结果准确起草命令及讼费条款]
  J --> K{不履行或不服}
  K --> L[执行／变更／上诉的专门程序]
 ```
 
 #### 0C.4.1 传票和命令的三个必须相合点
 
-**本表内容**： 传票、誓章、命令三份文书必须互相咬合：margin note 对准正文依据、誓章支撑事实、命令逐字对齐宣读结果——哪一环错位，登记处或法庭都会打回。
+**本表内容**： 传票、誓章、命令三份文书必须互相咬合：margin note 对准正文依据、誓章支撑事实、命令逐字对齐宣读结果——哪一环错位，登记处或法庭都会退回。
 
 | 节点 | 操作 | 不做的实际后果 |
 | --- | --- | --- |
-| Margin note | 写所依Order／rule；与正文具体relief同一制度。 | 规则栏写specificdiscovery、正文却要AP搜查，Registry可能退回或法院要求改。 <small style="opacity: 0.55">〔CAP-C7 L1588 "they have to match the margin note with the body"〕</small> |
-| 事实基础 | 先核是否规则要求誓章；要求时与summons同file。证人正文说何事，证物证明哪项，不把所有附件无差别夹入。 | “所有summons必有誓章”并非O32r1原文；consent／某些time application可能另有路径。 <small style="opacity: 0.55">〔R32 L17 "where, under the provisions of these rules, such summons must be supported by affidavit"〕</small> |
-| Issue与serve | 法院封印才issue；issue后未经leave不得改；通常至少2clear days送所有其他方。 | r3仅求extend／abridge time的summons可前一日送；不另命时不能把这例外给全部申请。 <small style="opacity: 0.55">〔R32 L27 "may be served on the day before"〕〔R32 L24 "may not be amended after issue without the leave"〕</small> |
-| 缺席处理 | 可在他方不到庭时开审前核真实送达及是否合适继续。 | 课上“已裁不得重来只能上诉”不是无例外：r5(3)未完善令可酌rehear；r5(4)申请人不来而未经hear驳回可restore。 <small style="opacity: 0.55">〔R32 L41 "provided that any order made on the hearing has not been perfected"〕</small> |
-| 宣读后成令 | 律师逐项记pronouncement，drawup与实际获准／驳回／修改一致，并核费用；另一方也可依规则在申请人拖延时起草。 | 口头胜败宣读与书面理由稍后出并行；“reserved decision”仍未裁，不能先写order in terms。 <small style="opacity: 0.55">〔CAP-C7 L2080 "once I make that pronouncement"〕</small> |
-| 同意途径 | O42r5A只对明定事项且满足适用主体／律师签核；复杂顺序义务可Tomlin；范围外常用consent summons请求法院。 | 签字不等于法院必封令；consent summons不一律必须口头聆讯，法院可纸面批准或问讯，视程序及命令。 <small style="opacity: 0.55">〔CAP-C7 L2395 "What if it falls outside of those specified matters?"〕</small> |
+| Margin note | margin note 写明所依据的 Order 与 rule 条目，且必须与正文所求的具体救济属于同一制度。 | 如果规则栏写的是 specific discovery、正文要求的却是 Anton Piller 搜查令，登记处可能退回，或者法院要求改正。 <small style="opacity: 0.55">〔CAP-C7 L1588 "they have to match the margin note with the body"〕</small> |
+| 事实基础 | 先核查规则是否要求附誓章；要求附誓章时，誓章与传票一并提交。证人须在誓章正文写明所证事项，证物须对应证明具体事实，不能把所有附件无差别地夹入。 | 「所有传票都必须附誓章」并非 O.32 r.1 的原文要求——该条只说规则要求附誓章时必须附；consent 申请或某些延期申请可能另有路径。 <small style="opacity: 0.55">〔R32 L17 "where, under the provisions of these rules, such summons must be supported by affidavit"〕</small> |
+| Issue与serve | 传票经法院盖印才算发出（issue）；发出后未经法院许可（leave）不得修改；通常须至少提前 2 clear days 送达所有其他方。 | O.32 r.3 的例外：仅请求延长或缩短时限的传票可以在聆讯前一日送达；法院没有另作命令时，不能把这个例外套用到所有申请。 <small style="opacity: 0.55">〔R32 L27 "may be served on the day before"〕〔R32 L24 "may not be amended after issue without the leave"〕</small> |
+| 缺席处理 | 一方不到庭时，法庭可以在其缺席下开审，但开审前应核实传票已真实送达，并判断继续进行是否合适。 | 课堂上「已裁决的事项不能重来、只能上诉」的说法并非无例外：按 r.5(3)，命令尚未完善（perfected）的，法庭可以酌情重新审理；按 r.5(4)，申请人不到庭而未经听审即被驳回的，可以申请恢复。 <small style="opacity: 0.55">〔R32 L41 "provided that any order made on the hearing has not been perfected"〕</small> |
+| 宣读后成令 | 律师逐项记录法庭宣读的结果（pronouncement），起草的命令须与实际获准、驳回或修改的内容一致，并核对讼费部分；申请人拖延不起草时，另一方也可以依规则起草。 | 口头宣读胜败结果与书面理由稍后作出，两者并行不悖；法庭说 reserved decision 时意味着尚未裁决，不能抢先写 order in terms。 <small style="opacity: 0.55">〔CAP-C7 L2080 "once I make that pronouncement"〕</small> |
+| 同意途径 | O.42 r.5A 只对明文列举的事项适用，且须满足适用主体与律师签核的要求；含有复杂顺序义务的安排可以用 Tomlin order；范围以外的事项，实务上常用 consent summons 请求法院处理。 | 各方签字不等于法院必定盖印封令；consent summons 也不是一律必须口头聆讯——法院可以书面批准或提出询问，视程序阶段与命令性质而定。 <small style="opacity: 0.55">〔CAP-C7 L2395 "What if it falls outside of those specified matters?"〕</small> |
 
-“abridgment像时光机”的课堂比喻说明O3r5可改长短；**过期补救要明确求retrospective extension／leave并解释迟延**，不只写abridgment便视为此前已按期交件。此条件主要论述CO11。 <small style="opacity: 0.55">〔CAP-C7 L1138 "Order three. Rule five is not just for extension of time."〕</small>
+课堂上用「abridgment 像时光机」的比喻说明 O.3 r.5 可以延长也可以缩短时限；**期限已过后的补救，必须明确请求 retrospective extension 或许可（leave），并解释迟延原因**——只在传票里写 abridgment，不能当作此前已经按期交件。该规则的完整论述在 CO11 卡。 <small style="opacity: 0.55">〔CAP-C7 L1138 "Order three. Rule five is not just for extension of time."〕</small>
 
 > **Exam / Drafting Formulation:** "The Applicant seeks the orders set out below on the grounds stated in the supporting affirmation."
 
@@ -502,7 +503,7 @@ flowchart TD
  - 一般 → 至少两个完整日，完整日怎么数看 B8（抄 E1-2）；整段答案见下方范文「普通争议申请」
  - O.14 或中期付款 → 至少 10 个完整日（看 D6、D8）；整段答案见下方范文「O.14 或中期付款」
  - 来不及按规定时间通知 → 明确申请缩短期限（抄 E1-R1）；整段答案见下方范文「已经不够时间」
-- 一般有争议的内庭聆讯要准备什么？依 PD 5.4 倒数：申请人 72 小时前交陈词纲要，答辩人 48 小时前（抄 E1-3）；准备聆讯文件册、命令草稿和讼费清单（抄 E1-4）
+- 一般有争议的内庭聆讯要准备什么？先核 PD 5.4 的适用门槛：排期 30 分钟或以上的有争议传票才适用，3 分钟 call over 不适用（抄 E1-9）；适用时依 PD 5.4 倒数：申请人 72 小时前交陈词纲要，答辩人 48 小时前（抄 E1-3）；准备聆讯文件册、命令草稿和讼费清单（抄 E1-4）
 - 其他问题
  - 传票没有正确的旁注 → 登记处可拒绝存档或盖印（抄 E1-7）
  - 对方缺席 → 法院可先要求证明已妥为送达（抄 E1-5）；缺席下作出的命令未完成前，法院可重新聆讯（抄 E1-6）
@@ -524,6 +525,7 @@ flowchart TD
 - E1-6　If the court proceeded in a party’s absence and the order has not been perfected, it may rehear the summons where just (O.32 r.5(3)). <small style="opacity: 0.55">〔LG7V L92 "Where the Court hearing a summons"〕</small>
 - E1-7　Without the correct margin note, the court registry may reject filing or sealing of the summons. <small style="opacity: 0.55">〔LG7V L106 "the Court via the Registrar may reject"〕</small>
 - E1-8　Once a summons has been heard and dismissed, the unsuccessful applicant may not re-litigate it by filing a fresh summons; the proper course is appeal. <small style="opacity: 0.55">〔LG7V L120 "summons and only appealing of the"〕</small>
+- E1-9　PD 5.4 applies only to contested interlocutory summonses listed for 30 minutes or more; the ordinary 3-minute call over attracts no skeleton or bundle obligations, and interlocutory injunctions remain governed by PD 5.3. <small style="opacity: 0.55">〔P54 L16 "all contested interlocutory summonses listed before a Judge for 30 minutes or more"〕〔P54 L18 "all contested interlocutory summonses listed for more than 30 minutes before a Master"〕〔LG7V L110 "Inter partes summonses to a Master in chambers are usually listed for 3 minutes only"〕</small>
 
 **后果句**
 - E1-R1　Seek abridgment expressly if proper notice cannot be given. <small style="opacity: 0.55">〔O32 L26–L29 "Services of summons (O. 32, r. 3)"〕〔LG7V L734–L748 "with such executive and management responsibilities and duties with regard to the operations of the"〕</small>
@@ -563,7 +565,6 @@ Seek an express abridgment with reasons or a new hearing date. Do not assume the
 **所处阶段**： 双方已谈拢，正要把共识落成有法律效力的文书。**三种文书的作用与区别**： 当双方就非正审事项（如互相同意延期、自愿披露特定文件、达成和解）达成共识时，无需耗费司法资源实际开庭，但要用对文书：**Consent order**（O.42 r.5A）是双方同意的判决／命令本身——注明 “By Consent”、各方律师背书即可提交盖印，无须到庭，效力等同法官／聆案官当庭作出的命令；**Consent summons** 用在 r.5A 清单之外的事项（如对方事后同意你已发出的延期／文件透露申请），仍须排 inter partes 聆讯；**Tomlin order** 是双层和解命令——正文只载中止诉讼＋保留申请执行权（liberty to apply），保密的商业条款放在附表，对方违约时凭预留条款回原案直接申请执行，无须重新立案。**一句话分流：** 清单内 → consent order；清单外 → consent summons；分期付款类和解要保密＋保执行 → Tomlin order。 <small style="opacity: 0.55">〔LG7V L180 "A consent order has the same effect as if made by a Judge or Master"；LG7V L188 "A consent summons is used where the terms of settlement fall outside O 42 r 5A"；LG7V L147 "terms which are scheduled to the order but which are not otherwise part of it"〕</small>
 
 #### 1. 同意命令（Consent Order，O.42 r.5A）与同意传票（Consent Summons）之分
-> 2026-09-27 更正：本小标题原为"普通同意传票（Consent Summons under O.42 r.5A）"，把两种程序混为一谈，已改。 
 
 **(a) Consent Order —— 适用 O.42 r.5A，无须到庭**（讲义 L128–186）。 <small style="opacity: 0.55">〔LG7V L130 "where all the parties to a cause or matter are agreed upon the terms in which a judgment should be given"；LG7A1 L85 "Consent judgment and orders (O. 42, r. 5A)"〕</small>
 * **适用范围**：只限 r.5A(2) 列举的类型——(a) 支付算定款项/待评估损害赔偿、交付货物、非住宅土地的管有；(b) 驳回/终止/撤回诉讼、中止诉讼（含附付款条件）、**Tomlin order**（(iii)）、以分期付款为条件暂缓执行判决（(iv)）、**撤销缺席判决**（(v)）、移交区院或土地审裁处、发还法院存款、解除责任、讼费；(c) 附带的延期、撤回记录、liberty to apply / to restore（讲义 L130–166）。 <small style="opacity: 0.55">〔LG7V L136 "the payment of a liquidated sum, or damages to be assessed, or the value of goods to be assessed"；LG7V L147 "the stay of proceedings upon terms which are scheduled to the order but which are not otherwise part of it"；LG7V L150 "the setting aside of a judgment in default"；LG7V L166 "liberty to apply, or to restore"〕</small>
@@ -934,6 +935,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 **所处阶段**： 规则骨架齐了，换到实战视角：客户带着具体目标上门——怕收不回讼费、怕被担保令停摆、要保密和解、开庭在即才发现送达不足——规则要倒过来用。**本节内容**： [0G.1 从客户目标选择程序](#0g1-从客户目标选择程序) 把客户目标对应到可用的程序，[0G.2 原告反对讼费担保申请的五项理由](#0g2-原告反对讼费担保申请的五项理由) 站原告一侧拆五大抗辩，[0G.3 七项常见错误](#0g3-七项常见错误) 列七条常见错误，每条都写清“谁会怎么利用你的失误”。**先记两个高频易错：** 2 clear days 不是普通 48 小时（常见错误 1）；担保申请未先发函并不会“必然”受讼费惩罚——明文后果只在上诉阶段 O.59 r.10(5)（常见错误 2）。 <small style="opacity: 0.55">〔LG7V L114 "A summons must be filed not less than 2 clear days ahead of the date specified for the hearing"；LG7V L1179 "The respondent should first write to the appellant seeking security for costs before applying"〕</small>
 
 ### 0G.1 从客户目标选择程序
+
 | 客户当下的真实目标 | 按时间顺序对应制度 | 反向实务进路与常见错误防范 |
 | --- | --- | --- |
 | **客户（被告）被身处海外或空壳公司起诉，担心打赢官司拿不回百万律师费** | 讼费担保 O.23 / s.905 | **先定性、再申请，切勿裸发传票**：第一步：全面调查原告在港财产与资信，确定可援引的法定事由（O.23 r.1(1)(a)–(d) 和/或 s.905，见 [0F Security for Costs 申](#0f-security-for-costs-申请与裁量) 第二步矩阵）；第二步：**实务上通常**先致函原告律师要求自愿提供担保（往届 Set 3 笔记 L252："usually"，非义务）；第三步：在**尽早**（抗辩阶段、远早于 PTR）存档并送达传票＋誓章，担保金额按"计至排上审讯（setting down）"估算并为评税与可能和解打折（*Dongguan Harris* 第 27 段；*Charter View* 第 11–12 段）。 <small style="opacity: 0.55">〔LG7V L1083 "Where, on the application of a defendant to an action or other proceeding"；LG7V L1096 "This Order is without prejudice to the provisions of any written law"；OLD-SET3L7 L252 "Usually a demand by letter before the summons is issued"·往届仅参考；LG7V L1078 "The time for applying for security for costs should be made as soon as reasonably practicable"；LG7B2 L50 "it would normally be ordered up to the stage of setting-down the action for trial"；LG7V L1167 "it is rare that the full amount being sought by the defendant would be granted without deduction"〕</small> |
@@ -993,7 +995,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 
 ### 材料并入与课堂误词
 
-教材结尾链接及课上引用的“＋”是找最新案例的**线索**，不能因为一页有蓝字就声称判词全文已审。CO07的旧图“通常28日缴存”按本届Notes的经验示例阅读；现行O23r2让法院定**每案具体期限**。讲师把英文“chambers”口头称作“私人书房”随后已更正为通常可旁听的非open-court程序，in camera又是另一回事；不要因术语误译出席权限。讼费三基准及申请制裁的一般法以CO17为主要论述。
+使用本卡材料时注意四点：(1) 教材结尾的链接与课堂引用的「＋」只是追查最新案例的线索——某一页出现蓝字链接，不代表该判词全文已经审读。(2)「通常 28 日缴存法院」只是实务中的经验示例，不是固定规则：O.23 r.2 规定由法院逐案确定担保的金额、缴付方式与期限。(3) 讲师曾把英文 chambers 口头译作「私人书房」，随后更正：chambers 程序通常可以旁听，只是不在 open court 进行；in camera（不许旁听）又是另一回事——不要因术语误译而搞错出席权限。(4) 讼费三基准及申请制裁的一般规则，主要论述在 CO17 卡。
 
 > **Exam / Drafting Formulation:** "The order should protect recoverable costs without stifling a genuine claim or delaying the action disproportionately."
 
@@ -1037,7 +1039,7 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
 
 ### 0J.1 不做或做错的后果链总表（环节·后果·依据 索引）
 
-> 2026-10-10 按主规范 §18.6 新增：把全卡各环节"不做／做错会怎样"集中在一张总表，正文各环节以行号回点（[0B.4 合规四要件](#0b4-合规四要件送达时限聆讯权限同意程序担保门槛)→行 1、2、6、9–12；[0C Summons 起草、证据与 2 cle](#0c-summons-起草证据与-2-clear-days)→行 1–3；[0D Consent Order 与 Toml](#0d-consent-order-与-tomlin-order)→行 6–7；[0E Court Order 起草、审批与盖印](#0e-court-order-起草审批与盖印)→行 4–5、8；[0F Security for Costs 申](#0f-security-for-costs-申请与裁量)→行 9–11；[0G.2 原告反对讼费担保申请的五项理由](#0g2-原告反对讼费担保申请的五项理由)→行 9、11；[0F.2 讼费担保申请与 O.14 简易判决的时序](#0f2-讼费担保申请与-o14-简易判决的时序申请本身不中止其他期限)→行 10）。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利命令／费用后果；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽。库内无明文者如实标"库内无明文"并进文末 open 块（本轮新增 O-1、O-2 两项），不臆造。
+> 本表把全卡各环节"不做／做错会怎样"集中在一张总表，正文各环节以行号回点（[0B.4 合规四要件](#0b4-合规四要件送达时限聆讯权限同意程序担保门槛)→行 1、2、6、9–12；[0C Summons 起草、证据与 2 cle](#0c-summons-起草证据与-2-clear-days)→行 1–3；[0D Consent Order 与 Toml](#0d-consent-order-与-tomlin-order)→行 6–7；[0E Court Order 起草、审批与盖印](#0e-court-order-起草审批与盖印)→行 4–5、8；[0F Security for Costs 申](#0f-security-for-costs-申请与裁量)→行 9–11；[0G.2 原告反对讼费担保申请的五项理由](#0g2-原告反对讼费担保申请的五项理由)→行 9、11；[0F.2 讼费担保申请与 O.14 简易判决的时序](#0f2-讼费担保申请与-o14-简易判决的时序申请本身不中止其他期限)→行 10）。【自动后果】指无需对方动作即发生；【制裁暴露】指对方或法院可启动的不利命令／费用后果；【举证负担】指想止血者要证明什么；【救济门槛】指按哪条规则求宽。库内无明文者如实标"库内无明文"并进文末 open 块，不臆造。
 
 | # | 失误 | 后果及下一步 |
 | --- | --- | --- |
@@ -1079,15 +1081,15 @@ P should disclose its means and attempts to obtain assistance. If the proposed s
  3. 讼费承担提议：若系因申请人自身原因导致延期，主动提出承担本次申请讼费（Applicant's costs in any event）；
  4. 随附事务律师支持誓章（Affirmation of Solicitor explaining delay）。
 - **SG06 本届课堂实操校准**：
-**Security两案分开**：Ann是Sydney退休讲师，用O23海外ordinary residence，不套company s905；Kennedy是澳洲公司，O23须查actual management／control，s905须credible testimony支持不能付costs。注册地与现金周转困难都不是自动命令。 <small style="opacity: 0.55">〔S6-AP L51 "retired lecturer living in Sydney, Australia"〕〔S6-AP L97 "cash flow problems as a result of the Defendant’s breach"〕〔S6-L7 L1117 "central management and control"〕〔S6-L7 L1142 "there is reason to believe the company will be unable to pay"〕</small>
+**两案的担保申请路径分开处理**：Ann 是在悉尼居住的退休讲师，对她适用 O.23 的海外通常居住事由，不适用公司专用的 s.905；Kennedy 是澳洲公司，按 O.23 须查明其实际 central management and control 所在地，按 s.905 须有 credible testimony 支持其无力支付讼费。无论注册地在哪里、是否有现金周转困难，都不会自动导致担保命令。 <small style="opacity: 0.55">〔S6-AP L51 "retired lecturer living in Sydney, Australia"〕〔S6-AP L97 "cash flow problems as a result of the Defendant’s breach"〕〔S6-L7 L1117 "central management and control"〕〔S6-L7 L1142 "there is reason to believe the company will be unable to pay"〕</small>
 
-本届应用将gateway与discretion分开：资产／境外执行、真实claim的大体胜算、困境与D breach因果、是否stifle及外部资助能力、时点和分阶段合理费用估算。Ann无需先被证明贫穷才可落O23(a)；Kennedy不能只说“案强”而拒绝财务举证。 <small style="opacity: 0.55">〔S6-L7 L1074 "There is no inflexible practice"〕〔S6-L7 L1169 "caused by the defendant’s conduct establishing a causal link"〕</small>
+**本届应用要把事由门槛（gateway）与裁量（discretion）分两层处理**：裁量层面的因素包括原告的资产与境外执行难度、真实申索的大致胜算、原告困境与被告违约之间的因果关系、是否会扼杀申索及外部筹资能力、申请时点，以及分阶段的合理费用估算。Ann 无须先被证明贫穷，也可以落入 O.23 r.1(1)(a) 的事由；Kennedy 不能只主张「案情强」而拒绝就财务状况举证。 <small style="opacity: 0.55">〔S6-L7 L1074 "There is no inflexible practice"〕〔S6-L7 L1169 "caused by the defendant’s conduct establishing a causal link"〕</small>
 
-**Kennedy的Tomlin**：stay正文＋schedule拟100部替代电视与最低现金1.3m；30Nov是shipment，不改为arrival；费用／利息、型号／验收、risk／title、default及full performance前不release需谈妥。Schedule不是即时可执行money judgment，不可凭违约直接committal；用liberty to apply取得实施条款的适当命令。 <small style="opacity: 0.55">〔S6-AP L95 "by 30 November 2026"〕〔S6-AP L97 "not less than HK$1.3 million"〕〔S6-L7 L147 "terms which are scheduled to the order but which are not otherwise part of it"〕</small>
+**Kennedy 案的 Tomlin order 要点**：正文写明中止诉讼（stay），附表（schedule）载明 100 部替代电视机与最低现金 130 万港元的安排；11 月 30 日是 shipment（装运）日期，不能改写成 arrival（到达）；费用与利息、型号与验收、risk 与 title 的转移、违约后果、full performance 前不得解除等条款都要逐一谈妥。附表内容不是可以即时执行的金钱判决，不能凭对方违约直接申请 committal；应依靠 liberty to apply 条款，取得实施附表条款的适当命令。 <small style="opacity: 0.55">〔S6-AP L95 "by 30 November 2026"〕〔S6-AP L97 "not less than HK$1.3 million"〕〔S6-L7 L147 "terms which are scheduled to the order but which are not otherwise part of it"〕</small>
 
 Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 · Q1材料与法源 · Q3材料与法源
 
-本节为已入库本届AP的应用已并入；规则正文仍在本卡既有深节。旧材料日期及历史快照保留，不把本节学习分析当导师反馈。
+本节内容是对本届 Activity Plan 的应用分析，不是导师反馈；规则正文见本卡各对应章节。
 
 > **Exam / Drafting Formulation:** "The Defendant do have an extension of time until [date] to file and serve the Defence."
 
@@ -1102,9 +1104,9 @@ Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 
 - **传票结果转化为执行效力**：中间申请聆讯获批后，胜诉方必须草拟正式法庭命令（Minute of Order），提交法庭盖印并送达受令人。
 
 #### 2. 答题/起草要件映射与操作位置
-**送达order须让执行人知道向谁送什么、完成哪些动作及哪日生效。** 本案r.4申请入口容许以誓章提出，AP要求的交件是支持申请affidavit及draft order，不另造一份必交summons。 <small style="opacity: 0.55">〔R65 L34 "An application for an order for substituted service may be made by an affidavit"〕</small>
+**送达命令须让执行人知道向谁送、送什么、完成哪些动作、哪一日生效。** 本案按 O.65 r.4 的申请入口容许以誓章提出；Activity Plan 要求提交的文件是支持申请的 affirmation 及 draft order，不需要另外起草传票。 <small style="opacity: 0.55">〔R65 L34 "An application for an order for substituted service may be made by an affidavit"〕</small>
 
-本案示范明确列sealed Writ＋blank AOS form＋sealed order，WhatsApp／Messenger／email三项累计；Messenger须补真实recipient ID。deemed service采用最后要求动作完成且满足所列delivery条件的日期，是**向法院提出的具体条款**，不是r.4自动生效公式。法院最终改令时以实际批准条件为准；一项强制渠道失败不得自行当作完成。 <small style="opacity: 0.55">〔R10 L36 "Every copy of a writ for service on a defendant shall be sealed"〕〔R65 L36 "taking such steps as the Court may direct"〕</small>
+本案示范明确列出送达物品为盖印令状（sealed writ）、空白认收书表格（blank AOS form）与盖印命令（sealed order）；WhatsApp、Messenger、email 三项渠道的步骤都必须完成，Messenger 渠道还须补充真实的收件人账号（recipient ID）。视为送达（deemed service）的日期，采用最后一项要求动作完成且满足所列送达条件的日期——这是向法院提出的具体条款设计，不是 r.4 自动生效的公式。法院最终改令时，以实际批准的条件为准；某一强制渠道失败时，不能自行当作已经完成送达。 <small style="opacity: 0.55">〔R10 L36 "Every copy of a writ for service on a defendant shall be sealed"〕〔R65 L36 "taking such steps as the Court may direct"〕</small>
 
 命令完整MD、Word及逐条理由，与CO03实体门槛及CO16证据执行对应。本次未改SG06实质答案。
 
@@ -1134,14 +1136,15 @@ Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 
 #### 1. 法律关系与核心争点拆解
 - **资金保全与防卫性申请联动**：原告在香港无资产或为离岸公司，被告申请 O.23 r.1 / Companies Ordinance s.905 讼费担保；原告则主张被告违约导致其财务困境并申请紧急临时救济。
 - **SG06 案卷实战映射（Kennedy v Clinton & Walter v Ann）**：
-**SG06 Q3 Kennedy／Clinton**：Kennedy为澳洲注册P，Clinton以此威胁security；先调查Kennedy实际management／control、香港资产、澳洲costs可执行性、诉讼导致的现金困难及是否将真实claim窒息。Clinton在7日和解限期届满即申请，不自动取得security；其仅baredenials与P可能可取summaryjudgment／interimpayment的路径分别由CO09判断。和解金额Carmen已说明不得低于HK$1.3m，不能把Clinton提出HK$1m视为客户接受。课堂第二部分的“通常境外P可能担保”须与全部just因素同行。 <small style="opacity: 0.55">〔CAP-C7 L2497 "there's no inflexible practice"〕</small>
+**SG06 Q3 Kennedy／Clinton**：Kennedy 是在澳洲注册的原告，Clinton 以此威胁申请讼费担保；处理时应先调查 Kennedy 实际的 management／control 所在地、在香港的资产、澳洲讼费命令的可执行性、诉讼导致的现金困难，以及担保是否会扼杀真实申索。Clinton 在 7 日和解期限届满即提出申请，并不当然取得担保；Clinton 一方只有 bare denials 时，原告可能取得简易判决或中期付款的路径，由 CO09 部分判断。和解金额 Carmen 已说明不得低于 130 万港元，不能把 Clinton 提出的 100 万港元当作客户可以接受的数字。课堂第二部分「通常境外原告可能要提供担保」的说法，必须与全部裁量因素一起理解。 <small style="opacity: 0.55">〔CAP-C7 L2497 "there's no inflexible practice"〕</small>
 
-**SG06 Q1 Walter／Ann**：Ann居Sydney是适用事由线索，还需资金及在港资产、成本估计、澳洲执行等事实；不能只因个人住澳洲即对客户许诺必获令。Walter拟向澳门Clement发第三方通知与Ann的原告身份是不同一方的费用风险，不能偷换申请人。第三方程序CO10，境外serviceCO03。
+**SG06 Q1 Walter／Ann**：Ann 居住在悉尼，这只是适用事由的线索，还需要资金状况、在港资产、费用估算、澳洲执行难度等事实才能支撑申请；不能只因个人住在澳洲，就向客户许诺必定获令。Walter 拟向澳门的 Clement 发出第三方通知，与 Ann 的原告身份属于不同当事人的费用风险，不能偷换申请人。第三方程序见 CO10 卡，境外送达见 CO03 卡。
 
 
 #### 2. 答题/起草要件映射与操作位置
 四问的程序与复讯 · CO13 临时救济。原告在紧急情形可凭誓章申请；通常先发令状，未发而要求先听须把紧急性和立即发令状条款交法院。短通知要写对象、时间、方式、文件和回应，法官决定能否先给窄期限保全。区院由 Listing Officer 接洽（PD27 ¶30、30A）。备拟令写明受令方及资产范围、上限、许可开支、承诺、复讯／变更与通常保留讼费；获令后向被告及银行实际通知。费用预存、银行合理遵令开支、法院赔偿承诺各自承担不同风险。题目只要求口述拟令及交一份四节支持誓章。 <small style="opacity: 0.55">〔P27 L145 "The functions of the Clerk of Court will be discharged by the Listing Officer"〕〔P111 L141 "a draft minute of the Order sought"〕〔P111 L161 "for the costs to be reserved"〕</small>
 - **案卷与核心考题精析（自原第 6、7 节归拢）**：
+
 | 考题 / 演练场景 | 典型考查形式 | 核心踩分点与法定依据 | 往届失分盲点警示 |
 | --- | --- | --- | --- |
 | **商业秘密侵权演练案**<br>(HCA 9999/2024 Trade Secrets：HAL Research Ltd 及 C&E Investment Ltd v Dave Bowman Lam) | 要求起草一份申请非正审禁制令／交付（deliver up）或特定透露的规范传票，并据对方部分让步起草命令 | 1. 严格书写法院抬头、案号、当事人全称与聆讯排期引导语；<br>2. 准确引用法定规则（左栏叙文须载明依据，否则登记处可拒绝受理：讲义 L104–106）；<br>3. 精准起草命令主文与讼费申请项（'standard terms' relating to costs，讲义 L276 第 (4) 项）；<br>4. ⚠️ **Penal Notice 背书在（禁制令）命令上，不在传票上**——见 [0E Court Order 起草、审批与盖印](#0e-court-order-起草审批与盖印) 与常见错误 4。 | 遗漏命令上的 Penal Notice；漏引／叙文错误；命令主文用词模糊（如仅写"要求被告提供信息"而未限定范围和期限）；未把对方让步期限（restraint 仅至 30 September 2025、deliver up 需 21 天，讲义 L276）写入条款。⚠️ 讲义 Annex 之作 HCA 9999/**2024**，A 2-2 幻灯则作 ACTION NO. 9999 OF **2023**，两处不一致，未择一。 <small style="opacity: 0.55">〔LG7V L106 "the Court via the Registrar may reject the filing and/or sealing of the summons"；LG7V L276 "the duration of 'restraint' against the Defendant be only to 30 September 2025"；LG7V L276 "that ‘standard terms’ relating to costs be given"〕〔D-9999YR〕</small> |
@@ -1151,7 +1154,7 @@ Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 
 | **2 Clear Days 计算纠错题**<br>(Procedural Irregularity in Summons) | 给出具体周几发传票、周几开庭的时间表，要求判断程序合法性 | 1. 严格排除送达当天与聆讯当天（O.3 r.2(4)："at least that number of days must intervene"）；<br>2. 期间为 7 日或以下时，扣除周六、一般假期（含周日与公众假期）、八号风球日、黑雨日及法院休署日（O.3 r.2(5)(6)，LG3 ppt REV Slides 11–13）；<br>3. 下午 4 点后送达视为次日送达（O.65 r.7，LG3 REV L521–523），故须于**下午 4 点前**完成送达；<br>4. 指出 Short Service 之后果（除非法庭另有命令或对方放弃，聆讯不得照常进行）与救济（同意延押／重新排期）；<br>5. 牢记两个例外：仅申请延长／缩短期限的传票可于聆讯前一日送达（O.32 r.3）；O.14 传票须 10 clear days（讲义 L114）。 | 误将周末／假期计入净日；算入首尾其中一天；把 2 clear days 当作 48 小时；混淆普通传票与 O.14 简易判决之送达要件。 <small style="opacity: 0.55">〔LG3S L76 "at least that number of days must intervene between the day on which the act is done and that date"；LG3S L98-L101 "Saturday … General holiday (including Sunday and public holidays) … Black rainstorm warning day"；LG3V L523 "served on a specified day or after 4 p.m. on a business day will be deemed served the next day"；LG7V L78 "A summons asking only for the extension or abridgement of any period of time"；LG7V L114 "most notably a summons for summary judgment which requires not less than 10 clear days before the return date"〕〔MATRIX L128 "某日前 X 个 clear days"〕</small> |
 
 ---
-> 2026-09-27 新增：本届 LG7 讲义两处 PREPARATION 明列**案卷页码**，原卡仅在 [0B.5 即席讼费评定](#0b5-即席讼费评定与五种常规讼费命令) 提过一句、其余从未落地，故本节把指定页码与其**实际内容**一次补齐（页码已与案卷印刷页码逐页核对）。
+> 本届 LG7 讲义两处 PREPARATION 明列案卷页码；下表把指定页码与其实际内容对应列出（页码已与案卷印刷页码逐页核对）。
 
 | 讲义出处 | 指定阅读 | 该页实际内容与本卡衔接 |
 | --- | --- | --- |
@@ -1362,6 +1365,7 @@ Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 
 > - 0F 分层重写（2026-12-17）：按刑事卡可读样式重写 0F 全节——正文只留规则与操作、段首一句白话点题；更正按语、误置归位记录与 *Sir Lindsay Parkinson* 隔离块整体下移卡尾「0F 分层重写审计留痕」；压缩标签（致命盲区、破局要诀、库内可核点）改为直述内容的标题句；0F.1 速查表电报式压缩还原为完整句式。答题块 E2 与判例对照表 3.5 未动；五步骨架、节名、锚点不变。备份 `_workspace/backup-2026-12-17-co07-0f-plain-rewrite/`。
 > - 全卡分层重写（2026-12-17）：0F 样板手法推广至全卡。(1) 编号统一：0B 旧骨架 1./2.x 改为 0B.1–0B.6，0F 内 3.5 改 0F.3，0G 内 4.x 改 0G.1–0G.3，0J 内 2.3 改 0J.1，卡内 92 处锚点链接与显示文本同步，指向 CO14 与 Master Overview 的外部锚点不受影响；(2) 0B 拆框架词标题（第一性原理、控制闸门、反馈回路），0B.4 条件名删"阀"字；(3) 0G 编辑叙事下移——Keary 证明标准、Sir Lindsay 引述、Wong Kwok Mei 误置、迟延缩减金额、24 小时盖印、讼费裁量等八处考证按语压缩为正面规则或移审计区，"*破局*"7 处改"**正确做法**"；(4) 速读定位层去除 *Sir Lindsay Parkinson* 署名（结构保留，人名无出处）；(5) 0E/0C 零星按语（2026-09-27 更正、Penal Notice 行内警示、漏印监禁考证、O.41 款号考证）下移或压缩；(6) 机械复核：讲义行号、条文号、引注标签、判例名四类 token 零缺失；复核中发现 E2 答题块"事实改变时"一行在改造中被意外删除，已按备份原文恢复；三处 pinpoint（L250/L935 引注、L1169/L1171、L1111）缺失已补回。全部下移内容见下方「0B／0G／全卡分层重写审计留痕」；改前版本见 `_workspace/backup-2026-12-17-co07-0f-plain-rewrite/[CO07] before-fullcard-rewrite.md`。
 > - 判断次序前置指引（2026-12-17）：答题块 E1 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
+> - 逐句可读性深加工（2026-12-19）：按「每一句都易懂」标准分 10 块逐句精读全卡正文。改动集中在：(1) 0C.4 压缩重灾区——mermaid 流程图 9 个节点标签展开为完整句、六项相合表 6 行单元格展开、覆盖过程叙事下移；(2) 0K 案例应用段——Kennedy／Ann／Walter 的 security 与 Tomlin 分析共 7 段电报式压缩重写为完整句，P／D 还原为当事人名；(3) 头部区——本卡地图 mermaid 四个被截断的节点标签补全、嵌套 small 标签 4 处去重、导语句死引用「§0–§7 深节」改指 0B–0K；(4) 各处更正按语与「新增」编辑史下移审计区或剥除（0B.2 图首、0D.1、0J.1 总表、0K PREPARATION）。0B、0D、0E、0F、0G、0H、0J 主体经逐句精读确认合格。事故登记：mermaid 改写时行号偏移一位致 flowchart TD 声明行被覆盖并留陈旧行，当场发现修复。机械复核：行号引用 771＝771、引注标签 403＝403、答题块 155 行整行零缺失、锚点 19 个零断链、small 标签配对平衡（嵌套去重后 285/285）、flowchart TD 4＝4。备份 `_workspace/backup-2026-12-19-co07-sentence-audit/`；分块账本 `_workspace/sentence-audit/CO07-ledger.md`。
 
 > [!note]- 0F 分层重写审计留痕（2026-12-17）
 >
@@ -1412,4 +1416,14 @@ Question 1完整答案 · Question 3完整答案 · 课堂任务与双时间轴 
 > - （演练表 外国公司原告资不抵债案）原稿踩分点"漏写前置催告函导致面临讼费处罚""未采纳 Phased Approach""混淆自然人与公司原告法条"三项均非库内规则，已按讲义改正——正文现以正面表述保留三项澄清。
 > - （演练表 扼杀诉讼抗辩综合题）原稿"援引 *Keary Developments* 及 *Charter View Holdings* 证明标准""审查原告是否证明其股东及母公司无力出资"以 *Keary* 为独立权威，库内无据——正文现以正面表述保留该警示。
 > 另：0B.4 四项条件名称中的"阀"字（控制闸门词汇残留）已删除；"*破局*"标签 7 处改为"**正确做法**"；速读定位层 *Sir Lindsay Parkinson* 署名已去除（两阶段结构本身保留）。
+>
+> **逐句可读性深加工下移（2026-12-19，0B/0C 区）：**
+>
+> - （0B.2 图首，原 2026-09-27 更正按语）原文：「原图"个人走 O.23、公司走 s.905"的双轨划分有误。O.23 r.1(1)(a) 对个人与公司原告均适用，s.905 仅就公司原告另设一条依据，两者可并列援引。标题保留原文以免断链。」——正文已改写为正面陈述「两套依据的正确关系」，引注随迁正文。
+> - （0C.4 节首，覆盖过程叙事）原文：「已读本届LG7 PT字幕全部1208条正文，并对照Notes／PPT与O.32／O.23公开再刊。」——属制作过程叙事，已从正文删去；正文现以讲师「纠偏工具」比喻的实质内容开头。
+>
+> - （0D.1 节首，原 2026-09-27 更正按语）原文：「2026-09-27 更正：本小标题原为"普通同意传票（Consent Summons under O.42 r.5A）"，把两种程序混为一谈，已改。」——标题改正已完成，按语本身属编辑史，从正文删去。
+> - 表格渲染修复（2026-12-19）：用户报告 CO08 0C.1 表格格式异常后全库普查。两类缺陷：①表格前缺空行导致 Obsidian 不渲染表体（CO08 答题块 F0 规则要点表、CO16 誓章六步表、CO07 0G.1 择序表与 0K.3 考题精析表各补一空行）；②引文原文含裸管道符（LG1V L473 "not comply (if so instructed) | Other points"）在表格内撑裂单元格，CO01 三行转义为 \| 。全库复扫：285 张表列数（未转义管道口径）全部一致、表前空行零残留。CO08 F0 答题块因插入一空行与备份相差一行，属本登记修复。
+> - 规则覆盖补写（2026-12-19）：条件二「聆讯权限与法官分流」行「另有 PD 5.4 适用」原为无内容引用。按审计补写 PD 5.4 适用范围门槛（只适用于排期 30 分钟或以上的有争议非正审传票；禁制令归 PD 5.3；3 分钟 call over 不在其列）及操作要求（每份申请呈交 skeleton argument 与 authorities 清单；申请方至少 72 小时、对方至少 48 小时前送达并存档）。引 CO13 轮新建的 PD5.4 伴生，图例补 P54。引注零删除、新增 5 条；答题块零改动。
+> - 答题块机制密度修复（2026-12-19）：答题块 E1 普查判定真缺口——E1-3 让普通有争议内庭聆讯一概按 PD 5.4 倒数 72/48 小时，未带 PD 5.4 排期 30 分钟或以上的适用门槛（规则覆盖轮正文补写后新产生的块内缺口）。新增 E1-9（门槛＋3 分钟 call over 不适用＋禁制令归 PD 5.3），引 P54 L16/L18 与 LG7V L110 逐字核验命中；判断次序该行补「先核适用门槛（抄 E1-9）」。EX01-K 同步。引注零删除、新增 3 条；改动全部在 E1 块内；small 287/287。
 

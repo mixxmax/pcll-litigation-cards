@@ -174,7 +174,7 @@ flowchart TD
  - 公司 → 依 O.48 申请命令，讯问能解释账目和资产转移的高级人员（抄 L1-1）；写明要出示的簿册，送达命令，在聆案官席前讯问（抄 L1-2）；整段答案见下方范文「公司欠债」
  - 讯问只是为了找出资产，不会令该高级人员对公司债务负个人责任（抄 L1-4、L1-R2）
  - 个人 → 考虑 O.49B 及要求出庭的措施（抄 L1-3）；整段答案见下方范文「个人金钱判债」
- - 债务人不遵守分期付款命令 → 可申请监禁最多三个月（Form 105）（抄 L1-6）；监禁不消灭判决债务（抄 L1-5）
+ - 债务人不遵守分期付款命令 → 可申请监禁最多三个月（Form 105）（抄 L1-6）；监禁不消灭判决债务（抄 L1-5）；门槛三句不可少：只能由债权人申请、法院不主动（抄 L1-12）；排除合理怀疑证明 r.1B(1) 三肢之一（抄 L1-13）；单纯无力清偿不能监禁、推论须唯一合理（抄 L1-14）
 - 不按命令出席讯问 → 可构成藐视并被交付羁押（抄 L1-7）
  - 交付羁押的程序：先单方取得许可，再以原诉传票申请（抄 L1-11）；整套见本卡 7.2
 - 讯问的讼费：有成果的通常归债权人，没有成果的不作讼费命令（抄 L1-8）；债务人说谎的，债权人可按弥偿基准取回（抄 L1-9）；讼费加入判决债务（抄 L1-10）
@@ -198,6 +198,9 @@ flowchart TD
 - L1-9　If the debtor lies at the examination, the judgment creditor may recover costs on an indemnity basis (Hung Kai Finance). <small style="opacity: 0.55">〔CL18 L83 "no order as to costs"〕</small>
 - L1-10　The costs of the examination are added to the judgment debt (Tadashi Furusawa). <small style="opacity: 0.55">〔CL18 L84 "Tadashi Furusawa"〕</small>
 - L1-11　An order of committal requires leave, applied for ex parte to a judge with a statement and an affidavit (O.52 r.2); once leave is granted, the originating summons must be entered for hearing within 14 days and served personally at least 8 clear days before the hearing (O.52 r.3). <small style="opacity: 0.55">〔R52 L21 "No application for an order of committal against any person may be made unless leave"〕〔R52 L38 "at least 8 clear days"〕〔R52 L42 "Unless within 14 days after such leave was granted"〕</small>
+- L1-12　Imprisonment may be ordered only on the judgment creditor’s application and never of the court’s own motion, because the creditor must fund the debtor’s maintenance during imprisonment (Hung Kai Finance). <small style="opacity: 0.55">〔CL18 L54 "Hung Kai Finance Co Ltd v Teh Han King"〕〔CV-HK L14 "O.49B r.1B 不赋予法院自行下令监禁的权力"〕</small>
+- L1-13　The creditor must prove beyond reasonable doubt one of the three alternative limbs of O.49B r.1B(1): ability to pay but failure to do so, disposal of assets to avoid satisfaction, or wilful failure to make a full disclosure (Citibank NA v Chow Tat Sang). <small style="opacity: 0.55">〔CL18 L56 "Citibank NA v Chow Tat Sang"〕〔CL18 L59 "故意不作全面披露（O.49B r.1B(1)(c)）"〕</small>
+- L1-14　Imprisonment punishes evasion of the judgment, not poverty: mere inability to pay is never a ground, and an inference of intention must be the only reasonable inference from clearly proved primary facts (Ferryhill; Glory Link). <small style="opacity: 0.55">〔CV-GL L11 "不可因债务人单纯无力清偿而监禁"〕〔CV-GL L11 "推论须基于清晰的基本事实"〕</small>
 
 **后果句**
 - L1-R1　Check the unsatisfied judgment balance and any actual stay first. <small style="opacity: 0.55">〔O48 L15–L32 "Order for examination of judgment debtor (O. 48, r. 1)"〕〔O49B L31–L50 "Examination of debtor (O. 49B, r. 1A)"〕〔CL18 L76–L94 "4. Oral Examination Standard Call-Over Hearing Directions (O.48 r.3).pdf"〕</small>
@@ -259,7 +262,7 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 3. 债权人取回盖印命令，**亲自送达**债务人；不到场即属藐视法庭。
 4. call-over hearing 发出指示（须带的文件、问询日期）。
 5. 问询在聆案官席前公开进行，聆案官对问题范围有广泛裁量；疑难可转交法官。
-6. 证供须记录在案（O.48 r.3；O.49B r.1AA）。
+6. **证供由法院记录在案，债权人无须自备誊本。** 记录责任在进行问询的聆案官或司法人员一方，方式为速记或机械、数码、电子、光学装置；O.48 问询录债务人及其他人的证供，O.49B r.1A 问询录债务人的证供（O.48 r.3；O.49B r.1AA）。这份记录不是程序点缀：r.1B(1)(c) 的监禁门槛正是按债务人在问询中的表现认定（「wilfully failed to make a full disclosure…at the examination」），记录在案使说谎、不披露或拒答成为可证明的事实，分期令与监禁的判断（见 [2.5 问询之后](#25-问询之后分期令与监禁)）都建立在它上面。 <small style="opacity: 0.55">〔R48 L31 "shall cause to be recorded, by means of shorthand notes or mechanical, digital, electronic or optical device"〕〔R48 L31 "The Registrar or officer conducting the examination"〕〔R49B L45 "the evidence given by the judgment debtor at the examination conducted under rule 1A"〕〔R49B L55 "wilfully failed to make a full disclosure"〕</small>
 
 **讼费**：申请讼费归债权人；问询有成果，讼费归债权人，无成果则 no order as to costs；债务人说谎，按 indemnity 基础付讼费（*Hung Kai Finance*，见 [2.5 问询之后](#25-问询之后分期令与监禁) 判例框）；讼费加入判债。〔CL18 L83 "no order as to costs（*Trading Consultants*）"〕
 
@@ -1063,6 +1066,11 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 - **位于外地的债项。** 往届讲评：2023-01 卷问外地债项能否作第三债务人令，导师说讲义已给出两案；按往届评分表即上文已登记的 *Astro Nusantara v Mitra* 与 *Société Eram*（字幕「Wilkinson」属转写误差）。弱的答卷连考虑因素都没写出。 <small style="opacity: 0.55">〔PP23CAP L982 "Right. What about foreign debts? Okay."·往届仅参考〕</small>
 
 ## 审计留痕
+
+#### 2026-12-19 逐句可读性复核
+
+全卡十一节逐句精读验证：正文、表格、答题块与后果链总表均完整句行文，本轮零改动。机械复核：引注 465＝465、small 128/128 零嵌套、答题块 423 行零差异、mermaid 1/1、锚点零断链、与备份行差为零。备份对照 `_workspace/backup-2026-12-19-sentence-audit-co11-19/`。
+
 > 
 
 > **2026-12-13 用语清理。** 框架词节名（第一性原理、控制闸门、顺向推进、反馈机制、横向联动、建模闸门表）与压缩标签（暗礁、红线、铁律、死穴、打法、武器、弹药、兜底、黄金、死线等）改为白话描述，同名锚点全库同步；无出处的速查行标「待核」。见 `_workspace/backup-2026-12-13-plain-language/`，改前备份同目录。
@@ -1204,3 +1212,5 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 > - 图示调整（2026-12-13）：本卡地图中的「§」编号改写为「第 X 节」。旧图见 `_workspace/backup-2026-12-13-review-fixes/` 前的快照与 `_workspace/backup-2026-12-13-institutions/`。
 > - 答题块（2026-12-13）：本卡新增 6 个答题块（L1–L6），各置于对应规则章节末尾，含题面信号、规则要点、给分句、后果句、期限句、常见错误、范文、往届考法、连带考点；EX01-K 同号子题由 `_workspace/backup-2026-12-13-answer-blocks/compile_blocks.py` 从此处汇编，修改时只改本卡。
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
+> - 规则覆盖补写（2026-12-19）：2.4 程序与讼费第 6 步「证供须记录在案（O.48 r.3；O.49B r.1AA）」原是裸指针，未说明规则内容。按规则覆盖审计标准扩写：记录责任在法院一方（聆案官或司法人员、速记或数码等方式）、两条规则各自记录的证供范围，以及记录的下游功能——r.1B(1)(c) 监禁门槛按债务人在问询中的表现认定，记录使其可证明。引注零删除、新增 4 条（逐字预检命中）；答题块 6 块逐字节零差异。
+> - 答题块机制密度修复（2026-12-19）：答题块 L1 普查判定真缺口——监禁四门槛（债权人申请限定、排除合理怀疑、r.1B(1) 三肢择一、单纯无力清偿不得监禁）在正文 2.5 节完整而给分句全无。新增三句：L1-12（债权人申请／法院不自行下令，Hung Kai Finance＋CV-HK）、L1-13（BRD 证明三肢择一，Citibank＋CL18 L59 逐字）、L1-14（监禁惩罚逃避非贫穷，推论须唯一合理，CV-GL L11 逐字）；判断次序监禁分支补「门槛三句不可少」抄引。EX01-K 同步。引注零删除、新增 6 条；改动全部在 L1 块内；small 132/132。

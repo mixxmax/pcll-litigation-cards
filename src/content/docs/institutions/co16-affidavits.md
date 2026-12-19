@@ -164,6 +164,7 @@ flowchart TD
 
 
 **誓章样本可以分成六个连续部分。** 起草时先确认标题与背书，再写宣誓人、当事人、事实、请求和 jurat。
+
 | 步骤（样本六步） | 内容 | 出处 |
 |---|---|---|
 | ① 形式部分 | 诉讼标题、标题、首页背书 | 〔📄SB16 p.1〕 |
@@ -225,7 +226,7 @@ flowchart TD
 
 ## 4. 内容：知识、传闻与相信
 
-**誓章原则上只写宣誓人能够证明的事实。** 誓章只应载宣誓人能凭本身知识，或凭所述来源证明的事实（O.41 r.5；条文本身保留 O.14、O.86、O.38 r.3 等例外）。〔📄CL16 第99段〕
+**誓章原则上只写宣誓人能够证明的事实。** 誓章只应载宣誓人能凭本身知识，或凭所述来源证明的事实（O.41 r.5(1)）。例外的具体内容：中间程序的誓章依 r.5(2) 可载消息及相信，但须注明来源及理由；简易判决程序同例（O.14 r.2(2) 明文可载，O.41 r.5(1) 另列 O.14 r.4(2) 与按揭诉讼 O.86 r.2(1) 为宽待程序）；审讯中法院可依 O.38 r.3 命令特定事实以「statement on oath of information or belief」的方式证明。〔R41 L53 "Subject to Order 14, rules 2(2) and 4(2)"〕〔R41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔R14 L31 "may contain statements of information or belief with the sources and grounds thereof"〕〔R38 L96 "order that evidence of any particular fact shall be given at the trial in such manner"〕〔R38 L99 "by statement on oath of information or belief"〕〔📄CL16 第99段〕
 
 **中间申请可以使用传闻资料，但必须写明来源和相信理由。** 中间申请及简易判决申请的誓章可以载宣誓人个人知识以外的资料（传闻），但必须载有对该资料的相信陈述，并清楚指明资料来源的人或文件（r.5(2)）。讲义例句：“I have been advised by the Defendant's solicitors and believe that it will be difficult for the Defendant to enforce a costs award against the Plaintiff in Sweden.”〔📄CL16 第118段〕〔📄CL16 第119段〕〔📄CL16 第120段〕〔📄CL16 第121段〕〔R41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔RDC41 L55 "may contain statements of information or belief with the sources and grounds thereof"〕〔CAP16 L578 "You need to identify the source of the hearsay"〕（往届讲义同句，仅参考）〔OLD16 L225 "clearly identify the source"·往届仅参考〕
 
@@ -430,6 +431,7 @@ flowchart TD
 → 文书层：押记令确认书（见 D09）
 
 ## 修订记录
+- **2026-12-19 逐句可读性复核**：全卡十二节逐句精读验证。2026-12-17 分层重写质量合格，正文、表格、SG 应用与后果链总表均为完整句，本轮零改动。三处粘连命中均在引注引文内（照录原字，不修）。机械复核：引注总数与备份一致、small 配对平衡、锚点零断链、与备份行差为零。
 
 - **2026-10-23**：初建预装配卡片，依据规则文本与往届起草指南确立框架，纠正 O.41 r.5 概括过宽及证物证书主体历史错误。
 - **2026-10-29 / 11-02**：融入本届 SG07 替代送达案情（DCCJ 1644/2026），建立 Andrew 与 Henry 的双层证据分工模型。
@@ -604,3 +606,5 @@ flowchart TD
 > **待核**：未发现需要按“语义最近原则”改写且无法还原含义的压缩句。
 >
 > **机械复核结论（2026-12-17）**：以改前备份与改写后全文（正文及本审计区合并）比较，讲义／幻灯行号引用 88→90，斜体判例名 3→3，宽式条文号 100→102，引注标签 295→299；四类 token 均为零缺失。行号与引注增加 4 处，原因是两处编辑性原段在本区照录，而正文仍保留支持同一规则所需的相同引注；条文号增加 2 处，来自重写后保留或补回的显式条文挂接。两个判例框仍保留完整案名与年份，未发现隔离块判例被写成简称。
+> - 表格渲染修复（2026-12-19）：用户报告 CO08 0C.1 表格格式异常后全库普查。两类缺陷：①表格前缺空行导致 Obsidian 不渲染表体（CO08 答题块 F0 规则要点表、CO16 誓章六步表、CO07 0G.1 择序表与 0K.3 考题精析表各补一空行）；②引文原文含裸管道符（LG1V L473 "not comply (if so instructed) | Other points"）在表格内撑裂单元格，CO01 三行转义为 \| 。全库复扫：285 张表列数（未转义管道口径）全部一致、表前空行零残留。CO08 F0 答题块因插入一空行与备份相差一行，属本登记修复。
+> - 规则覆盖补写（2026-12-19）：「誓章原则上只写宣誓人能够证明的事实」行的 O.41 r.5 例外原只列条号（O.14、O.86、O.38 r.3），未说明例外内容。按审计补写：中间程序誓章依 r.5(2) 可载消息及相信但须注明来源理由；简易判决同例；审讯中法院可依 O.38 r.3 命特定事实以 statement on oath of information or belief 证明（引 R41／R14／R38 核验行）。引注零删除、新增 5 条。

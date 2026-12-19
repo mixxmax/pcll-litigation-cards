@@ -79,7 +79,7 @@ SG06本届关联: "Question 4 见 §0K.1"
 | 识别保护对象 | 申请人先分清要限制行为、保全执行资产、保护争议财产，还是防止毁证，再按 [0B.2 救济选择、命令分类与条款精度](#0b2-救济选择命令分类与条款精度) 选择措施。 <small style="opacity: 0.55">〔CL13 L68 "an injunction is a form of relief that can be sought either"；CL13 L638 "seizure of assets so as to preserve them"〕</small> |
 | 确定门槛 | 申请人须按所求救济证明门槛。Mareva injunction 须证明 good arguable case 及 real risk of dissipation；search order 须证明 strong prima facie case、严重损害及证据在通知后有被毁或移走的真实危险。 <small style="opacity: 0.55">〔CL13 L684 "“a good arguable case”"；CL13 L810 "“serious question to be tried” is simply not enough"〕</small> |
 | 准备材料 | 申请人以誓章陈述损害、风险、不利事实及承诺所需财力，并在陈词说明证据如何满足条件。见 [0D.5 PD 11.1](#0d5-pd-111排期文书与披露方式)。 <small style="opacity: 0.55">〔CL13 L536 "limited to evidence necessary to give a clear, concise and fair statement"；CL13 L542 "- 32. The affidavit in support should contain a clear and concise statement of the"〕</small> |
-| 决定是否通知 | 申请人说明不能等候普通排期的事实，以及通知是否会挫败保全。见 [0D.1 紧急程度、保密需要与通知](#0d1-紧急程度保密需要与通知)、[0H.1 ex parte 与 inter par](#0h1-ex-parte-与-inter-partes-的选择)。 <small style="opacity: 0.55">〔CL13 L454 "only in cases of urgency"；CL13 L460 "a need for secrecy"〕</small> |
+| 决定是否通知 | 申请人说明不能等候普通排期的事实，以及通知是否会挫败保全。见 [0D.1 紧急程度、保密需要与通知](#0d1-紧急程度保密需要与通知)、[0H.1 ex parte 与 inter partes 的选择](#0h1-ex-parte-与-inter-partes-的选择)。 <small style="opacity: 0.55">〔CL13 L454 "only in cases of urgency"；CL13 L460 "a need for secrecy"〕</small> |
 | 披露与承担责任 | 全盘披露与财务承诺：当单方申请救济而对方未出席时，申请人须主动进行充分查询并向法庭披露不利材料；若申请人自身财力不足以兑现损害赔偿承诺，则须准备提供强化担保（fortification）。见 [0C 损害赔偿承诺与强化担保](#0c-损害赔偿承诺与强化担保)、[0D.2 重要事实、合理查询与持续披露](#0d2-重要事实合理查询与持续披露)。 <small style="opacity: 0.55">〔CL13 L474 "make sufficient enquiries before launch of the application"；📄CL13AX p.56〕</small> |
 | 递交与聆讯 | 传票排期与紧急出庭：若提起双方申请，依 summons day 规则推进（最迟须于周二 10:00 前完成送达并存档）；若遇极端紧急情况需单方申请，则依值班安排直接联系法庭，由法官审阅誓章及拟定命令草案。见 [0H.5 Summons Day 节奏](#0h5-summons-day-节奏pd-53)。 <small style="opacity: 0.55">〔CL13 L422 "all papers must be served and filed by Tuesday 10:00 am"；CL13S1 L277 "never be “rubber stamped” by the Court"〕</small> |
 | 拟定和送达命令 | 清晰起草与格式规范：命令起草必须客观具体，使受令人在审讯前即可确定受限行为边界；若拟定条款实质偏离 PD 11.2 标准格式，则申请人须在陈词中逐一说明偏离理由。见 [0B.2 救济选择、命令分类与条款精度](#0b2-救济选择命令分类与条款精度)、[0H.4 命令起草](#0h4-命令起草)。 <small style="opacity: 0.55">〔CL13 L104 "identify the prohibited acts in a manner which is not dependent"；CL13 L634 "deviates in a material respect from the standard form"〕</small> |
@@ -183,6 +183,7 @@ flowchart TD
 > | P111 | PD11.1 - Judiciary Text.md | 库外法源 | 2026-27 |
 > | P27 | PD27 - Judiciary Text.md | 库外法源 | 2026-27 |
 > | P53 | PD5.3 - Judiciary Text.md | 库外法源 | 2026-27 |
+> | P54 | PD5.4 - Judiciary Text.md | 库外法源 | 2026-27 |
 > | SG8AP | 本届 SG08 AP 可读伴生 | 本届官方 | 2026-27 |
 > | S6Q4L | 本届SG06 Question 4（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
 > | S8E1L | 本届SG08 Exercise 1（本层学习稿，含已审计的录音补充块） | 本层自拟 | 2026-27 |
@@ -238,7 +239,7 @@ flowchart TD
 | 法院如何弥补 ex parte 的资料缺口？ | 法官听不到对方时，申请人须主动交代对方合理会提出的事实和论点。法院可因 material non-disclosure 撤销侵扰较强的命令，例如 Mareva injunction 或 search order（Bank Mellat）；及早安排 return date 则让被申请人有机会要求 variation 或 discharge。 <small style="opacity: 0.55">〔CL13 L624 "Both Mareva injunctions and Anton Piller orders have been referred to as the “nuclear” weapons"〕</small> |
 | 限制资产与取得资产有何区别？ | 原告若只求确保将来能够执行判决，法院限制处置所需范围即可。Derby 与 Z Ltd 的对照说明，保全判决和赋予 secured creditor 地位是两种不同结果。 <small style="opacity: 0.55">〔CL13 L670 "The purpose of the Mareva injunction has been simply stated as being, in Derby &"；CL13 L710 "The amount of the defendant’s assets which the Court should “freeze” for a Mareva injunction"〕</small> |
 | 为什么较小侵扰的手段有优先性？ | 法官先辨别命令的哪一部分一旦执行便不可逆，再判断赔偿能否补足。与一般 prohibitory injunction 相比，search order 已暴露的秘密和已实施的搜查无法恢复原状；Lock Int’l 的 graduated response 据此比较保存、交付与搜索。 <small style="opacity: 0.55">〔📄CL13AX p.15 §4.026–4.027〕</small> |
-| 谁承担临时决定的风险？ | 申请人先承担查询、披露、及时推进及兑现承诺的责任；被告可在 return date 争议继续批令，并申请 variation、discharge 或 fortification。法官依 [0J 程序失误及其后果](#0j-程序失误及其后果) 比较程序瑕疵及补救的后果。 <small style="opacity: 0.55"></small> |
+| 谁承担临时决定的风险？ | 申请人先承担查询、披露、及时推进及兑现承诺的责任；被告可在 return date 争议继续批令，并申请 variation、discharge 或 fortification。法官依 [0J 程序失误及其后果](#0j-程序失误及其后果) 比较程序瑕疵及补救的后果。 |
 
 ### 0B.1 禁制令的性质、权源与管辖
 
@@ -685,7 +686,7 @@ RHC O.32 r.3（summons 的送达时限）通常要求在聆讯前留足 2 clear 
 
 **通行权禁制令。** 在 [Fantastic State Ltd v Tien’s Organic Farm [2019] HKCA 687 [41]–[44]、[54]–[66]](https://babelcite.com/case/122703) 中，被告在申请 ex parte 命令时，漏报地契条款的后半段，也未说明通往 Lot 813 的车路在未经授权的工程前并未接通。上诉庭认定这两项遗漏相互加重，且证据未能支持其通行权主张，遂撤销禁制令。申请人应同时向法官交代地契准许的路线、现场原有路线及后来改动，并用地图或文件标明差别。
 
-未查询、未披露及未持续披露的程序后果见 [0J 程序失误及其后果](#0j-程序失误及其后果) 第 1 行、2、10。 <small style="opacity: 0.55"></small>
+未查询、未披露及未持续披露的程序后果见 [0J 程序失误及其后果](#0j-程序失误及其后果) 第 1 行、2、10。
 
 <!-- BEGIN:answer-block H4 -->
 **答题块 H4｜充分披露与撤令**（本卡 0D.4；考试时在 EX01-K 同号子题下抄写）
@@ -1261,8 +1262,8 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 
 | 标准通知 | 被告的义务及保障 |
 |---|---|
-| §[1 法律关系与核心争点拆解](#1-法律关系与核心争点拆解)–2 | 被告须准许指定人员按令进入、搜索、检视、移除或复制。没有同意时执行人员不能进入，但被告拒绝准入可构成违令并面临藐视。被告应阅读命令并尽快取得法律意见。 <small style="opacity: 0.55">〔CL13S4 L22 "- 1. This Order orders you to allow the persons mentioned below to enter the"〕〔CAP-C13D L75-L82 "If, however, you withhold your consent, you will be in breach of this order and may be"〕</small> |
-| [3 导师课堂讲法与考场上不能出错之处](#3-导师课堂讲法与考场上不能出错之处tutors-takeaways) | 被告可在允许入场前，要求送达律师以日常语言解释命令。 <small style="opacity: 0.55">〔CL13S4 L24 "explain to you what it means in everyday language"〕</small> |
+| §§1–2 | 被告须准许指定人员按令进入、搜索、检视、移除或复制。没有同意时执行人员不能进入，但被告拒绝准入可构成违令并面临藐视。被告应阅读命令并尽快取得法律意见。 <small style="opacity: 0.55">〔CL13S4 L22 "- 1. This Order orders you to allow the persons mentioned below to enter the"〕〔CAP-C13D L75-L82 "If, however, you withhold your consent, you will be in breach of this order and may be"〕</small> |
+| §3 | 被告可在允许入场前，要求送达律师以日常语言解释命令。 <small style="opacity: 0.55">〔CL13S4 L24 "explain to you what it means in everyday language"〕</small> |
 | §4 | 被告可要求排除会从所见资料获得商业利益的人；方括号内可保留获指定的例外。 <small style="opacity: 0.55">〔CL13S4 L25 "- 4. You are entitled to insist that there is nobody [or nobody except Mr."〕</small> |
 | §5 | 被告可拒绝在周一至五 9:30–17:30、周六 9:30–13:00 以外，或在周日及公众假期准入。已进入者可留至当日搜索完成，但周一至五不得超过 20:00，周六不得超过 15:00。 <small style="opacity: 0.55">〔CL13S4 L26 "- 5. You are entitled to refuse to permit entry before 9:30 a.m. or after"〕</small> |
 | §6 | 当日不能按时完成时，按命令封存现场，并于下一工作日 9:30 续行。 <small style="opacity: 0.55">〔CL13S4 L30 "- 6. If the search is not completed by 8:00 p.m. (or by 3:00 p.m."〕</small> |
@@ -1273,9 +1274,9 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 
 | 标准命令 | 执行范围、时限及后果 |
 |---|---|
-| [1 法律关系与核心争点拆解](#1-法律关系与核心争点拆解) | 点名律师及指定人数以内的助手可在许可时段进入 Schedule 1 处所，亦可依实际条款进入所披露的其他处所和车辆。他们可搜索、检视、拍摄和复制，并交由原告律师保管 Schedule 2 listed items；可在规定时段内返回续搜。 <small style="opacity: 0.55">〔CL13S4 L43 "- 1. Entry and search of premises and vehicles on the premises"〕</small> |
-| [2 答题要件映射与操作位置](#2-答题要件映射与操作位置)(1)–(8) | 由原告律师按 Notice §5 的时段送达并在场监督。不得同时执行搜查证；处所似有独身女性时，随行至少一名女性。排除商业利益冲突，成果不得用于商业目的。移除前先列清单并给被送达方合理核对机会；受异议材料封存并由原告律师保管至复讯。被告或处所负责人须在场；不能遵行时，律师须以书面记录原因，供法院审查。 <small style="opacity: 0.55">〔CL13S4 L55 "- (1) This Order may only be served between 9:30 a.m. and 5:30 p.m. Monday"〕</small> |
-| [3 导师课堂讲法与考场上不能出错之处](#3-导师课堂讲法与考场上不能出错之处tutors-takeaways) | 被告应先知会执行方并保持沟通；可在两小时内整理其认为会致罪或属特权的文件交律师评估。其间可暂拒其余人员进入；原告律师同意则可延长。 <small style="opacity: 0.55">〔CL13S4 L67 "## Slide 8 — Pd 11.2 [7] anton piller"〕</small> |
+| §1 | 点名律师及指定人数以内的助手可在许可时段进入 Schedule 1 处所，亦可依实际条款进入所披露的其他处所和车辆。他们可搜索、检视、拍摄和复制，并交由原告律师保管 Schedule 2 listed items；可在规定时段内返回续搜。 <small style="opacity: 0.55">〔CL13S4 L43 "- 1. Entry and search of premises and vehicles on the premises"〕</small> |
+| §2(1)–(8) | 由原告律师按 Notice §5 的时段送达并在场监督。不得同时执行搜查证；处所似有独身女性时，随行至少一名女性。排除商业利益冲突，成果不得用于商业目的。移除前先列清单并给被送达方合理核对机会；受异议材料封存并由原告律师保管至复讯。被告或处所负责人须在场；不能遵行时，律师须以书面记录原因，供法院审查。 <small style="opacity: 0.55">〔CL13S4 L55 "- (1) This Order may only be served between 9:30 a.m. and 5:30 p.m. Monday"〕</small> |
+| §3 | 被告应先知会执行方并保持沟通；可在两小时内整理其认为会致罪或属特权的文件交律师评估。其间可暂拒其余人员进入；原告律师同意则可延长。 <small style="opacity: 0.55">〔CL13S4 L67 "## Slide 8 — Pd 11.2 [7] anton piller"〕</small> |
 | §4 | 被告须 forthwith 交付 listed items，但电脑内置硬盘除外。对仅机器可读资料，被告须提供有效访问和密码，并按令打印或复制。执行方须尽合理步骤避免损害设备及数据；没有专业技术的原告人员不得自行上机搜索。标准文本沿用软盘措辞；若须复制云端或服务器资料，原告应事先请求法院写入相应范围。 <small style="opacity: 0.55">〔CL13S4 L75 "## Slide 9 — Pd 11.2 [8] anton piller"〕〔CAP-C13D L390-L400 "And that was somewhat envisioned in paragraph 42, where copies of computer files can be"〕</small> |
 | §§5–6 | 被告须 forthwith 披露 listed items 的下落、供应与销售方姓名地址及各宗供求日期和数量，并在命令所定日数内以誓章确认。在期限届满前，除求法律意见外，被告或其他知悉命令者不得按封口条款披露程序；被告不得毁损、窜改、取消或脱离对 listed items 的管有。其他禁止事项须在命令明确列出。 <small style="opacity: 0.55">〔CL13S4 L83 "- 5. Disclosure of information by the defendant"〕〔CL13S4 L95 "Except for the purpose of obtaining legal advice, the defendant or anyone else with knowledge"〕〔CAP-C13D L405-L427 "The defendant must immediately inform the plaintiff solicitors where the items are."〕</small> |
 | 存续及复讯 | §6(2) 的禁止持续至复讯。法院以作令并送达后 2 clear days 届满后的第一个 summons day 为 return date；首聆通常预留三十分钟作程序指示（Tamco）。 <small style="opacity: 0.55">〔CL13S4 L101 "- DURATION OF THIS ORDER"；📄CL13AX p.53〕</small> |
@@ -1317,16 +1318,16 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 
 | 步骤 | 参与者完成的工作 | 交接物 |
 |---|---|---|
-| 1. 识别客户风险 | 律师区分要保护的行为、执行资产、争议财产、证据、资金或讼费。 | 救济选择及其目的。 <small style="opacity: 0.55"></small> |
-| 2. 对照证据 | 律师按所选门槛核对每项证明，包括 serious issue to be tried、good arguable case 或 strong prima facie case 的对应证据。 | 证据索引及未能证明的事实。 <small style="opacity: 0.55"></small> |
-| 3. 决定通知 | 申请人按 [0D.1 紧急程度、保密需要与通知](#0d1-紧急程度保密需要与通知) 区分能够普通通知、只能短通知及不能通知的案件。 | 通知方式与申请时间线。 <small style="opacity: 0.55"></small> |
-| 4. 准备申请 | 申请人按 [0C 损害赔偿承诺与强化担保](#0c-损害赔偿承诺与强化担保)、[0D 单方申请与充分而坦白的披露](#0d-单方申请与充分而坦白的披露)、[0H.2 两套文书包](#0h2-两套文书包) 核对披露、财力和文书。 | 誓章、skeleton argument 及对应的拟令。 <small style="opacity: 0.55"></small> |
-| 5. 递交及聆讯 | 申请人按紧急值班安排或 summons day 递交，法院决定命令及复讯。 | 法官实际批出的命令与 return date。 <small style="opacity: 0.55"></small> |
-| 6. 送达 | 申请人依命令向受令者及需通知的第三方送达。 | 送达记录及第三方通知。 <small style="opacity: 0.55"></small> |
-| 7. 执行 | 执行方按实际授权实施 search order，并记录在场人员、时间、listed items 和异议。 | 清单、封存记录及报告。 <small style="opacity: 0.55"></small> |
-| 8. 复讯 | 双方就继续、修改或撤销命令陈词。 | inter partes order 或其后程序指示。 <small style="opacity: 0.55"></small> |
-| 9. 管理存续 | 申请人更新单方阶段的重要事实并推进实体程序；各方按变化请求改令。 | 补充证据、最新命令与实体时间表。 <small style="opacity: 0.55"></small> |
-| 10. 处理违令 | 当事人先核命令、送达和事实，再决定是否依 O.52 请求法院处理。 | 足以对应各项指控的证据。 <small style="opacity: 0.55"></small> |
+| 1. 识别客户风险 | 律师区分要保护的行为、执行资产、争议财产、证据、资金或讼费。 | 救济选择及其目的。 |
+| 2. 对照证据 | 律师按所选门槛核对每项证明，包括 serious issue to be tried、good arguable case 或 strong prima facie case 的对应证据。 | 证据索引及未能证明的事实。 |
+| 3. 决定通知 | 申请人按 [0D.1 紧急程度、保密需要与通知](#0d1-紧急程度保密需要与通知) 区分能够普通通知、只能短通知及不能通知的案件。 | 通知方式与申请时间线。 |
+| 4. 准备申请 | 申请人按 [0C 损害赔偿承诺与强化担保](#0c-损害赔偿承诺与强化担保)、[0D 单方申请与充分而坦白的披露](#0d-单方申请与充分而坦白的披露)、[0H.2 两套文书包](#0h2-两套文书包) 核对披露、财力和文书。 | 誓章、skeleton argument 及对应的拟令。 |
+| 5. 递交及聆讯 | 申请人按紧急值班安排或 summons day 递交，法院决定命令及复讯。 | 法官实际批出的命令与 return date。 |
+| 6. 送达 | 申请人依命令向受令者及需通知的第三方送达。 | 送达记录及第三方通知。 |
+| 7. 执行 | 执行方按实际授权实施 search order，并记录在场人员、时间、listed items 和异议。 | 清单、封存记录及报告。 |
+| 8. 复讯 | 双方就继续、修改或撤销命令陈词。 | inter partes order 或其后程序指示。 |
+| 9. 管理存续 | 申请人更新单方阶段的重要事实并推进实体程序；各方按变化请求改令。 | 补充证据、最新命令与实体时间表。 |
+| 10. 处理违令 | 当事人先核命令、送达和事实，再决定是否依 O.52 请求法院处理。 | 足以对应各项指控的证据。 |
 
 ### 0H.1 ex parte 与 inter partes 的选择
 
@@ -1414,7 +1415,7 @@ flowchart TD
 
 | 路径 | 申请人准备的文书 |
 |---|---|
-| inter partes | 申请人通常先发出 writ，再发出和送达 summons 及支持誓章，并按 PD 5.3 的 court bundle 与 skeleton argument 时限备卷。若聆讯另受 PD 5.4 或 PD 4.2 规管，申请人应按该聆讯所适用的递交要求安排。 <small style="opacity: 0.55">〔CL13 L414 "(a) Issue of a writ;"〕〔CL13 L412 "In summary, for an inter partes application for an interlocutory injunction"〕〔CL13 L418 "(c) Affidavit in support;"〕〔CL13 L420 "as a matter of practice and PD 5.4, a skeleton argument."〕</small> |
+| inter partes | 申请人通常先发出 writ，再发出和送达 summons 及支持誓章，并按 PD 5.3 的 court bundle 与 skeleton argument 时限备卷。若聆讯另受 PD 5.4（非正审传票及内庭上诉的备审指引）规管——即非禁制令的争议传票——申请人须照其要求备卷：skeleton argument 与案例清单每案必备，申请方连同 hearing bundles 最迟聆讯前 72 小时、答辩方最迟 48 小时递交并存档（不计周六、周日及公众假期，机制详见 CO07）。讲义幻灯原句写作「PD 5.4/4.2」而 Word 讲义只写 PD 5.4，「4.2」所指不明，见 open O-L8。 <small style="opacity: 0.55">〔P54 L102 "Skeleton arguments and lists of authorities must be lodged"〕〔P54 L146 "at least 72 hours before the hearing"〕〔P54 L148 "at least 48 hours before the hearing"〕</small> <small style="opacity: 0.55">〔CL13 L414 "(a) Issue of a writ;"〕〔CL13 L412 "In summary, for an inter partes application for an interlocutory injunction"〕〔CL13 L418 "(c) Affidavit in support;"〕〔CL13 L420 "as a matter of practice and PD 5.4, a skeleton argument."〕</small> |
 | ex parte | 申请人通常先发出 writ，准备支持誓章、skeleton argument、draft order，以及供 return date 使用的 draft summons。若紧急到来不及发出 writ，申请人须说明原因并承诺按命令发出，见 [0D.5 PD 11.1](#0d5-pd-111排期文书与披露方式)。 <small style="opacity: 0.55">〔CL13 L592 "(a) Issue of a writ;"〕〔CL13 L594 "(b) Affidavit in support;"〕〔CL13 L590 "In summary, for an ex parte application for an interlocutory injunction"〕〔CL13 L590 "In summary, for an ex parte application for an interlocutory injunction"〕〔CL13 L600 "a draft summons for a return date hearing."〕</small> |
 
 ### 0H.3 Undertaking 清单（申请人在单方程序通常要给法院什么）
@@ -1492,11 +1493,11 @@ Search order 还须核对 PD 11.2 Schedules 3–4。原告在 Schedule 3 承诺�
 
 #### 0I.4 申请前后逐项核对：保护对象、证据、披露、财力、条款、通知与执行
 
-申请人以可核查的材料确认每一项程序要求，并在发现缺口时调整申请或执行安排。 <small style="opacity: 0.55"></small>
+申请人以可核查的材料确认每一项程序要求，并在发现缺口时调整申请或执行安排。
 
 | 核对项 | 当事人如何核对 | 发现缺口后的行动 |
 |---|---|---|
-| 保护对象 | 律师用实体请求和拟保全标的验证普通执行资产与争议财产的区分。 | 若只能证明债权，按 Mareva injunction 的条件评估；若能追踪财产，再另列 proprietary injunction。 <small style="opacity: 0.55"></small> |
+| 保护对象 | 律师用实体请求和拟保全标的验证普通执行资产与争议财产的区分。 | 若只能证明债权，按 Mareva injunction 的条件评估；若能追踪财产，再另列 proprietary injunction。 |
 | 证据强度 | 申请人把每项证据放在相应制度的门槛下检验。 | 若不能证明耗散或毁证，补取可取得的材料，或改求较窄的 preservation order；涉及银行资料时见 [0E.5 披露、盘问与辅助救济](#0e5-披露盘问与辅助救济)、[0E.8 电邮欺诈后的保全与追偿](#0e8-电邮欺诈后的保全与追偿)。 <small style="opacity: 0.55">〔CL13 L810 "(a) The existence of a strong prima facie case in a civil cause of action"〕</small> |
 | 披露 | 申请人把不利事实、可能答辩及获令后的变化与誓章逐项对读。 | 当申请人发现原有誓章遗漏重要事实，或案情发生足以影响法官批令的新变化时，须立即通过补充誓章向法庭如实披露，并合理解释此前遗漏之原因；若被动等待对手揭发，则法院将依重大不披露（material non-disclosure）原则直接撤销原令。见 [0D.4 披露不足、错误陈述及撤令裁量](#0d4-披露不足错误陈述及撤令裁量)。 <small style="opacity: 0.55">〔CL13 L482 "“Material facts” are all matters which are material for a judge to know and which"〕</small> |
 | 财力 | 申请人区分账面资产、能够及时调用的款项和第三方保障。 | 若申请人自身财力不足以兑现损害赔偿承诺，则应提前备妥银行担保书（bond）或向法院缴存保证金指示；若申请人确实无法提供任何实质履约保障，则仅当实体申索极为强劲时，方可依 Fleming 案请求法院行使衡平裁量权批令并由法院承担承诺日后可能无法兑现的风险。 <small style="opacity: 0.55">〔CL13 L260 "There have been instances where the decision of the Court has in the past turned"；CL13 L264 "As a further condition, the Court may require the fortification of the undertaking by giving"〕〔CL13 L262 "In cases where the merits are strongly in favour of the plaintiff, in its discretion,"〕</small> |
@@ -1597,7 +1598,7 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 | 场景 | 导师讲法 | 本卡对应位置 |
 | --- | --- | --- |
 | 分析框架（SG06 Q4） | 先问 serious issue to be tried，再看损害赔偿对双方是否足够，最后衡量 balance of convenience；本案装修已近完工日期是关键事实。案名录音转写为 "American side animated"，按通说还原为 American Cyanamid，以判例原文为准。 <small style="opacity: 0.55">〔S6Q4L L23 "装修已近完工日期是关键事实"〕〔S6Q4L L23 "按通说还原，以判例原文为准"〕</small> | [0B.4 American Cyanamid](#0b4-american-cyanamid按顺序审查争点赔偿与不公风险) |
-| ex parte 属例外（SG06 Q4） | 民事程序以 inter partes 为原则；ex parte 须证明真正紧迫或通知会使申请目的落空。对方已知情时保密理由不成立，只能依靠紧迫性；有利与不利事实均须披露，包括装修接近完工这一不利事实。 <small style="opacity: 0.55">〔S6Q4L L24 "本案对方已知情，保密理由不成立，只能靠紧迫性"〕</small> | [0D 单方申请与充分而坦白的披露](#0d-单方申请与充分而坦白的披露)、[0H.1 ex parte 与 inter par](#0h1-ex-parte-与-inter-partes-的选择) |
+| ex parte 属例外（SG06 Q4） | 民事程序以 inter partes 为原则；ex parte 须证明真正紧迫或通知会使申请目的落空。对方已知情时保密理由不成立，只能依靠紧迫性；有利与不利事实均须披露，包括装修接近完工这一不利事实。 <small style="opacity: 0.55">〔S6Q4L L24 "本案对方已知情，保密理由不成立，只能靠紧迫性"〕</small> | [0D 单方申请与充分而坦白的披露](#0d-单方申请与充分而坦白的披露)、[0H.1 ex parte 与 inter partes 的选择](#0h1-ex-parte-与-inter-partes-的选择) |
 | 拖延、承诺与替代路径（SG06 Q4） | 法庭会审视申请人有无拖延；申请人须提供 undertaking as to damages；若装修即将完工、未来无同类工程，法庭可能拒批。导师提示可直接向对方保险公司交涉追讨。 <small style="opacity: 0.55">〔S6Q4L L25 "直接向 Joey 的保险公司交涉追讨"〕</small> | [0B.3 衡平裁量下的拒批因素](#0b3-衡平裁量下的拒批因素)、[0C 损害赔偿承诺与强化担保](#0c-损害赔偿承诺与强化担保) |
 | 令状前申请与称谓（SG08） | 依 O.29 r.1，原则上须在令状发出后申请；紧急时可先行申请，法庭以原告承诺随后发出令状为条件批出。令状未发时称 intended plaintiff / intended defendant，案件编号属 miscellaneous proceedings（高院 HCMP、区域法院 DCMP）。 <small style="opacity: 0.55">〔S8E1L L18 "法庭以「原告承诺随后发出令状」为条件批出"〕</small> | [0H 申请、命令起草及聆讯安排](#0h-申请命令起草及聆讯安排) |
 | urgency 与 secrecy（SG08） | 申请禁令考虑紧迫与保密；Mareva 的典型理据是保密——事先通知会令被告立即处置资产，故应 ex parte 而非 ex parte on notice。 <small style="opacity: 0.55">〔S8E1L L19 "故 Mareva 申请应 ex parte（单方）提出而非 ex parte on notice"〕</small> | [0D.1 紧急程度、保密需要与通知](#0d1-紧急程度保密需要与通知)、[0E 资产冻结令](#0e-资产冻结令准入范围及执行) |
@@ -1658,7 +1659,7 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 
 往届 Set 1 题库由往届学生按题型整理，部分条目附往届评分分值；只作参照。
 
-- **不能隐去对己方不利的通讯。** 往届 2025-08 Q3(a)：客户不能扣起微信记录，因其显示原告存款的依据，属全面坦白披露义务（Fanjin Shipping），遗漏重要事实可致拒批。 <small style="opacity: 0.55">〔QB1 L421 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
+- **不能隐去对己方不利的通讯。** 往届 2025-08 Q3(a)：客户不能扣起微信记录，因其显示原告存款的依据，属全面坦白披露义务（Hanjin Shipping），遗漏重要事实可致拒批。 <small style="opacity: 0.55">〔QB1 L421 "There is a duty of full and frank disclosure"·往届仅参考〕</small>
 - **禁令宣告即生效。** 往届 2024-01 Q3(a)（3 分）：银行尚未获通知时，被告也不能让胞妹用提款卡提款；Mareva 自宣告时生效，协助违反者属藐视法庭（Z Ltd v A-Z）。 <small style="opacity: 0.55">〔QB1 L447 "A Mareva injunction takes effect from the moment it was pronounced"·往届仅参考〕</small>
 - **重大未披露的命令。** 往届 2024-01 Q3(c)（4 分）：单方面申请时未披露被告在港有多个银行户口，法庭仍认为应维持禁令至审讯：命令是因重大未披露撤销单方面禁令，再以双方面禁令重新批出。 <small style="opacity: 0.55">〔QB1 L453 "Discharge the ex parte Mareva injunction for material non-disclosure"·往届仅参考〕〔QB1 L453 "But regrant the injunction as an inter-partes one"·往届仅参考〕</small>
 - **改善耗散风险证据的两条路。** 往届 2023-01 Q4(b) 评分：一是证明被告正把资产移离香港，或令原告找不到人；二是证明被告商业道德低（如惯常违约，Honsaico），各 5 分。 <small style="opacity: 0.55">〔QB1 L441 "was known to have a low commercial morality"·往届仅参考〕</small>
@@ -1762,7 +1763,7 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > 
 > ### 排期未决
 > 
-> 6. **库内无明文处的诚实登记**——缺席 return date 的一般后果规则、PD 11.2 末段"first summons day"对非周五批令的推演细则，已读材料未见明文，登记 open 块 O-L4 备注，不按"有规则"引用。 <small style="opacity: 0.55"></small>
+> 6. **库内无明文处的诚实登记**——缺席 return date 的一般后果规则、PD 11.2 末段"first summons day"对非周五批令的推演细则，已读材料未见明文，登记 open 块 O-L4 备注，不按"有规则"引用。
 > 
 > ### 2026-10-28 SG06 应用记录
 > 
@@ -1770,7 +1771,7 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > 
 > ### §0J 旧总表索引
 > 
-> **使用口径**：行 1–2 是"披露面"，行 3 是"时间面"，行 4 是"担保面"，行 5 是"文书面"，行 6 是"第三方面"，行 7 是"推进面"，行 8 是"执行面"，行 9 是"受令方面"，行 10 是"持续面"。各行在正文的落点：行 1/2/10 → §0D；行 3 → §0B.3、§0E.4、§0H.5；行 4 → §0C；行 5 → §0B.2、§0E.3、§0H.4；行 6 → §0E.6；行 7 → §0H.6；行 8 → §0G.4–0G.5；行 9 → §0G.4、§0E.6、§0H.6。 <small style="opacity: 0.55"></small>
+> **使用口径**：行 1–2 是"披露面"，行 3 是"时间面"，行 4 是"担保面"，行 5 是"文书面"，行 6 是"第三方面"，行 7 是"推进面"，行 8 是"执行面"，行 9 是"受令方面"，行 10 是"持续面"。各行在正文的落点：行 1/2/10 → §0D；行 3 → §0B.3、§0E.4、§0H.5；行 4 → §0C；行 5 → §0B.2、§0E.3、§0H.4；行 6 → §0E.6；行 7 → §0H.6；行 8 → §0G.4–0G.5；行 9 → §0G.4、§0E.6、§0H.6。
 > 
 > ### 历史材料盘点、接口及修订记录
 > - 2026-12-11：§0K.2 末加文书层锚点，指向 D06 Mareva 誓章卡与 D02 通用卡；正文未改。备份 `_workspace/backup-2026-12-11-co-backlinks/`。
@@ -1781,23 +1782,23 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > 
 > | 材料 | 届别／身份 | 本轮（2026-10-10）使用与读取范围 |
 > |---|---|---|
-> | CL13：本届 LG13 大纲（含 Annex 1–2，1302 行） | 本届讲义 | **全读**；0B–0G 主体依据（要件、判例转述、PD 11.1／11.2 经大纲引用文本） <small style="opacity: 0.55"></small> |
-> | CL13S1–S4：本届 LG13 四份课堂幻灯伴生 md（297＋126＋152＋187 行） | 本届讲义 | **全读**；PD 5.3 节奏、标准命令段落、Music Advance 六点、Denning 原案段 <small style="opacity: 0.55"></small> |
+> | CL13：本届 LG13 大纲（含 Annex 1–2，1302 行） | 本届讲义 | **全读**；0B–0G 主体依据（要件、判例转述、PD 11.1／11.2 经大纲引用文本） |
+> | CL13S1–S4：本届 LG13 四份课堂幻灯伴生 md（297＋126＋152＋187 行） | 本届讲义 | **全读**；PD 5.3 节奏、标准命令段落、Music Advance 六点、Denning 原案段 |
 > | CL13AX：`LG13 - AP Annex 1.pdf`（59 页；《Commercial Litigation in Hong Kong》第 4 章，Norman Hui & Philips Wong） | 本届大纲附件 | **全读**（按 PDF 页抽取文本）；0G 执行细节、0D.4 判例池、0C 承诺与 fortify 实例（引注按 PDF 页） |
 > | `LG13 - AP Annex 2 (update).pdf`（8 页、21 项） | 本届大纲附件 | **已全文核对并归位**：PD 11.1、penal notice、Gaming Partners、NHS Luton、Willwin、O.29 r.2 与 search order 的更新均已并入 §0B–§0G。 |
 > | OLD-LG13O：往届 LG13 大纲（2025-26） | 往届官方 | **实机 diff 核验**：除年份抬头、授课日期与目标句、四个"+"新判例（Chow Wing Man／Wang Li Shuang／A & Anor v C & Ors／Hou Hsiao Bing）、PD 11.1 段号版本外，正文与本届大纲一致——用作版本关系说明，不作独立依据 <small style="opacity: 0.55">往届 · 〔OLD-LG13O L28 "Week 6, Day 5; 10 October 2025"·往届仅参考〕</small> |
-> | 往届 LG13 四份幻灯伴生 md（同名 2025-2026 版） | 往届官方 | **实机 diff 核验**：除届别抬头外逐行全同——登记为版本同源，不作引用码（避免与本届幻灯重复登记） <small style="opacity: 0.55"></small> |
+> | 往届 LG13 四份幻灯伴生 md（同名 2025-2026 版） | 往届官方 | **实机 diff 核验**：除届别抬头外逐行全同——登记为版本同源，不作引用码（避免与本届幻灯重复登记） |
 > | OLD-SET3L13：Set 3 应试笔记（877 行） | 往届学生稿 | **全读（往届仅参考）**；门槛注解（good arguable case＞serious issue）、春节：Great Wall／Honsaico／CAC Brake／SCS Finance／Bank of India 等本科未转述二批：一律以"往届仅参考"身份引用 |
 > | SG8CD：本届 SG08 主控「00 Classroom & Desk」 | 本届 SG 层 | **只读全读**（按任务分派，SG 目录只读）；0K.1 作业要求与材料状态全部按其登记引用 |
-> | 本届 LG13 `docx`／`pdf`／`pptx` 原件本体 | 本届官方 | 未逐字重新抽取（md 伴生已为逐行转换）；md 与原件的版式差异未核——以 md 行号引用（§7.3 语法常态） <small style="opacity: 0.55"></small> |
-> | 一手法源文本（HCO s.21L/s.21M/s.44A、DCO s.52B、RHC O.29/O.32/O.52、PD 5.3/5.4/11.1/11.2 全文） | 库外法源 | **不在库内**；本卡只按大纲与 Annex 的**转述／附载文本**引用对应条号——判案面使用应先对官方版核字句（→open O-L4） <small style="opacity: 0.55"></small> |
+> | 本届 LG13 `docx`／`pdf`／`pptx` 原件本体 | 本届官方 | 未逐字重新抽取（md 伴生已为逐行转换）；md 与原件的版式差异未核——以 md 行号引用（§7.3 语法常态） |
+> | 一手法源文本（HCO s.21L/s.21M/s.44A、DCO s.52B、RHC O.29/O.32/O.52、PD 5.3/5.4/11.1/11.2 全文） | 库外法源 | **不在库内**；本卡只按大纲与 Annex 的**转述／附载文本**引用对应条号——判案面使用应先对官方版核字句（→open O-L4） |
 > | 教科书院 [11-1]–[11-57]、[11-81]–[11-103]；White Book 29/1/8–29/1/20 | 库外 | 同上；只登记大纲指定位置（→open O-L5） |
 > | 判词原文（American Cyanamid、Tamco、Ng Chun Fai、Derby、Qunxing、Recent "+"案等） | 库外 | **不在库内**；大纲／Annex 的判例要旨为转述——用到个案命题时按需外部核判词（→open O-L7） |
 > | SG08 本届 Activity Plan | 本届官方，已到 | 2026-11-09 已核；现行事实、四节誓章要求与截止时间见 §0K.2。“未发布”为 2026-10-10 历史状态。 |
 > | LG13A/B PT（2026-10-24 12:00 起，Zoom 补课四段）实录字幕 | 本届 | **已到并回流（2026-11-13）**：1246 条整份阅读，见文末「本届LG13 PT字幕回流」；O-L1 PT 侧解除 | 
 > | LG13A（2026-10-13 FT 9:00–11:30）课堂口径／字幕 | 本届（缺口） | 平台无字幕（11-12 清单确认），FT 侧口径仍缺，随 O-L1 开放部分保留；讲师 Norman Hui <small style="opacity: 0.55">〔CL13 L34 "Lecturer : Norman Hui"〕</small> |
 > 
-> **矩阵外的既有接口**（2026-10-01／10-06 两轮的既有快照与 2026-10-05 字幕校核）保留于 §0 与日志节——本轮未改动其陈述范围，只在其上补全 LG13 主材料全读状态。 <small style="opacity: 0.55"></small>
+> **矩阵外的既有接口**（2026-10-01／10-06 两轮的既有快照与 2026-10-05 字幕校核）保留于 §0 与日志节——本轮未改动其陈述范围，只在其上补全 LG13 主材料全读状态。
 > 
 > 
 > 
@@ -1829,14 +1830,14 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > - **SG08 题面缺口已关闭：** 本届 AP、账户证据、官方 Sample Basic Structure 与交件要求已经核对；现行应用见 §0K.2。
 > - LG13尚待课堂补充；精确case distinction、undertaking、执行监督和样本orders须逐份读原件后继续添细。
 > - 未来新讲义、修订稿、课堂答疑及本届SG题面到货时，按本卡已登记来源定位补丁；不可用“本届”目录名消解原件内的学年或版本差异。
-> - **【O-L1｜2026-10-10】LG13A/B 课堂口径未出与授课日三口径**：大纲记 13A：2026-10-13 9:00–11:30（FT）、13B：2026-10-24 noon–2:30pm（Week 8 Day 6＝周六）；本卡 frontmatter 沿原 xlsx 工作表8!G13:G21 记 2026-10-24 12:00–14:00（PT 合并场）；而课程 Structure Map §3.1 表另记"LG13A/B · 23/10"，分派任务书亦写"2026-10-23 授课"——xlsx 引用的 10-24 与 Structure Map／分派口径的 10-23 并存，本卡不裁断并登记冲突：按规范§9 以原 xlsx 为准暂定 10-24，Structure Map 侧建议下一轮对账时核原表更正。授课日冲突登记保留（字幕平台日期 2026-10-24 证实 PT 场为 10-24，与 Structure Map“23/10”的出入仍不裁断）。**【2026-11-13】PT 侧解除**：10-24 PT 补课实录四段（1246 条）已整份阅读，Norman Hui 对 case distinction（故事化案例链）、undertaking／fortification（含 120 万/28 天算例）、Mareva 披露与银行 set-off、Mareva/AP 标准 order 逐段、AP 三要件与执行团队的课堂口径已回流文末新节；**FT 侧（10-13）平台无字幕，该半侧 O-L1 保留开放**。 <small style="opacity: 0.55"></small>
-> - **【O-L2｜2026-10-10】PD 11.1 段号版本**：本届大纲按更新后编号引用（§25–§39、skeleton=§33–36、undertakings=§38、命令条款=§39）；本届幻灯与 Annex 附载文本仍引修订前编号（§19–§33）；`LG13 - AP Annex 2 (update).pdf` 记 2017-02-13 生效修订。条文同一套、段号两个版本——在判案面引用前须按司法机构现行 PD 11.1 核段号。 <small style="opacity: 0.55"></small>
+> - **【O-L1｜2026-10-10】LG13A/B 课堂口径未出与授课日三口径**：大纲记 13A：2026-10-13 9:00–11:30（FT）、13B：2026-10-24 noon–2:30pm（Week 8 Day 6＝周六）；本卡 frontmatter 沿原 xlsx 工作表8!G13:G21 记 2026-10-24 12:00–14:00（PT 合并场）；而课程 Structure Map §3.1 表另记"LG13A/B · 23/10"，分派任务书亦写"2026-10-23 授课"——xlsx 引用的 10-24 与 Structure Map／分派口径的 10-23 并存，本卡不裁断并登记冲突：按规范§9 以原 xlsx 为准暂定 10-24，Structure Map 侧建议下一轮对账时核原表更正。授课日冲突登记保留（字幕平台日期 2026-10-24 证实 PT 场为 10-24，与 Structure Map“23/10”的出入仍不裁断）。**【2026-11-13】PT 侧解除**：10-24 PT 补课实录四段（1246 条）已整份阅读，Norman Hui 对 case distinction（故事化案例链）、undertaking／fortification（含 120 万/28 天算例）、Mareva 披露与银行 set-off、Mareva/AP 标准 order 逐段、AP 三要件与执行团队的课堂口径已回流文末新节；**FT 侧（10-13）平台无字幕，该半侧 O-L1 保留开放**。
+> - **【O-L2｜2026-10-10】PD 11.1 段号版本**：本届大纲按更新后编号引用（§25–§39、skeleton=§33–36、undertakings=§38、命令条款=§39）；本届幻灯与 Annex 附载文本仍引修订前编号（§19–§33）；`LG13 - AP Annex 2 (update).pdf` 记 2017-02-13 生效修订。条文同一套、段号两个版本——在判案面引用前须按司法机构现行 PD 11.1 核段号。
 > - **【O-L3｜已解决】SG08 本届题面**：2026-10-10 时 Activity Plan 尚未发布；2026-11-09 已取得并核对 AP，现行事实、账户、金额、交件要求和誓章四节结构已写入 §0K.2。原先“往届案情不得当本届事实使用”的限制，已由本届 AP 和官方 Sample Basic Structure 的到货解除。
 > - **【SG8 范文到货｜2026-11-13】**：官方 3. SG8 Sample Basic Structure.pdf 六步骨架与 §0K.2 映射一致（六项门槛同序，当事人与 AP 一致）；两处誊正提示（BoC 显式化／结尾点名第三方送达）见 CO16 同日节。
-> - **【O-L4｜2026-10-10】法源原文版面**：本卡一切 RHC／条例／PD 条文内容均沿本届大纲与 Annex 的转述／附载文本引用；电子条例（e-legislation）与 PD 官方现行版不在库内。**缺席 return date 的一般后果、非周五批令的 summons day 推排**两点库内无明文，不重写成规则。 <small style="opacity: 0.55"></small>
-> - **【O-L5｜2026-10-10】大纲指定读物未入库**：教科书段落 [11-1]–[11-57] 与 [11-81]–[11-103]、White Book para. 29/1/8–29/1/20——本卡未将其结论写成已读。 <small style="opacity: 0.55"></small>
+> - **【O-L4｜2026-10-10】法源原文版面**：本卡一切 RHC／条例／PD 条文内容均沿本届大纲与 Annex 的转述／附载文本引用；电子条例（e-legislation）与 PD 官方现行版不在库内。**缺席 return date 的一般后果、非周五批令的 summons day 推排**两点库内无明文，不重写成规则。
+> - **【O-L5｜2026-10-10】大纲指定读物未入库**：教科书段落 [11-1]–[11-57] 与 [11-81]–[11-103]、White Book para. 29/1/8–29/1/20——本卡未将其结论写成已读。
 > - **【O-L6｜已解决】AP Annex 2（update）**：8 页、21 项更新已经全文核对；实质规则已归入 §0B–§0G，纯判例索引保留在本审计区。
-> - **【O-L7｜2026-10-10】判词原文不在库内**：本卡判例全部按大纲与 Annex 转述；涉及就个案命题作决定（如 SG08 作业的自我评估）时，应出库按判词原文核——2026 年新增四案（Chow Wing Man／Wang Li Shuang／A & Anor v C & Ors／Hou Hsiao Bing）尤其如此。 <small style="opacity: 0.55"></small>
+> - **【O-L7｜2026-10-10】判词原文不在库内**：本卡判例全部按大纲与 Annex 转述；涉及就个案命题作决定（如 SG08 作业的自我评估）时，应出库按判词原文核——2026 年新增四案（Chow Wing Man／Wang Li Shuang／A & Anor v C & Ors／Hou Hsiao Bing）尤其如此。
 > 
 > 
 > 
@@ -1879,11 +1880,11 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > **依据**：用户 2026-10-10 任务分派——把本卡从 26.6KB 骨架重构为 §18 全规格主卡；服务 2026-10-24 LG13A/B 预习与 SG08 作业（DDL 2026-12-01）。
 > 
 > **做了什么**：
-> 1. **前置核对**：全读本届 LG13 大纲（CL13，1302 行）、四份幻灯伴生（CL13S1–S4）、`AP Annex 1.pdf`（CL13AX，59 页）；往届大纲与四份幻灯实机 diff（仅届别抬头、日期、四个"+"新案与 PD 11.1 段号差异）；全读 Set 3 应试笔记（OLD-SET3L13）与 SG08 主控（SG8CD，只读）。 <small style="opacity: 0.55"></small>
+> 1. **前置核对**：全读本届 LG13 大纲（CL13，1302 行）、四份幻灯伴生（CL13S1–S4）、`AP Annex 1.pdf`（CL13AX，59 页）；往届大纲与四份幻灯实机 diff（仅届别抬头、日期、四个"+"新案与 PD 11.1 段号差异）；全读 Set 3 应试笔记（OLD-SET3L13）与 SG08 主控（SG8CD，只读）。
 > 2. **新结构**：速读定位层（范围边界／术语十五行／环节任务十一行）→ cite-legend 新增 8 码（CL13S1–S4、CL13AX、OLD-LG13O、OLD-SET3L13、SG8CD）→ 🗺️ 本卡地图（母题结构图＋章节导航图＋任务直达表）→ §0／0A（原样保留）→ 深节 0B–0L → §1–§6 五原则实质化 → §7–§8 → 日志 → open 块 → 本记录。
 > 3. **零删减执行**：原 296 行全部保留——§0、0A、§1–§8 正文、三条日志、修订 details 与链接留痕逐行搬入；仅 3 条既有失效链接按正名修正（SG08/09/10「工作台」：`00 Classroom.md`→`00 Classroom & Desk.md`；同 LG15 批次口径，登记在 §8）。
 > 4. **中断续写说明**：本轮写入过程中宿主会话曾中断——中断点完成至速读定位层与本卡地图（26,956 字节）；续接时从 `_workspace/backup-2026-10-10-8010-institutions/` 的 26,370 字节编辑前备份逐行核对补回原稿各节，再续写深节。零删减自证：备份稿 208 条非空行中 202 条在新稿逐行匹配；6 条既定变更＝3 行 frontmatter 快照更新（enrichment_snapshot／enriched／status 2026-10-10，§8 登记）＋3 行 SG 链接正名；另有 1 行（§7「本轮新增接口」）系本轮写入期间 LG01 批次的跨卡同步——[LG01-02] Topic Supplement 按 §18.3 并入 [LG01] 主卡后，该批将本卡旧接口链接改指新主卡 0A 锚点（经 check_one 核验解析通过），保留不回退。
-> 5. **open 块**：保留三条既有事项并加注现状；新增 O-L1（LG13A/B 课堂口径与授课日登记）、O-L2（PD 11.1 段号两版本）、O-L3（SG08 题面）、O-L4（法源原文版面＋两处无明文）、O-L5（大纲指定读物）、O-L6（Annex 2 未采用）、O-L7（判词原文库外）。 <small style="opacity: 0.55"></small>
+> 5. **open 块**：保留三条既有事项并加注现状；新增 O-L1（LG13A/B 课堂口径与授课日登记）、O-L2（PD 11.1 段号两版本）、O-L3（SG08 题面）、O-L4（法源原文版面＋两处无明文）、O-L5（大纲指定读物）、O-L6（Annex 2 未采用）、O-L7（判词原文库外）。
 > 6. **门禁**：受改文件的 `cite_check.py` 与 `check_one.py` 结论见交付报告；只读 `native-scan --check` 与 `baseline.py check` 不在本任务范围（§13.2 只读审核口径：本任务为写作任务但未授权跑全库级写门禁）。
 > 
 > **未做什么**：未动 README.md／Structure Map.md／其他凝结卡／SG 文件／04 与 99 原件（全部只读使用）；未删任何原行行；未把 LG13A/B 课堂口径写成已取得；未把往届案情升格为本届题面；未出库核判词原文（在 open 块 O-L7 登记）。
@@ -1891,6 +1892,7 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > ## 2026-10-23更新
 > 
 > 新增§0M：Annex2的21项全读并归位，补SG06Q4接口；Annex1与原引注保留。原文未擅改。
+> - **【O-L8｜2026-12-19】讲义「PD 5.4/4.2」的「4.2」所指不明**：本届幻灯（CL LG13 2025-2026 1-4 Slide 39）写 skeleton argument 依「PD 5.4/4.2」，而本届 Word 讲义 md 同句只写 PD 5.4。核查：PD 5.4 现行文本段号为整数（无十进制 4.2 段）；PD 5.3 虽有 ¶4.2 但内容是 representation form 而非 skeleton argument；司法机构 PD 序列中 PD 4.2 是刑事上诉指引，与民事非正审程序无关。0I 表格已按可核内容（PD 5.4 备审要求）写明，「4.2」存疑不采用，待课堂确认。
 
 > [!note]- 2026-12-13 结构与用语整理（修订记录）
 >
@@ -1906,3 +1908,5 @@ LG7、LG9 与 LG13 均把本课禁制令制度指向 Civil Advocacy SG3；Civil 
 > - 严格回填审查修订（2026-12-15）：答题块按 `_meta/Strict Backfill Review 2026-12-15.md` 重建，消除栏目重复、更正 B 主题取材错位，补写英文给分句与评分表意见。
 > - 判断次序前置指引（2026-12-17）：答题块 H10 的「判断次序」补上前置步骤的子题指引（例如先定送达日、先算期限、多份提议先用 I8 计算表），只改树状图中的指引文字，给分句、后果句、期限句和范文不变；同步修改 `_workspace/backup-2026-12-13-answer-blocks/判断次序.json`，并重新汇编 EX01-K。改前备份：`_workspace/backup-2026-12-17-guide-pointers/`。
 > - 交叉链接（2026-12-18）：§0G「执行与 contempt」之后加一行，指向 CO18 7.2 的藐视执行程序链；本卡规则不变。
+> - 逐句可读性审核（2026-12-19）：全卡逐段精读。本卡底子为已审各卡中最好——制度正文、SG 应用、题库补读区基本零改动。修复两类结构缺陷：①0G.4 标准通知/命令表五处段落编号曾被错误替换为无关 SG 小节标题链接（§§1–2、§3、§1、§2(1)–(8)、§3），按引注原文还原；②0H.0 十步表等处 29 个空引注标签（`<small>` 内无内容）清除；③往届补读区 L1659「Fanjin Shipping」按本卡他处及判例原名更正为「Hanjin Shipping」（自动转写感染正文之笔误）。终检：引注 897＝897、L 引用 1007＝1007、small 447/447 零嵌套、答题块 668 行零差异、mermaid 6/6 零焊接、锚点零断链。备份 `_workspace/backup-2026-12-19-sentence-audit-co11-19/`。
+> - 规则覆盖补写（2026-12-19）：inter partes 行「若聆讯另受 PD 5.4 或 PD 4.2 规管，申请人应按该聆讯所适用的递交要求安排」原为条件式裸指针，未说明递交要求。核查确认官方 PD 4.2 为刑事上诉指引、民事语境不通，讲义「PD 5.4/4.2」引用瑕疵已登记 O-L8；按可核文本补写 PD 5.4 递交要求（skeleton 与 authorities 清单必须递交；申请方至少 72 小时、对方至少 48 小时前送达并存档）。新建 PD5.4 伴生文件（`output/research/Civil Litigation SG08 - 2026-11-09/PD5.4 - Judiciary Text.md`），图例补 P54。引注零删除、新增 3 条；答题块零改动。
