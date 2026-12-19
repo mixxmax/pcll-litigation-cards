@@ -2047,16 +2047,16 @@ Question 2完整答案 · Question 4完整答案 · 课堂任务与双时间轴 
 - **SG 应用映射与练习精析（自原第 0O 节归拢）**：
 #### 0O.1 SG06（Civil Procedure 1，Knowledge，2026-10-29）：本卡最直接的知识型挂接
 
-- **定位**：SG06 主控明示本场为「民事诉讼程序实务研讨课（涵盖送达、缺席判决及**文件披露**）」，核心讲义链接含本届 LG8 Discovery 大纲。本届 SG06 Assignment Paper 四题十六问已完整入库（要求课前书面准备，但未列另行上传的交件期限）。本卡 0B–0I（披露全线）是该场披露部分的知识底座，0J 总表对应其「违规后果」题型的出错环节清单。
+- **定位**：SG06 主控明示本场为「民事诉讼程序实务研讨课（涵盖送达、缺席判决及**文件披露**）」，核心讲义链接含本届 LG8 Discovery 大纲。本届 SG06 Assignment Paper 四题十六问已完整入库（要求课前书面准备，但未列另行上传的交件期限）。本卡 0B–0I（披露全线）是该场披露部分的知识基础，0J 总表对应其「违规后果」题型的出错环节清单。
 - **题型预告（课堂讲法）**：2026-09-29 LG8 课堂末段即演上届知识卷真题——答辩送达日 → deemed close（28 日）→ LoD 期限（14 日）→ 公众假期顺延 → 问卷期限（28 日）的连环计算（详见 0C.3 时点算术）；此类"程序日历算术"正是知识卷的得分点，备考时把 0B.2 时限表当公式表用。 <small style="opacity: 0.55">〔CAP-C8 L2572 "28 days after the service of the defense."；CAP-C8 L2596 "So the next working day should be the 20th of February."〕</small>
-- **挂接入口**：SG06 主控（AP 到货后按本卡 0C–0I 定位答案骨架）。
+- **挂接入口**：SG06 主控（AP 到货后按本卡 0C–0I 定位答案框架）。
 
 #### 0O.2 SG3–SG5、SG7 的辐射用法
 
 | SG | 与本卡的衔接 | 用法 |
 | --- | --- | --- |
-| SG03（2026-10-08 已上，SoC I Contract） | 争议事实分解 → 证据清单；SoC 中提及的文件已可被 r.10 索阅 | 起草时同步建"文件地图"：每个 pleaded fact 对应手上有／对方有／第三方有的文件（0B.4 路径图；0E.1 r.10）。 <small style="opacity: 0.55">〔CL8 L45 "which are referred to in the other party’s pleadings, affidavits, witness statements, or expert reports"〕</small> |
-| SG04（2026-10-15，SoC II Negligence） | 排期问卷 F 栏（证人）／G·H 栏（专家）申报——证人名单即盘问地图，专家申报三项（姓名／领域／精确争点）＋SJE 评审 | 交叉 CO11 卡 0C 栏 F/G/H 与 0H.1 逐栏映射；本卡 0J.1／0K.2 给规则底座 |
+| SG03（2026-10-08 已上，SoC I Contract） | 争议事实分解 → 证据清单；SoC 中提及的文件已可被 r.10 索阅 | 起草时同步建文件对照表：每个 pleaded fact 对应手上有／对方有／第三方有的文件（0B.4 路径图；0E.1 r.10）。 <small style="opacity: 0.55">〔CL8 L45 "which are referred to in the other party’s pleadings, affidavits, witness statements, or expert reports"〕</small> |
+| SG04（2026-10-15，SoC II Negligence） | 排期问卷 F 栏（证人）／G·H 栏（专家）申报——证人名单决定盘问对象，专家申报三项（姓名／领域／精确争点）＋SJE 评审 | 交叉 CO11 卡 0C 栏 F/G/H 与 0H.1 逐栏映射；本卡 0J.1／0K.2 给规则依据 |
 | SG05（2026-10-22，DCC Contract） | 抗辩／反诉后争议范围重定 → 披露范围跟着 pleadings 走（0C.2） | DCC 落笔前重跑 Peruvian Guano 四问（0C.7），确认披露范围未随新诉答漂移 |
 | SG07（2026-11-05，Affidavit & Order） | 誓章与 WS 的分界：中间程序用誓章（O.38 r.2 特别路径），审讯主证据用 WS＋出庭 | 起草案情誓章时区分"中间申请证据"与"审讯证据"（0J.1；往届学生稿对比仅参考）。 <small style="opacity: 0.55">〔OLD-SET3L12 L54 "Affidavit: evidence tendered by someone + certified by a person that it was true"·往届仅参考〕</small> |
 

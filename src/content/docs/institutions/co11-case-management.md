@@ -1032,7 +1032,7 @@ stateDiagram-v2
 
 ### 0F.2 Setting down for trial（排期审讯）
 
-setting down（排期开审）是把案件从「准备中」正式登记为「等待开庭」的动作：向登记处交 Appendix D 申请表、O.34 r.3 法官用文件册和费用。它本身不是新的争点战场，而是排队领日子的必经手续；但若原告长期不办，被告可以代为排期，或以 want of prosecution 申请驳回——案件不发球，就会一直躺在名单之外。 <small style="opacity: 0.55">〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15 L190 "the defendant may set the action down for trial or may apply to the Court to dismiss the action for want of prosecution"〕</small>
+setting down（排期开审）是把案件从「准备中」正式登记为「等待开庭」的动作：向登记处交 Appendix D 申请表、O.34 r.3 法官用文件册和费用。它本身不产生新的争议事项，而是排队领取开庭日期的必经手续；但若原告长期不办，被告可以代为排期，或以 want of prosecution 申请驳回——不办理排期，案件就会一直留在名单之外，无法进入开庭。 <small style="opacity: 0.55">〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15 L190 "the defendant may set the action down for trial or may apply to the Court to dismiss the action for want of prosecution"〕</small>
 
 - **获准后申请排期。** 须 setting down 的一方按法院许可及期限向登记处交 PD 5.2 Appendix D（Application to Set a Case Down for Trial），提交法官用文件册并办理排期。 <small style="opacity: 0.55">〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."〕〔CL15 L190 "the defendant may set the action down for trial or may apply to the Court to dismiss the action for want of prosecution"；CL15 L194 "but this would normally need to be a lapse of several years"〕</small>
 

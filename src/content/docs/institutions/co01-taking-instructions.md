@@ -291,14 +291,14 @@ flowchart TD
 
 ### 0B.2 接案时真正要形成的四份工作材料
 
-本届讲义要求养成人物表、时间轴、客户案情摘要及起草骨架的习惯，即使个别Activity Plan没有逐一要求，也用于完成课堂任务。它们承担不同功能：人物表排清身份及关系；时间轴找法律事件先后；摘要区分己方主张与对方版本；骨架检验所需法律要件是否已有事实。 <small style="opacity: 0.55">〔LG1V L191 "Throughout the course, students need to actively use these skills"〕</small>
+本届讲义要求养成人物表、时间轴、客户案情摘要及起草提纲的习惯，即使个别Activity Plan没有逐一要求，也用于完成课堂任务。它们承担不同功能：人物表排清身份及关系；时间轴找法律事件先后；摘要区分己方主张与对方版本；骨架检验所需法律要件是否已有事实。 <small style="opacity: 0.55">〔LG1V L191 "Throughout the course, students need to actively use these skills"〕</small>
 
 | 材料 | 应留下的具体内容 | 它会改变什么决定 |
 | --- | --- | --- |
 | 人物表 | 当事人法定身份、代理人、签约人、雇主/雇员、目击者、保管文件者；未知关系不自行补 | 是否选对原被告，向谁取指示，谁能证明相应事实 |
 | 时间轴 | 事件日期、文件日期、客户得知日期分别记录；每项旁边写材料来源与争议状态 | 合同何时成立、哪一步构成违约、损失是否在违约后、是否有紧急程序问题 |
 | 案情摘要 | 客户想达到的结果、争议事件、对方主要回应、已有与缺少的证明 | 是需要索赔、阻止行为、履行、协商还是进一步调查 |
-| 起草骨架 | 原告/被告、各诉因、支持每个要件的事实、因果链、损失及请求 | 材料能否进入LBA或诉状；哪些空白必须先补 |
+| 起草提纲 | 原告/被告、各诉因、支持每个要件的事实、因果链、损失及请求 | 材料能否进入LBA或诉状；哪些空白必须先补 |
 
 以上为本卡对讲义工具的操作化，不是另加必须提交四份文件的作业要求。提交物仍按本次SG的原始Activity Plan。 <small style="opacity: 0.55">〔LG1V L193 "Students will learn how to prepare a List of Persons"〕</small>
 
@@ -327,7 +327,7 @@ flowchart TD
 
 **程序联动关系（2026-10-10，LG2 面谈 ↔ 下游诉讼文书，原 Supplement §5 四项）**。以下为跨程序的学习分析；先沿 0A.8／§二／§五 查清各工具的边界，再处理相互影响：
 
-- **面谈 → 诉状（LG2 × LG4-05）**：客户故事中的细节不全部成为 material facts；诉状缺要件应回到面谈补问——五层分析 Level 4 的写入位置是 SoC（SG03 即此转换的实战场，0C.1），不从模板倒填事实。 <small style="opacity: 0.55">〔LG5V L138 "help you plan a logical and effective draft Statement"〕</small>
+- **面谈 → 诉状（LG2 × LG4-05）**：客户故事中的细节不全部成为 material facts；诉状缺要件应回到面谈补问——五层分析 Level 4 的写入位置是 SoC（SG03 即这一转换的实际应用，见 0C.1），不从模板倒填事实。 <small style="opacity: 0.55">〔LG5V L138 "help you plan a logical and effective draft Statement"〕</small>
 - **LBA → 保全（LG13）**：发信可能提醒对方采取行动（转移资产），诉前通信与临时保障互相牵动——「担心转移资产」是讲义明文的不宜发信情形；保全本体在 CO13 临时救济卡。 <small style="opacity: 0.55">〔LG1V L415 "Fear that a potential defendant may dissipate assets ahead of action"〕</small>
 - **事实调查 → 费用**：信息越零散，重复面谈和起草返工越多；用问题清单说明需要做的工作——Principal 4.01 要求解释工作量与所需时间，使费用与指示有清晰基础。 <small style="opacity: 0.55">〔LG2V L483 "competence) of how much work and how much time may be"〕</small>
 - **客户决定 → 后续陈述**：没有确定的事实和授权，不能在信件或法庭替客户作承诺——「choice is yours」的决定分界。 <small style="opacity: 0.55">〔LG2V L417 "Ultimately choice is yours, you have heard my"〕</small>
@@ -337,7 +337,7 @@ flowchart TD
 - **客户诉前止损诉求：节约成本、快速拿钱** $\longrightarrow$ 逆推在 LBA 中把发票明细和司机过失证据固定死，迫使保险公司理赔员在诉前主动提出和解方案。 <small style="opacity: 0.55">〔LG1V L439 "Save costs – the other side might not dispute liability"〕</small>
 - **客户时效安全诉求：调查未完但时效临近** $\longrightarrow$ 逆推使用**保护性令状（Protective Writ）**先行锁定诉权，争取 12 个月调查缓冲期。⚠️ 但导修大纲把「gathering evidence」列为申请延展的 **bad reason**，且延展每次不超过 12 个月、须在届满前申请——保护性令状不能当作无限期拖延的工具。 <small style="opacity: 0.55">〔INTRO3 L114 "Validity of a writ: 12 months from the date of issue: O.6 r.8(1)"〕〔INTRO3 L132 "Bad reasons: (i) negotiations were going on; (ii) legal aid application is pending; (iii) gathering evidence"〕〔INTRO3 L134 "the writ can only be extended for no more than 12 months starting from the date of expiry"〕</small>
 
-**目标倒推检查表（2026-10-10 实质化展开；并入原 Supplement [6 本届 LG1 核心补录](#6-本届-lg1-核心补录pg-flap-五阶段--查册手段--本案法律争点) 三目标并补第四条）**。从客户目标倒推工具；工具名称不是结论——用 0A.8／§二 逐项检查准入、证据与后果，避免先选招式再拼事实：
+**目标倒推检查表（2026-10-10 实质化展开；并入原 Supplement [6 本届 LG1 核心补录](#6-本届-lg1-核心补录pg-flap-五阶段--查册手段--本案法律争点) 三目标并补第四条）**。从客户目标倒推工具；工具名称不是结论——用 0A.8／§二 逐项检查准入、证据与后果，避免先选定程序工具再拼凑事实：
 
 | 客户目标 | 从失败结果往回查 | 最易断的环与对策 | 引注 |
 | --- | --- | --- | --- |
@@ -1482,7 +1482,7 @@ LG1A反复强调sample用于尝试之后的自我比较，skills guide是可迁�
 - **LBA 起草双版本分流**：
  - **致车主/雇主版本（版本 A）**：核心主打替代责任，必须列明司机姓名、车牌号、受雇事实，并要求转交其第三者责任保险人（Motor Insurers）；
  - **致司机版本（版本 B）**：核心主打个人直接过失驾驶责任，叙明违章超速、未留有效刹车距离等事实。
-- **附录 B & C 扣分雷区**：
+- **附录 B & C 的易扣分之处**：
  1. 遗漏事实基础（仅写法律结论未写事故发生时间、地点及具体经过）；
  2. 期限不合理或模糊（写“尽快”、“立即”而非明确的日历日期或不少于 14 clear days）；
  3. 遗漏诉讼警告与法定利息（Cap. 4 s.48 / Cap. 336 s.49）与讼费追索后果。

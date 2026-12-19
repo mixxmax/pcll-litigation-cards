@@ -27,7 +27,7 @@ status: "考试安排改指向总览；补黄色块路由与 Knowledge Review"
 | 境外人或公司有香港合同连接 | Service out CO03 | 先列 O.11 gateway、serious issue to be tried 和香港 clearly appropriate；查对方所在地 | 需要时 ex parte leave、支持誓章、拟令、当地路径 | 一张电邮并不当然满足域外送达 |
 | 有效送达后无认收或无抗辩 | O.13／O.19 default judgment CO06-09 CO03 | 查案卷、送达、AOS 意向及届满；再分定额、未定额或须申请的请求 | O.19 r.8A 先送至少 2 clear days 意向通知；备入判文件 | 声明拟抗辩后不能继续当作 no AOS |
 | 只有裸否认，账目及交付纪录完整 | O.14 summary judgment CO06-09 CO04-05-10 | 有已送 SoC 和拟抗辩通知才开始，证明 prima facie case；核有无 triable issue | Summons＋verifying affidavit，return day 前 ≥10 clear days | 不用誓章修补欠缺 material facts 的 SoC <small style="opacity: 0.55">〔RHC14 L33 "not less than 10 clear days before the return day"〕</small> |
-| 已有书面明确承认，或对方愿分期 | O.27 judgment on admissions／O.13A CO06-09 | 定是不是可据之取判的明确承认；只求金钱用 O.13A 另核表式 | O.27 用 summons；O.13A 核 Form 16／16C 及回应时限 | 不把含条件的交涉、no intention to defend 或 O.27 r.4 真实性当全面承认 <small style="opacity: 0.55">〔RHC27 L25 "without waiting for the determination of any other question"〕</small> |
+| 已有书面明确承认，或对方愿分期 | O.27 judgment on admissions／O.13A CO06-09 | 定是不是可据以取得判决的明确承认；只求金钱用 O.13A 另核表式 | O.27 用 summons；O.13A 核 Form 16／16C 及回应时限 | 不把含条件的交涉、no intention to defend 或 O.27 r.4 真实性当全面承认 <small style="opacity: 0.55">〔RHC27 L25 "without waiting for the determination of any other question"〕</small> |
 | 责任已承认但金额尚未评定，客户有现金需求 | O.29 interim payment CO06-09 | 核 rr.11–12 入口和相称数额；PI 查被告类别 | 支持誓章列金额及扣减，通知 ≥10 clear days | 不把现金困难当独立权源；不让正审法官提早得悉未许披露的预付款 |
 | 正在持续侵害，需限期停止或恢复 | Interlocutory injunction CO13 | 依 American Cyanamid 核 serious issue、adequacy of damages、balance；若强制作为或实际上终结争议，提升 merits 审查 | 备 precise relief、undertaking、draft order；通知按紧迫性 | 不以命令用否定语态判断它实质是禁止还是强制 → 文书层：临时禁令命令与支持誓章（待建，由文书卡负责人处理） |
 | 假电邮汇款，收款公司与主被告有关 | Mareva／proprietary／Chabra CO13 CO16 | 分别证 loss、可追踪资产、good arguable case、real risk of dissipation；若无对公司的诉因另查 Chabra 资产执行连接 | 调查账目、收款、控制；说明通知、财力和 return date | 不能因公司与主被告有关或银行收取资金就冻结其所有资产 → 文书层：Mareva 支持誓章与命令（见 D06） |
@@ -78,15 +78,15 @@ status: "考试安排改指向总览；补黄色块路由与 Knowledge Review"
 | 组合题眼 | 历史题位或本届练习 | 答题顺序 | 对应卡号 |
 | --- | --- | --- | --- |
 | 送达瑕疵、DJ 撤销、重送及 SJ | 2022 Aug；2023 Jan Q5；2025 Jan Q4／2025 Aug Q1：同类节点分布于不同卷次 | (1) 身份、送达、实际知悉；(2) AOS／Defence 和实际入判日；(3) irregular 或 regular；(4) 独立 stay；(5) 适当补送；(6) 有拟抗辩且 SoC 合规才审 O.14 | CO03 CO06-09 CO04-05-10 |
-| 电邮欺诈、Mareva、Chabra、披露与执行 | 2025 Aug Q3、SG08；后段为跨题迁移，不称同卷全出现 | (1) 欺诈／知情收款及 tracing；(2) 主被告 good arguable case 和耗散；(3) 第三方诉因或 Chabra 执行连接；(4) 必要披露；(5) 取判与 vesting／银行执行须各查独立依据 | CO13 CO08 CO16 CO18 CO06-09 |
+| 电邮欺诈、Mareva、Chabra、披露与执行 | 2025 Aug Q3、SG08；后段为跨题迁移，不称同卷全出现 | (1) 欺诈／知情收款及 tracing；(2) 主被告 good arguable case 和耗散；(3) 第三方诉因或 Chabra 执行连接；(4) 必要披露；(5) 取得判决与 vesting／银行执行须各查独立依据 | CO13 CO08 CO16 CO18 CO06-09 |
 | O.22 付款、费用与利息 | 2023 Jan Q2；2024 Jan Q5(c)；2025 Jan；SG09 Q5 | (1) 身份、范围、实际付款及送达；(2) 早／迟接纳、leave；(3) 同口径比较；(4) r.23 或 r.24 及 unjust；(5) 逐期间列 costs／interest 并区分 judgment rate 与资本额 | CO14 CO17 |
 | Unless order、relief 与案管 | 2023 Jul、2025 Jan：案管题群；结合 CO11 的违令场景 | (1) 核 order 的文字、送达和期限；(2) 未违先求 EOT，已违明确自动后果；(3) 14 日内传票和誓章；(4) 按 O.2 r.5 证实理由、补救、审期、偏害；(5) draft order 与费用 | CO11 CO07 CO16 |
 | 域外第三方、管辖与并行时钟 | 2023 Jan Q1 的跨境合同；SG06 Q1 澳门第三方 | (1) 主案送达与应答；(2) 实体 contribution／indemnity；(3) O.16 issue leave；(4) O.11 域外 leave；(5) 第三方 AOS、directions；(6) 管辖异议时钟按 Defence 算 | CO03 CO04-05-10 |
 | 诉答修改、披露与专家 | 2024 Jan Q5(a)–(b)；2025 Jan Q2；2025 Aug Q2 | (1) 先看现 pleadings；(2) 需要否认、新事实还是 amendment；(3) 再按争点分列清单和特权；(4) 缩小 specific discovery；(5) 专家资格、领域、具体问题与法院 leave | CO04-05-10 CO08 CO11 |
-| 人身伤害、代表、时效与临付 | 2022 Aug Q5；2023 Jul Q1；2024 Jan Q5；2024 Jul Q5 | (1) 识别谁有 standing 及是否 next friend；(2) 分 accrual、knowledge、disability；(3) 诉前程序与 protective writ；(4) 临付若问到先查 PI 被告类别；(5) 和解查法庭批准 | CO01 CO06-09 CO14 |
+| 人身伤害、代表、时效与中期付款 | 2022 Aug Q5；2023 Jul Q1；2024 Jan Q5；2024 Jul Q5 | (1) 识别谁有 standing 及是否 next friend；(2) 分 accrual、knowledge、disability；(3) 诉前程序与 protective writ；(4) 中期付款若问到先查 PI 被告类别；(5) 和解查法庭批准 | CO01 CO06-09 CO14 |
 | 侵权诉答与执行誓章（Drafting） | 2026 Jan Q1–Q2 官方讲评 | (1) 店铺火灾分写餐厅雇主自己的疏忽、对厨师的 vicarious liability 及厨师本人的行为。灾后承建商的发票支持修复费用。<small style="opacity: 0.55">往届对照 · 〔OLD-DR26 L130–L164 "P: owner of Shop and Ground Floor Premises"·往届仅参考〕</small>；按 duty、breach、causation、loss 写 SoC；(2) 判后分别就银行债与财产权益起草 garnishee、charging order 的支持 affirmation；按原题保留指定抬头、证物编号与未得材料。 | CO04-05-10 CO16 CO18 → 文书层：D10 疏忽 SoC → 文书层：执行支持誓章（见 D08、D09） |
 | 判后选资产工具、排优先及 stay | 2022 Aug Q3；2024 Jan Q4(d)；SG09 Q6 | (1) 判断执行对象和真实余额；(2) 查财产净值与权属；(3) 债用 garnishee、实物用 fi fa、权益用 charging order；(4) 查 sale 与 insolvency；(5) 是否有真实 stay | CO18 CO19 |
-| 多争点取判、独立费用、上诉 | 2024 Jan／2025 Aug 的费用题群；SG09 Q5 | (1) 列法院判赢的具体项；(2) 分 real winner 与 issue-based costs；(3) 用行为及费用增加证明偏离理由；(4) 比付款；(5) 如挑战法院裁量，说明实际原则错误及 leave | CO17 CO14 CO19 |
+| 多争点分别取得判决、独立费用、上诉 | 2024 Jan／2025 Aug 的费用题群；SG09 Q5 | (1) 列法院判赢的具体项；(2) 分 real winner 与 issue-based costs；(3) 用行为及费用增加证明偏离理由；(4) 比付款；(5) 如挑战法院裁量，说明实际原则错误及 leave | CO17 CO14 CO19 |
 
 | 定位原评分 | 年份对应原材料 |
 | --- | --- |

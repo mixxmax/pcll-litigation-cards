@@ -30,18 +30,18 @@ status: "考试安排已登记为唯一出处；canvas 自本日起废弃"
 | 主干 5 案管与正审 | CO11 | close of pleadings 后；有方向须遵守 | 排期问卷、案件管理传票与会议、审前覆核及审讯文件册；管理延期与制裁 | 已同意时表或 directions、PTR 文件册、审讯档案 |
 | 主干 6 执行 | CO18 | 判决可执行且未获履行 | 按债务人与资产类型选择调查、扣押、押记或出售 | 判决余额表、writ、garnishee 或 charging order |
 | 主干 7 上诉 | CO19 | 有可指明的可上诉错误；判决后与执行并行 | 核决定者、leave、期限、grounds 和 stay | Leave summons、notice of appeal、bundle 和独立 stay 请求 |
-| 插入 1 审讯前取判或预付 | CO06-09 | 被告违约、无实质抗辩、已有承认或急需预付 | O.13／19 default judgment、O.14、O.13A、O.27 及 O.29 interim payment | 入判请求、核实誓章、临付命令或撤销申请 |
+| 插入 1 审讯前取得判决或中期付款 | CO06-09 | 被告违约、无实质抗辩、已有承认或急需预付 | O.13／19 default judgment、O.14、O.13A、O.27 及 O.29 interim payment | 入判请求、核实誓章、中期付款命令或撤销申请 |
 | 插入 2 紧急保全 | CO13 | 资产耗散、正在发生侵害、证据可能被毁 | Injunction、Mareva、proprietary injunction、search order、fortification | 支持誓章、skeleton、draft order、undertakings、return date |
 | 插入 2 费用保障 | CO07 | 胜诉后有实际讼费回收风险 | O.23／Cap.622 s.905 security for costs | Summons、财力证据、担保形式与分期建议 |
 | 插入 3 和解及退出 | CO14 | 可比较的让步或需终止部分争议 | O.22、Calderbank、O.21、consent／Tomlin order | Offer／payment notice、接纳通知、附表或撤诉通知 |
-| 底座 1 传票及命令 | CO07 | 当事人请求方向、救济或同意令 | 核权限、notice、起草、存档、盖印与送达 | Summons、draft order、sealed order |
-| 底座 2 誓章及证物 | CO16 | 须以书面宣誓材料举证 | 核 deponent、sources and grounds、jurat、exhibits | 可提交的 affidavit／affirmation 与证物册 |
-| 底座 3 讼费 | CO17 | 中间裁定、终局费用或议定失败 | 成本归属、basis、summary assessment、taxation 和非当事人费用 | Costs order、statement of costs、bill、allocatur |
+| 横向 1 传票及命令 | CO07 | 当事人请求方向、救济或同意令 | 核权限、notice、起草、存档、盖印与送达 | Summons、draft order、sealed order |
+| 横向 2 誓章及证物 | CO16 | 须以书面宣誓材料举证 | 核 deponent、sources and grounds、jurat、exhibits | 可提交的 affidavit／affirmation 与证物册 |
+| 横向 3 讼费 | CO17 | 中间裁定、终局费用或议定失败 | 成本归属、basis、summary assessment、taxation 和非当事人费用 | Costs order、statement of costs、bill、allocatur |
 
 ## 1A. 全科程序选择总表（按诉讼时间线）
 
 > 本表由 `_workspace/master-table/build_master_table.py` 生成，**勿手改**；卡片变动后重跑脚本重建。
-> 用法：按诉讼时间线找到"你要做什么／面对什么"，该行列出可选路径，点去向链接进卡片对应节读机制。单元格只做指针与一句话定位，机制细节永远在卡里。⑤中间申请底座、⑧紧急救济、⑨和解与退出、⑩讼费为横向层，可与任一主线阶段并行发生。
+> 用法：按诉讼时间线找到"你要做什么／面对什么"，该行列出可选路径，点去向链接进卡片对应节读机制。单元格只做指针与一句话定位，机制细节永远在卡里。⑤中间申请、⑧紧急救济、⑨和解与退出、⑩讼费为横向层，可与任一主线阶段并行发生。
 
 | 阶段 | 你要做什么／面对什么 | 可选路径与去向 |
 | --- | --- | --- |
@@ -72,7 +72,7 @@ status: "考试安排已登记为唯一出处；canvas 自本日起废弃"
 | | 原告认为对方抗辩不可信 | O.14 简易判决：誓章＋10 个净日通知；被告证明有可审争点（triable issue）即可抗辩，或获附条件许可 → CO06 0F |
 | | 被告被缺席判决想翻身 | 判决违规（irregular）→ 必须撤销；判决合规（regular）→ 裁量：须有真实胜诉前景并解释迟延 → CO06 0E |
 | | 原告等不到审讯就要钱 | O.29 中期付款：三种准入门＋合理比例上限；可与 O.14 组合 → CO06 0G |
-| ⑤ 中间申请底座 | 审讯前要申请任何命令 | 传票六要素＋誓章支持＋提前 2 个净日送达 → CO07 0C |
+| ⑤ 中间申请 | 审讯前要申请任何命令 | 传票六要素＋誓章支持＋提前 2 个净日送达 → CO07 0C |
 | | 申请需要什么书面证据 | 誓章／确认书：选宣誓人、按要件列标题、传闻写法、证物 → CO16 §1<br>单方申请另有全面坦白披露义务 → CO16 §6 |
 | | 双方对程序安排达成一致 | 同意令（consent order）／Tomlin order（附表保留执行）／同意传票 → CO07 0D |
 | | 被告担心赢了拿不到讼费 | 讼费担保（security for costs）：先证法定事由，再看是否公正及金额 → CO07 0F |
@@ -90,16 +90,16 @@ status: "考试安排已登记为唯一出处；canvas 自本日起废弃"
 | | 收到除非令（unless order） | 违反除非令即制裁自动生效；14 日内申请宽免（relief from sanctions） → CO11 0E |
 | | 临近审讯 | 审前覆核（PTR）→ 申请排期 → 编入审讯名单 → 备审讯文件册 → 当日 → O.37 评定 → CO11 0F |
 | | 要不要调解 | PD 31 程序；无理拒绝调解有讼费后果 → CO11 0B |
-| ⑧ 紧急救济（横向） | 需要立即制止侵害或保全现状 | 临时禁制令：American Cyanamid 次序审查（争点→赔偿→不公风险） → CO13 0B |
+| ⑧ 紧急救济 | 需要立即制止侵害或保全现状 | 临时禁制令：American Cyanamid 次序审查（争点→赔偿→不公风险） → CO13 0B |
 | | 怕对方转移或耗散资产 | Mareva 资产冻结令：准入证据、披露盘问辅助、全球冻结 → CO13 0E |
 | | 被侵吞的财产本身可识别 | 所有权禁制令：保全可识别财产及其收益 → CO13 0F |
 | | 怕对方毁灭证据 | 搜索令：高证据门槛＋PD 11.2 执行纪律 → CO13 0G |
 | | 单方紧急申请（ex parte） | 单方申请须充分而坦白披露；承诺（undertakings）清单；复讯日再审查 → CO13 0D |
-| ⑨ 和解与退出（横向） | 要和对方谈和解 | 公开谈／保密谈（without prejudice）／保密但保留讼费立场（Calderbank）三层保护 → CO14 §1 |
+| ⑨ 和解与退出 | 要和对方谈和解 | 公开谈／保密谈（without prejudice）／保密但保留讼费立场（Calderbank）三层保护 → CO14 §1 |
 | | 想用讼费风险压对方接受 | O.22 正式要约：原告提制裁性要约（sanctioned offer），被告付款入庭 → CO14 §4<br>28 日时钟内接受；判后比较决定讼费利息惩罚 → CO14 §5 |
 | | 谈成了怎么固定 | 同意令／Tomlin order／同意传票／撤诉的选择 → CO14 §2 |
 | | 原告不想打了 | O.21 撤回与终止：要不要许可、讼费谁付、能否再诉 → CO14 §3 |
-| ⑩ 讼费（横向） | 案件结束或中间命令后谁付讼费 | 讼费随事件只是起点；按真正赢家／逐争点／当事人行为可调整 → CO17 §1 |
+| ⑩ 讼费 | 案件结束或中间命令后谁付讼费 | 讼费随事件只是起点；按真正赢家／逐争点／当事人行为可调整 → CO17 §1 |
 | | 要算出具体金额 | 评税基础决定能追几成；简易评估／正式评税／O.62A 评税要约 → CO17 §4 |
 | | 想让幕后的人或对方律师付 | 非当事人讼费（s.52A）／浪费讼费令（O.62 r.8） → CO17 §5 |
 | ⑪ 执行 | 判决生效对方不付 | 先核数催付；不知财产则申请问询债务人（O.48／O.49B，公司可问其高管） → CO18 §2 |
@@ -150,10 +150,10 @@ flowchart TD
 
  S12 --- Q12A["上诉四问<br/>路线：谁的决定→哪级→要不要许可〔CO19 §1〕·期限〔§2〕<br/>理由：许可门槛，事实认定难推翻〔§3〕<br/>新证据三条件·新论点限制〔§4〕<br/>上诉期间执行 → 独立申请暂缓〔§5〕"]
 
- S2 -.紧急保全.-> Q8["⑧ 紧急救济（横向）<br/>制止侵害 → 临时禁制令〔CO13 0B〕<br/>怕转移资产 → Mareva 冻结令〔0E〕<br/>财产可追溯 → 所有权禁制令〔0F〕<br/>怕毁证 → 搜索令〔0G〕<br/>单方申请 → 充分坦白披露〔0D〕"]
- S3 -.任何中间申请.-> Q5["⑤ 中间申请底座（横向）<br/>传票六要件＋提前 2 个净日送达〔CO07 0C〕<br/>誓章证据·单方申请坦白披露〔CO16〕<br/>同意令／Tomlin order〔CO07 0D〕<br/>怕拿不到讼费 → 讼费担保〔CO07 0F〕"]
- S7 -.可随时和解.-> Q9["⑨ 和解与退出（横向）<br/>谈判保护：公开／保密／保密但保讼费立场〔CO14 §1〕<br/>施压：O.22 要约或付款入庭＋28 日时钟〔§4/§5〕<br/>固定：同意令／Tomlin order／撤诉〔§2〕<br/>不想打了 → O.21 撤回〔§3〕"]
- S7 -.费用贯穿全程.-> Q10["⑩ 讼费（横向）<br/>归属：随事件是起点，按真正赢家／行为调整〔CO17 §1〕<br/>金额：简易评估／正式评税／O.62A 要约〔§4〕<br/>追幕后：非当事人讼费·浪费讼费令〔§5〕"]
+ S2 -.紧急保全.-> Q8["⑧ 紧急救济<br/>制止侵害 → 临时禁制令〔CO13 0B〕<br/>怕转移资产 → Mareva 冻结令〔0E〕<br/>财产可追溯 → 所有权禁制令〔0F〕<br/>怕毁证 → 搜索令〔0G〕<br/>单方申请 → 充分坦白披露〔0D〕"]
+ S3 -.任何中间申请.-> Q5["⑤ 中间申请<br/>传票六要件＋提前 2 个净日送达〔CO07 0C〕<br/>誓章证据·单方申请坦白披露〔CO16〕<br/>同意令／Tomlin order〔CO07 0D〕<br/>怕拿不到讼费 → 讼费担保〔CO07 0F〕"]
+ S7 -.可随时和解.-> Q9["⑨ 和解与退出<br/>谈判保护：公开／保密／保密但保讼费立场〔CO14 §1〕<br/>施压：O.22 要约或付款入庭＋28 日时钟〔§4/§5〕<br/>固定：同意令／Tomlin order／撤诉〔§2〕<br/>不想打了 → O.21 撤回〔§3〕"]
+ S7 -.费用贯穿全程.-> Q10["⑩ 讼费<br/>归属：随事件是起点，按真正赢家／行为调整〔CO17 §1〕<br/>金额：简易评估／正式评税／O.62A 要约〔§4〕<br/>追幕后：非当事人讼费·浪费讼费令〔§5〕"]
 ```
 
 ## 2. 全流程诉讼推进主线与程序图（Overall Procedural Progression & Flowcharts）
@@ -203,13 +203,13 @@ flowchart TD
 ```
 
 ## 3. 四组相关程序的参数对比
-### 3.1 不经审讯取得判决与剔除
+### 3.1 审讯前取得判决与剔除
 
 | 制度 | 适用前提 | 申请时点与通知要求 | 法定证明门槛 | 核心抗辩或失败后果 | 对应卡号 |
 | --- | --- | --- | --- | --- | --- |
 | O.13／19 Default Judgment | 被告未认收、不拟抗辩或未送 Defence；须按索赔类型选入判形式 | 核 AOS 或 Defence 期届满；O.19 r.8A 先送书面意向通知，至少 2 个净日 | 核有效送达、案卷状态及规则允许的救济 | 若送达或入判步骤失效，则可按 irregular DJ 申请撤销；损害未算定须评定 | CO03 CO06-09 |
 | O.14 Summary Judgment | 已送达 SoC；被告已给拟抗辩通知；非排除类别 | Return day 前至少 10 个净日送传票、verifying affidavit 及支持材料 | 原告先建立 prima facie case；被告须指出 triable issue 或其他应审讯理由 <small style="opacity: 0.55">〔RHC14 L33 "not less than 10 clear days before the return day"〕</small> | 若需评断重大事实或可信性，则不能作 mini-trial；按证据强弱无条件或附条件给 leave to defend | CO06-09 |
-| O.27 r.3 Judgment on Admissions | 对方在 pleadings 或其他材料中承认决定性事实 | 可在案件任何阶段申请；按 summons 的一般或个案通知方向 | 承认须足以支持拟判救济；法院可无需等待余下问题决定而给适当命令 <small style="opacity: 0.55">〔RHC27 L25 "without waiting for the determination of any other question"〕</small> | 若承认有条件或不明确，则不据此取判；纯金钱申索的表格承认及分期另走 O.13A | CO06-09 CO04-05-10 |
+| O.27 r.3 Judgment on Admissions | 对方在 pleadings 或其他材料中承认决定性事实 | 可在案件任何阶段申请；按 summons 的一般或个案通知方向 | 承认须足以支持拟判救济；法院可无需等待余下问题决定而给适当命令 <small style="opacity: 0.55">〔RHC27 L25 "without waiting for the determination of any other question"〕</small> | 若承认有条件或不明确，则不据此取得判决；纯金钱申索的表格承认及分期另走 O.13A | CO06-09 CO04-05-10 |
 | O.18 r.19／固有管辖 Striking Out | 诉状或程序本身存在规则所列缺陷或 abuse of process | 可申请或由法院主动处理；先核 PD 19.1；用 r.19(1)(a) 时不得引外部证据 | 无合理诉因或抗辩、scandalous／frivolous／vexatious、妨碍公平审讯，或 abuse；须属 plain and obvious <small style="opacity: 0.55">〔RHC18 L238 "at any stage of the proceedings order to be struck out"〕</small> | 若缺陷可有效修订，则先评估 amendment；不能替代对事实争议的正常审讯 | CO04-05-10 |
 
 ### 3.2 金钱、资产及费用保障

@@ -478,7 +478,7 @@ Even on the indemnity basis unreasonable expenditure or an excessive amount rema
 
 - **取代旧总额评估**（O.62 r.9A）：中间申请决定后，命败方付一个金额代替评税；r.9C 除外（有实质理由不能简易处理、受援人或无行为能力人等）。须于命令后 14 日内支付（r.9B）。法院现在更愿意在中间申请结束时作讼费命令，以阻吓无理的中间申请。〔📄CL17 p.20〕
 - 旧卡标题另列 PD 5.2（未在本届材料核读，见 open）。**由同一法官或聆案官进行**；可暂定金额（provisional summary assessment）、书面处理或续讯。〔📄PPT17B Slide 18〕〔CAP-C17 L2998-L3013 "It just should went by way of summary assessment. Now the final thing before we leave"〕
-- **讼费陈述书**（PD 14.3 Appendix A）：列工时、费率、大律师费及必要开支，由当事人或律师签署，律师证明不超过客户对本所的实际责任；通常随骨架陈词交存及送达。法院用粗略方式核相称性，不作小型评税；冗长或无理迟交会影响讼费命令，但不会自动失权。〔CAP-C17 L2884-L2931 "Okay. When there's a summary assessment of costs, a party, which is to seek a summary"〕〔CAP-C17 L2932-L2944 "Okay. So that's disposal on papers. And also they say prolix."〕〔CAP-C17 L2947-L2980 "14 although the court may allow the full amount claimed by the receiving party,"〕〔CAP-C17 L754-L796 "What will typically happen is behind the scenes, each side will provide or prepare"〕
+- **讼费陈述书**（PD 14.3 Appendix A）：列工时、费率、大律师费及必要开支，由当事人或律师签署，律师证明不超过客户对本所的实际责任；通常随纲要陈词（skeleton argument）交存及送达。法院用粗略方式核相称性，不作小型评税；冗长或无理迟交会影响讼费命令，但不会自动失权。〔CAP-C17 L2884-L2931 "Okay. When there's a summary assessment of costs, a party, which is to seek a summary"〕〔CAP-C17 L2932-L2944 "Okay. So that's disposal on papers. And also they say prolix."〕〔CAP-C17 L2947-L2980 "14 although the court may allow the full amount claimed by the receiving party,"〕〔CAP-C17 L754-L796 "What will typically happen is behind the scenes, each side will provide or prepare"〕
 - **败方可要求评税，但有风险**：评税属不必要或评得金额不成比例地低，可受讼费惩罚——该简易评估却走评税的长路。〔📄CL17 p.21〕〔CAP-C17 L2971 "taxation disproportionate to the amount allowed on taxation may be penalized on costs"〕
 - **只涉讼费程序**（PD 14.3）：当事人有责任讨论被反对的项目以求和解，可用同意令或同意传票；不出席或失责，评税官可命当事人或执业者个人承担讼费——要出席争辩。〔📄CL17 p.19〕〔CAP-C17 L2853-L2860 "the taxing master may make the party and or the practitioner responsible for such failure personally liable for costs"〕〔CAP-C17 L2860 "So in costs only hearings, remember to show up and fight."〕
 - **往届讲评：简易评估只覆盖该次中间申请。** 往届 2024-07 讲评：撤销缺席判决后，summary assessment 只覆盖该次中间聆讯；字幕把付款说成 payment within 14 days。准备抗辩书的讼费要等整案结束才评税，不能和这次申请的讼费一起立刻追讨。字幕里的 some reassessment 按上下文指 summary assessment，不另立程序。〔RV2407 L916 "summary assessment only covers the interlocutory hearing"·往届仅参考〕〔RV2407 L904 "payment within 14 days"·往届仅参考〕
@@ -544,7 +544,7 @@ Apply to the deciding judge by [判决所列异议末日] with the relevant offe
 
 **往届考法**
 - 2023-01 Q2：专家质疑须说明专业能力和方法缺陷，胜诉后另求即时评定。 <small style="opacity: 0.55">〔PPC L29 "2023-01 Q2"·往届仅参考〕</small>
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
+- 2024-07 Q3：地址不明、取得判决、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
 
 **连带考点**：B4 推定送达日与反证（2024-07 Q3）；B8 期限计算（期限计算）；D1 未认收与不拟抗辩（2024-07 Q3）；D3 撤销缺席判决（2024-07 Q3）；F8 专家与第二意见（2023-01 Q2）；I2 正式要约与付款（2023-01 Q2）；I4 被告付款与判决（判决附 costs order nisi，要求变更讼费命令）；J2 中间费用词义（判决附 costs order nisi，要求变更讼费命令）；J3 讼费基础及即时评定（indemnity、即时评定、取回中间申请讼费、中间申请胜诉后尽快拿到讼费）；J4 正式评税与复核（子题内引用）；Master「算日方法」
 <!-- END:answer-block J7 -->

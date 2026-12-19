@@ -59,7 +59,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | CO03 管辖权异议 | 拟争 jurisdiction、域外送达或 forum | O.12 r.8：Defence 时限内申请 <small style="opacity: 0.55">〔R12 L76 "Dispute as to jurisdiction (O. 12, r. 8)"〕</small> | 先提交拟抗辩通知；按 O.18 r.2 的较迟锚计算，再发 summons；及时申请的程序后果另查 | 逾期而未适当异议可被视为 submission | 对方主张已服从；被告及时求适当方向／许可 CO03 |
 | CO04-05-10 SoC | 一般背书 writ，被告给拟抗辩通知 | O.18 r.1：14 日内送 SoC <small style="opacity: 0.55">〔R18 L15 "Service of statement of claim (O. 18, r. 1)"〕</small> | 从拟抗辩通知后起；若 SoC 已随令状送无须再送 | 拖延会推迟 Defence，也影响 O.14 的准入 | 被告查是否已有效送 SoC；原告及时补送，必要时求延期 CO06-09 |
 | CO04-05-10 Defence／反申索 | AOS 期限届满或 SoC 送达 | O.18 r.2：较迟日起 28 日 <small style="opacity: 0.55">〔R18 L18 "Service of defence (O. 18, r. 2)"〕</small> | 用 AOS 法定届满日，不用实际提前 AOS；计普通日，核暑期／方向 | 未送 Defence 可被 O.19 入判 | 及时交及求延；原告先送 r.8A 通知 CO06-09 <small style="opacity: 0.55">〔RHC18 L20 "whichever is the later"〕</small> |
-| CO04-05-10 Reply／Defence to Counterclaim | 相应 Defence／Counterclaim 有效送达 | O.18 r.3：28 日 <small style="opacity: 0.55">〔R18 L27 "Service of reply and defence to counter claim (O. 18, r. 3)"〕</small> | 取实际送达事件；Reply 只在确需积极回应时交；要抗辩反申索须正式送 | 有反申索未应答可导致该项 default | 对方可依法取判；单纯不接受 Defence 用 implied joinder CO04-05-10 |
+| CO04-05-10 Reply／Defence to Counterclaim | 相应 Defence／Counterclaim 有效送达 | O.18 r.3：28 日 <small style="opacity: 0.55">〔R18 L27 "Service of reply and defence to counter claim (O. 18, r. 3)"〕</small> | 取实际送达事件；Reply 只在确需积极回应时交；要抗辩反申索须正式送 | 有反申索未应答可导致该项 default | 对方可依法取得判决；单纯不接受 Defence 用 implied joinder CO04-05-10 |
 | CO04-05-10 Third Party Notice | 被告主张 contribution、indemnity 或相关争点 | O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave <small style="opacity: 0.55">〔R16 L15 "Third party notice (O. 16, r. 1)"〕</small> | 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11 | 未先获应有 leave 或错误送达会被挑战 | 及时求许可、送达或 directions；不能以 TPN 暂停主案期限 CO03 |
 | CO04-05-10 Amendment | 诉答须改、或收到他方无许可修订稿 | O.20 rr.3–4：关闭前通常一次无须 leave；应答／申请不许通常 14 日 <small style="opacity: 0.55">〔R20 L41 "Amendment of pleadings without leave (O. 20, r. 3)"〕</small> | 从 amended pleading 送达起核期限，并查尚未届满的原窗口；关闭后一般申请 leave | 若改案且时效已过，须另过 r.5 或当事人规则 | 对方申请 disallow；修改方说明同一事实基础及费用补偿 CO04-05-10 |
 | CO04-05-10 Close of pleadings | Reply 或 Defence to Counterclaim 送达；或均无回应 | O.18 r.20：适用 Reply 或仅反申索抗辩后 14 日；均无则 Defence 后 28 日 <small style="opacity: 0.55">〔R18 L253 "Close of pleadings (O. 18, r. 20)"〕</small> | 核哪份实际送达；剩余 particulars 请求一般不推迟 close | 算错自动披露和 TQ 的起点 | 用送达记录复算；对方可要求合规时表 CO08 CO11 |
@@ -69,7 +69,7 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 | 阶段与卡号 | 触发事件 (Trigger) | 法定期限与规则号 (Deadline & Rule) | 日期起算与算法细节 | 一旦逾期或踏空的直接后果 | 对方立即可作的动作与我方补救入口 |
 | --- | --- | --- | --- | --- | --- |
 | CO06-09 O.13／19 default | 不认收、不拟抗辩或 Defence 期满仍未送 | O.13 rr.6A、7；O.19 r.8A 至少 2 clear days <small style="opacity: 0.55">〔R19 L64 "Notice of intention to enter judgment (O. 19, r. 8A)"〕</small> | O.13 核合规送达和 AOS；O.19 的书面通知须在入判前送足；一年未推进另给 O.3 r.6 一月通知 | 提前入判或不合规会成 irregular DJ | 查入判而非申请时间；被告分 set aside 与 stay CO06-09 |
-| CO06-09 O.13A admission | 只求金钱；收到 Form 16／16C | O.13A rr.3–7：通常 Defence 期限内承认；原告收到后通常 14 日回应 <small style="opacity: 0.55">〔CO06 L347 "条件三：O.13A 14 天自动中止"〕</small> | 入判前的晚承认仍可核 r.3；OS 查回复誓章；区分 Form 16A／B／D／E | 原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9 | 核余额、期限、和解及分期能力；非清晰承认不能当 O.27 取判 CO06-09 |
+| CO06-09 O.13A admission | 只求金钱；收到 Form 16／16C | O.13A rr.3–7：通常 Defence 期限内承认；原告收到后通常 14 日回应 <small style="opacity: 0.55">〔CO06 L347 "条件三：O.13A 14 天自动中止"〕</small> | 入判前的晚承认仍可核 r.3；OS 查回复誓章；区分 Form 16A／B／D／E | 原告未按适用规则回应则相应申索 stayed；分期断供另核 r.9 | 核余额、期限、和解及分期能力；非清晰承认不能按 O.27 取得判决 CO06-09 |
 | CO06-09 O.14 summary judgment | 已送 SoC，有拟抗辩通知 | O.14 r.2(3)：return day 前 ≥10 clear days <small style="opacity: 0.55">〔R14 L27 "Manner in which application under rule 1 must be made (O. 14"〕</small> | 两端排除；10 日间的周末或公假一般仍计；反对材料按方向，课堂例 callover 前约 3 日 | 可能押后、拒批或判费用 | 被告给 triable issue 的具体证据；原告发现缺陷先修 SoC CO04-05-10 <small style="opacity: 0.55">〔RHC14 L33 "not less than 10 clear days before the return day"〕</small> |
 | CO06-09 O.29 interim payment | AOS 期届满并有 rr.11–12 入口 | O.29 r.10：return day 前 ≥10 clear days <small style="opacity: 0.55">〔R29 L99 "Application for interim payment (O. 29, r. 10)"〕</small> | 倒排传票、支持誓章及文件；没有统一的付款日期，按实令 | 不足门槛或数额不相称可拒绝批出 | 被告举 counterclaim／set-off／contributory negligence，要求合理比例 CO06-09 <small style="opacity: 0.55">〔RHC29 L112 "not less than 10 clear days before the return day"〕</small> |
 | CO07 一般 interlocutory summons | 聆讯／恢复排期已固定 | O.32 r.3：原则上 ≥2 clear days；个别规则较长 <small style="opacity: 0.55">〔R32 L26 "Services of summons (O. 32, r. 3)"〕</small> | 两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；具体项目另核 | 聆讯可改期并产生费用 | 先求 abridgment 或重排；对方要求适当答复时限 CO16 |
@@ -149,11 +149,11 @@ status: "补本届课堂期限计算陷阱；考试安排改指向总览"
 ### A：不同程序之间的冲突与衔接
 | 程序之间的冲突或衔接 | 代表判例 | 冲突场景 | 两项程序的法律界限与操作标准 |
 | --- | --- | --- | --- |
-| CO03 CO06-09 送达与入判 | Barclays Bank of Swaziland Ltd v Hahn | 邮件投递时被告人在境外 | 若被告在关键时点不在域内，不能仅按普通邮寄推定取判；先查时间和有效通知。 |
+| CO03 CO06-09 送达与入判 | Barclays Bank of Swaziland Ltd v Hahn | 邮件投递时被告人在境外 | 若被告在关键时点不在域内，不能仅按普通邮寄推定送达取得判决；先查时间和有效通知。 |
 | CO03 CO06-09 迟认收与入判 | Kwan Tat Chung v Ho Cheuk Kwun（HCPI 381/2002） | 迟交认收先于判决入册 | 若 AOS 在合规入判前已交，应先核案卷；不能以事先递交 request 排除已交认收。 |
 | CO03 CO04-05-10 域外与第三方 | Spiliada Maritime Corp v Cansulex Ltd | 硫磺货损牵涉两地法院 | Service out 由申请人证明香港 clearly appropriate；域内已送达后的 forum stay 先由被告证明他处明显更适合。 |
 | CO04-05-10 CO06-09 诉状与简判 | Wong Chow Hoi Sze Elsie v Crown Wine Cellars Ltd | 酒窖争议诉状漏写要件 | 若 SoC 有实质缺陷，则不能靠核实誓章补足；先处理 amendment，再评估重发 O.14。 |
-| CO06-09 CO07 条件抗辩与财力 | Kwong Key Construction Co Ltd v Sunlink Ltd | 建筑被告无力缴付条件款 | 若真实抗辩会被不可能履行的付款条件压死，则不能以该条件变相取判；被告须充分交代财力。 |
+| CO06-09 CO07 条件抗辩与财力 | Kwong Key Construction Co Ltd v Sunlink Ltd | 建筑被告无力缴付条件款 | 若真实抗辩会被不可能履行的付款条件压死，则不能以该条件变相取得判决；被告须充分交代财力。 |
 | CO04-05-10 CO08 诉答决定披露 | Compagnie Financière du Pacifique v Peruvian Guano Co | 鸟粪买卖牵出证据线索 | 文件须关联已诉答争点，可直接或经合理 inquiry 推进／损害一方；仍受必要性和相称性限制。 |
 | CO08 CO14 和解与特权 | Rush & Tompkins Ltd v Greater London Council | 共被告索取他方和解通信 | 真诚和解沟通受保护；共同被告不因未参与谈判便可取得记录。 |
 | CO08 CO14 特权与证据例外 | Unilever plc v Procter & Gamble Co | 和谈言辞被指构成威胁 | 若为证明和解成立、撤销事由或 unambiguous impropriety 等承认例外，可在相应范围使用。 |

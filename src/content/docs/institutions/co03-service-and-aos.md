@@ -401,7 +401,7 @@ flowchart TD
 <small style="opacity: 0.55">〔WAK L295 "The writ was sent by registered post or inserted through the letter box at [2] on [3]."〕〔WAK L299 "The receipt shows that [1] received this writ on [5]."〕</small>
 
 **往届考法**
-- 2024-07 Q3：地址不明、取判、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
+- 2024-07 Q3：地址不明、取得判决、撤销与费用即时支付逐步处理。 <small style="opacity: 0.55">〔PPC L45 "2024-07 Q3"·往届仅参考〕</small>
 - 2025-01 Q1：境外公司不能只靠替代送达。查谁须列直接被告。 <small style="opacity: 0.55">〔PPC L48 "2025-01 Q1"·往届仅参考〕</small>
 
 **连带考点**：B2 对个人送达的方式（挂号信、投入信箱、实际收件日）；B5 替代送达（2025-01 Q1）；B8 期限计算（制度＋期限：送达是否有效，再算认收与缺席判决日期、期限计算）；C9 直接被告与第三方（2025-01 Q1）；D1 未认收与不拟抗辩（2024-07 Q3、2025-01 Q1、制度＋期限：送达是否有效，再算认收与）；D3 撤销缺席判决（2024-07 Q3）；J7 费用获判、评定与支付（2024-07 Q3）；Master「算日方法」
@@ -1062,7 +1062,7 @@ flowchart TD
 
 ```text
 ====================================================================================================
- PCLL8010 — LG3 SERVICE & AOS 终极速查秘籍
+ PCLL8010 — LG3 SERVICE & AOS 一页速查全表
 ====================================================================================================
 
 【四大核心数字】
@@ -1505,7 +1505,7 @@ flowchart TD
 - 往回逐项核对：①送达日确立且无反证（退件？提前知悉？寄发时被告在境外？）→ ②送达方式本身合规（亲自达 *Cheung Ping* 三要件／公司必达注册办事处而非大堂／合伙用 O.81 r.3 三法）→ ③送达誓章两项陈述真实可以作出（明知被告搬迁不得作知悉陈述）→ ④（域外）先许可后送达、命令载明期限。 <small style="opacity: 0.55">〔LG3V L263 "service is not valid if at the time of insertion/posting, D was outside jurisdiction"；LG3V L299 "If writ is returned through the post, then it’s not deemed served"〕</small>
 - 出错环节与对策：任一环答「否」即 irregular，链断。对策：送达当日建证据包（邮寄凭证／出入境核查／誓章草稿；疑难主体先查 CR 册）。→ [0J 程序失误及其后果](#0j-程序失误及其后果) 第 1 行–6、14。 <small style="opacity: 0.55">〔LG3V L293 "If P knows that D is no longer at the address to be served, the deponent cannot make the statement of belief"；LG3V L301 "the actual date replaces the deemed date"；LG3V L307 "the deeming provision does not apply if D is not within the jurisdiction at the time of service"；LG3V L417 "It does not satisfy s.827 by leaving the Writ at the G/F reception of the Bank of China Tower"〕</small>
 
-**链 B（被告攻）：我要把管辖打回起跑线**
+**链 B（被告攻）：我要推翻香港法院的管辖**
 - 失败结果：中止香港诉讼／撤销令状或送达的裁定。
 - 往回逐项核对：①抗辩期内 r.8 传票＋誓章已备（逾期失权，仅余 O.21 r.1 经许可撤回认收）→ ②Form 14 已明批仅为异议（误选 defend generally 同归失权）→ ③选定进路并举证到位：*Spiliada* 须证明另一 distinctly more appropriate forum 且**在传票中点名该外国法院**，誓章还须披露抗辩性质（否则直接驳回）；专属管辖条款须 strong cause；仲裁须过四问。 <small style="opacity: 0.55">〔LG3R L776 "A defendant who makes an application under paragraph (1) or (2) shall not be treated as having submitted to the jurisdiction of the court"；LG3V L673 "D has to state the nature of its defence"〕</small>
 - 出错环节与对策：进路选错或举证断档，异议即失败。对策：表态前先核事实落在哪条进路的举证射程内；传票、誓章、点名法院三者同日备齐。→ [0J 程序失误及其后果](#0j-程序失误及其后果) 第 8 行。 <small style="opacity: 0.55">〔LG3V L667 "there is another available forum which is clearly or distinctly more appropriate than Hong Kong"；LG3V L683 "there is a heavy burden to persuade the court not to hold the parties to their contractual bargain"；LG3V L693 "The foreign forum which D asserts to be the appropriate forum must be named in the Summons"；LG3R L780 "unless the acknowledgment is withdrawn by leave of the Court under Order 21, rule 1"〕</small>

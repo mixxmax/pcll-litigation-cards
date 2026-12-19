@@ -52,7 +52,7 @@ source_state: 2026-12-09回流本届 SG 黄色块与往届讲评；讲义原文�
 
 ### 适用范围
 
-本卡处理无须经过完整正审即可取得或改变金钱判决的主要路径。[0B 审前取判路径与程序状态](#0b-审前取判路径与程序状态) 负责程序分流；[0C O.13 与 O.19 default judgment](#0c-o13-与-o19-default-judgment) 处理 O.13／O.19 default judgment；[0D O.13A admission、金额与分期](#0d-o13a-admission金额与分期) 处理 O.13A admission；[0E Setting Aside Default Judgment](#0e-setting-aside-default-judgment) 处理 setting aside；[0F O.14 summary judgment](#0f-o14-summary-judgment) 处理 O.14 summary judgment；[0G O.29 interim payment](#0g-o29-interim-payment) 处理 O.29 interim payment。送达与 AOS 见 CO03；pleadings 见 CO04-05-10；申请和命令的起草见 CO07。
+本卡处理无须经过完整正审即可取得或改变金钱判决的主要路径。[0B 审讯前取得判决路径与程序状态](#0b-审讯前取得判决路径与程序状态) 负责程序分流；[0C O.13 与 O.19 default judgment](#0c-o13-与-o19-default-judgment) 处理 O.13／O.19 default judgment；[0D O.13A admission、金额与分期](#0d-o13a-admission金额与分期) 处理 O.13A admission；[0E Setting Aside Default Judgment](#0e-setting-aside-default-judgment) 处理 setting aside；[0F O.14 summary judgment](#0f-o14-summary-judgment) 处理 O.14 summary judgment；[0G O.29 interim payment](#0g-o29-interim-payment) 处理 O.29 interim payment。送达与 AOS 见 CO03；pleadings 见 CO04-05-10；申请和命令的起草见 CO07。
 
 ### 术语
 
@@ -76,12 +76,12 @@ source_state: 2026-12-09回流本届 SG 黄色块与往届讲评；讲义原文�
 
 ## 🗺️ 本卡地图
 
-**查阅顺序**：考试时查阅规则看 [0B](#0b-审前取判路径与程序状态) 至 [0G](#0g-o29-interim-payment) 各节；时限倒排与执行前核对看 [0H](#0h-实务操作清单文书送达与时限倒排)（含 0I）；失误后果看 [0J](#0j-程序失误及其后果)；[0K](#0k-sg-实务应用与导师讲法) 收录 SG 练习与导师讲法，篇幅最大，复习时再详细阅读。答题模板和子题见本卡「考试用法」。
+**查阅顺序**：考试时查阅规则看 [0B](#0b-审讯前取得判决路径与程序状态) 至 [0G](#0g-o29-interim-payment) 各节；时限倒排与执行前核对看 [0H](#0h-实务操作清单文书送达与时限倒排)（含 0I）；失误后果看 [0J](#0j-程序失误及其后果)；[0K](#0k-sg-实务应用与导师讲法) 收录 SG 练习与导师讲法，篇幅最大，复习时再详细阅读。答题模板和子题见本卡「考试用法」。
 
 ```mermaid
 flowchart TD
  Q{"题目问的是什么？"}
- Q -->|"四条取判路径如何选择"| N0["0B. 审前取判路径与程序状态"]
+ Q -->|"四条取得判决路径如何选择"| N0["0B. 审讯前取得判决路径与程序状态"]
  Q -->|"缺席判决 O.13／O.19"| N1["0C. O.13 与 O.19 default judgment"]
  Q -->|"承认与分期 O.13A"| N2["0D. O.13A admission、金额与分期"]
  Q -->|"撤销缺席判决"| N3["0E. Setting Aside Default Judgment"]
@@ -94,7 +94,7 @@ flowchart TD
 
 | 任务 | 直达 |
 | --- | --- |
-| 审前取判路径与程序状态 | [0B](#0b-审前取判路径与程序状态) |
+| 审讯前取得判决路径与程序状态 | [0B](#0b-审讯前取得判决路径与程序状态) |
 | O.13 与 O.19 default judgment | [0C](#0c-o13-与-o19-default-judgment) |
 | O.13A admission、金额与分期 | [0D](#0d-o13a-admission金额与分期) |
 | Setting Aside Default Judgment | [0E](#0e-setting-aside-default-judgment) |
@@ -201,18 +201,18 @@ flowchart TD
 | --- | --- |
 | [0F. O.14 summary judgment](#0f-o14-summary-judgment) | C3 抵销与反申索 · D6 简易判决入口 · D7 抵御 O.14 · D10 诉状本身残缺与有条件许可 |
 | [0C. O.13 与 O.19 default judgment](#0c-o13-与-o19-default-judgment) | C10 第三方通知后的程序 · D1 未认收与不拟抗辩 · D2 未交 Defence |
-| [0B. 审前取判路径与程序状态](#0b-审前取判路径与程序状态) | C10 第三方通知后的程序 · D5 承认事实直接入判 |
+| [0B. 审讯前取得判决路径与程序状态](#0b-审讯前取得判决路径与程序状态) | C10 第三方通知后的程序 · D5 承认事实直接入判 |
 | [0E. Setting Aside Default Judgment](#0e-setting-aside-default-judgment) | D3 撤销缺席判决 |
 | [0D. O.13A admission、金额与分期](#0d-o13a-admission金额与分期) | D4 正式承认与分期 · D9 认责、失权与重新报价 |
 | [0G. O.29 interim payment](#0g-o29-interim-payment) | D8 中期付款 |
 
-## 0B. 审前取判路径与程序状态
+## 0B. 审讯前取得判决路径与程序状态
 
 **所处阶段**：令状已经送达，被告的回应期限已经开始计算。被告可能在 14 天内不提交认收书（AOS），可能在提交 AOS 后 28 天内不提交答辩书（Defence），可能选择填写表格承认债务，也可能完全不作回应。原告申请任何判决之前，必须先核查案卷处于哪一种程序状态。四种状态分别连接不同的程序轨道；选错轨道的申请可能被驳回，已经取得的判决也可能因此可以被撤销。 <small style="opacity: 0.55">〔LG6V L251 "If D fails to file any A/S within 14 days of being served … P may obtain judgment as of right against D"〕〔LG4V L690 "D to serve defence (and counterclaim) within 28 days of being served statement of claim (O.18 r.2(1))"〕</small>
 
 **本节内容**：本章是全卡的路径选择部分。本章不直接说明某一轨道如何入判，而是并列比较四条路径的入口条件：default judgment 适用于对方程序缺席，O.13A admission 适用于对方承认债务，O.14 summary judgment 适用于对方已经抗辩但不存在可审争点，strike out 适用于诉状本身存在缺陷。读者应根据案件事实选择路径。**不能跳步的原因**：程序缺席（未提交 AOS 或 Defence）不等于实体上没有抗辩；如果把“对方没有回应”误认为“对方在实体上理亏”，并直接套用后续门槛，就会混淆本章要区分的两类问题。 <small style="opacity: 0.55">〔CL9 L125 "otherwise judgment in default will be sought as an even simpler means of obtaining relief"〕</small>
 
-**易混淆的程序**：送达与认收程序本身（包括送达期限如何计算、AOS 表格如何填写）见 CO03 卡，pleadings 见 CO04-05-10 卡；本章只处理程序状态核查完成后的取判、撤销与中期付款。以下先列术语速查与环节定位，再逐条轨道展开。
+**易混淆的程序**：送达与认收程序本身（包括送达期限如何计算、AOS 表格如何填写）见 CO03 卡，pleadings 见 CO04-05-10 卡；本章只处理程序状态核查完成后的取得判决、撤销与中期付款。以下先列术语速查与环节定位，再逐条轨道展开。
 
 ### 术语速查
 
@@ -291,7 +291,7 @@ flowchart TD
 | 未算定损害的责任承认 | r.6 只处理全案责任承认，赔偿金额留待评定；r.7 则由被告另附报价，以该金额清偿申索。原告不接受报价时，也可以请求责任判决并留待评定；两种规则的形式不同。 | 应把「同意承担责任」与「接受报价或分期安排」分开判断；不能一听到 offer 就认定双方已经达成 settlement。 <small style="opacity: 0.55">〔CAP-C6 L1009 "We still get judgment on liability, and then the court will decide"〕</small> |
 | 原告依 O.13 申请默认判决 | 被告未在 AOS 中表明拟抗辩时，先区分四种索赔类型：liquidated 可以取得 final judgment；unliquidated 及 detention 需要后续评定；possession 按 r.4 处理；mixed 只限于前四类请求的组合。 | injunction 等其他救济不能放入 r.5 mixed 路径；应按 r.6 转入 O.19 程序继续处理。 <small style="opacity: 0.55">〔CAP-C6 L1348 "if a claim does not fall within the four claims"〕</small> |
 | 原告依 O.19 申请默认判决 | Defence 期限届满后，按 r.2–r.5、r.6 mixed 或 r.7 other relief 申请入判。如果须依 r.8A 发出通知，必须提前至少 2 clear days 向被告送达通知，而不是简单的“48 小时”。 | 通知可以在期限尚未届满时先行送达，但申请 judgment 仍须等待 Defence 期限届满；例外情况应另行核查。 <small style="opacity: 0.55">〔CAP-C6 L1531 "48 hours does not mean two days notice"〕</small> |
-| 取判证明 | 应逐项核对 writ 和 SoC 的送达、O.13A 表格是否随 writ 送达、O.19 r.8A 通知是否已经发出，并按法院规则备齐 affidavit 及申请附件。 | “持有 writ 副本”不等于具备 service proof；如果地址不明或邮件被退回，法院可能发出 requisition。 <small style="opacity: 0.55">〔CAP-C6 L1636 "affidavit of service should also depose"〕</small> |
+| 取得判决的证明 | 应逐项核对 writ 和 SoC 的送达、O.13A 表格是否随 writ 送达、O.19 r.8A 通知是否已经发出，并按法院规则备齐 affidavit 及申请附件。 | “持有 writ 副本”不等于具备 service proof；如果地址不明或邮件被退回，法院可能发出 requisition。 <small style="opacity: 0.55">〔CAP-C6 L1636 "affidavit of service should also depose"〕</small> |
 
 ### 0B.3 默认判决与自认和解的制度功能
 
@@ -1197,7 +1197,7 @@ O.14 r.1(2) excludes libel and slander. A weak defence cannot overcome that excl
 > **事实改变时**　Do not start with the apparent weakness of the Defence if the claim is for libel or slander. O.14 r.1(2) excludes it. <small style="opacity: 0.55">〔CO06 L1029–L1086 "入口是writ诉讼、已送达SoC、被告已有抗辩意向，以及案件不落现行"〕〔M1 L71 "被告给 triable issue 的具体证据；原告发现缺陷先修 S"〕</small>
 
 **往届考法**
-- 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
+- 2022-01 Q3：先分析取得判决的命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
 - 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
 - 2025-08 Q3：保留不利聊天记录。申请 O.14 前查有无拟抗辩通知。 <small style="opacity: 0.55">〔PPC L54 "2025-08 Q3"·往届仅参考〕</small>
@@ -1391,7 +1391,7 @@ An independent counterclaim is no defence to the debt. Consider a stay of execut
 > **事实改变时**　If only part is genuinely disputed, identify the undisputed balance and give separate reasons for granting or refusing leave on the residue. <small style="opacity: 0.55">〔CO06 L1314–L1342 "5.17 现代七点法（Lau Chun Kam → Yung Wai"〕〔CO06 L1314–L1356 "5.23 Conditional leave 的条件形态（付款入庭 "〕</small>
 
 **往届考法**
-- 2022-01 Q3：先分析取判命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
+- 2022-01 Q3：先分析取得判决的命令，再处理申请被驳后的上诉路径。 <small style="opacity: 0.55">〔PPC L20 "2022-01 Q3"·往届仅参考〕</small>
 - 2024-01 Q2：由区院 Master 到法官，不误用 CA 的担保权。 <small style="opacity: 0.55">〔PPC L39 "2024-01 Q2"·往届仅参考〕</small>
 - 2025-01 Q4：原告要先补诉状，被告要交证据，并证明为何无法履行条件。 <small style="opacity: 0.55">〔PPC L51 "2025-01 Q4"·往届仅参考〕</small>
 
@@ -1823,7 +1823,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 | 衔接点 | 两个程序如何衔接 |
 | --- | --- |
 | O.14 ↔ O.29 | O.14 决定申索能否不经审讯即取得判决；中期付款只预付可能赔偿额的合理比例。原告可以在同一 summons 中提出替代请求，也可以先就非定额申索取得责任判决，再请求预付部分款项。如果法院已就同一争议给予 unconditional leave，便不能基于同一证据准予中期付款。 <small style="opacity: 0.55">〔CL9 L477 "may be included in a summons for summary judgment under Order 14 or Order 86"；CL9 L146 "the summons may be for alternative relief"；CL9 L148 "the Court will not grant an order for interim payment where it gives unconditional leave to defend"；OLD-SET3L9 L1026 "it may be possible for P to raise both summary judgment and interim payment application together"·往届仅参考〕</small> |
-| 取判与执行 | 仅申请 set aside 不表示已经获准 stay；应另行核查法院是否作出暂缓执行命令，以及目前已经进行到哪一项执行步骤。 |
+| 取得判决与执行 | 仅申请 set aside 不表示已经获准 stay；应另行核查法院是否作出暂缓执行命令，以及目前已经进行到哪一项执行步骤。 |
 | O.14 ↔ 默认判决（CO06 卡） | 如果被告未表明抗辩意向，应优先考虑程序上较简单的默认判决；被告已表明抗辩意向后，才可能进入 O.14。O.14 不排除原告在 O.19 r.7 之外取得简易判决的可能性（往届学生稿，仅供参考）。 <small style="opacity: 0.55">〔CL9 L125 "rule (1) specifically requires acknowledgement of service of the writ"〕〔OLD-SET3L9 L198 "does not prohibit a plaintiff from obtaining a summary judgment instead of a default judgment"·往届仅参考〕</small> |
 | O.14 ↔ 剔除（CO04-05 卡） | 剔除程序要求达到 plain and obvious 的程度，且因后果严厉而应谨慎使用；O.14 则要求不存在可信抗辩。两套检验标准不能混用。SoC 存在缺陷时，在 O.14 程序中可能使原告的申请失败，在剔除程序中则可能成为被告攻击诉状的依据。 <small style="opacity: 0.55">〔CL4 L654 "only in “plain and obvious” cases"〕〔CL9 L129 "the statement of claim must be complete and without any substantial defect"〕</small> |
 | O.14 ↔ O.22 付款入庭体系 | 高等法院诉讼中接受 O.22 付款时，讼费按高等法院标准评定（Wellegant）。conditional leave 中的“payment into court”与 O.22 sanctioned payment 属于不同的程序机制，不能混用。 <small style="opacity: 0.55">〔CL9 L446 "the plaintiff is entitled to taxed costs on a High Court scale"〕</small> |
@@ -1835,7 +1835,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
 
-**所处阶段**：程序路径已经选定（[0B 审前取判路径与程序状态](#0b-审前取判路径与程序状态)）。本节将各路径的文书、送达与时限整理为一张可以执行的倒排清单：先确定目标日期，再从 return day 向前倒排 10 clear days，最后逐项准备文书。**易混淆的程序**：各路径的实体门槛见 [0C O.13 与 O.19 default judgment](#0c-o13-与-o19-default-judgment)–[0G O.29 interim payment](#0g-o29-interim-payment)；本节只说明应在何时提交何种文书，以及漏交文书可能导致的程序后果。 <small style="opacity: 0.55">〔CL9 L144 "must be served on the defendant not less than 10 clear days before the return day"〕</small>
+**所处阶段**：程序路径已经选定（[0B 审讯前取得判决路径与程序状态](#0b-审讯前取得判决路径与程序状态)）。本节将各路径的文书、送达与时限整理为一张可以执行的倒排清单：先确定目标日期，再从 return day 向前倒排 10 clear days，最后逐项准备文书。**易混淆的程序**：各路径的实体门槛见 [0C O.13 与 O.19 default judgment](#0c-o13-与-o19-default-judgment)–[0G O.29 interim payment](#0g-o29-interim-payment)；本节只说明应在何时提交何种文书，以及漏交文书可能导致的程序后果。 <small style="opacity: 0.55">〔CL9 L144 "must be served on the defendant not less than 10 clear days before the return day"〕</small>
 
 先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。先从目标日期倒排；确定日期后，按下表顺序办理。
 
@@ -2041,14 +2041,14 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 > **Exam / Drafting Formulation:** "The Plaintiff seeks judgment in default of defence and damages to be assessed."
 
 #### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
-- 原告须在适用的 AOS 或 Defence 期限届满后才取判。提前取判属于 irregular judgment；被告可申请撤销，法院另处理 costs。
+- 原告须在适用的 AOS 或 Defence 期限届满后才能取得判决。提前取得判决属于 irregular judgment；被告可申请撤销，法院另处理 costs。
 - 不规则判决：讲义写 as of right、无须先审实体；SG06 Q2 导师课堂修正为仍有 residual discretion，向客户与考卷写 may。案名与转录存疑见 0E。同题英文答案稿仍写 very good，不作为导师讲法。 <small style="opacity: 0.55">〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L270 "Sam's prospects are very good"〕</small>
 
 ---
 
-### 0K.2 SG06 Q3：Kennedy 的 O.14 取判与举证
+### 0K.2 SG06 Q3：Kennedy 依 O.14 取得判决与举证
 
-**本节把 SG06 Q3 中 Kennedy 的 O.14 取判与举证问题映射到本卡规则：适用 0F 各节。**
+**本节把 SG06 Q3 中 Kennedy 依 O.14 取得判决与举证问题映射到本卡规则：适用 0F 各节。**
 
 #### 1. 法律关系与核心争点拆解
 - **无须审讯之明晰债权**：商业买卖合同、已核验账单、具有明确书面承认的欠款。原告主张被告在法律和事实上全无实质抗辩（No defence to the claim）。
@@ -2177,7 +2177,7 @@ Deduct HK$[分担过失或抵销扣额] from HK$[预估最终额]. Seek HK$[本�
 
 Question 2完整答案 · 课堂任务与双时间轴 · Q2材料与法源
 
-#### 0K.9 课堂作答骨架（自拟，可直接套程序而非套事实）
+#### 0K.9 课堂作答框架（自拟，可直接套程序而非套事实）
 
 “The first question is the procedural basis of the application. I would identify the service and response position, the nature of the relief, and whether the prerequisites of the particular Order have been met. If this is an Order 14 application, the defendant must identify a real issue requiring trial rather than merely deny liability. The appropriate order may concern only part of the claim, and execution and any counterclaim must be considered separately.” 此示范只是上述规则的表达，不声称是教授原句。 <small style="opacity: 0.55">〔CL9 L72 "(1) Where in an action to which this rule applies"〕〔CL9 L262 "“The burden is on the defendant to satisfy the court"〕〔CL9 L421 "(a) orders that a defendant or a plaintiff have leave"〕</small>
 
@@ -2186,7 +2186,7 @@ Question 2完整答案 · 课堂任务与双时间轴 · Q2材料与法源
 - **SG09（2026-11-19，Civil Procedure 2）**：Hogwarts Q4(a) 用银行流水和 Hagrid 的付款记录检验所谓个人借款。竞业、服务范围及名单用途存在独立事实争议；只在钱款抗辩被客观记录推翻时，考虑就 Malfoy 的可分申索求 O.14 部分判决。导师讲法与 0F 相同：没有实质事实争议，或只是 crisp legal question，才考虑 O.14。 <small style="opacity: 0.55">〔SG9Q4 L20 "简易判决只适用于没有实质事实争议的清晰案件"〕〔CL9 L384 "no serious material factual dispute and, if a legal issue, then no more than a crisp legal question"〕</small>
 - **SG04／SG06**：本卡的送达／默认判决比较、默认承认与程序判断与这两份 SG 相关；本卡 O.14 内容对两者是制度背景而非直接答案。
 - **跨科 Civil Advocacy SG2**（既有 2026-10-05 字幕校核说法）：LG7 传票＋LG9 判决申请直接对口 Civil Advocacy SG2；LG13 禁令→SG3。 <small style="opacity: 0.55">〔CAP-C9 L2491 "the lectures which I give in civil litigation are actually tied to civil advocacy"；CAP-C9 L2494 "the LG seven issue of a summons and this LG nine directly relate to SG two"〕〔CAP-C9 L2497 "LG 13 in relation to injunction obviously relates to SG three"〕</small>
-- **课堂示范的作答骨架**：沿用 0K.9 的英文骨架；礼仪面（开庭三段式、"May it please you, Master"开场、reply 不加新内容）见 0F.6 表末两行。 <small style="opacity: 0.55">〔CAP-C9 L616 "This is the plaintiff's application for summary judgment."；CAP-C9 L649 "Remember what you say in reply. Can't be anything new."〕</small>
+- **课堂示范的作答框架**：沿用 0K.9 的英文框架；礼仪面（开庭三段式、"May it please you, Master"开场、reply 不加新内容）见 0F.6 表末两行。 <small style="opacity: 0.55">〔CAP-C9 L616 "This is the plaintiff's application for summary judgment."；CAP-C9 L649 "Remember what you say in reply. Can't be anything new."〕</small>
 
 #### 0K.11 材料矩阵与课堂身份
 
@@ -2223,7 +2223,7 @@ Question 3完整答案 · 课堂任务与双时间轴 · Q3材料与法源
 - **O.14 r.1(2) 的例外。** 往届讲评：libel、slander、malicious prosecution、false imprisonment、seduction 不能申请简易判决，诽谤案件因而不适用；2023-01 卷有考生读反。 <small style="opacity: 0.55">〔PP23CAP L583 "summary judgment is not applicable to libel, slander, malicious prosecution"·往届仅参考〕</small>
 - **送达不合规的判决属不合规取得。** 往届讲评：导师举 Po Kwong Marble（字幕作「Poco marble」）：门牌写是办事处但实际不是注册办事处，令状未到注册办事处即属不合规；放在大闸外，即使被告有人看过也不足够。 <small style="opacity: 0.55">〔PP23CAP L898 "this is an irregularly obtained judgment because service was irregular"·往届仅参考〕〔PP23CAP L907 "say, Poco marble or some other cases"·往届仅参考〕</small>
 - **只有部分抗辩时的命令。** 往届讲评：被告对其中 100 万没有抗辩，就该部分判简易判决；其余部分属借款还是赠与，取决于口头证据，属可争议事项，给予许可抗辩。题目问「最适当的命令」要按命令格式写出并说明理由。 <small style="opacity: 0.55">〔PP22CAP L508 "the defendant only has a partial defense"·往届仅参考〕〔PP22CAP L565 "you have to draft the court order"·往届仅参考〕</small>
-- **申请禁制令的案件不能按 O.13 r.1–4 取判。** 往届讲评：须提交送达誓章，并按被告已出席的情形将程序推进至审讯后取得判决。 <small style="opacity: 0.55">〔PP2407V L856 "it is not a case where you can go under order 13 rules 1 to 4"·往届仅参考〕</small>
+- **申请禁制令的案件不能按 O.13 r.1–4 取得判决。** 往届讲评：须提交送达誓章，并按被告已出席的情形将程序推进至审讯后取得判决。 <small style="opacity: 0.55">〔PP2407V L856 "it is not a case where you can go under order 13 rules 1 to 4"·往届仅参考〕</small>
 
 ### 往届 Set 1 题库补读（2026-12-11）
 
