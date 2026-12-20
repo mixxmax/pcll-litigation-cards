@@ -4,7 +4,7 @@ description: "知识卷答题规则：题型识别、作答结构与时间分配
 cohort: "2026-27"
 type: condensation
 card: "KX"
-updated: "2026-12-13"
+updated: "2026-12-20"
 ---
 
 # EX01-K · Knowledge｜规则
@@ -1082,7 +1082,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 - 事先没有取得许可就送达了 → 有充分理由时，法院可追溯给予许可（抄 B6-13）
 
 <!-- BEGIN:compiled B6 (来源：[CO03] Service and AOS.md 答题块，勿在此处修改) -->
-**制度卡**：B 卡 · 内地↔香港新安排的生效日后续公告（CO03；答题块原文，深查看该节）
+**制度卡**：B 卡 · 内地↔香港送达新安排（CO03；答题块原文，深查看该节）
 
 **程序步骤框架**（「怎样向境外被告送达」题按步编号写）
 
@@ -1280,10 +1280,10 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 以下是制度卡开头列出的核心规则，先通读，再看下面各子题。
 
 - **Level 4（实质事实 - Material Facts）**：支撑 Level 3 每一项要件的具体事实（**即必须写入 SOC 的内容**）。
-- **修改后的主张与既有诉答不一致的，会被拒绝**（2024 Jan Q5b 官方点名扣分区）：按本届讲义（L434），「不一致」指新事实或不同事实，无须达到互相矛盾；MATRIX 材料写作「互相矛盾」，与本口径不符，作答以本届讲义为准。
-- **SG03（Drafting SoC I – Contract）**（活动计划 2026-09-22 到库，材料说明见 §1.1 溯源表 `SG3AP` 行）。
-- **SG04（Drafting SoC II – Negligence）**。
-- **被告的回应与第三方通知。** 往届讲评：2025-01 卷被告否认责任，并以原告未按指示稀释产品为共同疏忽的积极抗辩；抗辩期 28 天；可就检测机构发第三方通知（O.16，无须许可）。
+- C1、C2 先看需答哪份文书。只争执 Defence 可依 implied joinder，要抗辩反申索则须实际答辩。
+- C3、C4、C9、C10 先核谁向谁要判决。先查 O.15 r.3 再决定是否用 O.16。
+- C5、C7 区分欠缺详情、需要证据和诉因在法律上不能成立。
+- C6、C8 区分修改对象。改变已诉版本须说明依据，另查时效及是否需许可。
 
 ### C1 诉答期限与关闭
 
@@ -1291,38 +1291,39 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 
 **判断次序**
 - 现在算的是哪一份诉状的期限？
- - 申索陈述书：令状是一般背书的 → 被告送达拟抗辩通知后 14 日内送达，除非已随令状送达（抄 C1-1）；内容可包括令状所提或同一事实产生的诉因（抄 C1-7）
- - 抗辩书：认收期限届满后 28 日，或申索陈述书送达后 28 日，取较迟者（抄 C1-2）；有反申索的随抗辩书一并送达（抄 C1-3）
+ - 申索陈述书：若令状采用一般背书 → 被告送达拟抗辩通知后 14 日内送达，除非已随令状送达（抄 C1-1）；内容可包括令状已经提及的诉因，或由同一事实产生的诉因（抄 C1-7）
+ - 抗辩书：认收期限届满后 28 日，或申索陈述书送达后 28 日，取较迟者（抄 C1-2）；如有反申索，应随抗辩书一并送达（抄 C1-3）
  - 反申索抗辩书：反申索送达后 28 日（抄 C1-4）
+ - Reply 如有必要，须在 Defence 送达后 28 日内送达。也抗辩反申索时合写（C2-5）。
 - 诉答什么时候关闭？
- - 有 Reply，或只有反申索抗辩书 → 送达后 14 日关闭（抄 C1-5）；整段答案见下方范文「有回应」
- - 两者都没有 → 抗辩书送达后 28 日关闭（抄 C1-6）；整段答案见下方范文「无 Reply 亦无反申索抗辩」
- - 抗辩书后来修订过 → 原告可在修订送达后 14 日内送达或修订 Reply；28 日是否重新起算没有明文，按较早的日期安排并写明另一种算法（抄 C1-9）
- - 一般背书又有反申索的综合情形，整段答案见下方范文「一般背书并反诉」
+ - 有 Reply，或只有反申索抗辩书 → 自该文书送达后 14 日关闭（抄 C1-5）；整段答案见下方范文「有回应」
+ - 两种文书都没有 → 抗辩书送达后 28 日关闭（抄 C1-6）；整段答案见下方范文「无 Reply 亦无反申索抗辩」
+ - 抗辩书其后经修订 → 原告可在修订送达后 14 日内送达或修订 Reply；规则没有明文说明 28 日是否重新起算，因此按较早日期安排并写明另一种算法（抄 C1-9）
+ - 一般背书并伴随反申索的综合情形，整段答案见下方范文「一般背书并反诉」
 - 诉状的其他要求
- - 要有真实性陈述：没有的，法院可命令补上或剔除（抄 C1-10、C1-11）；虚假陈述可构成藐视法庭（抄 C1-12）
- - 法律推定的事实、由对方举证的事实不必陈述（抄 C1-8）；没有申索的济助，法院不能判给（抄 C1-13）
-- 认收期限看 B7，日期怎么数看 B8
+ - 每份诉状须有真实性陈述；缺失真实性陈述的，法院可命令补上或剔除（抄 C1-10、C1-11）；虚假陈述可构成藐视法庭（抄 C1-12）
+ - 法律推定的事实、由对方举证的事实不必陈述（抄 C1-8）；未提出申索的济助，法院不能判给（抄 C1-13）
+- 认收期限见 B7；日期计算方法见 B8
 
 **情形区分**：一般背书并反诉；无 Reply 亦无反申索抗辩；有回应。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled C1 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
 **制度卡**：C 卡 · 0C.6 诉答生命周期、时限表与诉答完结（CO04-05-10；答题块原文，深查看该节）
 
-**期限速查**（题型2 先把诉状对号，再查本行，最后按 Master 算日方法逐日算）
+**期限速查**（题型 2 应先识别诉状类型，再查本行，最后按 Master「算日方法」逐日计算）
 
 | 诉状 | 期限规则 | 起算点 |
 | --- | --- | --- |
-| 申索陈述书（一般背书令状） | 14 日 | 被告送达拟抗辩通知；已随令状送达则无需再送 |
-| 抗辩书 | 28 日，取较迟者 | 认收期限届满／申索陈述书送达 |
+| 申索陈述书（一般背书令状） | 14 日 | 被告送达拟抗辩通知；已随令状送达则无需再次送达 |
+| 抗辩书 | 28 日，取较迟者 | 认收期限届满之日／申索陈述书送达之日 |
 | 反申索 | 随抗辩书一并送达 | — |
-| 反申索抗辩书 | 28 日 | 反申索送达 |
-| 诉答关闭（有 Reply 或反申索抗辩书） | 14 日后关闭 | 该份送达 |
-| 诉答关闭（两者皆无） | 28 日后关闭 | 抗辩书送达 |
+| 反申索抗辩书 | 28 日 | 反申索送达之日 |
+| 诉答关闭（有 Reply 或反申索抗辩书） | 14 日后关闭 | 该份文书送达之日 |
+| 诉答关闭（两者皆无） | 28 日后关闭 | 抗辩书送达之日 |
 
-抗辩书其后修订的：原告可在修订送达后 14 日内送达或修订 Reply；28 日是否重算无明文，按较早日期安排并在答案写明两种算法。每份诉状须有真实性陈述，缺失可命令补上或剔除。算出的日期须覆核 Master「算日方法」的顺延规则。
+抗辩书其后经修订的，原告可在修订送达后 14 日内送达或修订 Reply；规则没有明文说明 28 日期限是否重新计算，因此应按较早日期安排，并在答案中写明两种算法。每份诉状均须有真实性陈述；缺失真实性陈述的，法院可命令补上或将诉状剔除。算出的日期还须覆核 Master「算日方法」的顺延规则。
 
-**题面信号**：一般背书令状，实际认收早于最后期限，后来又有反申索。
+**题面信号**：一般背书令状，实际认收早于最后期限，其后又出现反申索。
 
 **给分句**
 *答题主线*
@@ -1331,7 +1332,7 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 - C1-3　Serve the counterclaim with the Defence.
 - C1-4　P’s Defence to Counterclaim is due by [service plus 28 days].
 - C1-5　Under O.18 r.20 pleadings close 14 days after service of the Reply or, if there is none, the Defence to Counterclaim.
-- C1-6　If neither is served, count 28 days from service of the Defence.
+- C1-6　If neither a Reply nor a Defence to Counterclaim is served, pleadings close 28 days after service of the Defence under O.18 r.20(1)(b). The parties ordinarily exchange lists of documents within 14 days and file and serve their timetabling questionnaires within 28 days of that same close date.
 *条件与测试*
 - C1-7　A statement of claim may include a cause of action mentioned in the generally endorsed writ or arising from the same, included or constituent facts (O.18 r.15(2)).
 *例外*
@@ -1344,15 +1345,15 @@ The words “[拟定费用基准原文]” do not specify the protective basis. 
 - C1-13　The court cannot grant relief which has not been claimed at all (Belmont Finance Corp Ltd v Williams Furniture Ltd).
 
 **期限句**
-- C1-T1　Unless the Court gives leave to the contrary or a statement of claim is indorsed on the writ , the plaintiff must serve a statement of claim on the defendant or, if there are two or more defendants, on each defendant, and must do so either when the writ is served on that defendant or at any time after service of the writ but before the expiration of 14 days after that defendant gives notice of int 　Master 期限表「SoC」行（期限表；算日按 Master「算日方法」八步）
-- C1-T2　the period for service of his defence or amended defence, as the case may be, shall be either the period fixed by or under these rules for service of his defence or a period of 14 days after the amended statement of claim is served on him, whichever expires later. 　Master 期限表「Amendment」行（期限表；算日按 Master「算日方法」八步）
-- C1-T3　at the expiration of 14 days after service of the reply or, if there is no reply but only a defence to counterclaim, after service of the defence to counterclaim, or 　Master 期限表「Close of pleadings」行（期限表；算日按 Master「算日方法」八步）
+- C1-T1　Unless the court orders otherwise, P must serve a separate SoC by [notice of intention to defend + 14 days] if none was served with the writ (O.18 r.1).
+- C1-T2　Following amendment under O.20 r.3, D must serve the Defence or amended Defence by the later of [original deadline] and [service of amended SoC + 14 days].
+- C1-T3　Under O.18 r.20, use [Reply served + 14 days], or [Defence to Counterclaim served + 14 days] if that alone was served. If neither was served, use [Defence served + 28 days].
 
 **常见错误**
-- O.18 r.20 有 Reply 由其送达加 14 日，只有反申索抗辩则由其送达加 14 日，两者皆无则为 Defence 送达后 28 日。
-- 详情请求不停止计算。
-- 不得再加一次 14 日。
-- 接 O.24 和 O.25。
+- 依 O.18 r.20，有 Reply 时，自 Reply 送达日起加 14 日；只有反申索抗辩书时，自该抗辩书送达日起加 14 日；两者皆无时，期限为 Defence 送达后 28 日。
+- further and better particulars 请求不会停止期限计算。
+- 不得在前述期限之外再机械加一次 14 日。
+- 诉答关闭后接续 O.24 披露和 O.25 案件管理程序。
 
 **范文**
 
@@ -1370,7 +1371,6 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 
 
 
-
 > **事实改变时**　An outstanding request for particulars does not postpone deemed closure under O.18 r.20(2). Continue to diary discovery and case management.
 
 **连带考点**：B6 · B7 · B8 · C3 · C4 · C10 · F1 · G1 · G3 · I3 · M1 · Master「算日方法」
@@ -1383,10 +1383,10 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 **判断次序**
 - 被告的抗辩书只是否认原告的说法吗？
  - 是 → 原告不必回复（抄 C2-1）；没有 Reply 时，抗辩书的每项重要主张都视为有争议（抄 C2-2）；整段答案见下方范文「仅不承认」
- - 抗辩书提出了新的积极事实（例如免责条款）→ 原告要靠另一新事实反驳的，在 Reply 中明确陈述，并与申索一致（抄 C2-3）；与申索矛盾的，要修订申索（抄 C2-4）；整段答案见下方范文「另有积极版本」
- - 有反申索 → 另行送达反申索抗辩书，或与 Reply 合并（抄 C2-5）；整段答案见下方范文「附有反申索」
+ - 抗辩书提出了新的积极事实（例如免责条款）→ 原告需要依靠另一项新事实反驳时，应在 Reply 中明确陈述，并与申索一致（抄 C2-3）；与申索矛盾的，要修订申索（抄 C2-4）；整段答案见下方范文「另有积极版本」
+ - 原告要抗辩反申索，须送达 Defence to Counterclaim。若同时送达 Reply，两者必须合写（C2-5，范文「附有反申索」）。
 - 被告写抗辩书时要注意什么？
- - 每项主张都要明确否认并给出理由和另一版本，或明确不承认，否则视为承认（抄 C2-6）
+ - 承认属实的部分，对有争议的事实具体否认或不承认。漏答先核 r.13(6)（C2-6）。
  - 要陈述自己的正面案情，否则审讯时不能提出相反的事实证据（抄 C2-7）
  - 否认或不承认的主张，原告在审讯时要证明（抄 C2-8）
 
@@ -1402,14 +1402,14 @@ Under r.20(1)(a) pleadings close on [按本题情形计算的关闭日], 14 days
 - C2-2　Under O.18 r.14(1) and (4) implied joinder puts each material allegation in the Defence in issue.
 - C2-3　If P relies on [new positive fact defeating the exclusion], plead it expressly in a Reply consistent with the claim.
 - C2-4　If the new case contradicts the claim, seek amendment.
-- C2-5　Serve a Defence to any counterclaim separately or in the combined responsive pleading.
-- C2-6　Every allegation in a statement of claim or counterclaim is deemed admitted unless expressly denied with reasons and a different version or expressly not admitted (O.18 r.13).
+- C2-5　If P contests the counterclaim, P must serve a Defence to Counterclaim. If P also serves a Reply, both must be in the same document under O.18 r.3(2)–(3).
+- C2-6　Under O.18 r.13, admit what is true and specifically traverse disputed facts. An unanswered allegation is generally admitted unless the pleading already sets out the nature of the party’s case on that issue under r.13(6).
 - C2-7　A defendant must plead a positive case in the Defence and otherwise is not entitled to call evidence of fact contrary to the plaintiff’s case.
 - C2-8　Traversing by either denial or non-admission requires the plaintiff to prove the allegation at trial.
 
 **常见错误**
-- 想引入新的积极事实反驳免责条款须 Reply，不能与原诉状矛盾。
-- 反申索须独立抗辩，默示争点不能替代。
+- 如果原告想引入新的积极事实反驳免责条款，必须送达 Reply，且不得与原诉状矛盾。
+- 对反申索必须送达独立的 Defence to Counterclaim；针对 Defence 发生的默示争点不能替代该抗辩。
 
 **范文**
 
@@ -1423,8 +1423,7 @@ P relies on the further assurance “[原告另有的保证或误导性原话]�
 
 **【附有反申索】**
 
-Service of the counterclaim on [反申索送达日] requires a Defence to Counterclaim by [抗辩截止日]. Implied joinder on the Defence does not answer it.
-
+Service of the counterclaim on [反申索送达日] requires a Defence to Counterclaim by [抗辩截止日]. Implied joinder on the Defence does not answer it. If P also serves a Reply, combine both in one document.
 
 
 
@@ -1435,14 +1434,14 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 
 ### C3 抵销与反申索
 
-> **本块回答**：被告对原告有反向金钱申索时，用抵销还是反申索。同身份相互到期定额债用法律抵销，同一履约紧密关联用衡平抵销，无关联的只能独立反申索。
+> **本块回答**　先核法律抵销，再核衡平抵销。若被告还要取得付款判决，另提反申索。
 
 **判断次序**
 - 被告对原告有反向的金钱申索吗？
  - 双方是同一身份、互相到期的定额债务 → 法律上的抵销（抄 C3-2）；整段答案见下方范文「同身份相互到期定额债」
  - 反申索与原告的申索出自同一履约、关系密切 → 衡平法上的抵销，要说明不考虑它就执行原告的申索会明显不公（抄 C3-3）；整段答案见下方范文「同一履约紧密关联」
- - 反申索与原告的申索无关 → 只能作独立的反申索，它本身不能阻止简易判决（抄 C3-4）；有具体风险时可申请暂缓执行（抄 C3-R1）；整段答案见下方范文「独立余额或无关联债」
-- 怎样陈述？以抵销减少原告的获偿，超出的部分另作反申索（抄 C3-1）；抗辩书和反申索写在同一份文件里（抄 C3-5）
+ - 两类抵销条件均不满足 → 只能作独立的反申索，它本身不能阻止简易判决（抄 C3-4）；有具体风险时可申请暂缓执行（抄 C3-R1）；整段答案见下方范文「独立余额或无关联债」
+- 要求法院判原告付款时，反申索须列明完整请求。另有抵销依据时，在 Defence 中明示（C3-1、C3-5）。
 
 **情形区分**：同身份相互到期定额债；同一履约紧密关联；独立余额或无关联债。下面范文按这些情形分段。
 
@@ -1452,11 +1451,11 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 **题面信号**：同一交易有损失，客户还要追回超过原告申索的差额。
 
 **给分句**
-- C3-1　Plead a set-off to reduce P’s recovery and counterclaim for any affirmative balance.
+- C3-1　D should counterclaim for the full amount of [debt] and plead any available set-off separately in the Defence. Set-off alone cannot yield a judgment in D’s favour.
 - C3-2　A legal set-off requires mutual liquidated debts due in the same capacities.
 - C3-3　For equitable set-off explain why [cross-claim] is so closely connected that enforcing the demand without it would be manifestly unjust.
 - C3-4　An independent counterclaim under O.15 r.2 does not itself defeat summary judgment.
-- C3-5　Where a defendant counterclaims, the Defence and Counterclaim must be in the same document (O.15 r.2(1); O.18 r.3(3)).
+- C3-5　D must add the Counterclaim to the Defence in the same document under O.15 r.2(1).
 
 **后果句**
 - C3-R1　Seek a stay of execution if [concrete risk] warrants it.
@@ -1466,7 +1465,7 @@ Service of the counterclaim on [反申索送达日] requires a Defence to Counte
 
 **常见错误**
 - 单纯反申索未必阻却 O.14。
-- 说明净额、额外付款请求和为何申请 stay。
+- 答案应说明抵销后的净额、是否另有付款请求，以及申请 stay 的具体理由。
 
 **范文**
 
@@ -1484,7 +1483,6 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 
 
 
-
 > **事实改变时**　If the two demands concern different parties or capacities, identify why mutuality fails. Do not subtract the cross-claim from the debt without a separate basis.
 
 **连带考点**：B8 · C1 · C4 · I3 · Master「算日方法」
@@ -1492,17 +1490,17 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 
 ### C4 第三方与分担
 
-> **本块回答**：被告想把责任转嫁给第三人时，用第三方通知还是反申索。已是本案当事人的必须反申索；案外人用第三方通知，程序步骤框架按次序写。
+> **本块回答**　先查被告有无对原告的反申索及 O.15 r.3 条件。不能反申索时，对已在案者查 r.8，对案外人查 r.1。
 
 **判断次序**
 - 被告想把责任转给谁？
  - 已经是本案当事人、且可以用反申索追究 → 必须用反申索，不能发分担通知（抄 C4-7、C4-11；分拣根据抄 C4-17）
- - 已经是本案当事人、但请求在结构上不能作反申索（共同被告并未向你提出请求）→ 用 O.16 r.8 通知，无须许可（抄 C4-17）
- - 本案以外的人 → 发第三方通知
- - 依据是什么：合同的明示弥偿，或者《民事责任（分担）条例》第 3 条的分担（抄 C4-1）；双方要对同一损害负责（抄 C4-2）；分担源于公平原则，不是合同（抄 C4-6）
+ - 对已在案者，若符合 r.8(1) 且不能以反申索提出，用 contribution notice（C4-17）。
+ - 对案外人，先查能否加入已有的反申索。若循 O.16 r.1，须已表明拟抗辩并有适用依据。
+ - 求弥偿须证明权源和范围。求分担须说明双方如何就同一损害负责（C4-1、C4-2、C4-6）。
  - 整段答案见下方范文「有明示弥偿」「共同造成同一损害」或「只是不同损害」
 - 什么时候发、要不要许可？
- - 令状起诉、在送达抗辩书之前发出 → 不需要许可（抄 C4-12）
+ - writ 案中被告已表明拟抗辩，并在送达 Defence 前发出通知，可免许可（C4-12）。
  - 否则 → 申请许可，附证据说明申索和时间（抄 C4-3）
  - 送达通知和所需诉状，需要境外送达的另取许可（抄 C4-4）；已在主诉讼认收的，不必再认收（抄 C4-14）
 - 第三方回应以后
@@ -1510,20 +1508,20 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
  - 第三方不拟抗辩 → 视为承认通知中的申索，受判决约束（抄 C4-16）；被告只可就分担申请判决，弥偿判决另依 O.16 r.7（抄 C4-13）
 - 结果
  - 原告的申索失败 → 只为转嫁责任的第三方申索可能失去意义（抄 C4-15）
- - 执行：被告先清偿原告的判决，才能对第三方执行，法院许可的除外（抄 C4-10）；讼费由法院酌情（抄 C4-9）
+ - 执行：被告先清偿原告的判决，才能对第三方执行，法院许可的除外（抄 C4-10）；讼费由法院酌情决定（抄 C4-9）
 
 **情形区分**：有明示弥偿；共同造成同一损害；只是不同损害。下面范文按这些情形分段。
 
 <!-- BEGIN:compiled C4 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
 **制度卡**：C 卡 · 0F.5 O.16入口、实体基础及许可（CO04-05-10；答题块原文，深查看该节）
 
-**程序步骤框架**（「怎样发第三方通知／分担责任」题按步编号写）
+**程序步骤框架**（遇到「怎样发第三方通知／分担责任」类题目时，按步骤编号作答）
 
 【被告对案外人发第三方通知】
 
-> (1) Identify the basis under O.16 r.1: contribution or indemnity — state the substantive right ([明示弥偿条款／《民事责任（分担）条例》第 3 条]) and that both are liable for the same damage; or relief substantially the same as claimed by the plaintiff; or a common question to be determined. (2) Issue the third party notice: if before service of the defence in a writ action, no leave is required; otherwise apply for leave with evidence explaining the claim and the timing. (3) Serve the notice with the pleadings on the third party; for service out of the jurisdiction obtain separate leave. (4) If the third party intends to defend, apply for directions on the common issues and apportionment; if he does not, he is deemed to admit the claim in the notice and is bound by the judgment. (5) Note for the answer: the third party procedure only governs contribution as between defendant and third party — it cannot give the plaintiff a direct judgment against the third party; for that the plaintiff must join him as a defendant.
+> (1) Identify the basis under O.16 r.1: contribution for [same damage] under s.3 of Cap.377, or indemnity under [source and scope of indemnity]; or relief substantially the same as claimed by the plaintiff; or a common question to be determined. (2) Issue the third party notice: if D has given notice of intention to defend and issues before serving the Defence in a writ action, no leave is required; otherwise apply for leave with evidence explaining the claim and the timing. (3) Serve the notice with the pleadings on the third party; for service out of the jurisdiction obtain separate leave. (4) If the third party intends to defend, apply for directions on the common issues and apportionment; if he does not, he is deemed to admit the claim in the notice and is bound by the judgment. (5) Note for the answer: the notice governs the issues between D and T — it cannot give the plaintiff a direct judgment against the third party; for that the plaintiff must join him as a defendant.
 
-**题面信号**：被告承认可能有责，制造商、分包商或共同侵权人也有责任。
+**题面信号**：被告承认可能承担责任，制造商、分包商或共同侵权人也有责任。
 
 **给分句**
 *答题主线*
@@ -1536,26 +1534,26 @@ Counterclaim under O.15 r.2 for affirmative relief. An independent cross-claim a
 - C4-6　Contribution is founded on general principles of justice and does not spring from contract, although contract may qualify it (Dering v Earl of Winchelsea).
 - C4-7　If the claim against an existing party could be made by counterclaim, the defendant must counterclaim rather than issue a contribution notice (O.16 r.8(2)).
 - C4-8　The plaintiff is not a party to third party proceedings, but the court may order discovery or interrogatories between plaintiff and third party (Eden v Weardale).
-- C4-18　By O.16 r.1(3) the third party is treated as if he had been duly sued in the ordinary way by the defendant, not by the plaintiff; the notice creates no claim between plaintiff and third party.
 - C4-9　The court may make any order as to the costs of third party proceedings as justice requires, normally but not invariably following the event.
 - C4-10　Execution against a third party may not issue until the defendant has satisfied the plaintiff’s judgment, unless the court grants leave (O.16 r.7(2)).
 *条件与测试*
 - C4-11　The choice between counterclaim and contribution notice depends on whether the other party is liable with the plaintiff on the counterclaim or the relief relates to the original subject matter.
-- C4-17　A counterclaim lies only against a plaintiff in the action; a co-defendant has not sued the defendant, so a contribution or indemnity claim against a co-defendant cannot be made by counterclaim and is the typical case for a notice under O.16 r.8.
 *例外*
-- C4-12　A defendant may not issue a third party notice without the leave of the Court unless the action was begun by writ and he issues the notice before serving his defence (O.16 r.1(2)).
+- C4-12　D must first give notice of intention to defend. Leave to issue is unnecessary only if the action began by writ and D issues the notice before serving the Defence (O.16 r.1(1)–(2)).
 - C4-13　On a third party’s deemed admission the defendant may apply for judgment only for contribution; indemnity judgment is available under O.16 r.7 (O.16 r.5).
 - C4-14　Acknowledgment is not necessary where the recipient of a contribution notice has already acknowledged service in the main proceedings (O.16 r.8(3)).
 *后果*
 - C4-15　If the plaintiff’s claim fails, a third party claim dependent on passing on the defendant’s liability may no longer be viable.
 - C4-16　If a third party does not give notice of intention to defend, the third party is deemed to admit the claim in the notice and is bound by relevant judgments or decisions (O.16 r.5).
+- C4-17　D1 may join D2 to a counterclaim against P if D2 is liable with P on its subject matter or the relief against D2 is connected with the original subject matter (O.15 r.3). If the claim can be made that way, O.16 r.8(2) excludes a contribution notice. Otherwise use r.8 for a qualifying claim against an existing party.
+- C4-18　By O.16 r.1(3) the third party is treated as if he had been duly sued in the ordinary way by the defendant, not by the plaintiff; the notice creates no claim between plaintiff and third party.
 
 **期限句**
-- C4-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11
+- C4-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：依 O.16 r.1(2)，在 writ 案中，只有在送达 Defence 前发出 TPN，才可无须申请许可。是否需要许可以及送达要求应分别审查。TPN 使用 Form 20／21，并随附经调整的 Form 14。域内 AOS 期限通常为 14 日，且包括送达日；域外送达须另按 O.11 审查。
 
 **常见错误**
-- 核对原告是否已起诉该人、送达地和独立时效。
-- 送达通知及诉讼材料后申请 directions。
+- 应核对原告是否已起诉该人、送达地点以及独立时效。
+- 送达通知及诉讼材料后，应申请 directions。
 - 原告不会因此自动取得对第三方的判决。
 
 **范文**
@@ -1571,7 +1569,6 @@ Claim contribution from [追偿对象] under s.3 of Cap.377. Both parties face l
 **【只是不同损害】**
 
 If the loss attributed to [追偿对象] is distinct from [主案所涉同一项损害], do not rely on contribution for the same damage.
-
 
 
 
@@ -1613,8 +1610,8 @@ If the loss attributed to [追偿对象] is distinct from [主案所涉同一项
 - C5-R2　If P refuses, apply under r.12(3A) and show necessity for fair disposal or saving costs under r.12(3B).
 
 **常见错误**
-- 详情澄清已有申索，不能索取证据或替对手补造诉因。
-- 若即使全真仍无可诉基础才转剔除。
+- F&BP 用于澄清已经提出的申索，不能借此索取证据或替对方补造诉因。
+- 只有在对方所述即使全部属实仍无可诉基础时，才转而评估剔除。
 
 **范文**
 
@@ -1632,7 +1629,6 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 
 
 
-
 > **事实改变时**　If P cannot identify even the statement relied on, seek an order requiring a proper pleading. Missing proof of an adequately pleaded fact belongs at a different stage.
 
 **连带考点**：C7
@@ -1640,12 +1636,12 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 
 ### C6 修改与过时效
 
-> **本块回答**：修改诉状要不要许可、过时效的新诉因能否加入。诉答关闭前第一次修改无须许可；关闭后须申请，程序步骤框架按次序写。
+> **本块回答**　先核修改对象、时效及次数，再选关闭前首次修改、各方书面同意或法院许可。
 
 **判断次序**
 - 诉答关闭了吗？
  - 未关闭、第一次修改 → 不需要许可，修订并送达（看 C8 与 O.20 r.3）；整段答案见下方范文「尚未关闭，首次修改」
- - 已关闭 → 以传票申请许可，附修订稿和解释迟延的证据（抄 C6-1）；整段答案见下方范文「已关闭」
+ - 已关闭或已用过一次机会，先查书面同意（C6-11）。不能用同意路径时以传票申请许可（C6-1，范文「已关闭」）。
  - 法院一般准许，让真正的争议得到审理，除非对方的损害不能用讼费或指示弥补（抄 C6-R1）
  - 太迟、要对方重新准备或要撤销审讯日期的，可被拒绝（抄 C6-9）
 - 修改的内容是否与之前的诉状不一致？
@@ -1662,7 +1658,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 
 **程序步骤框架**（「怎样修改诉状加入新内容」题按步编号写）
 
-> (1) Check whether pleadings have closed: if not closed and this is the first amendment, amend and serve without leave. (2) If closed, apply by summons for leave, exhibiting the draft amended pleading and evidence explaining the delay ([时间解释]). (3) The court generally allows amendments so that the real controversy is tried, unless the prejudice cannot be compensated in costs or directions — e.g. requiring the opponent to prepare afresh or vacating the trial date. (4) The amendment must not be inconsistent with the earlier pleading: a new or different fact may be pleaded in the alternative, but a contradictory one may not. (5) If the new cause of action is time-barred, show that it arises out of substantially the same facts as those already pleaded. (6) Offer to pay the costs occasioned by the amendment, serve the amended version showing the alterations, and include a fresh statement of truth. (7) Then re-make any dependent application on the amended pleading — e.g. a summary judgment summons must be based on the amended statement of claim, since an affidavit cannot cure an omission in the pleading itself.
+> (1) Check whether pleadings have closed: if not closed and this is the first amendment, amend and serve without leave. (2) If all parties agree in writing, use r.12 unless the amendment adds, removes or substitutes a party. Where leave is needed, apply by summons for leave, exhibiting the draft amended pleading and evidence explaining the delay ([时间解释]). (3) The court generally allows amendments so that the real controversy is tried, unless the prejudice cannot be compensated in costs or directions — e.g. requiring the opponent to prepare afresh or vacating the trial date. (4) The amendment must not be inconsistent with the earlier pleading: a new or different fact may be pleaded in the alternative, but a contradictory one may not. (5) If the new cause of action is time-barred, show that it arises out of substantially the same facts as those already pleaded. (6) Offer to pay the costs occasioned by the amendment, serve the amended version showing the alterations, and include a fresh statement of truth. (7) Then re-make any dependent application on the amended pleading — e.g. a summary judgment summons must be based on the amended statement of claim, since an affidavit cannot cure an omission in the pleading itself.
 
 **题面信号**：加诉欺诈、改当事人、临近审讯才发现新版本。
 
@@ -1677,6 +1673,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 - C6-8　After limitation, the court may allow correction of a party’s name if satisfied the mistake was genuine and not misleading or reasonably doubtful as to identity (O.20 r.5(3)).
 - C6-9　An amendment may be refused where its lateness requires the other party to prepare a new case or causes trial dates to be vacated (Subba Alvin v Houng Kee (Asia) Ltd).
 - C6-10　The usual costs order allocates the costs of and occasioned by the amendment to the other party in any event, and the costs of the amendment hearing to the party successful on leave (Lessy SARL v Pacific Star Development Ltd).
+- C6-11　Under O.20 r.12, all parties may agree in writing to amend a pleading at any stage, except to add, remove or substitute a party.
 
 **后果句**
 - C6-R1　Under O.20 r.5 the court can permit a genuine issue to be tried unless [specific prejudice] cannot be cured by costs or directions (Ketteman).
@@ -1687,7 +1684,7 @@ The pleaded transaction is identifiable. A demand for the supporting witness acc
 **常见错误**
 - 时效后新诉因须来自相同或实质相同已诉事实。
 - 更名误称与加入全新被告另核。
-- 首次红、二绿、三紫并补 truth。
+- 修改依次用红、绿、紫、黄标示，并重新核实 Statement of Truth。
 
 **范文**
 
@@ -1702,7 +1699,6 @@ Obtain written agreement under r.12 or seek leave under r.5 by summons with the 
 **【另加已过时效诉因】**
 
 Paragraph [原诉状段号] already pleads [原有陈述或交易名称]. The new claim rests on the same or substantially the same facts, so leave remains available under r.5(2) and (5). A different transaction would fall outside that exception.
-
 
 
 
@@ -1761,7 +1757,6 @@ Seek particulars or a properly limited amendment. The court should not decide th
 
 
 
-
 > **事实改变时**　If the defect is evidential rather than a failure to plead a sustainable case, limb (a) is the wrong route. Identify the proper evidential application.
 
 **连带考点**：B8 · C5 · Master「算日方法」
@@ -1769,7 +1764,7 @@ Seek particulars or a properly limited amendment. The court should not decide th
 
 ### C8 改令状与改认收
 
-> **本块回答**：令状或认收书写错了怎么改。改地址等小错用一次免费修订；替换当事人或改身份须走申请程序。
+> **本块回答**　改令状查 O.20 r.1，改认收查 r.2，改诉答查 C6。
 
 **判断次序**
 - 要改的是什么？
@@ -1799,8 +1794,8 @@ Seek particulars or a properly limited amendment. The court should not decide th
 **需索资料**（「令状／认收写错怎么改＋还需什么资料」题逐项写，每项给两种结果）
 
 - [令状是否已送达]：未送达 → 一次修订即可；已送达 → 修订后的令状须再送达每名被告（抄 C8-2）。
-- [要改的是地址、当事人还是身份]：地址等小错 → 一次免费修订（抄 C8-1）；替换当事人或更改身份 → 另一程序（抄 C8-3）。
-- [一次免费修订是否已用掉]：未用 → 无须许可；已用 → 须申请许可。
+- [要改的是地址、当事人还是身份]：地址等小错 → 一次无须许可修订（抄 C8-1）；替换当事人或更改身份 → 另一程序（抄 C8-3）。
+- [一次无须许可修订是否已用掉]：未用 → 无须许可；已用 → 须申请许可。
 - [要改的是否认收意向]：错误认收 → 依 r.2 重新提交（抄 C8-4）；由不抗辩转抗辩 → 须在判决前且须许可（抄 C8-5）。
 - [判决是否已取得]：已取得 → 修改认收本身不能除去判决，须另走撤销程序；未取得 → 仍可按上路径改。
 
@@ -1817,7 +1812,6 @@ This changes the party rather than correcting an address. After service the ordi
 **【改认收意向】**
 
 The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgment under r.2. A switch from no contest to contest without leave must be made before judgment.
-
 
 
 
@@ -1852,22 +1846,22 @@ The acknowledgment states “[原来所勾选项]”. Lodge a fresh acknowledgme
 - C9-6　Third party proceedings exist only between the defendant and the third party; the court cannot give judgment for the plaintiff against a third party, so a plaintiff who wants relief against that person must join him as a defendant.
 - C9-7　By O.16 r.1(3), T is treated as if he had been duly sued in the ordinary way by D, not by P; the notice creates a claim between D and T only, and none between P and T.
 - C9-8　Under O.16 r.7 the court may give judgment only for D against T or for T against D, as the nature of the case may require; it cannot enter judgment for P against T.
-- C9-9　Even if P succeeds, his judgment is against D alone; D’s recovery from T belongs to D, and by r.7(2) execution cannot issue without leave until D has discharged his liability to P — if D is impecunious, P’s victory may be empty.
+- C9-9　Even if P succeeds, his judgment is against D alone; D's recovery from T belongs to D, and by r.7(2) execution cannot issue without leave until D has discharged his liability to P — if D is impecunious, P's victory may be empty.
 
 **期限句**
-- C9-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：O.16 r.1(2)：writ 案在送 Defence 前 issue 才免 leave 发出和送达分别核；TPN 用 Form 20／21，随送经调整 Form 14；域内 AOS 通常 14 日含送达日；域外另核 O.11
+- C9-T1　Master 期限表「Third Party Notice」行（期限表；算日按 Master「算日方法」八步）：依 O.16 r.1(2)，在 writ 案中，只有在送达 Defence 前发出 TPN，才可无须申请许可。是否需要许可以及送达要求应分别审查。TPN 使用 Form 20／21，并随附经调整的 Form 14。域内 AOS 期限通常为 14 日，且包括送达日；域外送达须另按 O.11 审查。
 
 **常见错误**
 - 第三方程序没有替原告提出请求。
-- 若甲不负责任，原告可能一无所获。
-- 分担与全额弥偿分开证明。
+- 如果被告不对原告承担责任，原告可能无法取得任何赔偿。
+- 分担请求与全额弥偿请求必须分别证明。
 
-**需索资料**（「第三人责任路径／还需什么资料」题逐项写，每项给两种结果）
+**需索资料**（遇到「第三人责任路径／还需什么资料」类题目时，应逐项分析，并分别写出每种事实结果的法律后果）
 
 - [原告对第三人有无独立诉因]：有 → 把第三人加为被告直接求判（抄 C9-1）；无 → 第三方程序只在被告与第三人间存在，原告不能借此直接取得判决（抄 C9-6）。
-- [第三人是否已为本案当事人]：是 → 按请求对象分拣：对原告的请求能以反申索提出的，用反申索；对共同被告的分担或弥偿请求，用 O.16 r.8 通知（无须许可）。否（案外人）→ 发第三方通知。
+- [谁要取得判决] 原告有直接诉因时申请加入被告。被告追偿时先查 C4-17 的反申索条件，再按对象是否已在案选 r.8 或 r.1。
 - [主案损害与第三人所致是否同一损害]：同一 → 可依 Cap.377 分担；不同 → 分担不成立。
-- [合同链条中有无明示弥偿条款]：有 → 合同弥偿路径更直接；无 → 靠法定分担。
+- [弥偿权源] 查明合同、法例或其他弥偿依据。若无弥偿权，只有双方须对同一损害负责时才可请求法定分担。
 - [第三人违约或疏忽的证据（检测报告、通讯记录）]：齐备 → 支持加入或发通知；缺 → 先取证再定路径。
 
 **范文**
@@ -1882,7 +1876,6 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 
 
 
-
 > **事实改变时**　If P has no independent right against T, do not plead D’s contractual right to indemnity as if it belonged to P.
 
 **连带考点**：B4 · B5 · B8 · C4 · D1 · Master「算日方法」
@@ -1890,12 +1883,12 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 
 ### C10 第三方通知后的程序
 
-> **本块回答**：发出第三方通知要不要许可、发出后程序怎么走。抗辩书送达前无须许可，送达后须申请并附证据。
+> **本块回答**　writ 案已表明拟抗辩且在送达 Defence 前发出第三方通知才免许可。送达及指示另算。
 
 **判断次序**
 - 被告已经送达抗辩书了吗？
- - 已送达 → 发第三方通知要申请许可，附主诉讼、进度、被告申索的依据与范围、第三方名称和地址的证据（抄 C10-1）；整段答案见下方范文「Defence 已送」
- - 未送达 → 令状起诉的不需要许可（看 C4）；整段答案见下方范文「尚未送 Defence」
+ - 已送达 → 发第三方通知须申请许可；申请时须附证据，说明主诉讼、案件进度、被告申索的依据与范围、第三方名称和地址（抄 C10-1）；整段答案见下方范文「Defence 已送」
+ - 未送达 → writ 案已表明拟抗辩且在送达 Defence 前发出通知才免许可（看 C4）；整段答案见下方范文「尚未送 Defence」
 - 送达给第三方：通知、令状、已送达的诉状和认收表格（抄 C10-2）
 - 第三方回应以后
  - 拟抗辩 → 被告以传票申请指示，送达所有其他当事人（抄 C10-3）；整段答案见下方范文「第三方已拟抗辩」
@@ -1915,8 +1908,8 @@ If only [主被告] seeks recourse against [拟加入的另一责任人] for the
 - C10-4　In default T may apply after the seven-day interval for directions or to set the notice aside.
 
 **常见错误**
-- 第三方拟抗辩时发 notice 的被告应向所有其他方送 summons 求 directions。
-- 若他不行动，第三方从表示拟抗辩起至少 7 日后可求指示或撤销。
+- 第三方表示拟抗辩时，发出 notice 的被告应向所有其他方送达 summons 并申请 directions。
+- 如果被告不采取上述行动，第三方可在表示拟抗辩起至少 7 日后申请指示或撤销通知。
 
 **范文**
 
@@ -1926,12 +1919,11 @@ As the Defence was served on [Defence 送达日], seek leave under O.16 r.2. The
 
 **【尚未送 Defence】**
 
-Issue the third party notice against [第三方姓名] before serving the Defence. Serve it with the writ, pleadings already served and acknowledgment form.
+After giving notice of intention to defend in this writ action, D should issue the third party notice against [第三方姓名] before serving the Defence. Serve it with the writ, pleadings already served and acknowledgment form.
 
 **【第三方已拟抗辩】**
 
 On receipt of the indication dated [第三方表示抗辩日期], D should seek directions by summons served on all other parties. If D fails to do so, T may apply after the seven-day interval for directions or discharge.
-
 
 
 
@@ -3850,8 +3842,8 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 
 以下是制度卡开头列出的核心规则，先通读，再看下面各子题。
 
-- **先交问卷。** 诉答关闭后，各方在 28 日内把 timetabling questionnaire（TQ）存档并送达对方（file and serve），同时按 PD 31 交适用的 mediation certificate。此时证据还没开始准备，TQ 的作用是先向法院报出各方认可的备审时间表。§0C 逐栏说明 Appendix A 的 A–O 栏目。
-- **再请法院定 directions。** 各方谈妥后由原告交 consent summons；若谈不拢或未收齐问卷，则由原告发 case management summons（CMS）。法院可先发 order nisi，给各方 14 日申请变更。
+- 从同一关闭日分算清单与 TQ。清单通常 14 日内交换，TQ 通常 28 日内存档并送达，同时提交适用的调解证书。
+- 全部同意且均有律师代表，交 consent summons。分歧、被告缺卷或有人亲自诉讼，发 CMS。法院可书面给指示，并按需要另定 CMC。
 - **按法院时表备审。** CMC、PTR 和 trial 是 milestone dates。各方须按指定日期出席；若要变更，须向法院证明 exceptional circumstances。
 - **发现会迟延，先核延期路径。** §0D 说明法院如何延长或缩短期限（包括 retrospective leave）、何时可凭 written consent 延期，以及 *The Decurion* 和 *Zida* 如何处理迟延与 prejudice。
 - **违令后先核实际制裁。** §0E 说明如何按 O.42 r.2(1) 和 PD 16.5 拟定 unless order。制裁依 O.2 r.4 自动生效后，违令方须从违令日起算 14 日内申请 relief from sanctions，并用证据回应 O.2 r.5 的十项因素。
@@ -3865,14 +3857,14 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 
 ### G1 诉答关闭至 CMS
 
-> **本块回答**：诉答关闭后到案件管理传票之间要做什么、期限是哪几天。二十八日内交排期问卷，先与对方商议指示；全同意的走同意传票捷径。
+> **本块回答**　从关闭日并行算清单与 TQ。根据代表情况、是否收齐问卷及共识选择传票。
 
 **判断次序**
 - 先定诉答关闭日（看 C1），日期怎么数看 B8
-- 诉答关闭后第一步：28 日内提交并送达排期问卷，适用时连同调解证明书（抄 G1-1）；提交前各方先就指示和时间表商议，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
+- 诉答关闭后，各方有两项同时启动的工作：14 日内交换文件清单，28 日内提交并送达排期问卷，适用时连同调解证明书。TQ不得等文件披露完成才提交（抄 G1-1）；提交前各方先商议指示和时间表，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
 - 各方对指示都同意吗？
- - 都同意 → 在 PD 5.2 第 13 段所定的较早期限前提交同意传票（抄 G1-2）；整段答案见下方范文「全同意」
- - 有分歧或有人没交问卷 → 原告在收到所有问卷或期限届满（取较早者）后 14 日内发出案件管理传票（抄 G1-3），回讯日至少隔 14 日（抄 G1-4）；传票列明已同意的指示和各方对未同意事项的建议（抄 G1-7）；整段答案见下方范文「有分歧或缺答」
+ - 全体有律师代表且全部同意，比较收齐后第 14 日与交卷期满日，取较早者（G1-2）。有人亲自诉讼则用 CMS（G1-3）。
+ - 有分歧、被告缺卷或有人亲自诉讼 → 原告在收到所有问卷或期限届满（取较早者）后 14 日内发出案件管理传票（抄 G1-3），回讯日至少隔 14 日（抄 G1-4）；传票列明已同意的指示和各方对未同意事项的建议（抄 G1-7）；整段答案见下方范文「有分歧或缺答」
  - 没有交问卷的，法院可拒绝聆讯案件管理传票（抄 G1-10）
 - 原告不推动案件 → 被告可发出案件管理传票或申请驳回诉讼（抄 G1-9）；法院可按公正条件驳回，或把申请当作案件管理传票处理（抄 G1-8）
 - 不合适的暂准命令 → 在作出后 14 日内申请更改（抄 G1-5）
@@ -3885,9 +3877,9 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 **题面信号**：对方未交问卷或双方只同意一部分指示。
 
 **给分句**
-- G1-1　File and serve the timetabling questionnaire by [close plus 28 days] with the mediation certificate where applicable.
-- G1-2　If all agree, lodge a consent summons by the earlier PD 5.2 para.13 deadline.
-- G1-3　Otherwise P should issue a case management summons within 14 days of the earlier of receipt of all relevant questionnaires and expiry of their time.
+- G1-1　File and serve the timetabling questionnaire by [close plus 28 days] with the mediation certificate where applicable. This period runs in parallel with the 14-day list-of-documents period; neither step waits for the other.
+- G1-2　If all parties are represented and agree, P must file the consent summons by the earlier of [receipt of all defendants’ TQs + 14 days] and [expiry of their filing period] (PD 5.2 para.13).
+- G1-3　If directions remain disputed, a defendant fails to file or a party acts in person, P must issue a CMS within 14 days after the earlier of receipt of all defendants’ TQs and expiry of their time to file and serve (PD 5.2 paras.16–17).
 - G1-4　Allow at least 14 days to the return date.
 - G1-5　Apply to vary any unsuitable order nisi within 14 days of its making.
 - G1-6　Before filing the timetabling questionnaire, the parties must consult on the proposed case-management directions and timetable, without delaying filing (PD 5.2 para.8).
@@ -3897,12 +3889,13 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 - G1-10　The court may decline to hear a case management summons unless the timetabling questionnaire has been filed (Faith Bright Development Ltd v Ng Kwok Kuen).
 
 **期限句**
-- G1-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) 　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G1-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— 　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G1-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款
+- G1-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). 　见期限册「Consent summons／CMS」。
+- G1-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). 　见期限册「TQ／调解」。
+- G1-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). 　见期限册「Order nisi」。
 
 **常见错误**
 - 别把两种算法混用。
+- 文件清单的 14 日期限与 TQ 的 28 日期限都从诉答关闭日起算，互不等待。
 - 未回复不属全体同意。
 - CMS 留至少 14 日回院，order nisi 作出后 14 日内申请变更，否则转正。
 
@@ -3912,13 +3905,13 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 2. **调解证明书（mediation certificate）**：适用时随排期问卷一并提交。
 3. **同意传票（consent summons）**：各方对指示全部同意时，在 PD 5.2 第 13 段所定较早期限前提交（抄 G1-2）。
 4. **案件管理传票（case management summons）**：有分歧或有人未交问卷时，原告在收到全部问卷或期限届满（取较早者）后 14 日内发出，回讯日至少相隔 14 日；传票须列明已同意的指示及各方对未同意事项的建议（抄 G1-3、G1-4、G1-7）。
-5. 漏交后果：原告不交问卷也不取传票的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
+5. 漏交后果：原告不交问卷或未按规定发 CMS的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
 
 **范文**
 
 **【问卷】**
 
-Following close of pleadings on [关闭日], file and serve the timetabling questionnaire by [TQ 截止日], together with the applicable mediation certificate.
+Pleadings closed on [date]. Each party must exchange its list by [close + 14 days] and file and serve its TQ by [close + 28 days]. File the mediation certificate with the TQ where applicable.
 
 **【全同意】**
 
@@ -3926,8 +3919,7 @@ All questionnaires arrived on [收齐被告问卷日]. Lodge the consent summons
 
 **【有分歧或缺答】**
 
-P should issue the CMS by [各触发日加14日中的较早日] under para.16. Allow at least 14 days to the return date. If the court makes an order nisi, seek variation by [暂准令异议末日] or it will ordinarily become absolute.
-
+P must issue the CMS by [earlier trigger + 14 days], setting out agreed directions and competing proposals. Allow at least 14 days to the return date. Apply to vary the order nisi within 14 days of its making or it becomes absolute. Check whether the order fixes a CMC.
 
 
 
@@ -3992,7 +3984,6 @@ Keep the open record of participation separate from protected negotiations. Cont
 
 
 
-
 > **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force.
 
 **连带考点**：J1
@@ -4000,13 +3991,13 @@ Keep the open record of participation separate from protected negotiations. Cont
 
 ### G3 普通延期与里程碑
 
-> **本块回答**：期限赶不上时如何申请延期、里程碑日期能不能动。普通延期看是否影响审讯；里程碑非有充分理由不动；用答题框架组织申请或反对。
+> **本块回答**　先核制裁，再区分普通期限的 sufficient grounds 与里程碑的 exceptional circumstances。证人陈述见 G3-16，双期限例见本题范文。
 
 **判断次序**
-- 要延期的是不是里程碑日期（例如案件管理会议、审前覆核、审讯日期）？
- - 不是，只是普通短期延期 → 能在某日前完成、又不影响审讯的，依 O.3 r.5 可获准（抄 G3-1）；整段答案见下方范文「普通短延」
+- 先读原命令。制裁已生效转 G4。若只求改日期，先算每项新日期，再与 CMC、PTR 和审期比较。
+ - 普通期限先区分书面协议、consent summons 与争议申请（G3-15、G3-1）。法院指定的证人陈述交换期另看 G3-16。
  - 说明是否及时申请、以往遵从情况、对方受到的损害和整体时间表（抄 G3-3）；提出分阶段遵从并承担讼费（抄 G3-4）
- - 会改变审讯日期或审期的，法院不会更改（抄 G3-9）；获准的通常附即时生效的 unless order（抄 G3-12）
+ - 争议延期若迫使法院改审期，按 G3-9。若只影响 CMC 准备，说明实际影响并提较短方案（G3-17）。争议延期获批时看 G3-12。
  - 是里程碑 → 须有特殊情况（抄 G3-5），并说明为何没有更短的延期或其他安排可保住该日期（抄 G3-6）；双方不能协议更改（抄 G3-R1）；整段答案见下方范文「会移动里程碑」
  - 客户迟给指示，不构成特殊情况（抄 G3-7）；因证人不能出庭而改审讯日期的考虑因素见 G3-8
 - 代表反对的一方：只说很忙解释不了什么（抄 G3-2）；整段答案见下方范文「反对空泛理由」
@@ -4022,7 +4013,7 @@ Keep the open record of participation separate from protected negotiations. Cont
 
 【非里程碑延期】
 
-> The application is likely to succeed. The extension sought is only [28] days, the breach can be cured before [关键日期] and the trial date is not affected; under O.3 r.5 the court may grant where justice requires. In support: the application was made promptly upon [发现困难], the party's past compliance record is [记录], the prejudice to the respondent is limited and can be compensated in costs, and a staged compliance schedule is proposed ([分阶段安排]). The court commonly grants with an unless order taking immediate effect; the applicant should expect to pay the costs of the application in any event.
+> A shorter extension to [date] would allow [work] to be completed before [CMC or trial]. The applicant must show sufficient grounds by explaining [delay], [work already done] and [remaining steps]. If the court grants the contested extension, it should impose a proportionate unless order under PD 5.2 para.41.
 
 【里程碑延期】
 
@@ -4051,9 +4042,12 @@ Keep the open record of participation separate from protected negotiations. Cont
 - G3-10　The court will entertain an extension of a writ’s validity only in exceptional circumstances where the interests of justice require it (Singh (Joginder) v Duport Harper Foundries Ltd).
 - G3-11　An order involving only an extension of time and costs need not be drawn up, but an order containing an unless order or other special direction must be drawn up promptly (O.42 rr.4(2)(a)(i), 5).
 *后果*
-- G3-12　An extension of a non-milestone date is granted only on the basis of an immediate unless order with a suitable sanction for further non-compliance (PD 5.2 para.41).
+- G3-12　Where the parties cannot agree an extension of a non-milestone deadline, PD 5.2 para.41 requires any extension granted to carry an immediate unless order with a suitable sanction for further default.
 - G3-13　Because the applicant seeks an indulgence, the respondent ordinarily receives the costs of a time-extension application even if the opposition is unsuccessful.
 - G3-14　A respondent who unreasonably refuses consent or opposes an extension may be deprived of costs or ordered to pay the applicant’s costs (Asgain Co Ltd v Cheng Ka Yan).
+- G3-15　For an ordinary document deadline within O.3 r.5(3), written consent may suffice. For an agreed variation of the court’s non-milestone timetable, obtain an order by consent summons under O.25 r.1B(4) without disturbing a milestone.
+- G3-16　The parties cannot extend the court-ordered period for exchanging witness statements by correspondence alone. O.38 r.2A(2) excludes O.3 r.5(3). A court order is required.
+- G3-17　The proposed date of [date] falls after the CMC on [date]. The court would be unable to check [step] as planned. I would oppose the full period and propose [shorter date] to preserve the CMC.
 
 **后果句**
 - G3-R1　The parties cannot move it by agreement.
@@ -4084,6 +4078,9 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 
 
 
+**【同一传票申请两项延期 · SG10】**
+
+The court is unlikely to grant both periods in full. The first request moves the applications deadline to 29 June, one day before exchange of witness statements. The second moves exchange to 4 August, after the CMC on 28 July. The fact that this is Alfred’s first application and his clean record favour a short extension, but he has not explained when he can give instructions. Under O.38 r.2A(2) the exchange deadline requires a court order. I would seek shorter dates on unless terms, keeping the CMC and asking Alfred to pay the application costs.
 
 > **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one.
 
@@ -4149,7 +4146,6 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 
 
 
-
 > **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route.
 
 **连带考点**：A7 · B8 · D9 · F11 · I2 · M1 · Master「算日方法」
@@ -4157,15 +4153,15 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 
 ### G5 CMC 与缺席
 
-> **本块回答**：案件管理会议前要准备什么、有人缺席会怎样。会前交问卷与文件册、出席者须有授权；缺席后果按原告被告分别处理。
+> **本块回答**　会前交 LQ 和文件册。缺席涉及原告申索或被告反申索，从会议日算三个月。
 
 **判断次序**
-- 案件管理会议之前要做什么？至少 7 日前提交排期问卷，至少 3 个完整日前提交案件管理文件册（抄 G5-1）；出席者要有授权并给出实际的审讯估时（抄 G5-2）；整段答案见下方范文「会前」
- - 要求不同于传票的指示 → 至少 7 日前送达通知列明（抄 G5-7）
+- 案件管理会议之前要做什么？至少 7 日前各方存档并送达 Listing Questionnaire（LQ），至少 3 个完整日前由原告提交案件管理文件册（抄 G5-1）；出席者要有授权并给出实际的审讯估时（抄 G5-2）；整段答案见下方范文「会前」
+- 若要求的指示与 CMS 不同，至少在 CMS 聆讯前 7 日送达通知（G5-7）。
 - 有人缺席会议吗？
- - 原告缺席，诉讼被暂时剔除 → 在 O.25 所定的 3 个月内尽快申请恢复，解释缺席并说明已准备好（抄 G5-3）；否则可能被驳回并付讼费（抄 G5-R1）；整段答案见下方范文「原告缺席被暂时剔除」
- - 被告缺席 → 可能受缺席时作出的指示约束（抄 G5-4）；整段答案见下方范文「被告缺席」
-- 会议之后的中间申请：在案件管理传票下提出，给两个完整日通知并写明理由（抄 G5-8）；越接近审讯越难获受理（抄 G5-5）
+ - 原告缺席，原告申索被暂时剔除 → 在 会议日起 3 个月届满前尽快申请恢复，解释缺席并说明已准备好（抄 G5-3）；否则可能被驳回并付讼费（抄 G5-R1）；整段答案见下方范文「原告缺席被暂时剔除」
+ - 被告缺席，先查有无反申索。有则暂时剔除反申索，须申请恢复。另查法院已作的指示（G5-4、G5-R1）。
+- CMS 后、判决前的中间申请：在案件管理传票下提出，给两个完整日通知并写明理由（抄 G5-8）；越接近审讯越难获受理（抄 G5-5）
 - 因法律代表准备不足而押后 → 可作浪费讼费命令（抄 G5-6）
 
 **情形区分**：会前；原告缺席被暂时剔除；被告缺席。下面范文按这些情形分段。
@@ -4176,22 +4172,22 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 **题面信号**：法院排 CMC，律师没出庭或没有和解和程序指示权限。
 
 **给分句**
-- G5-1　Prepare the listing questionnaire at least seven days before the CMC and lodge the management bundle at least three clear days beforehand.
-- G5-2　Attend with authority and a realistic trial estimate.
-- G5-3　If the claimant’s absence has led to provisional striking out, apply promptly for restoration within the three-month period under O.25, explaining the absence and readiness to proceed.
-- G5-4　An absent defendant may be bound by directions made without it.
+- G5-1　Each party must file and serve its Listing Questionnaire at least seven days before the CMC. P must lodge the CMC bundle at least three clear days beforehand (PD 5.2 paras.24 and 26).
+- G5-2　A CMS is the application for directions; a CMC is a court hearing fixed when the case requires one. If a CMC is fixed, attend with authority and a realistic trial estimate.
+- G5-3　If P misses the CMC or PTR, the court must provisionally strike out P’s claim. Apply for restoration before three months expire from the meeting date and show good reasons for the absence (O.25 r.1C).
+- G5-4　If D misses the CMC or PTR, the court must provisionally strike out any counterclaim. D’s Defence remains on foot. Obtain the directions made in D’s absence and seek restoration of the counterclaim promptly.
 - G5-5　The closer an interlocutory application is made to trial, the less likely the court is to entertain it (PD 5.2 paras.30–31).
 - G5-6　If a hearing is adjourned because of inadequacy of the legal representative, a wasted costs order may be made (PD 5.2 para.48).
 - G5-7　A party seeking directions different from those in a case management summons must serve notice specifying them at least seven days before the hearing (O.25 r.7(1)).
 - G5-8　After a case management summons and before judgment, an interlocutory application must be made under the summons on two clear days’ notice stating the grounds (O.25 r.7(3)).
 
 **后果句**
-- G5-R1　Otherwise dismissal and costs may follow.
+- G5-R1　If no restoration application is made in time or it is refused, the claim or counterclaim stands dismissed when the three months expire. The opposing party is entitled to its costs of that claim.
 
 **期限句**
-- G5-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) 　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G5-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— 　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G5-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款
+- G5-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). 　见期限册「Consent summons／CMS」。
+- G5-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). 　见期限册「TQ／调解」。
+- G5-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). 　见期限册「Order nisi」。
 
 **常见错误**
 - 原告或反申索人不到时核 O.25 暂时剔除和 3 个月恢复机制。
@@ -4202,16 +4198,15 @@ The direction fixes time but specifies no automatic consequence. Identify any se
 
 **【会前】**
 
-For the CMC on [CMC 日期], file and serve the listing questionnaire by [提前7日] and lodge the bundle by [提前3净日]. Attend with authority, witness requirements, outstanding directions and an agreed or disputed trial estimate.
+For the CMC on [date], each party must file and serve its Listing Questionnaire by [date]. P must lodge the bundle by [date, allowing three clear days]. Attend with authority to address outstanding directions, admissions, witnesses and the trial estimate.
 
 **【原告缺席被暂时剔除】**
 
-Apply for restoration before [3个月届满日]. The provisional striking out on [暂时剔除日] arose at the CMC, not at trial. Explain the absence, readiness and prejudice. Failure to restore risks dismissal and costs.
+P must apply for restoration before [three months from the CMC or PTR] under O.25 r.1C. Exhibit [evidence of absence], explain why it amounts to good reasons and address readiness and prejudice.
 
 **【被告缺席】**
 
-Directions may be made in D’s absence. Obtain the order immediately and address compliance rather than assuming a fresh hearing.
-
+The court must provisionally strike out D’s counterclaim under O.25 r.1C(2). Apply before [three months from the meeting] with evidence of [good reasons]. If D made no counterclaim, there is no counterclaim to restore. Check the directions and comply with them.
 
 
 
@@ -4262,7 +4257,6 @@ At the PTR on [PTR 日期] address [仍欠报告], secure attendance of [须到�
 **【交册】**
 
 Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小时后的交册日] under PD 5.6, subject to the actual directions. Inclusion alone does not prove the truth of a document.
-
 
 
 
@@ -4326,7 +4320,6 @@ The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7�
 
 
 
-
 > **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding.
 
 **连带考点**：B8 · F7 · M1 · Master「算日方法」
@@ -4383,7 +4376,6 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 
 
 
-
 > **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days.
 
 **连带考点**：D6 · E2 · F3 · G3 · I2 · I3 · I4 · I8 · J2
@@ -4391,11 +4383,11 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 
 ### G9 认收之后到审讯的全部步骤
 
-> **本块回答**：认收送达后到审讯的完整程序链是什么样。按时间顺序写抗辩书、披露、排期问卷、CMC、证人陈述、排期与审前覆核；只问某段的只写该段。
+> **本块回答**　先确定诉答关闭日，再并行算披露与 TQ。按实际命令安排证人、会议、排期和审讯。
 
 **判断次序**
 - 题目要你列出认收之后到审讯的全部步骤吗？
- - 是 → 按时间顺序写：抗辩书（抄 G9-1）→ 交换文件清单与查阅（抄 G9-2）→ 排期问卷与调解证明书（抄 G9-3）→ 案件管理会议前的排期问卷与文件册（抄 G9-4）→ 证人陈述与专家报告、排期、审前覆核、审讯（各步看 F7、F8、G5、G6）；整段答案见下方范文「按时间顺序列出（10 分题全写）」
+ - 是 → 先写诉答并确定关闭日（抄 G9-1）；关闭日同时启动两条期限线：14 日内交换文件清单（抄 G9-2），28 日内提交并送达 TQ（抄 G9-3）。不要写成先完成披露、再开始 TQ。然后写法院如何定 directions、各方如何按表备审，以及按需进行的审前核验和正审；整段答案见下方范文「按时间顺序列出（10 分题全写）」
  - 只问其中某一段 → 只写那一段，并看对应的子题；整段答案见下方范文「题目只问某一段」
 
 **情形区分**：要求列出全部步骤；只问其中一段。下面范文按这些情形分段。
@@ -4406,15 +4398,15 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 **题面信号**：题目只说「被告已认收，请列出到审讯为止的所有步骤」，或问案件现处哪一阶段、下一步做什么。
 
 **给分句**
-- G9-1　D must serve a Defence (and any Counterclaim) within 28 days after [认收送达期限届满日] (O.18 r.2).
-- G9-2　Lists of documents are exchanged within 14 days after close of pleadings (O.24 r.2), followed by inspection.
-- G9-3　Each party files a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate.
-- G9-4　Listing questionnaires are filed at least 7 days before, and the CMC bundle lodged not less than 3 clear days before (PD 5.2 paras 24 and 26).
+- G9-1　Under O.18 r.2(1), D must ordinarily serve the Defence and any Counterclaim within 28 days after the later of [expiry of the AOS period] and [service of the SoC].
+- G9-2　Each party must serve a list of documents within 14 days after close of pleadings (O.24 r.2); this period runs from the same date as the TQ period.
+- G9-3　Each party must file and serve a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate where applicable; this period runs in parallel with discovery.
+- G9-4　If a CMC is fixed, each party must file and serve its Listing Questionnaire at least seven days before it. P must lodge the bundle at least three clear days before it (PD 5.2 paras.24 and 26).
 
 **期限句**
-- G9-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) 　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G9-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— 　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G9-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款
+- G9-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). 　见期限册「Consent summons／CMS」。
+- G9-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). 　见期限册「TQ／调解」。
+- G9-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). 　见期限册「Order nisi」。
 
 **常见错误**
 - 每一步都要写期限和依据，不能只列名称；被告还未提交抗辩时，第一步从抗辩期写起。
@@ -4423,13 +4415,12 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 
 **【按时间顺序列出（10 分题全写）】**
 
-1. Pleadings. D must serve a Defence (and any Counterclaim) within 28 days after [认收送达期限届满日] (O.18 r.2). P may serve a Reply and Defence to Counterclaim. Pleadings close 14 days after [答复或反申索答辩送达日], or 28 days after [抗辩书送达日] if nothing further is served (O.18 r.20). Close falls on [诉答关闭日].
-2. Discovery. Lists of documents are exchanged within 14 days after close of pleadings (O.24 r.2), followed by inspection. Specific discovery is sought by letter first and then by summons.
-3. Case management. Each party files a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate. P lodges a consent summons if directions are agreed, or issues a case management summons if they are not.
-4. Evidence. Witness statements and any expert reports are exchanged in accordance with the directions.
-5. Case management conference. Listing questionnaires are filed at least 7 days before, and the CMC bundle lodged not less than 3 clear days before (PD 5.2 paras 24 and 26).
-6. Setting down for trial, followed by the pre-trial review.
-7. Trial.
+1. Pleadings. Under O.18 r.2(1), D must ordinarily serve the Defence and any Counterclaim within 28 days after the later of [expiry of the AOS period] and [service of the SoC]. P need not reply merely to dispute the Defence. To contest a counterclaim P must serve a Defence to Counterclaim within 28 days of service of the counterclaim. If P also serves a Reply, the two must be combined. Pleadings close 14 days after service of the Reply or, if only a Defence to Counterclaim is served, 14 days after its service. If neither is served, pleadings close 28 days after service of the Defence (O.18 rr.3 and 20).
+2. Discovery. In parallel with case management, the parties exchange lists of documents within 14 days after close of pleadings (O.24 r.2), followed by inspection. Specific discovery is sought by letter first and then by summons.
+3. Case management. Each party files and serves a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate where applicable. This deadline runs from the same close date as the list-of-documents deadline. P lodges a consent summons if all parties are represented and all directions are agreed, or issues a case management summons otherwise.
+4. Directions and evidence. The court may give directions on paper or hear the CMS and, if needed, fix a CMC. The parties then complete disclosure, witness statements and any expert reports in accordance with the directions.
+5. Pre-trial management. If a CMC is fixed, each party must file and serve its Listing Questionnaire at least seven days before it. P must lodge the bundle at least three clear days before it (PD 5.2 paras.24 and 26). Set the action down within the period directed, check the list and attend any PTR ordered.
+6. Trial. Lodge the trial bundles by the applicable deadline and proceed to trial.
 Mediation should be considered throughout, and unreasonable refusal may affect costs.
 
 **【题目只问某一段】**

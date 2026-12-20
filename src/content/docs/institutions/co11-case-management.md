@@ -6,8 +6,8 @@ type: derived
 created: "2026-10-01"
 material_snapshot: "2026-10-23"
 enrichment_snapshot: "2026-10-23"
-enriched: "2026-12-09"
-status: "已按实际办案时序重写；2026-11-15 可读性重构；2026-12-09 熔合旧骨架 §1–§6，回流 SG04／SG09／SG10 课堂口径与往届评分点"
+enriched: "2026-12-20"
+status: "SG10 案例贯穿案件管理、延期与备审，G1–G9 对应考试版"
 preservation: "原有引注逐项保留；历史记录见文末审计区"
 涵盖LG:
  - "PCLL8010 LG11"
@@ -48,12 +48,20 @@ SG课表安排:
 
 ## 速读定位层
 
-> **`CO11（案件管理与审讯组织）`的核心功能，是解决诉状交换完毕（`Close of Pleadings`）至一审宣判之间的程序推进问题：此时原被告虽已通过诉状锁定争议焦点，但尚未交换文件证据、证人陈述书与专家报告，尚不具备开庭条件，因此法院须先通过案件管理程序制定备审时间表，待各项证据准备就绪后再将案件排入正审队列并完成庭审。** 全流程按时间先后分为四个连续阶段：**【第一阶段：制定备审时间表（`TQ` → `Consent Summons / CMS` → `Order Nisi / CMC`）】** 诉答程序视为终结后 **28 日内**，各方须各自填妥并存档送达《时间表问卷（`Timetabling Questionnaire, TQ`）》及调解证书，就后续文件披露、证人及专家证据交换直至审讯的期限提出建议，并尝试私下协商一致；在随后的 **14 日内**，若各方已就各项备审指示与时间表达成协议，由原告提交《同意传票（`Consent Summons`）》请法院书面批核，若未能达成一致或有当事方未交问卷，原告则必须发出《案件管理传票（`Case Management Summons, CMS`）》提请法院裁定（若原告既未交问卷亦未发传票，诉讼依 `O.25 r.1(4)` **自动搁置 `Stayed`**）；法院收到 `CMS` 后，若认为仅凭书面材料即可确定备审方向而**无需就时间表问题专门开庭聆讯**，会直接下达一份附条件的《暂准命令（`Order Nisi`）》——各方若在 **14 日内**均未提出变更申请，该暂准时间表即自动转为正式命令，从而**省去召开首次《案件管理会议（`CMC`）》的口头聆讯**（各方直接按该命令回家准备证据，不影响日后的最终正审）；反之，若一方在 14 日内申请变更，或法院认为案情复杂须当面核定，则会召开 `CMC` 口头聆讯（各方须于会前至少 7 日交存 `Listing Questionnaire` 补充申报审讯估计参数，并于会前交存 CMC bundle（大纲作 at least 3 days，PD 5.2 ¶26 作 not less than 3 clear days，见 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)）），由聆案官或法官当庭确定备审时间表与后续审讯阶段节点。**【第二阶段：时间表执行期间的延期与违令处理（非里程碑 vs. 里程碑 & `Unless Order`）】** 法院确定的时间表包含两类性质不同的日期：第一类是**非里程碑日期（`Non-milestone dates`）**，即披露文件、交换证人陈述书或专家报告等具体备审步骤的截止日，只要不波及后续的核心审判节点，披露等普通步骤可先书面同意顺延；法院按 O.38 r.2A 指定的证人陈述交换期不能仅凭函件延长，须向法院申请（[0B.6 里程碑日期 vs 非里程碑日期](#0b6-里程碑日期-vs-非里程碑日期更改规则对照)、[0D.6 本届课堂三因素与往届延期评分说法](#0d6-本届课堂三因素与往届延期评分说法)），若对方不同意延期，则由需要延期的一方依 `O.3 r.5` 向法院发出延期传票（`Time Summons`）；第二类是**三大里程碑日期（`Milestone dates`）**，专指 **`CMC`、审前覆核（`PTR`）及正审开庭日（`Trial`）**，各方即使私下达成协议亦无权自行更改，必须向法院证明存在“极端例外情况（`exceptional circumstances`）”方获准变更；若某一方在备审过程中无故逾期，法院可下达附带最后通牒性质的《限时命令（`Unless Order`）》，明确规定除非违令方在指定期限内补做该步骤，否则预设制裁（如剔除申索或抗辩、禁止援引某项证据）将依 `O.2 r.4` **在期限届满时自动生效**，守约方无需再另行申请确认，而违令方若想挽救诉讼，必须在自动生效命令送达后 **14 日内**依 `O.2 r.5` 以传票及支持誓章向法院申请《宽免制裁（`Relief from Sanctions`）》。**【第三阶段：审前准备核查与正式排期入表（`PTR` → `Setting down` → `Listing`）】** 由于早期的 `CMC` 仅负责下达准备证据的时间表，并未将案件正式排入待审队列，因此当各方按时间表完成文件披露、证人陈述书与专家报告交换后，程序即进入排期开庭阶段：对于预计审期超过 5 日的复杂案件，法院通常在开审前 **8 至 10 周**先召开一次《审前覆核（`Pre-Trial Review, PTR`）》，核查各方是否已悉数完成备审指示并最终确认出庭证人人数与审讯天数；当备审步骤完成（或期限届满）后，原告须在法院指定的期限内，依 `O.34` 向法院登记处递交排期申请及两套核心文件束，办理《排期入表（`Setting down for trial`）》——这一步的实质是向登记处正式挂号，确认案件已具备开庭条件并请求列入待审案件池，随后由排期主任（`Listing`）将案件分入锁定具体开庭日期的《固定审期表（`Fixture List`）》或按顺位排队候审、进入警告名单（`Warned List`）后随时待命开庭的《流动审期表（`Running List`）》。**【第四阶段：审讯文件束交付与正审程序（`Trial Bundles` → `Trial` → `O.35` 缺席处理）】** 在正审开庭前 **至少 72 小时**（不计周六、周日及公众假期），原告须向法院交存装订完备的《审讯文件束（`Trial Bundles`）》及开案陈词；进入正审（`Trial`）当日，若有一方缺席，到庭方可依 `O.35` 直接申请剔除缺席方申索或单方举证取得判决（缺席方可在判决后 **7 日内**申请撤销该缺席判决并恢复审讯）；双方均到庭时，依次由原告作开案陈词（`Opening speech`），随后传召原告证人上庭——在现代民事审讯中，证人宣誓确认其事先提交的书面证人陈述书后，该陈述书即直接作为其《主问证词（`Examination-in-chief`）》（一般不再口头重复主问，且主问严禁使用暗示答案的引导性问题 `leading questions`），紧接着由对方大律师进行《盘问（`Cross-examination`）》（盘问允许使用引导性问题以质疑证人可信度，但必须严格遵守 *Browne v Dunn* 案确立的 **`put case` 规则**：若己方证据版本与对方证人证词存在实质冲突，盘问大律师必须在盘问时将己方的矛盾版本当面明确指出让该证人回应，若盘问时未指出，在最后的结案陈词中便不得质疑该证人就该事项说谎），再经简短《覆问（`Re-examination`）》后完成原告案情，被告案情亦按相同顺序传召证人，最后由被告及原告依次作结案陈词（`Closing submissions`），由法官当庭或保留判决（`Reserve judgment`）择日宣告结果，并一并裁定判决前后的利息与诉讼费用归属。
+> **CO11解决的是诉答关闭后，如何把案件准备到可以开审。** 先把三个概念分开：`pleadings` 固定双方主张和争点；证据程序让双方披露、检查并准备证据；`case management` 由法院安排这些工作的期限和次序。`Interlocutory applications` 是诉讼中按需要提出的独立申请，例如特定披露、延期、讼费担保或临时救济；它们横跨案件阶段，不是排在 TQ、CMC 之后的一站。
+>
+> | 程序 | 它回答的问题 | 典型动作与产物 | 深入位置 |
+> | --- | --- | --- | --- |
+> | `Pleadings`（诉答） | 双方对合同、责任和抗辩各说什么？争点是否已固定？ | Statement of Claim、Defence、Reply；最后确定 `close of pleadings`。 | CO04–05–10 诉答卡 |
+> | 证据准备（evidence preparation） | 哪些文件、证人和专家材料能证明或反驳争点？ | `discovery`、检视、证人陈述书、专家报告；披露细节见 CO08。 | CO08 证据准备卡 |
+> | `Case management`（案件管理） | 谁负责完成备审工作，何时完成？何时可以排审？ | `TQ` 报出计划；`Consent Summons` 或 `CMS` 请求法院定方向；法院以书面命令或按需要举行 `CMC`。 | [0B 案件管理总框架](#0b-案件管理总框架从诉答完结到排期开审怎么走) |
+> | `Interlocutory applications`（中间申请） | 诉讼过程中是否需要法院处理一个特定争议？ | 按对应规则发传票；例如特定披露、延期、讼费担保或临时禁令。 | CO07 中间申请卡 · CO13 临时救济卡 |
+> | 审前核验与正审 | 证据和指示准备好了吗？如何安排实际庭审？ | `Listing Questionnaire`、按命令进行 `setting down`、必要时 `PTR`、`trial bundles`、正审。 | [0F 审讯组织](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) |
 
 ### 适用范围
 
-本卡从 O.18 r.20（close of pleadings）起，按实际办案时序把案件从「诉答刚打完」带到「开庭拿判令」：先交问卷报计划 → 法院定时表 → 按表备审，来不及就申请延期 → 违令被制裁就申请宽免 → 备审完成后检查、挂号、排期、编文件册，直至开庭。每一步的接续关系在各节开头的大白话导语中说明。
-1. **先交问卷。** 诉答关闭后，各方在 28 日内把 timetabling questionnaire（TQ）存档并送达对方（file and serve），同时按 PD 31 交适用的 mediation certificate。此时证据还没开始准备，TQ 的作用是先向法院报出各方认可的备审时间表。[0C Timetabling Question](#0c-timetabling-questionnaire-逐栏填写逻辑) 逐栏说明 Appendix A 的 A–O 栏目。 <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire (as set out in Appendix A"〕</small>
+**先读 Jocelyn 的时间线，再看地图。** 第一次只问三件事。Alfred 否认了什么？双方各自要找什么来证明？法院要求谁在什么时候做完？术语表留到遇见陌生文书时再查。
+1. **披露与问卷并行启动。** 诉答关闭后，各方须在 14 日内交换文件清单，并在 28 日内存档、送达 timetabling questionnaire（TQ）及适用的 mediation certificate。文件披露已经启动；TQ负责向法院报出后续备审安排，不必等披露完成才提交。[0C Timetabling Question](#0c-timetabling-questionnaire-逐栏填写逻辑) 逐栏说明 Appendix A 的 A–O 栏目。 <small style="opacity: 0.55">〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire (as set out in Appendix A"〕</small>
 2. **再请法院定 directions。** 各方谈妥后由原告交 consent summons；若谈不拢或未收齐问卷，则由原告发 case management summons（CMS）。法院可先发 order nisi，给各方 14 日申请变更。 <small style="opacity: 0.55">〔CL11M L311 "by an order nisi (i.e. a temporary order made in writing by way of a Court Note"〕</small>
 3. **按法院时表备审。** CMC、PTR 和 trial 是 milestone dates。各方须按指定日期出席；若要变更，须向法院证明 exceptional circumstances。 <small style="opacity: 0.55">〔CL11M L169 "There are only 3 “milestone dates”: Case Management Conference, Pre-Trial Review and Trial"〕</small>
 4. **发现会迟延，先核延期路径。** [0D Extension of Time](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果) 说明法院如何延长或缩短期限（包括 retrospective leave）、何时可凭 written consent 延期，以及 *The Decurion* 和 *Zida* 如何处理迟延与 prejudice。 <small style="opacity: 0.55">〔CL11M L565 "although the application for extension is not made until after the expiration of that period"〕</small>
@@ -63,11 +71,30 @@ SG课表安排:
 
 诉答起草、striking out 和 amendment 见 CO04-05 诉答卡；interlocutory summons、security for costs 和 O.42 的起草、审批与盖印流程见 CO07 传票卡 §3.3（本卡在 [0F.7 判令与命令基础](#0f7-判令与命令基础o42pd-161-在本卡位置交叉-lg07-卡) 衔接）。Disclosure、witness statements 和 expert reports 的具体规则见 CO08 证据准备卡；interim relief 见 CO13 临时救济卡。本届材料只在 O.37 损害评定部分列出 writ of subpoena；正审传召文件的材料缺口列在文末。
 
+### 初学者主线：用 Jocelyn 案看清诉答、证据与案件管理
+
+Jocelyn称她已付清 HK$5,000,000；Alfred 在 `Defence` 中否认收齐。诉答把双方的主张和争点固定为“是否付款”，但不会替双方收集证据，也不会替法院确定之后的工作日期。以下日期沿用 SG10 答案的假设，即 `Defence` 于 2026 年 1 月 6 日送达；题目原文只写 filed，实际案件必须核对送达日。 <small style="opacity: 0.55">〔SG10Q1 L26 "filed his Defence on 6 January 2026"〕〔O18 L258 "expiration of 28 days after service of the defence"〕</small>
+
+| 时间线 | Jocelyn 案的下一步 | 这一步解决什么 | 主卡位置 |
+| --- | --- | --- | --- |
+| 2026-02-03：`close of pleadings` | 因她不交 `Reply`，诉答在假设送达日后的第 28 日关闭。 | 双方已写明各自主张，诉答程序结束；关闭日启动后续期限。 | [0B.2 期限表](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days) <small style="opacity: 0.55">〔SG10Q1 L26 "filed his Defence on 6 January 2026"〕〔O18 L258 "expiration of 28 days after service of the defence"〕</small> |
+| 2026-02-17：文件披露 | 双方在关闭后 14 日内交换文件清单；列出与付款有关且现时或曾经管有的文件。 | 让双方找出与付款争点有关、现在或曾经持有的文件。此工作从关闭日启动，不等 TQ 或 CMC。 | CO08 证据准备卡 <small style="opacity: 0.55">〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕</small> |
+| 3 月 2 日来信 | 对方要求副本，Jocelyn 此时告知律师原件已毁。 | 查原清单是否漏列，说明去向，向 HSBC 取可得记录。披露后还要证明款项实际付给了 Alfred。 | CO08 · F1、F3。 <small style="opacity: 0.55">〔SG10Q1 L31 "original transfer slips have been destroyed"〕〔SG10Q1 L216 "Disclosure does not prove payment"〕</small> |
+| 2026-03-03：排期计划 | 各方在关闭后 28 日内提交并送达 `TQ`，适用时一并提交 `Mediation Certificate`。 | 告诉法院还要做哪些准备工作、各方建议的时间表和是否考虑调解。它与 14 日的文件清单期限从同一关闭日并行起算。 | [0B.2 排期步骤](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days) · [0C TQ 逐栏填写](#0c-timetabling-questionnaire-逐栏填写逻辑) <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕</small> |
+| TQ 后：法院给管理方向 | 各方有律师代表且全部谈妥就交 `Consent Summons`；有分歧、被告缺卷或有人亲自诉讼就走 `CMS`。法院可书面给 directions，也可按案件需要安排 `CMC`。 | `CMS` 是当事人请求 directions 的文书；`CMC` 是法院主持的会议。法院在此管理诉讼进度，不裁决合同争议的实体胜负。 | [0B.3 法院处理方式](#0b3-法院收到问卷后的两种处置与同意批准) · [0B.4 CMC](#0b4-cmc-聆讯实务谁出席没出席的代价) <small style="opacity: 0.55">〔CL11M L275 "procure and file a Consent Summons containing the agreed Directions or Timetable for the Court’s consideration"〕〔CL11M L295 "take out a summons (referred to as a Case Management Summons)"〕〔CL11M L447 "Case Management Conference hearing:"〕</small> |
+| CMS 后的命令 | 聆案官 Jin 要求各方在 6 月 1 日前提出中间申请，6 月 30 日前交换证人陈述，并定于 7 月 28 日上午 9 时半开 CMC。 | 前两项是律师须完成的工作。第三项是法院检查这些工作的会议。 | §0B.4、G5。 <small style="opacity: 0.55">〔SG10Q1 L37 "by 1 Jun 2026"〕〔SG10Q1 L38 "by 30 Jun 2026"〕〔SG10Q1 L39 "heard on 28 July 2026 at 9:30"〕</small> |
+| 6 月 1 日申请延期 | Alfred 的律师以客户繁忙为由请求延长 28 日和 35 日。 | 先算拟议日期，再看会议当天法官能检查到什么。 | §0D、G3。 <small style="opacity: 0.55">〔SG10Q1 L41 "SJC took out a summons on 1 June 2026"〕〔SG10Q1 L45 "there is no previous record of non-compliance"〕</small> |
+| 延伸假设 · 案件继续至审讯 | 按法院实际命令办理排期并核验是否开 `PTR`，准备审讯文件册和 `trial`。 | `PTR` 是审前准备核验，不等于早期的 `CMC`；并非每案都以相同方式安排。 | [0F 审讯组织](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) <small style="opacity: 0.55">〔CL15 L120 "a pre-trial review (“PTR”) will be held, in particular for “Fixture List” cases"〕〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."〕</small> |
+
+`List of Documents` 与 `TQ` 两项期限都从 `close of pleadings` 起算：前者 14 日，后者 28 日。读题时不要把它们误当成“先完成披露，之后才开始案件管理”。本案日期计算见 SG10 Q1(a)；因 2026 年 2 月 17 日是假期，答案要求提前完成送达。 <small style="opacity: 0.55">〔SG10Q1 L99 "17 Feb是农历新年假期"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔R25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔J1 L91–L93 "3 Feb 2026（Tue）"〕</small>
+
+`Interlocutory applications` 在诉讼中按需要提出。`TQ` 会申报拟提出的申请，案件管理方向也会控制提出时间；越接近审讯，法院越不愿受理迟来的申请。它们是程序支线，不是从 pleadings 到 trial 必须完整走过的一段。 <small style="opacity: 0.55">〔CL11M L195 "any interlocutory application intended"〕〔CL11M L457 "the closer to a trial date, the less likely the Court would entertain it"〕</small>
+
 ### 术语
 
 | 术语 | 定义与章节 |
 | --- | --- |
-| 排期问卷（Timetabling Questionnaire） | 各方在 close of pleadings 后 28 日内填写 PD 5.2 Appendix A，存档并送达其他各方（file and serve）。法院据此确定 directions 和时表（O.25 r.1(1)）。它与 Listing Questionnaire 的区别：TQ 在证据尚未准备时交，性质是「备审动工前先报日程表」；LQ 在备审快完成时交，性质是「逐项检查作业做没做」。 [0C](#0c-timetabling-questionnaire-逐栏填写逻辑) <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire (as set out in Appendix A"〕</small> |
+| 排期问卷（Timetabling Questionnaire） | 各方在 close of pleadings 后 28 日内填写 PD 5.2 Appendix A，存档并送达其他各方（file and serve）。法院据此确定 directions 和时表（O.25 r.1(1)）。TQ 在证据准备尚未全部完成时提交，文件披露可以已经开始；TQ负责报出后续工作计划，LQ则在较后阶段逐项确认准备进度。 [0C](#0c-timetabling-questionnaire-逐栏填写逻辑) <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire (as set out in Appendix A"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕</small> |
 | 调解证明（Mediation Certificate） | 各方随 TQ 一并存档（file）PD 31 Appendix B。律师签署确认已向当事人说明调解及其与诉讼的费用差异；当事人表明是否愿意调解，拒绝的须说明理由。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L211 "shall file in Court a Mediation Certificate (as set out in Appendix B of PD 31)"；CL11M L215 "the party has to certify whether he is willing to attempt mediation"〕</small> |
 | 同意传票（Consent Summons） | 各方谈妥 directions 和时表后，由原告提交协议供法院批准。期限取收齐被告 TQ 后 14 日与对方交 TQ 的期限届满两者中较早者（O.25 r.1(1A)；PD 5.2 ¶13）。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L275 "procure and file a Consent Summons containing the agreed Directions or Timetable for the Court’s consideration"〕</small> |
 | 案件管理传票（Case Management Summons，CMS） | 各方谈不拢、被告未交 TQ，或案件涉及 litigant in person 而适用 CMS 路径时，原告按 PD 5.2 Appendix B 发传票，请法院定 directions。发出期限见 ¶16；return date 不得早于发出后的 14 日。CMS 是申请文书，CMC 是法院举行的会议（O.25 r.1(1B)；PD 5.2 ¶¶16–18）。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L295 "take out a summons (referred to as a Case Management Summons) (as set out in Appendix B"；CL15AX L80 "the plaintiff shall take out a case management summons"〕</small> |
@@ -75,7 +102,7 @@ SG课表安排:
 | 里程碑日期（milestone date） | 法院指定的 CMC、PTR 与 trial 日期，以及已固定的 trial period，均属 milestone dates。各方如要改期，须向法院证明 exceptional circumstances；双方同意也不能自行改动（O.25 r.1B(2)、(3)、(8)）。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L169 "There are only 3 “milestone dates”: Case Management Conference, Pre-Trial Review and Trial"；CL11M L171 "Milestone dates can only be varied in exceptional circumstances"〕</small> |
 | 非里程碑日期（non-milestone date） | 当事人想改变法院时表内的普通步骤，应先协商，再依 O.25 r.1B(4)–(7) 请法院处理。若要调整 O.38 r.2A 下的 exchange of witness statements，当事人不能仅凭 written consent 延期；调整不得挪动已定 trial date 或 trial period。 [0D](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果) <small style="opacity: 0.55">〔CL11M L543 "All other dates or period fixed by the Court (i.e. not the milestone dates) are “non-milestone dates”"；CL11M L553 "the Court will not grant such an application if it changes a trial date or trial period (O.25 r.1B(7))"〕</small> |
 | 案件管理会议（CMC） | 法院在需要开会时召开 CMC。聆案官通常主持首次会议，查核各方对 directions 的 compliance，再处理未决事项、后续时表及是否需要 PTR 或固定审期（O.25；PD 5.2 ¶¶23–32）。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L461 "review the parties’ preparation of the case for trial (especially their compliance with Court directions)"；CL11M L415 "The date fixed for a Case Management Conference is a “milestone date” (O.25 r.1B (8))"〕</small> |
-| 排期审讯问卷（Listing Questionnaire） | 各方至少在 CMC 前 7 日把 PD 5.2 Appendix C 存档并送达（file and serve），逐项确认 A1–A19 的备审进度。若在 PTR 前需要提交，则按法院指示办理；问卷应说明预计审期、语言和传译安排（PD 5.2 ¶¶24–25）。它与 TQ 的区别：TQ 是备审开始前报计划；LQ 是备审完成后逐项确认「能否现在排期开庭」。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire (as set out in Appendix C of PD 5.2)"〕</small> |
+| 排期审讯问卷（Listing Questionnaire） | 各方至少在 CMC 前 7 日把 PD 5.2 Appendix C 存档并送达（file and serve），逐项确认 A1–A19 的备审进度。若在 PTR 前需要提交，则按法院指示办理；问卷应说明预计审期、语言和传译安排（PD 5.2 ¶¶24–25）。TQ 提出计划，LQ 逐项报告执行情况，未完成的事项须解释。 [0B](#0b-案件管理总框架从诉答完结到排期开审怎么走) <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire (as set out in Appendix C of PD 5.2)"〕</small> |
 | 审前覆核（PTR） | 法院若安排 PTR，通常在审期前 8–10 周由 trial judge 主持。此时案件应已可开审；法官可定开审日、校正审期估算，并发出不影响审期的补充 directions（PD 5.2 ¶¶33–36）。 [0F](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) <small style="opacity: 0.55">〔CL11M L479 "normally about 8 to 10 weeks before the trial date (para 33 of PD 5.2)"；CL11M L491 "late interlocutory applications may be dismissed on the basis of delay alone"〕</small> |
 | 大律师估算证书（Certificate of Counsel） | 如须请求审期或 trial period，拟出庭大律师或经办律师须分列 opening、己方证人的 examination-in-chief、对方证人的 cross-examination 及 closing 的时间（PD 5.2 ¶¶14、25）。 [0F](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) <small style="opacity: 0.55">〔CL15 L122 "a document usually referred to as “Certificate of Counsel”"〕</small> |
 | 除外令／若不遵守即受罚命令（unless order） | 法院在 unless order 列明要做的事、履行期限和违令后果。若当事人未按期履行，命令列明的制裁自行生效，例如剔除 pleading 或禁止提交指定证据（O.1B r.1(3)；PD 16.5）。 [0E](#0e-违反-unless-order制裁自动生效o2-r4与-14-日内申请宽免o2-r5) <small style="opacity: 0.55">〔CL11M L637 "the sanction imposed in the order will automatically take effect upon failure to comply within the time"〕</small> |
@@ -91,7 +118,7 @@ SG课表安排:
 
 | 环节 | 实际操作 |
 | --- | --- |
-| 诉答终结 → 28 日内交换问卷 | 各方在 close of pleadings 后 28 日内存档并送达 TQ，同时按 PD 31 交适用的 mediation certificate。法院因此能在无人催办时取得备审方案（O.25 r.1(1)）。 <small style="opacity: 0.55">〔CL11M L185 "The purpose of a Timetabling Questionnaire is to enable the Court to give directions relating to management"〕</small> |
+| 诉答终结 → 披露与问卷并行 | 各方在 close of pleadings 后 14 日内交换文件清单，并在 28 日内存档、送达 TQ，适用时同时提交 mediation certificate。文件清单开启披露；TQ把后续证据和排期工作报给法院（O.24 r.2；O.25 r.1(1)）。 <small style="opacity: 0.55">〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔CL11M L185 "The purpose of a Timetabling Questionnaire is to enable the Court to give directions relating to management"〕</small> |
 | 同意 → Consent Summons | 各方谈妥后由原告交 consent summons。法院可在不开庭的情况下批准，但会拒绝造成不必要迟延或成本的同意方向（PD 5.2 ¶¶13–15；见 [0B.3 法院收到问卷后的两种处置与"同意≠批准"](#0b3-法院收到问卷后的两种处置与同意批准) *Li Shiu To*）。 <small style="opacity: 0.55">〔CL11M L317 "it will give great weight to the parties’ agreed directions"〕</small> |
 | 分歧 → CMS | 各方谈不拢时，由原告按 PD 5.2 ¶16 发 CMS。原告不行动，被告可发 CMS 或申请驳回诉讼（O.25 r.1(1B)、(4)）。 <small style="opacity: 0.55">〔CL11M L303 "If the Plaintiff does not take out a Case Management Summons, the Defendant may (a) take out"〕</small> |
 | order nisi | 法院若能根据书面材料定 directions，可先作 order nisi；当事人有 14 日申请变更，无人申请时命令成为 absolute（O.25 r.1A）。 <small style="opacity: 0.55">〔CL11M L321 "The Court shall, on an application to vary the order nisi, hear the Case Management Summons (O.25 r.1A(6))"〕</small> |
@@ -109,39 +136,44 @@ SG课表安排:
 ```mermaid
 flowchart TD
  classDef warnnode fill:#fff1f1,stroke:#a93838,stroke-width:1.5px,color:#752828
- A["close of pleadings<br/>O.18 r.20"] --> B["各方在 28 日内存档并送达 TQ<br/>O.25 r.1(1)；适用时同交 mediation certificate"]
- B --> C{"已谈妥 directions 及 timetable？"}
- C -->|同意| D["原告交 consent summons<br/>收齐 TQ 后 14 日或 TQ 期限届满，取较早者"]
- C -->|分歧或未收齐| E["原告发 CMS<br/>收齐 TQ 后 14 日或 TQ 期满后 14 日，取较早者；returnable ≥14 日"]
- D --> F{"法院可仅凭书面材料定方向？"}
- E --> F
- F -->|可| G["法院可先作 order nisi<br/>自作出起 14 日内无人申请变更即成 absolute"]
- F -->|需聆讯| H["法院听取 CMS；按需要定 CMC"]
- G -->|争议需聆讯| H
- G -->|命令指定 CMC| I["CMC：7 日前交 listing questionnaire<br/>原告交 CMC bundle（不少于 3 clear days，PD 5.2 ¶26）"]
- H -->|法院安排 CMC| I
- I --> J["遵行 directions<br/>完成 disclosure、witness statements、expert evidence"]
- G -->|无需开会| J
- H -->|已在聆讯定妥方向| J
- J --> K{"须更改期限，或已违令？"}
- K -->|非里程碑| L["按 O.3 r.5 或 O.25 申请或协议变更<br/>O.38 r.2A 下证人陈述不得仅凭书面同意延期"]
- K -->|里程碑| M["向法院证明 exceptional circumstances<br/>O.25 r.1B"]
- K -->|已触发 unless order| N["制裁自动生效（O.2 r.4）<br/>自违令起 14 日内申请 relief（O.2 r.5）"]
- L -->|新期限落实| J
- M -->|法院准许| J
- N -->|法院准予 relief| J
- N -.-> W1[["宽免被拒：制裁维持 → 0J"]]:::warnnode
- B -.-> W2[["未交 TQ：CMS 可不获聆讯 → 0J"]]:::warnnode
- K -->|完成备审| O{"法院已安排 PTR？"}
- O -->|是| P["PTR 通常于审前 8–10 周<br/>原告提前 3 clear days 交更新 bundle"]
- P --> Q["如须 setting down，按准许的期限提交 App D<br/>再核 Running List 或 Fixture List"]
- O -->|无需 PTR| Q
- Q --> R["Trial bundles：开审前 ≥72 小时<br/>不计周六、周日和公众假期"]
- R --> S["Trial：examination-in-chief → cross-examination → judgment"]
- S -.-> W3[["一方缺席且已取得判决：审后 7 日内申请撤销<br/>双方缺席而被摘牌：按 O.35 r.1(1) 申请恢复"]]:::warnnode
+ A["close of pleadings<br/>O.18 r.20"] --> B["案件管理线：各方 28 日内提交并送达 TQ<br/>O.25 r.1(1)；适用时交 mediation certificate"]
+ A --> C["证据线：各方 14 日内交换 List of Documents<br/>O.24 r.2；之后安排 inspection"]
+ B --> D{"全部 directions 和 timetable 已谈妥？"}
+ D -->|全体有代表且同意| E["原告提交 consent summons<br/>法院审查并决定是否批准"]
+ D -->|分歧、缺问卷或有人亲自诉讼| F["原告发 CMS<br/>return date 至少 14 日"]
+ E -->|"批准或调整"| K
+ E -->|"另定会议"| J
+ F --> G{"法院能否书面处理 CMS？"}
+ G -->|可以| H["法院可作 order nisi<br/>14 日内申请变更；无人申请即转 absolute"]
+ G -->|需要听取争议| I["法院处理 CMS<br/>按案件需要安排 CMC"]
+ H -->|"有人及时申请变更"| I
+ H -->|"另定会议"| J["CMC 前各方提前 7 日交 LQ<br/>原告提前 3 clear days 交册"]
+ I -->|法院安排 CMC| J
+ I -->|"聆讯后直接定指示"| K
+ H -->|无需 CMC| K
+ J --> K
+ C --> K
+ K["按法院 directions 继续披露文件、交换证人陈述及获准的专家报告"] --> L{"期限能否遵守？"}
+ L -->|普通期限需调整| M["普通日期：依规则申请或取得同意<br/>证人陈述期限须法院处理"]
+ L -->|milestone 需调整| N["向法院证明 exceptional circumstances<br/>O.25 r.1B"]
+ L -->|已违反 unless order| O["制裁依 O.2 r.4 自动生效<br/>违令日起 14 日内申请 relief（O.2 r.5）"]
+ L -->|"继续排期备审"| P["核对法院已作的排期指示"]
+ M -->|新期限落实| K
+ N -->|法院准许| K
+ O -->|法院准予 relief| K
+ O -.-> W1[["relief 被拒：制裁维持 → §0J"]]:::warnnode
+ P -->|"如已定 PTR"| Q["PTR 通常在审前 8–10 周<br/>核实证人、庭时和未决问题"]
+ P -->|"按命令办理"| R["按指定期限 setting down 并确认 listing"]
+ Q --> S
+ R --> S["Trial bundles 通常提前 72 小时<br/>不计周六、周日和公众假期"]
+ S --> T["Trial：examination-in-chief → cross-examination → judgment"]
+ T -.-> W2[["缺席后已作判决：审后 7 日内申请撤销<br/>双方缺席而被摘牌：依 O.35 r.1(1) 求恢复"]]:::warnnode
+ X["Interlocutory applications 是程序支线<br/>按需要提出，不是独立诉讼阶段"] -.-> B
+ X -.-> K
+
 ```
 
-各方先用 TQ 向法院交代拟定时表。法院可书面给 directions，也可因有争议而先听取 CMS；只有案件需要时才举行 CMC。时表确定后，若某一步不能按时完成，当事人先核能否延期；若已触发 self-executing sanction，则先申请 relief。进入排期时，以法院实际指示决定是否需要 PTR 及何时 setting down，再按实际开审时间倒排文件册。
+普通令状诉讼中，各方在 `close of pleadings` 后同时推进两件事：`discovery` 让双方查阅相关文件，`TQ` 向法院报出后续工作的建议时间表。`CMS` 是申请文书，`CMC` 是法院按案件需要安排的会议；法院也可以书面给出方向而不举行 CMC。方向确定后，各方完成证据准备；期限遇到困难时，先判断能否变更，或制裁是否已经自动生效。审前阶段按实际命令处理 `PTR`、`setting down`、`listing` 与正审。`Interlocutory applications` 可在这些步骤中按需要切入，不能当成一段固定的前置阶段。 <small style="opacity: 0.55">〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire"〕〔CL11M L195 "any interlocutory application intended"〕</small>
 
 | 任务 | 直达 |
 | --- | --- |
@@ -159,7 +191,7 @@ flowchart TD
 #### 核心参数与计算方法
 - **排期问卷法定提交期限（Timetabling Questionnaire - O.25 r.1(1)）**：诉答完结（close of pleadings）后 **28 天内**，各方须存档并向其他各方送达（file and serve）PD 5.2 Appendix A 的 Timetabling Questionnaire。 <small style="opacity: 0.55">〔RO25 L18 "within 28 days after the pleadings in an action"〕</small>
 - **书面延期与 milestone dates（O.3 r.5(3)；RHC O.25 r.1B）**：适用 O.3 r.5(3) 的文件期限可经书面同意延期；法院指定的 O.38 r.2A witness statements 交换期限排除这一渠道。CMC、PTR、trial 或已固定的 trial period 只能由法院在 exceptional circumstances 下变更。 <small style="opacity: 0.55">〔RO25 L94 "1B."〕</small>
-- **除非命令自动生效与制裁救济（Unless Order & Relief from Sanctions - O.2 r.4 / PD 5.2 ¶44）**：违反 Unless Order 之违约方，其诉状被剔除或判决生效自动发生；违约方必须在未遵令之日起 **14 天内**发出传票申请 Relief from Sanctions。 <small style="opacity: 0.55">〔TLG11 L681 "takes effect automatically and immediately upon default"〕〔TLG11 L683 "be made within 14 days of the failure"〕</small>
+- **Unless order** 只使写明的制裁在违令时自动生效。违令方自违令起 14 日内申请 relief from sanctions。 <small style="opacity: 0.55">〔TLG11 L681 "takes effect automatically and immediately upon default"〕〔TLG11 L683 "be made within 14 days of the failure"〕</small>
 - **审前复核（PTR）与审讯文件册（Trial Bundles under PD 5.6）**： <small style="opacity: 0.55">〔TLG15 L65 "O 25, O 33, O 34, PD 5.2, PD 5.6"〕</small>
  ① 审前复核（PTR）：通常在正审前 8–10 周召开；
  ② 申请排期开审（Setting Down under O.34 r.2）：按法院的许可与命令期限存档并缴费； <small style="opacity: 0.55">〔TLG15 L65 "O 25, O 33, O 34, PD 5.2, PD 5.6"〕</small>
@@ -195,6 +227,9 @@ flowchart TD
 > | OLD-SET3L15 | 往届学生稿·Set 3「LG15 Trial Preparation」（663 行·非官方） | 往届学生稿 | 2025-26 |
 > | SG4TQ | 本届 SG04 Exercise 1—Contract Case 排期问卷完整填报稿（含逐栏依据） | 凝结层 | 2026-27 |
 > | SG4CD | 本届 SG04 主控「00 Classroom & Desk」（任务总览与大作业 DDL） | 凝结层 | 2026-27 |
+> | LG5V | LG5 - Drafting SOC（本届讲义·874 行·L16 自署 2026-2027） | 本届讲义 | 2026-27 |
+> | CFR | Civil Litigation 口径冲突核查记录（2026-12-16·判例与法例原文摘录） | 库外法源 | 2026-27 |
+> | O42 | RHC O42.md | 库外法源 | 2026-27 |
 > | PP23CAP | 2023-01 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2022-23 |
 > | PP2407V | 2024-07 Knowledge Exam Review 字幕（ASR） | 往届官方 | 2023-24 |
 > | PP2501V | 2025-01 Knowledge Paper Review 字幕（ASR） | 往届官方 | 2024-25 |
@@ -233,67 +268,69 @@ flowchart TD
 | 本卡章节 | EX01-K 子题 |
 | --- | --- |
 | [0E. 违反 unless order：制裁自动生效（O.2 r.4）与 14 日内申请宽免（O.2 r.5）](#0e-违反-unless-order制裁自动生效o2-r4与-14-日内申请宽免o2-r5) | D9 认责、失权与重新报价 · G4 Unless order 与宽免 |
-| [0B. 案件管理总框架：从诉答完结到排期开审怎么走](#0b-案件管理总框架从诉答完结到排期开审怎么走) | F12 证人在境外 · G1 诉答关闭至 CMS · G2 调解与早期和解 · G5 CMC 与缺席 |
+| [0B. 案件管理总框架：从诉答完结到排期开审怎么走](#0b-案件管理总框架从诉答完结到排期开审怎么走) | G9 全流程 · F12 证人在境外 · G1 诉答关闭至 CMS · G2 调解与早期和解 · G5 CMC 与缺席 |
 | [0D. Extension of Time：申请延长或缩短期限的路径、法院裁量与逾期后果](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果) | G3 普通延期与里程碑 |
 | [0F. 审讯组织：PTR → Setting Down → Listing → Trial Bundles → 当日 → O.37](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) | G6 PTR 与审讯文件 · G7 正审与缺席 · G8 把审讯控制在估时内 |
 
 ## 0B. 案件管理总框架：从诉答完结到排期开审怎么走
 
-**所处阶段**： 诉答刚终结：双方的对错主张已经写成状纸，但证据一样都没准备——文件未披露、证人陈述未写、专家未请，法院也不知道要审几天，无法排期。**案件管理的作用**： 它让法院在此时拿到双方认可的备审计划（先交 TQ），再把计划变成有约束力、有时限的时表（consent summons 或 CMS + order nisi / CMC）。**和相邻程序怎么分？** 此阶段的 TQ 与 CMC 是在证据未备时「布置写备审作业的时间表」；Listing Questionnaire 与 PTR 是备审快完成时「检查作业齐没齐、估算开庭要几天」（[0F 审讯组织](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37)）；setting down 则是作业全部完成后「去登记处窗口正式挂号排队领开庭日子」（[0F.2 Setting down for trial（排期审讯）](#0f2-setting-down-for-trial排期审讯)）——名字相近，阶段与功能不同。CMC、PTR 和 trial 一经定为 milestone date，只能按较严格的程序改期（[0B.6 里程碑日期 vs 非里程碑日期](#0b6-里程碑日期-vs-非里程碑日期更改规则对照)）。 <small style="opacity: 0.55">〔CL11M L23 "Lecture title | Case Management & Extension of Time"；CL11M L27 "Ophelia Chan on Case Management & Sam Liu on Extension of Time"〕</small>
+**用一份命令分清三个概念。** 原告通过 case management summons（CMS）请法院定时间表。聆案官写下的 directions 指明双方何时完成哪项工作。法院还可指定 case management conference（CMC），届时核对履行情况。Jocelyn 案中，法院已经定了 6 月的工作期限，7 月才召开会议。 <small style="opacity: 0.55">〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire"〕〔CL11M L295 "take out a summons (referred to as a Case Management Summons)"〕〔CL11M L447 "Case Management Conference hearing:"〕〔SG10Q1 L37 "by 1 Jun 2026"〕〔SG10Q1 L38 "by 30 Jun 2026"〕〔SG10Q1 L39 "heard on 28 July 2026 at 9:30"〕</small>
+
+**第一遍只读案情。** 先看 §0B.2 的时表，再读 §0B.4 会议、§0C 问卷、§0D 两项延期和 §0E 违令假设。能说出法官在 7 月 28 日要检查什么，再展开 G9 写完整流程。
 
 ### 0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）
 
-各方在 O.18 r.20（close of pleadings）所定日期后开始计算 28 日。经办律师签署 TQ；各方可同步协商，但 PD 5.2 ¶8 不准以谈判未完为由延误交问卷。原告应在获知被告立场后选用 consent summons 或 CMS。法院取得各方资料后，先判断能否在书面上处理；如须进一步查问备审进度或解决争议，才需聆讯或 CMC。排期一经确定，各方就按指定日期完成证据准备；预见不能履行时走 [0D Extension of Time](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果)，制裁已生效时走 [0E 违反 unless order](#0e-违反-unless-order制裁自动生效o2-r4与-14-日内申请宽免o2-r5)。随后按 [0F 审讯组织](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) 完成 trial preparation。 <small style="opacity: 0.55">〔CL11M L159 "the Timetabling Questionnaire together with the Mediation Certificate shall be filed with the Court"；CL11M L211 "at the same time as the filing of the Timetabling Questionnaire (i.e. within 28 days after the deemed date of close of pleadings)"〕〔CL11M L181 "the process of consultation must not delay the filing of the Timetabling Questionnaire"；CL15AX L52 "the process of consultation must not delay the filing of the Timetabling Questionnaire"〕〔CL11M L263 "file a single set of Timetabling Questionnaire (still within 28 days after the deemed date of close of pleadings)"；CL15AX L64 "within 14 days after receiving the Timetabling Questionnaire from all defendants"〕〔CL11M L305 "the Court will decline to hear the Case Management Summons unless the Timetabling Questionnaire has been filed"；CL15AX L88 "the plaintiff (whether legally represented or not) must take out a case management summons for directions"〕〔CL11M L319 "failing which the order nisi and the directions therein becomes absolute (i.e. final)"；CL15AX L114 "the Court will make orders nisi giving case management directions and fix a timetable"〕〔CL11M L423 "At least 7 days before the Case Management Conference, each party shall file and serve their Listing Questionnaire"；CL11M L433 "At least 3 days before the Case Management Conference, the Plaintiff shall lodge the Case Management Conference bundle"〕〔CL11M L479 "normally about 8 to 10 weeks before the trial date (para 33 of PD 5.2)"；CL15 L142 "At the PTR, the Court will:"〕〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15 L210 "must deliver to the Registrar, by post or otherwise, a request that the action may be set down for trial"〕〔CL15 L262 "A Running List case is one with an estimated length of trial of 3 days or less"；CL15AX L298 "will be assigned to and set down in the Running List"〕〔CL11M L643 "Such order can be made upon application by a party, by consent of the party, or of the court’s own motion under O.1B r.2."；CL11M L679 "any sanction for failure to comply imposed by the rule or court order has effect unless the party in default applies"〕</small>
+**从提议到命令。** 双方先商议并按时交问卷。全部谈妥且各方有律师代表，原告请法院批准 consent summons。若仍有争议、被告缺交问卷或有人亲自诉讼，原告发 CMS。法院可先书面作 order nisi，给各方 14 日申请变更。有人及时申请，法院聆讯 CMS。无人申请，指示转为 absolute。无论采用何种方式，律师都要看命令有没有另定 CMC。 <small style="opacity: 0.55">〔CL11M L159 "the Timetabling Questionnaire together with the Mediation Certificate shall be filed with the Court"；CL11M L211 "at the same time as the filing of the Timetabling Questionnaire (i.e. within 28 days after the deemed date of close of pleadings)"〕〔CL11M L181 "the process of consultation must not delay the filing of the Timetabling Questionnaire"；CL15AX L52 "the process of consultation must not delay the filing of the Timetabling Questionnaire"〕〔CL11M L263 "file a single set of Timetabling Questionnaire (still within 28 days after the deemed date of close of pleadings)"；CL15AX L64 "within 14 days after receiving the Timetabling Questionnaire from all defendants"〕〔CL11M L305 "the Court will decline to hear the Case Management Summons unless the Timetabling Questionnaire has been filed"；CL15AX L88 "the plaintiff (whether legally represented or not) must take out a case management summons for directions"〕〔CL11M L319 "failing which the order nisi and the directions therein becomes absolute (i.e. final)"；CL15AX L114 "the Court will make orders nisi giving case management directions and fix a timetable"〕〔CL11M L423 "At least 7 days before the Case Management Conference, each party shall file and serve their Listing Questionnaire"；CL11M L433 "At least 3 days before the Case Management Conference, the Plaintiff shall lodge the Case Management Conference bundle"〕〔CL11M L479 "normally about 8 to 10 weeks before the trial date (para 33 of PD 5.2)"；CL15 L142 "At the PTR, the Court will:"〕〔CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15 L210 "must deliver to the Registrar, by post or otherwise, a request that the action may be set down for trial"〕〔CL15 L262 "A Running List case is one with an estimated length of trial of 3 days or less"；CL15AX L298 "will be assigned to and set down in the Running List"〕〔CL11M L643 "Such order can be made upon application by a party, by consent of the party, or of the court’s own motion under O.1B r.2."；CL11M L679 "any sanction for failure to comply imposed by the rule or court order has effect unless the party in default applies"〕〔CL15AX L88 "must take out a case management summons for directions"〕</small>
 
-<!-- BEGIN:answer-block G9 -->
-**答题块 G9｜认收之后到审讯的全部步骤**（本卡 0B.1 全流程一览；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 题目要你列出认收之后到审讯的全部步骤吗？
- - 是 → 按时间顺序写：抗辩书（抄 G9-1）→ 交换文件清单与查阅（抄 G9-2）→ 排期问卷与调解证明书（抄 G9-3）→ 案件管理会议前的排期问卷与文件册（抄 G9-4）→ 证人陈述与专家报告、排期、审前覆核、审讯（各步看 F7、F8、G5、G6）；整段答案见下方范文「按时间顺序列出（10 分题全写）」
- - 只问其中某一段 → 只写那一段，并看对应的子题；整段答案见下方范文「题目只问某一段」
-
-**题面信号**：题目只说「被告已认收，请列出到审讯为止的所有步骤」，或问案件现处哪一阶段、下一步做什么。
-
-**规则要点**
-- 按时间顺序逐步写：诉答（抗辩 28 日、关闭）→ 文件清单（关闭后 14 日）→ 时间表问卷与调解证明书（关闭后 28 日）→ 同意传票或 CMS → 交换证人陈述书及专家报告 → CMC → setting down → PTR → 审讯；调解贯穿全程。
-- 往届 10 分题按步骤逐项给分，漏一步失一分。<small style="opacity: 0.55">〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕</small>
-
-**给分句**
-- G9-1　D must serve a Defence (and any Counterclaim) within 28 days after [认收送达期限届满日] (O.18 r.2). <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-- G9-2　Lists of documents are exchanged within 14 days after close of pleadings (O.24 r.2), followed by inspection. <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-- G9-3　Each party files a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate. <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-- G9-4　Listing questionnaires are filed at least 7 days before, and the CMC bundle lodged not less than 3 clear days before (PD 5.2 paras 24 and 26). <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-
-**期限句**
-- G9-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G9-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G9-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
-
-**常见错误**
-- 每一步都要写期限和依据，不能只列名称；被告还未提交抗辩时，第一步从抗辩期写起。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-
-**范文**
-
-**【按时间顺序列出（10 分题全写）】**
-
-1. Pleadings. D must serve a Defence (and any Counterclaim) within 28 days after [认收送达期限届满日] (O.18 r.2). P may serve a Reply and Defence to Counterclaim. Pleadings close 14 days after [答复或反申索答辩送达日], or 28 days after [抗辩书送达日] if nothing further is served (O.18 r.20). Close falls on [诉答关闭日].
-2. Discovery. Lists of documents are exchanged within 14 days after close of pleadings (O.24 r.2), followed by inspection. Specific discovery is sought by letter first and then by summons.
-3. Case management. Each party files a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate. P lodges a consent summons if directions are agreed, or issues a case management summons if they are not.
-4. Evidence. Witness statements and any expert reports are exchanged in accordance with the directions.
-5. Case management conference. Listing questionnaires are filed at least 7 days before, and the CMC bundle lodged not less than 3 clear days before (PD 5.2 paras 24 and 26).
-6. Setting down for trial, followed by the pre-trial review.
-7. Trial.
-Mediation should be considered throughout, and unreasonable refusal may affect costs.
-
-**【题目只问某一段】**
-
-只抄该步及其期限，再用一句话交代下一步。例如只问诉答：抄第 1 步；只问审前：抄第 3 至 6 步。
-
-<small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；Master「算日方法」
-<!-- END:answer-block G9 -->
+> [!example]- 答题块 G9｜认收之后到审讯的全部步骤 · 展开查看英文答案
+> <!-- BEGIN:answer-block G9 -->
+> **答题块 G9｜认收之后到审讯的全部步骤**（本卡 0B.1 全流程一览；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 题目要你列出认收之后到审讯的全部步骤吗？
+> - 是 → 先写诉答并确定关闭日（抄 G9-1）；关闭日同时启动两条期限线：14 日内交换文件清单（抄 G9-2），28 日内提交并送达 TQ（抄 G9-3）。不要写成先完成披露、再开始 TQ。然后写法院如何定 directions、各方如何按表备审，以及按需进行的审前核验和正审；整段答案见下方范文「按时间顺序列出（10 分题全写）」
+> - 只问其中某一段 → 只写那一段，并看对应的子题；整段答案见下方范文「题目只问某一段」
+> 
+> **题面信号**：题目只说「被告已认收，请列出到审讯为止的所有步骤」，或问案件现处哪一阶段、下一步做什么。
+> 
+> **规则要点**
+> - 先写诉答及 close of pleadings；从关闭日并行起算文件清单（14 日）与 TQ（28 日），不把一项写成另一项的前置条件。之后写同意传票或 CMS、法院定 directions、按 directions 完成披露及证据准备、必要时的 CMC／PTR、setting down、listing、审讯；中间申请按题面需要穿插在相应阶段。
+> - 往届 10 分题按步骤逐项给分，漏一步失一分。<small style="opacity: 0.55">〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕</small>
+> 
+> **给分句**
+> - G9-1　Under O.18 r.2(1), D must ordinarily serve the Defence and any Counterclaim within 28 days after the later of [expiry of the AOS period] and [service of the SoC]. <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕〔O18 L20 "whichever is the later"〕</small>
+> - G9-2　Each party must serve a list of documents within 14 days after close of pleadings (O.24 r.2); this period runs from the same date as the TQ period. <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
+> - G9-3　Each party must file and serve a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate where applicable; this period runs in parallel with discovery. <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
+> - G9-4　If a CMC is fixed, each party must file and serve its Listing Questionnaire at least seven days before it. P must lodge the bundle at least three clear days before it (PD 5.2 paras.24 and 26). <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕〔CL15AX L121 "each party shall file and serve the Listing Questionnaire at Appendix C"〕〔CL15AX L133 "the plaintiff shall lodge with the Court a bundle"〕</small>
+> 
+> **期限句**
+> - G9-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　见期限册「Consent summons／CMS」。
+> - G9-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　见期限册「TQ／调解」。
+> - G9-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>　见期限册「Order nisi」。
+> 
+> **常见错误**
+> - 每一步都要写期限和依据，不能只列名称；被告还未提交抗辩时，第一步从抗辩期写起。<small style="opacity: 0.55">往届对照 · 〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
+> 
+> **范文**
+> 
+> **【按时间顺序列出（10 分题全写）】**
+> 
+> 1. Pleadings. Under O.18 r.2(1), D must ordinarily serve the Defence and any Counterclaim within 28 days after the later of [expiry of the AOS period] and [service of the SoC]. P need not reply merely to dispute the Defence. To contest a counterclaim P must serve a Defence to Counterclaim within 28 days of service of the counterclaim. If P also serves a Reply, the two must be combined. Pleadings close 14 days after service of the Reply or, if only a Defence to Counterclaim is served, 14 days after its service. If neither is served, pleadings close 28 days after service of the Defence (O.18 rr.3 and 20). <small style="opacity: 0.55">〔O18 L33 "he must include them in the same document"〕〔O18 L258 "expiration of 28 days after service of the defence"〕</small>
+> 2. Discovery. In parallel with case management, the parties exchange lists of documents within 14 days after close of pleadings (O.24 r.2), followed by inspection. Specific discovery is sought by letter first and then by summons.
+> 3. Case management. Each party files and serves a timetabling questionnaire within 28 days after close of pleadings (O.25 r.1), with the mediation certificate where applicable. This deadline runs from the same close date as the list-of-documents deadline. P lodges a consent summons if all parties are represented and all directions are agreed, or issues a case management summons otherwise.
+> 4. Directions and evidence. The court may give directions on paper or hear the CMS and, if needed, fix a CMC. The parties then complete disclosure, witness statements and any expert reports in accordance with the directions.
+> 5. Pre-trial management. If a CMC is fixed, each party must file and serve its Listing Questionnaire at least seven days before it. P must lodge the bundle at least three clear days before it (PD 5.2 paras.24 and 26). Set the action down within the period directed, check the list and attend any PTR ordered.
+> 6. Trial. Lodge the trial bundles by the applicable deadline and proceed to trial.
+> Mediation should be considered throughout, and unreasonable refusal may affect costs.
+> 
+> **【题目只问某一段】**
+> 
+> 只抄该步及其期限，再用一句话交代下一步。例如只问诉答：抄第 1 步；只问审前：抄第 3 至 6 步。
+> 
+> <small style="opacity: 0.55">往届对照 · 〔O18 L20 "serve a defence on every other party to the action who may be affected thereby"〕〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O24 L17 "After the close of pleadings in an action begun by writ there shall"〕〔O25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕〔OLD-R25 L26 "Exchange of witness statement [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1]"·往届仅参考〕〔OLD-R25 L26 "Setting down for trial [1] Pre-trial Review [1] Trial [1]"·往届仅参考〕</small>
+> 
+> **连带考点**：B8 期限计算（期限计算）；Master「算日方法」
+> <!-- END:answer-block G9 -->
 
 ### 0B.2 每一步交什么文书、期限几天（28 日／14 日／7 日／3 clear days）
 
@@ -303,7 +340,7 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 | Mediation Certificate（各方） | 与问卷同时（28 日内）。 <small style="opacity: 0.55">〔CL11M L211 "shall file in Court a Mediation Certificate (as set out in Appendix B of PD 31)"〕</small> | PD 31 App B | 律师确认已解释调解与原讼费用对比、当事人确认理解；不乐意须给理由。 <small style="opacity: 0.55">〔CL11M L217 "the solicitor acting for the party has to confirm by signing that he explained to his client"〕</small> |
 | 磋商方向／时表 | 交卷期限之前完成，但**不得拖延交卷**。 <small style="opacity: 0.55">〔CL15AX L52 "the process of consultation must not delay the filing of the Timetabling Questionnaire"〕</small> | PD 5.2 §8 | 原告在收齐对方问卷后仍有义务继续沟通争取一致。 <small style="opacity: 0.55">〔CL15AX L58 "The duty remains on him to communicate with the other parties with a view to agreeing the directions"〕</small> |
 | Consent Summons（同意时） | 原告收到全部被告问卷后 14 日内，或对方交卷期届满时，取较早者。 <small style="opacity: 0.55">〔CL11M L275 "procure and file a Consent Summons containing the agreed Directions or Timetable for the Court’s consideration"〕</small> | O.25 r.1(1A)；PD 5.2 §13 | 拟求审期／审段者须附 Certificate of Counsel；联合单一问卷亦可行。 <small style="opacity: 0.55">〔CL15AX L66 "shall be attached to the consent summons referred to in paragraph 13 a certificate prepared by trial counsel"〕〔CL15AX L76 "filing a single set of Timetabling Questionnaire containing the joint views of the parties"〕</small> |
-| Case Management Summons（分歧时） | 收到对方问卷后 14 日内，或交卷期满 28 日＋14 日内，取较早者；回院期不少于 14 日。 <small style="opacity: 0.55">〔CL11M L291 "within 14 days upon expiry of the period for the Defendant to file and serve a Timetabling Questionnaire"；CL11M L295 "take out a summons (referred to as a Case Management Summons) (as set out in Appendix B"〕</small> | O.25 r.1(1B)；PD 5.2 §16–18；PD 5.2 App B。 <small style="opacity: 0.55">〔APPB L16 "Parties to exchange all statements of factual witnesses within 28 days"〕</small> | 原告不取：被告可取 CMS，或申请驳回本案；法院亦可视之为 CMS 处置；有亲身诉讼人必须取。 <small style="opacity: 0.55">〔CL11M L303 "If the Plaintiff does not take out a Case Management Summons, the Defendant may (a) take out"〕〔CL15AX L88 "the plaintiff (whether legally represented or not) must take out a case management summons for directions"〕</small> |
+| Case Management Summons（分歧时） | 收齐所有被告问卷后 14 日内，或被告交卷期届满后 14 日内，取较早者；回院期不少于 14 日。 <small style="opacity: 0.55">〔CL11M L291 "within 14 days upon expiry of the period for the Defendant to file and serve a Timetabling Questionnaire"；CL11M L295 "take out a summons (referred to as a Case Management Summons) (as set out in Appendix B"〕</small> | O.25 r.1(1B)；PD 5.2 §16–18；PD 5.2 App B。 <small style="opacity: 0.55">〔APPB L16 "Parties to exchange all statements of factual witnesses within 28 days"〕</small> | 原告不取：被告可取 CMS，或申请驳回本案；法院亦可视之为 CMS 处置；有亲身诉讼人必须取。 <small style="opacity: 0.55">〔CL11M L303 "If the Plaintiff does not take out a Case Management Summons, the Defendant may (a) take out"〕〔CL15AX L88 "the plaintiff (whether legally represented or not) must take out a case management summons for directions"〕</small> |
 | order nisi | 法院读卷后随时作出；14 日内无变更申请即成 absolute。 <small style="opacity: 0.55">〔CL11M L319 "failing which the order nisi and the directions therein becomes absolute (i.e. final)"〕</small> | O.25 r.1A(4)-(6)；PD 5.2 §19–22 | 申请变更 → 法院聆讯 CMS；就上诉人可用 relative 条款；课堂补充：master 纸面裁定以 court note **传真（fax）**送达律师行，且 14 日 vary 窗自命令作出日起算、**不以收到传真起算**。 <small style="opacity: 0.55">〔CL11M L321 "The Court shall, on an application to vary the order nisi, hear the Case Management Summons (O.25 r.1A(6))"〕〔CL11T L44 "The court might have faxed you the court note a day later."〕</small> |
 | Listing Questionnaire（各方） | 各方至少在 CMC 前 7 日存档并送达（file and serve）。 <small style="opacity: 0.55">〔CL11M L423 " At least 7 days before the Case Management Conference"〕〔APPC L20 "to be filed before Case Management Conference or Pre-Trial Review"〕〔APPC L38 "You MUST provide an explanation in Section B if you answer “No” to any of the questions"〕〔CL11T L68 "it should be filled in by the handling solicitor, and you're not allowed to change the wording"〕</small> | PD 5.2 App C | 经办律师按表式原文签署。Section A 的 No 须在 Section B 逐项解释。 |
 | CMC bundle（原告） | 以 PD 5.2 ¶26 原文为准：CMC 前不少于 3 clear days（2026-12-11 已核对司法机构现行 PD 文本）。LG11 大纲与课堂写 at least 3 days（无 clear），属讲义概括；按 3 clear days 计算同时满足两种写法。PTR 更新册仍是 3 clear days。 <small style="opacity: 0.55">〔CL11M L165 "at least 3 days before the Case Management Conference hearing, the Plaintiff shall lodge and serve the Case Management Conference bundle"；CL11M L433 "At least 3 days before the Case Management Conference, the Plaintiff shall lodge the Case Management Conference bundle"；CL11T L72 "at least three days before the case management conference"〕〔CL11M L443 "should be updated and re-used at subsequent Case Management Conferences"；CL15AX L134 "Not less than 3 clear days before the date fixed for a CMC"；CL15AX L134 "should highlight the updated parts to assist the master or judge"〕</small> | [PD 5.2 ¶26](https://legalref.judiciary.hk/lrs/common/pd/pdcontent.jsp?lang=EN&pdn=PD5.2.htm) | 文件册收录 pleadings、witness statements、expert reports 和 trial bundle 的草拟索引。其后 CMC 或 PTR 可在原册上更新；索引须标明更新位置。 |
@@ -313,82 +350,83 @@ Mediation should be considered throughout, and unreasonable refusal may affect c
 
 **逾期的代价**：本条时限不履/逾期的后果链集中列于 [0J.1 后果链总表](#0j1-不做或逾期的后果链总表索引) 行 1–2（问卷缺席与 CMC 缺席）。
 
-<!-- BEGIN:answer-block G1 -->
-**答题块 G1｜诉答关闭至 CMS**（本卡 0B.2 每一步交什么文书；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 先定诉答关闭日（看 C1），日期怎么数看 B8
-- 诉答关闭后第一步：28 日内提交并送达排期问卷，适用时连同调解证明书（抄 G1-1）；提交前各方先就指示和时间表商议，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
-- 各方对指示都同意吗？
- - 都同意 → 在 PD 5.2 第 13 段所定的较早期限前提交同意传票（抄 G1-2）；整段答案见下方范文「全同意」
- - 有分歧或有人没交问卷 → 原告在收到所有问卷或期限届满（取较早者）后 14 日内发出案件管理传票（抄 G1-3），回讯日至少隔 14 日（抄 G1-4）；传票列明已同意的指示和各方对未同意事项的建议（抄 G1-7）；整段答案见下方范文「有分歧或缺答」
- - 没有交问卷的，法院可拒绝聆讯案件管理传票（抄 G1-10）
-- 原告不推动案件 → 被告可发出案件管理传票或申请驳回诉讼（抄 G1-9）；法院可按公正条件驳回，或把申请当作案件管理传票处理（抄 G1-8）
-- 不合适的暂准命令 → 在作出后 14 日内申请更改（抄 G1-5）
-
-**题面信号**：对方未交问卷或双方只同意一部分指示。
-
-**规则要点**
-- TQ 和适用的 mediation certificate 通常关闭后 28 日。
-- PD 5.2 ¶13 同意时按收齐后 14 日与交卷期满较早者。
-- ¶16 分歧时收齐或届满两日起各加 14 日取较早。<small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-
-**给分句**
-- G1-1　File and serve the timetabling questionnaire by [close plus 28 days] with the mediation certificate where applicable. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-- G1-2　If all agree, lodge a consent summons by the earlier PD 5.2 para.13 deadline. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-- G1-3　Otherwise P should issue a case management summons within 14 days of the earlier of receipt of all relevant questionnaires and expiry of their time. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-- G1-4　Allow at least 14 days to the return date. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-- G1-5　Apply to vary any unsuitable order nisi within 14 days of its making. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-- G1-6　Before filing the timetabling questionnaire, the parties must consult on the proposed case-management directions and timetable, without delaying filing (PD 5.2 para.8). <small style="opacity: 0.55">〔LG11U L181 "The parties shall consult each other"〕</small>
-- G1-7　A case management summons must set out agreed directions and timetable as well as each party’s proposals for matters not agreed (PD 5.2 para.18). <small style="opacity: 0.55">〔LG11U L299 "all directions and timetable that can"〕</small>
-- G1-8　On a defendant’s dismissal application, the court may dismiss on just terms or treat the application as a case management summons (O.25 r.1(5)). <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
-- G1-9　If the plaintiff does not file a timetabling questionnaire or take out a case management summons, the defendant may take out a case management summons or apply to dismiss the action (O.25 r.1(4)). <small style="opacity: 0.55">〔LG11U L201 "If the Plaintiff does not file a"〕</small> <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
-- G1-10　The court may decline to hear a case management summons unless the timetabling questionnaire has been filed (Faith Bright Development Ltd v Ng Kwok Kuen). <small style="opacity: 0.55">〔LG11U L305 "Any party to an action may take out a"〕</small>
-
-**期限句**
-- G1-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G1-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G1-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
-
-**常见错误**
-- 别把两种算法混用。
-- 未回复不属全体同意。
-- CMS 留至少 14 日回院，order nisi 作出后 14 日内申请变更，否则转正。<small style="opacity: 0.55">〔CO11 L228–L246 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
-
-**所需文件**（「CMS／排期前须交什么文件」题逐份列，每份写期限；漏交后果见末行）
-
-1. **排期问卷（timetabling questionnaire）**：诉答关闭后 28 日内提交并送达；提交前须先与对方商议指示与时间表，但不得因此延迟提交（抄 G1-1、G1-6）。
-2. **调解证明书（mediation certificate）**：适用时随排期问卷一并提交。
-3. **同意传票（consent summons）**：各方对指示全部同意时，在 PD 5.2 第 13 段所定较早期限前提交（抄 G1-2）。
-4. **案件管理传票（case management summons）**：有分歧或有人未交问卷时，原告在收到全部问卷或期限届满（取较早者）后 14 日内发出，回讯日至少相隔 14 日；传票须列明已同意的指示及各方对未同意事项的建议（抄 G1-3、G1-4、G1-7）。
-5. 漏交后果：原告不交问卷也不取传票的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
-
-**范文**
-
-**【问卷】**
-
-Following close of pleadings on [关闭日], file and serve the timetabling questionnaire by [TQ 截止日], together with the applicable mediation certificate.
-
-**【全同意】**
-
-All questionnaires arrived on [收齐被告问卷日]. Lodge the consent summons by [收齐后14日与交卷期满较早日] under PD 5.2 para.13. Agreement still requires approval.
-
-**【有分歧或缺答】**
-
-P should issue the CMS by [各触发日加14日中的较早日] under para.16. Allow at least 14 days to the return date. If the court makes an order nisi, seek variation by [暂准令异议末日] or it will ordinarily become absolute.
-
-<small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
-
-
-> **事实改变时**　A missing questionnaire is not agreement. Issue the summons in time and identify both the agreed directions and those still requiring determination. <small style="opacity: 0.55">〔CO11 L228–L246 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
-
-**往届考法**
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1、文件清单「list of documents」的交换期限与）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:answer-block G1 -->
+> [!example]- 答题块 G1｜诉答关闭至 CMS · 展开查看英文答案
+> <!-- BEGIN:answer-block G1 -->
+> **答题块 G1｜诉答关闭至 CMS**（本卡 0B.2 每一步交什么文书；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 先定诉答关闭日（看 C1），日期怎么数看 B8
+> - 诉答关闭后，各方有两项同时启动的工作：14 日内交换文件清单，28 日内提交并送达排期问卷，适用时连同调解证明书。TQ不得等文件披露完成才提交（抄 G1-1）；提交前各方先商议指示和时间表，但不得因此延迟提交（抄 G1-6）；整段答案见下方范文「问卷」
+> - 各方对指示都同意吗？
+> - 全体有律师代表且全部同意，比较收齐后第 14 日与交卷期满日，取较早者（G1-2）。有人亲自诉讼则用 CMS（G1-3）。
+> - 有分歧、被告缺卷或有人亲自诉讼 → 原告在收到所有问卷或期限届满（取较早者）后 14 日内发出案件管理传票（抄 G1-3），回讯日至少隔 14 日（抄 G1-4）；传票列明已同意的指示和各方对未同意事项的建议（抄 G1-7）；整段答案见下方范文「有分歧或缺答」
+> - 没有交问卷的，法院可拒绝聆讯案件管理传票（抄 G1-10）
+> - 原告不推动案件 → 被告可发出案件管理传票或申请驳回诉讼（抄 G1-9）；法院可按公正条件驳回，或把申请当作案件管理传票处理（抄 G1-8）
+> - 不合适的暂准命令 → 在作出后 14 日内申请更改（抄 G1-5）
+> 
+> **题面信号**：对方未交问卷或双方只同意一部分指示。
+> 
+> **规则要点**
+> - TQ 和适用的 mediation certificate 通常关闭后 28 日。
+> - PD 5.2 ¶13 同意时按收齐后 14 日与交卷期满较早者。
+> - ¶16 分歧时收齐或届满两日起各加 14 日取较早。<small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
+> 
+> **给分句**
+> - G1-1　File and serve the timetabling questionnaire by [close plus 28 days] with the mediation certificate where applicable. This period runs in parallel with the 14-day list-of-documents period; neither step waits for the other. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔R25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕</small>
+> - G1-2　If all parties are represented and agree, P must file the consent summons by the earlier of [receipt of all defendants’ TQs + 14 days] and [expiry of their filing period] (PD 5.2 para.13). <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔CL15AX L64 "within 14 days after receiving the Timetabling Questionnaire from all defendants"〕</small>
+> - G1-3　If directions remain disputed, a defendant fails to file or a party acts in person, P must issue a CMS within 14 days after the earlier of receipt of all defendants’ TQs and expiry of their time to file and serve (PD 5.2 paras.16–17). <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔CL15AX L88 "must take out a case management summons for directions"〕</small>
+> - G1-4　Allow at least 14 days to the return date. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
+> - G1-5　Apply to vary any unsuitable order nisi within 14 days of its making. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
+> - G1-6　Before filing the timetabling questionnaire, the parties must consult on the proposed case-management directions and timetable, without delaying filing (PD 5.2 para.8). <small style="opacity: 0.55">〔LG11U L181 "The parties shall consult each other"〕</small>
+> - G1-7　A case management summons must set out agreed directions and timetable as well as each party’s proposals for matters not agreed (PD 5.2 para.18). <small style="opacity: 0.55">〔LG11U L299 "all directions and timetable that can"〕</small>
+> - G1-8　On a defendant’s dismissal application, the court may dismiss on just terms or treat the application as a case management summons (O.25 r.1(5)). <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
+> - G1-9　If the plaintiff does not file a timetabling questionnaire or take out a case management summons, the defendant may take out a case management summons or apply to dismiss the action (O.25 r.1(4)). <small style="opacity: 0.55">〔LG11U L201 "If the Plaintiff does not file a"〕</small> <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
+> - G1-10　The court may decline to hear a case management summons unless the timetabling questionnaire has been filed (Faith Bright Development Ltd v Ng Kwok Kuen). <small style="opacity: 0.55">〔LG11U L305 "Any party to an action may take out a"〕</small>
+> 
+> **期限句**
+> - G1-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　见期限册「Consent summons／CMS」。
+> - G1-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　见期限册「TQ／调解」。
+> - G1-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>　见期限册「Order nisi」。
+> 
+> **常见错误**
+> - 别把两种算法混用。
+> - 文件清单的 14 日期限与 TQ 的 28 日期限都从诉答关闭日起算，互不等待。
+> - 未回复不属全体同意。
+> - CMS 留至少 14 日回院，order nisi 作出后 14 日内申请变更，否则转正。<small style="opacity: 0.55">〔CO11 L279 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
+> 
+> **所需文件**（「CMS／排期前须交什么文件」题逐份列，每份写期限；漏交后果见末行）
+> 
+> 1. **排期问卷（timetabling questionnaire）**：诉答关闭后 28 日内提交并送达；提交前须先与对方商议指示与时间表，但不得因此延迟提交（抄 G1-1、G1-6）。
+> 2. **调解证明书（mediation certificate）**：适用时随排期问卷一并提交。
+> 3. **同意传票（consent summons）**：各方对指示全部同意时，在 PD 5.2 第 13 段所定较早期限前提交（抄 G1-2）。
+> 4. **案件管理传票（case management summons）**：有分歧或有人未交问卷时，原告在收到全部问卷或期限届满（取较早者）后 14 日内发出，回讯日至少相隔 14 日；传票须列明已同意的指示及各方对未同意事项的建议（抄 G1-3、G1-4、G1-7）。
+> 5. 漏交后果：原告不交问卷或未按规定发 CMS的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
+> 
+> **范文**
+> 
+> **【问卷】**
+> 
+> Pleadings closed on [date]. Each party must exchange its list by [close + 14 days] and file and serve its TQ by [close + 28 days]. File the mediation certificate with the TQ where applicable.
+> 
+> **【全同意】**
+> 
+> All questionnaires arrived on [收齐被告问卷日]. Lodge the consent summons by [收齐后14日与交卷期满较早日] under PD 5.2 para.13. Agreement still requires approval.
+> 
+> **【有分歧或缺答】**
+> 
+> P must issue the CMS by [earlier trigger + 14 days], setting out agreed directions and competing proposals. Allow at least 14 days to the return date. Apply to vary the order nisi within 14 days of its making or it becomes absolute. Check whether the order fixes a CMC.
+> 
+> <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
+> 
+> > **事实改变时**　A missing questionnaire is not agreement. Issue the summons in time and identify both the agreed directions and those still requiring determination. <small style="opacity: 0.55">〔CO11 L279 "0B.1 全流程一览：从诉答完结到开审的完整时序（含延期与制裁救济）"〕〔M1 L89–L91 "O.25／PD 5.2：通常 28 日；PD 31 适用时提交相关证"〕</small>
+> 
+> **往届考法**
+> - 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
+> - 2025-08 Q1：合约利息计入金额。送达日要解释采用哪一规则。 <small style="opacity: 0.55">〔PPC L52 "2025-08 Q1"·往届仅参考〕</small>
+> - 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
+> 
+> **连带考点**：A1 诉权与法院（2025-08 Q1）；B8 期限计算（期限计算）；B9 送达不当的后果（2025-08 Q1）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；D1 未认收与不拟抗辩（2025-08 Q1）；F1 自动披露与遗失（2026-01 Q1、文件清单「list of documents」的交换期限与）；F8 专家与第二意见（2025-01 Q3）；G3 普通延期与里程碑（2025-01 Q3、2026-01 Q1）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G1 -->
 
 ### 0B.3 法院收到问卷后的两种处置与"同意≠批准"
 
@@ -402,7 +440,7 @@ order nisi（暂准命令）解决的是「没有争议也要开庭，太浪费�
 
 ### 0B.4 CMC 聆讯实务：谁出席、没出席的代价
 
-CMC（案件管理会议）是法院把各方叫来当面核数的会议：核对时表执行到哪一步、还欠什么、接下来定什么。它和 CMS 不是一回事——CMS 是当事人交上去的申请文书，CMC 是法院主持的会议；有分歧或法院要查进度才开，并非每宗案件必经。
+**7 月 28 日，聆案官要核查什么？** 对照 Jin 先前给的 directions，先查双方有没有如期提出中间申请、交换证人陈述，继而问哪些银行记录还需证明、能否作 admissions、还要几天审讯。法院可以当场安排下一步，并将付款争议留待正审。 <small style="opacity: 0.55">〔SG10Q1 L37 "by 1 Jun 2026"〕〔SG10Q1 L38 "by 30 Jun 2026"〕〔SG10Q1 L39 "heard on 28 July 2026 at 9:30"〕〔CL11M L461 "review the parties’ preparation of the case for trial"〕</small>
 
 | 议题 | 规则与细节 | 引注 |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------- |
@@ -424,70 +462,70 @@ CMC（案件管理会议）是法院把各方叫来当面核数的会议：核�
 
 **先缩小要审的证据争议。** 各方可同意让 witness statements stand as evidence-in-chief，并明确证人仍须到庭接受 cross-examination。若一方拟借已披露文件中的传闻陈述证明一方曾作出承认，适用民事 hearsay 规则（Evidence Ordinance (Cap. 8) ss.46–49）；课堂提及的 Criminal Procedure Ordinance (Cap. 221) s.65B 书面陈述机制属刑事程序。对方仍可争议 admissibility、所需通知或证据分量。 <small style="opacity: 0.55">〔CAP-C15 L262-L283 "Section 65. What does that mean? Admitted facts."〕〔CAP-C15 L349-L356 "Now we talked about hearsay admissions. Right. The other parallel to it, also a"〕</small>
 
-> **Exam / Drafting Formulation:** "The parties have agreed the directions set out in the consent summons and seek the Court’s approval of the proposed timetable."
+> **Exam / Drafting Formulation:** "At the CMC, the parties should identify outstanding directions, explain any default and give a realistic estimate of trial time."
 
-<!-- BEGIN:answer-block G5 -->
-**答题块 G5｜CMC 与缺席**（本卡 0B.4 CMC 聆讯实务；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 案件管理会议之前要做什么？至少 7 日前提交排期问卷，至少 3 个完整日前提交案件管理文件册（抄 G5-1）；出席者要有授权并给出实际的审讯估时（抄 G5-2）；整段答案见下方范文「会前」
- - 要求不同于传票的指示 → 至少 7 日前送达通知列明（抄 G5-7）
-- 有人缺席会议吗？
- - 原告缺席，诉讼被暂时剔除 → 在 O.25 所定的 3 个月内尽快申请恢复，解释缺席并说明已准备好（抄 G5-3）；否则可能被驳回并付讼费（抄 G5-R1）；整段答案见下方范文「原告缺席被暂时剔除」
- - 被告缺席 → 可能受缺席时作出的指示约束（抄 G5-4）；整段答案见下方范文「被告缺席」
-- 会议之后的中间申请：在案件管理传票下提出，给两个完整日通知并写明理由（抄 G5-8）；越接近审讯越难获受理（抄 G5-5）
-- 因法律代表准备不足而押后 → 可作浪费讼费命令（抄 G5-6）
-
-**题面信号**：法院排 CMC，律师没出庭或没有和解和程序指示权限。
-
-**规则要点**
-- 各方一般提前 7 日交 Listing Questionnaire，原告提前 3 clear days 交 bundle。
-- 带齐未决申请、事实承认、证人和 trial estimate。<small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-
-**给分句**
-- G5-1　Prepare the listing questionnaire at least seven days before the CMC and lodge the management bundle at least three clear days beforehand. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-- G5-2　Attend with authority and a realistic trial estimate. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-- G5-3　If the claimant’s absence has led to provisional striking out, apply promptly for restoration within the three-month period under O.25, explaining the absence and readiness to proceed. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-- G5-4　An absent defendant may be bound by directions made without it. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-- G5-5　The closer an interlocutory application is made to trial, the less likely the court is to entertain it (PD 5.2 paras.30–31). <small style="opacity: 0.55">〔LG11U L457 "parties are expected to accurately and"〕</small>
-- G5-6　If a hearing is adjourned because of inadequacy of the legal representative, a wasted costs order may be made (PD 5.2 para.48). <small style="opacity: 0.55">〔LG11U L475 "adjournment of hearing due to"〕</small>
-- G5-7　A party seeking directions different from those in a case management summons must serve notice specifying them at least seven days before the hearing (O.25 r.7(1)). <small style="opacity: 0.55">〔CL15 L70 "Any party to whom the case management"〕</small>
-- G5-8　After a case management summons and before judgment, an interlocutory application must be made under the summons on two clear days’ notice stating the grounds (O.25 r.7(3)). <small style="opacity: 0.55">〔CL15 L74 "Any application subsequent to the case"〕</small>
-
-**后果句**
-- G5-R1　Otherwise dismissal and costs may follow. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-
-**期限句**
-- G5-T1　the plaintiff shall, within the time specified in the practice direction , take out a summons (in these rules referred to as a case management summons ) returnable in not less than 14 days, so that the Court may give directions relating to the management of the case. ( L.N. 152 of 2008 ) <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　Master 期限表「TQ／调解」行（期限表；算日按 Master「算日方法」八步）
-- G5-T2　(1) For the purpose of facilitating the giving of directions for the management of a case, each party shall, within 28 days after the pleadings in an action to which this rule applies are deemed to be closed— <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　Master 期限表「Consent summons／CMS」行（期限表；算日按 Master「算日方法」八步）
-- G5-T3　Master 期限表「Order nisi」行（期限表；算日按 Master「算日方法」八步）：PD 5.2 ¶22：作出后 14 日申请变更 从命令作出日起，核实际条款 <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>
-
-**常见错误**
-- 原告或反申索人不到时核 O.25 暂时剔除和 3 个月恢复机制。
-- 被告缺席可在其缺席下作指示。
-- 与 O.35 审讯缺席区分。<small style="opacity: 0.55">〔CO11 L306–L341 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
-
-**范文**
-
-**【会前】**
-
-For the CMC on [CMC 日期], file and serve the listing questionnaire by [提前7日] and lodge the bundle by [提前3净日]. Attend with authority, witness requirements, outstanding directions and an agreed or disputed trial estimate.
-
-**【原告缺席被暂时剔除】**
-
-Apply for restoration before [3个月届满日]. The provisional striking out on [暂时剔除日] arose at the CMC, not at trial. Explain the absence, readiness and prejudice. Failure to restore risks dismissal and costs.
-
-**【被告缺席】**
-
-Directions may be made in D’s absence. Obtain the order immediately and address compliance rather than assuming a fresh hearing.
-
-<small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
-
-
-> **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L306–L341 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:answer-block G5 -->
+> [!example]- 答题块 G5｜CMC 与缺席 · 展开查看英文答案
+> <!-- BEGIN:answer-block G5 -->
+> **答题块 G5｜CMC 与缺席**（本卡 0B.4 CMC 聆讯实务；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 案件管理会议之前要做什么？至少 7 日前各方存档并送达 Listing Questionnaire（LQ），至少 3 个完整日前由原告提交案件管理文件册（抄 G5-1）；出席者要有授权并给出实际的审讯估时（抄 G5-2）；整段答案见下方范文「会前」
+> - 若要求的指示与 CMS 不同，至少在 CMS 聆讯前 7 日送达通知（G5-7）。
+> - 有人缺席会议吗？
+> - 原告缺席，原告申索被暂时剔除 → 在 会议日起 3 个月届满前尽快申请恢复，解释缺席并说明已准备好（抄 G5-3）；否则可能被驳回并付讼费（抄 G5-R1）；整段答案见下方范文「原告缺席被暂时剔除」
+> - 被告缺席，先查有无反申索。有则暂时剔除反申索，须申请恢复。另查法院已作的指示（G5-4、G5-R1）。
+> - CMS 后、判决前的中间申请：在案件管理传票下提出，给两个完整日通知并写明理由（抄 G5-8）；越接近审讯越难获受理（抄 G5-5）<small style="opacity: 0.55">〔CL11M L457 "the closer to a trial date, the less likely the Court would entertain it"〕</small>
+> - 因法律代表准备不足而押后 → 可作浪费讼费命令（抄 G5-6）
+> 
+> **题面信号**：法院排 CMC，律师没出庭或没有和解和程序指示权限。
+> 
+> **规则要点**
+> - 各方一般提前 7 日交 Listing Questionnaire，原告提前 3 clear days 交 bundle。
+> - 带齐未决申请、事实承认、证人和 trial estimate。<small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
+> 
+> **给分句**
+> - G5-1　Each party must file and serve its Listing Questionnaire at least seven days before the CMC. P must lodge the CMC bundle at least three clear days beforehand (PD 5.2 paras.24 and 26). <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕〔CL15AX L121 "each party shall file and serve the Listing Questionnaire at Appendix C"〕〔CL15AX L133 "the plaintiff shall lodge with the Court a bundle"〕</small>
+> - G5-2　A CMS is the application for directions; a CMC is a court hearing fixed when the case requires one. If a CMC is fixed, attend with authority and a realistic trial estimate. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕〔CL11M L295 "take out a summons (referred to as a Case Management Summons)"〕〔CL11M L447 "Case Management Conference hearing:"〕</small>
+> - G5-3　If P misses the CMC or PTR, the court must provisionally strike out P’s claim. Apply for restoration before three months expire from the meeting date and show good reasons for the absence (O.25 r.1C). <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕〔O25 L126 "the Court shall provisionally strike out the defendant’s counterclaim"〕〔O25 L128 "before the expiry of 3 months"〕</small>
+> - G5-4　If D misses the CMC or PTR, the court must provisionally strike out any counterclaim. D’s Defence remains on foot. Obtain the directions made in D’s absence and seek restoration of the counterclaim promptly. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕〔O25 L126 "the Court shall provisionally strike out the defendant’s counterclaim"〕〔O25 L128 "before the expiry of 3 months"〕</small>
+> - G5-5　The closer an interlocutory application is made to trial, the less likely the court is to entertain it (PD 5.2 paras.30–31). <small style="opacity: 0.55">〔LG11U L457 "parties are expected to accurately and"〕</small>
+> - G5-6　If a hearing is adjourned because of inadequacy of the legal representative, a wasted costs order may be made (PD 5.2 para.48). <small style="opacity: 0.55">〔LG11U L475 "adjournment of hearing due to"〕</small>
+> - G5-7　A party seeking directions different from those in a case management summons must serve notice specifying them at least seven days before the hearing (O.25 r.7(1)). <small style="opacity: 0.55">〔CL15 L70 "Any party to whom the case management"〕</small>
+> - G5-8　After a case management summons and before judgment, an interlocutory application must be made under the summons on two clear days’ notice stating the grounds (O.25 r.7(3)). <small style="opacity: 0.55">〔CL15 L74 "Any application subsequent to the case"〕</small>
+> 
+> **后果句**
+> - G5-R1　If no restoration application is made in time or it is refused, the claim or counterclaim stands dismissed when the three months expire. The opposing party is entitled to its costs of that claim. <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕〔O25 L126 "the Court shall provisionally strike out the defendant’s counterclaim"〕〔O25 L128 "before the expiry of 3 months"〕</small>
+> 
+> **期限句**
+> - G5-T1　The CMS issued on [date] must be returnable no earlier than [date, at least 14 days later] (O.25 r.1(1B)). <small style="opacity: 0.55">〔R25 L33 "the plaintiff shall, within the time specified in the practi"〕</small>　见期限册「Consent summons／CMS」。
+> - G5-T2　Each party must file and serve the TQ by [close + 28 days] under O.25 r.1(1). <small style="opacity: 0.55">〔R25 L18 "(1) For the purpose of facilitating the giving of directions"〕</small>　见期限册「TQ／调解」。
+> - G5-T3　Apply to vary the order nisi by [date of order + 14 days] or the directions become absolute (PD 5.2 para.22). <small style="opacity: 0.55">〔M1 L91 "Order nisi"〕</small>　见期限册「Order nisi」。
+> 
+> **常见错误**
+> - 原告或反申索人不到时核 O.25 暂时剔除和 3 个月恢复机制。
+> - 被告缺席可在其缺席下作指示。
+> - 与 O.35 审讯缺席区分。<small style="opacity: 0.55">〔CO11 L343 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> 
+> **范文**
+> 
+> **【会前】**
+> 
+> For the CMC on [date], each party must file and serve its Listing Questionnaire by [date]. P must lodge the bundle by [date, allowing three clear days]. Attend with authority to address outstanding directions, admissions, witnesses and the trial estimate.
+> 
+> **【原告缺席被暂时剔除】**
+> 
+> P must apply for restoration before [three months from the CMC or PTR] under O.25 r.1C. Exhibit [evidence of absence], explain why it amounts to good reasons and address readiness and prejudice.
+> 
+> **【被告缺席】**
+> 
+> The court must provisionally strike out D’s counterclaim under O.25 r.1C(2). Apply before [three months from the meeting] with evidence of [good reasons]. If D made no counterclaim, there is no counterclaim to restore. Check the directions and comply with them.
+> 
+> <small style="opacity: 0.55">〔O25 L122–L143 "Failure to appear at case management conference or pre-trial review (O. 25, r. 1C)"〕〔CL11M L87–L103 "Listing Questionnaire & Case Management Conference bundle"〕</small>
+> 
+> > **事实改变时**　Identify the hearing missed before choosing the remedy. A management conference is not a trial, and the two restoration clocks differ. <small style="opacity: 0.55">〔CO11 L343 "各方至少在 CMC 前 7 日存档并送达（file and serv"〕〔M1 L92 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> 
+> **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G5 -->
 
 ### 0B.5 法院的主动管理权：O.1A 目标与 O.1B 例示权力
 
@@ -561,66 +599,66 @@ CJR 要求法院按 O.1A r.1 的 underlying objectives 管理案件。法院须�
  ⑥ 公平分配法庭有限资源（Allot appropriate share of court resources）。
 - **Milestone dates（RHC O.25 r.1B；RDC O.25 r.3）**：当事人不能协议更改法院固定的 CMC、PTR、trial 或 trial period。申请人须说明足以达到 exceptional circumstances 门槛的事实，以及改期对既定审期和其他当事人的影响。见 [司法机构 Civil Justice Reform FAQ](https://rcul.judiciary.hk/rc/eng/faqCJR.jsp)。
 
-<!-- BEGIN:answer-block G2 -->
-**答题块 G2｜调解与早期和解**（本卡 0B.8 调解与和解；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 收到对方的调解通知了吗？14 日内回复（抄 G2-1）
- - 愿意调解 → 确定争议、调解员、费用和时间，记入调解纪要（抄 G2-2），签署后 3 日内存档（抄 G2-8）；整段答案见下方范文「愿意调解」
- - 暂时拒绝 → 说明与具体障碍有关的理由，并提出何时可再考虑（抄 G2-3）；整段答案见下方范文「暂时拒绝」
- - 不合理地拒绝调解，即使胜诉也可能影响讼费（抄 G2-R1）；保留公开的步骤记录，但不披露和解内容（抄 G2-4）
- - 调解或谈判没有结果 → 整段答案见下方范文「谈判未果」
-- 案件和解会议
- - 认为不适合 → 出示调解报告，说明曾合理调解、情况没有重大改变、没有合理的和解机会（抄 G2-5）
- - 没有和解 → 主持会议的聆案官或法官不再参与本案（抄 G2-6）；不遵从准备指示或在会上行为不合理的，可受讼费制裁（抄 G2-7）
-- 注意：调解证明书随排期问卷在诉答关闭后 28 日内存档，看 G1，不是这里的 14 日
-
-**题面信号**：当事人拒绝回复调解要求，或问调解通知、调解回应与调解纪要的期限（注意：调解证明书随排期问卷在诉答完结后 28 日内存档，见 G1，不是 G2 的 14 日）。
-
-**规则要点**
-- PD 31 适用时说明选项、取得客户签署的证明书。
-- 愿调解发 Mediation Notice，对方一般 14 日回应。
-- 谈妥后形成 minute。<small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-
-**给分句**
-- G2-1　Advise the client to respond to the Mediation Notice within 14 days. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-- G2-2　Identify the issues, proposed mediator, costs and a workable period, then record agreement in a Mediation Minute. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-- G2-3　If declining, give reasons linked to [specific obstacle] and suggest when the position can be reviewed. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-- G2-4　Preserve the open record of the steps taken without disclosing settlement communications. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-- G2-5　A party may contend that a case settlement conference is unsuitable by producing a mediation report showing reasonable mediation, no material change and no reasonable prospect of settlement (PD 31.1 para.6). <small style="opacity: 0.55">〔LG11U L343 "b) producing a Mediation Report (as set"〕</small>
-- G2-6　If no settlement is reached, the Master or judge conducting the conference has no further involvement in the case (PD 31.1 para.30). <small style="opacity: 0.55">〔LG11U L403 "If no settlement is reached, the"〕</small>
-- G2-7　Default in preparation directions or unreasonable conduct at the conference may attract a costs sanction (PD 31.1 para.32). <small style="opacity: 0.55">〔LG11U L409 "default in compliance with directions"〕</small>
-- G2-8　The parties should record agreed mediation arrangements in a signed mediation minute and file it within three days after signature (PD 31 paras.12, 15). <small style="opacity: 0.55">〔LG11U L247 "The parties should attempt to reach"〕</small>
-
-**后果句**
-- G2-R1　An unreasonable failure to engage may affect costs even if the client wins. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-
-**常见错误**
-- 说明拒绝是否有实质理由、争议是否可分、可否短时调解。
-- 保留公开程序记录，不能泄露 WP 内容。
-- 无理拒绝可影响费用。<small style="opacity: 0.55">〔CO11 L530–L546 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
-
-**范文**
-
-**【愿意调解】**
-
-Respond to the Mediation Notice of [Mediation Notice 送达日] by [14日回应末日]. Propose a mediator and timetable directed to [可和解争点]. Record agreed terms in a Mediation Minute and preserve current court dates.
-
-**【暂时拒绝】**
-
-Explain why the missing [尚欠的核心文件] prevents a useful valuation of [可和解争点]. Propose reconsideration on [建议重议日]. A bare assertion that we will win may expose us to adverse costs.
-
-**【谈判未果】**
-
-Keep the open record of participation separate from protected negotiations. Continue to comply with directions.
-
-<small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
-
-
-> **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L530–L546 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
-
-**连带考点**：J1 谁是真正胜方（不合理拒绝调解）
-<!-- END:answer-block G2 -->
+> [!example]- 答题块 G2｜调解与早期和解 · 展开查看英文答案
+> <!-- BEGIN:answer-block G2 -->
+> **答题块 G2｜调解与早期和解**（本卡 0B.8 调解与和解；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 收到对方的调解通知了吗？14 日内回复（抄 G2-1）
+> - 愿意调解 → 确定争议、调解员、费用和时间，记入调解纪要（抄 G2-2），签署后 3 日内存档（抄 G2-8）；整段答案见下方范文「愿意调解」
+> - 暂时拒绝 → 说明与具体障碍有关的理由，并提出何时可再考虑（抄 G2-3）；整段答案见下方范文「暂时拒绝」
+> - 不合理地拒绝调解，即使胜诉也可能影响讼费（抄 G2-R1）；保留公开的步骤记录，但不披露和解内容（抄 G2-4）
+> - 调解或谈判没有结果 → 整段答案见下方范文「谈判未果」
+> - 案件和解会议
+> - 认为不适合 → 出示调解报告，说明曾合理调解、情况没有重大改变、没有合理的和解机会（抄 G2-5）
+> - 没有和解 → 主持会议的聆案官或法官不再参与本案（抄 G2-6）；不遵从准备指示或在会上行为不合理的，可受讼费制裁（抄 G2-7）
+> - 注意：调解证明书随排期问卷在诉答关闭后 28 日内存档，看 G1，不是这里的 14 日
+> 
+> **题面信号**：当事人拒绝回复调解要求，或问调解通知、调解回应与调解纪要的期限（注意：调解证明书随排期问卷在诉答完结后 28 日内存档，见 G1，不是 G2 的 14 日）。
+> 
+> **规则要点**
+> - PD 31 适用时说明选项、取得客户签署的证明书。
+> - 愿调解发 Mediation Notice，对方一般 14 日回应。
+> - 谈妥后形成 minute。<small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> 
+> **给分句**
+> - G2-1　Advise the client to respond to the Mediation Notice within 14 days. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> - G2-2　Identify the issues, proposed mediator, costs and a workable period, then record agreement in a Mediation Minute. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> - G2-3　If declining, give reasons linked to [specific obstacle] and suggest when the position can be reviewed. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> - G2-4　Preserve the open record of the steps taken without disclosing settlement communications. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> - G2-5　A party may contend that a case settlement conference is unsuitable by producing a mediation report showing reasonable mediation, no material change and no reasonable prospect of settlement (PD 31.1 para.6). <small style="opacity: 0.55">〔LG11U L343 "b) producing a Mediation Report (as set"〕</small>
+> - G2-6　If no settlement is reached, the Master or judge conducting the conference has no further involvement in the case (PD 31.1 para.30). <small style="opacity: 0.55">〔LG11U L403 "If no settlement is reached, the"〕</small>
+> - G2-7　Default in preparation directions or unreasonable conduct at the conference may attract a costs sanction (PD 31.1 para.32). <small style="opacity: 0.55">〔LG11U L409 "default in compliance with directions"〕</small>
+> - G2-8　The parties should record agreed mediation arrangements in a signed mediation minute and file it within three days after signature (PD 31 paras.12, 15). <small style="opacity: 0.55">〔LG11U L247 "The parties should attempt to reach"〕</small>
+> 
+> **后果句**
+> - G2-R1　An unreasonable failure to engage may affect costs even if the client wins. <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> 
+> **常见错误**
+> - 说明拒绝是否有实质理由、争议是否可分、可否短时调解。
+> - 保留公开程序记录，不能泄露 WP 内容。
+> - 无理拒绝可影响费用。<small style="opacity: 0.55">〔CO11 L577 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+> 
+> **范文**
+> 
+> **【愿意调解】**
+> 
+> Respond to the Mediation Notice of [Mediation Notice 送达日] by [14日回应末日]. Propose a mediator and timetable directed to [可和解争点]. Record agreed terms in a Mediation Minute and preserve current court dates.
+> 
+> **【暂时拒绝】**
+> 
+> Explain why the missing [尚欠的核心文件] prevents a useful valuation of [可和解争点]. Propose reconsideration on [建议重议日]. A bare assertion that we will win may expose us to adverse costs.
+> 
+> **【谈判未果】**
+> 
+> Keep the open record of participation separate from protected negotiations. Continue to comply with directions.
+> 
+> <small style="opacity: 0.55">〔CL11M L203–L236 "One of the underlying objectives of the Rules of the High Court and District Court"〕</small>
+> 
+> > **事实改变时**　If terms are agreed, record the procedural agreement separately from protected discussions. If no settlement results, comply with the directions still in force. <small style="opacity: 0.55">〔CO11 L577 "0B.8 调解与和解：PD 31 程序与无理拒绝调解的讼费后果"〕〔CO14 L130–L156 "不表示承认责任；书面及口头通讯未经双方同意都不能作证据。例：“愿意收"〕</small>
+> 
+> **连带考点**：J1 谁是真正胜方（不合理拒绝调解）
+> <!-- END:answer-block G2 -->
 
 ### 制度原理与个案核验
 
@@ -643,7 +681,7 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 
 ## 0C. Timetabling Questionnaire 逐栏填写逻辑
 
-**所处阶段**： 诉答刚终结，证据一样没准备——但法院已经需要知道整件案子打算怎么走。**TQ 的作用**： 它是备审动工前各方交出的「作业日程表」：怎么调解、要不要加当事人、拟不拟改诉答、传多少证人和专家、估计审几天，按 Appendix A 的 A–O 栏逐项向法院申报，法院据此定 directions 和时表。**易混淆的程序**： 与 Listing Questionnaire（LQ）分工不同：TQ 是「作业没动工、先报日程表」；LQ（[0F 审讯组织](#0f-审讯组织ptr--setting-down--listing--trial-bundles--当日--o37) 阶段）是「作业快做完、逐项查进度」。不交 TQ 的直接后果：法院可拒绝聆讯你的 CMS（*Faith Bright*），对方还可自行发 CMS 或申请驳回诉讼。
+**假设 3 月 2 日银行记录还没取齐，明天就要交 TQ。** Jocelyn 的律师仍须按期交表。把尚欠哪些付款记录、准备由谁作证、是否预见需要申请特定披露、预计需要多少庭时以及调解意向写进 Appendix A。到 CMC 前，再用 Appendix C 的 Listing Questionnaire 报告实际完成情况，解释未完成的项目。漏交 TQ 可令法院拒听该方的 CMS（*Faith Bright*）。 <small style="opacity: 0.55">〔SG10Q1 L31 "On 2 March 2026"〕〔CL11M L181 "the process of consultation must not delay the filing"〕〔CL11M L429 "readiness to proceed to trial"〕〔CL11M L305 "the Court will decline to hear the Case Management Summons"〕</small>
 
 下表按 PD 5.2 Appendix A 的原顺序列出所问事项。往届 LG11 所附表格的 Markdown 转录自第 11 行起与本届 PD5.2_App_A_V2 相同。SG04 Exercise 1 另对照司法机构官网与库内的 .doc；本届与往届表式引注均留在相应行。 <small style="opacity: 0.55">〔OLD-LG11TQ L18 "Timetabling Questionnaire to be filed after close of pleadings"·往届仅参考〕〔SG4TQ L30 "与本库`.doc`原件逐字节相同"〕</small>
 
@@ -676,7 +714,14 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 
 ## 0D. Extension of Time：申请延长或缩短期限的路径、法院裁量与逾期后果
 
-**所处阶段**： 时表已经定下，备审按日期推进，实务上几乎必然出现某一步来不及做：证人改期、专家报告慢、文件比预期多。**本节内容**： 讲三条合法的延路——双方书面同意（不必惊动法院，但只限文件类期限）、期限届满前向法院申请（Time Summons，通常 3 分钟单）、甚至期限已过再申请（retrospective leave）——以及法院用什么标准决定准不准（*The Decurion*、*Zida*）。**分界线在哪？** 期限未过、或只是普通期限没赶上，走本节；一旦法院已发 unless order 而你违令、制裁已自动生效，就只能走 [0E 违反 unless order](#0e-违反-unless-order制裁自动生效o2-r4与-14-日内申请宽免o2-r5) 的 relief from sanctions。负责律师应先核期限能否由书面同意更改，再查是否会影响 milestone。
+**Jocelyn 应反对把证人陈述推到会议之后，同时提出能保留会议的较短方案。** Alfred 在 6 月 1 日首次申请，没有违令记录。律师应要求他说明具体欠什么指示、何时取得，以及剩余工作需要多久。 <small style="opacity: 0.55">〔SG10Q1 L45 "Alfred has been very busy recently"〕〔SG10Q1 L20 "首次申请、无不遵从记录、不影响 milestone date"〕</small>
+
+| 请求 | 逐项计算 | 对方如何回应 |
+| --- | --- | --- |
+| 提出中间申请 | 6 月 1 日加 28 日为 **6 月 29 日**。 | 仍在 CMC 之前，但距原定交换证人陈述仅一天。若所求命令会改变证据范围，应要求对方交代如何衔接。 <small style="opacity: 0.55">〔SG10Q1 L37 "by 1 Jun 2026"〕〔SG10Q1 L38 "by 30 Jun 2026"〕〔SG10Q1 L39 "heard on 28 July 2026 at 9:30"〕</small> |
+| 交换证人陈述 | 6 月 30 日加 35 日为 **8 月 4 日**。 | 7 月 28 日法官将无法按原计划检查交换情况。建议拒绝或缩短。法院指定的交换期须取得法院命令。 <small style="opacity: 0.55">〔CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕〔SG10Q1 L224 "gives 4 August 2026"〕</small> |
+
+**法院如何选择。** 两项都是 non-milestone dates。争议延期须证明 sufficient grounds。越过 CMC 会妨碍会议，申请本身没有移动会议。若另求移动 CMC，须证明 exceptional circumstances。若普通延期会迫使法院移动 trial date 或 trial period，O.25 r.1B(7) 禁止按该争议延期路径批准。若法院按 PD 5.2 ¶41 批准争议延期，应附即时 unless order，申请人通常付讼费。 <small style="opacity: 0.55">〔O25 L107 "unless sufficient grounds have been shown"〕〔O25 L109 "necessary to change a trial date"〕〔CL15AX L194 "on the basis of an immediate unless order"〕〔SG10Q1 L222 "with Alfred paying the costs"〕</small>
 
 ### 0D.1 延长或缩短普通时限的三种路径与法定限制
 
@@ -693,101 +738,108 @@ O.1A r.1(e) 规定法院应促进和解。PD 31 要求各方先交 Mediation Cer
 
 **同意延展的稳妥做法**：书面同意无需命令，但建议签交 Consent Summons 留痕——尤其预见对方会再求延而你这一次不想再给。课堂补充（角色不对称，2026-10-11 字幕）：推荐 Consent Summons 留痕是一般说法，但**代表求延一方**（如 plaintiff 客户住院求延）可选择 written consent without order 了事；**被求延一方**（defendant）则倾向 Consent Summons——在法院档案（court file）留下"已同意过一次"的记录，以便对抗其后第二、第三次求延。 <small style="opacity: 0.55">〔CL11M L727 "it is advisable that a Consent Summons be signed and filed for the extension so that the Court would have a record"〕〔CL11T L133 "They would want this in court's file in case the plaintiff later again asks us for a second time extension"〕</small>
 
-<!-- BEGIN:answer-block G3 -->
-**答题块 G3｜普通延期与里程碑**（本卡 0D.1 延长或缩短普通时限；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 要延期的是不是里程碑日期（例如案件管理会议、审前覆核、审讯日期）？
- - 不是，只是普通短期延期 → 能在某日前完成、又不影响审讯的，依 O.3 r.5 可获准（抄 G3-1）；整段答案见下方范文「普通短延」
- - 说明是否及时申请、以往遵从情况、对方受到的损害和整体时间表（抄 G3-3）；提出分阶段遵从并承担讼费（抄 G3-4）
- - 会改变审讯日期或审期的，法院不会更改（抄 G3-9）；获准的通常附即时生效的 unless order（抄 G3-12）
- - 是里程碑 → 须有特殊情况（抄 G3-5），并说明为何没有更短的延期或其他安排可保住该日期（抄 G3-6）；双方不能协议更改（抄 G3-R1）；整段答案见下方范文「会移动里程碑」
- - 客户迟给指示，不构成特殊情况（抄 G3-7）；因证人不能出庭而改审讯日期的考虑因素见 G3-8
-- 代表反对的一方：只说很忙解释不了什么（抄 G3-2）；整段答案见下方范文「反对空泛理由」
-- 讼费：申请延期的一方通常付对方的讼费，即使对方反对失败（抄 G3-13）；对方不合理地拒绝同意的，可被剥夺讼费或要付讼费（抄 G3-14）
-- 其他：令状有效期的延长只在特殊情况下（抄 G3-10）；含 unless order 的命令要尽快拟定（抄 G3-11）
-
-**答题框架**（「延期申请会否获准」题整段写，先分里程碑与否）
-
-【非里程碑延期】
-
-> The application is likely to succeed. The extension sought is only [28] days, the breach can be cured before [关键日期] and the trial date is not affected; under O.3 r.5 the court may grant where justice requires. In support: the application was made promptly upon [发现困难], the party's past compliance record is [记录], the prejudice to the respondent is limited and can be compensated in costs, and a staged compliance schedule is proposed ([分阶段安排]). The court commonly grants with an unless order taking immediate effect; the applicant should expect to pay the costs of the application in any event.
-
-【里程碑延期】
-
-> The application faces a high threshold: moving a milestone date ([CMC／PTR／trial]) requires exceptional circumstances, and the applicant must show why no shorter extension or alternative arrangement can preserve the date. Late instructions from the client do not amount to exceptional circumstances. Here [对照事实]. The parties cannot agree a milestone change between themselves.
-
-【反对一方】
-
-> Mere busyness or vague assertions of difficulty carry no weight; the opponent should test the explanation, the past record and the prejudice, but unreasonable refusal to consent may itself be penalised in costs.
-
-**题面信号**：对方请求延期，或己方来不及在期限内完成，审期已定。
-
-**规则要点**
-- O.3 r.5 先查哪些文件期限可书面延长。
-- 证据说明每项缺几天、已做工作、原因、先前遵令及对下游的影响。
-- The Decurion 作整体权衡。<small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-
-**给分句**
-*答题主线*
-- G3-1　A short extension for [step] is supportable under O.3 r.5 if [specific work] can be completed by [date] without moving trial. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-- G3-2　Being busy alone explains little. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-- G3-3　Address promptness, past compliance, prejudice and the practical timetable as a whole (The Decurion). <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-- G3-4　Offer staged compliance and costs. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-- G3-5　For [milestone], O.25 r.1B requires exceptional circumstances. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-- G3-6　Show why no shorter extension or other arrangement would preserve it. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-*规则与依据*
-- G3-7　Late instructions from the client do not constitute exceptional circumstances for varying a milestone date (PD 5.2 para.42). <small style="opacity: 0.55">〔LG11U L417 "NOT late instructions from client (para"〕</small>
-*条件与测试*
-- G3-8　An application to vary trial dates for witness unavailability requires consideration of the proceedings, alternative evidence methods, responsibility for the difficulty, importance and uniqueness of the evidence, efforts to find alternatives, prejudice, timing and administration of justice (Arko Ship Leasing Ltd v Winsmart International Shipping Ltd). <small style="opacity: 0.55">〔LG11U L511 "matters to be considered are set out in"〕</small>
-*例外*
-- G3-9　The court will not vary a non-milestone date if doing so changes the trial date or trial period (O.25 r.1B(7)). <small style="opacity: 0.55">〔LG11U L553 "but the Court will not grant such an"〕</small>
-- G3-10　The court will entertain an extension of a writ’s validity only in exceptional circumstances where the interests of justice require it (Singh (Joginder) v Duport Harper Foundries Ltd). <small style="opacity: 0.55">〔LG11U L577 "While technically speaking the Court"〕</small>
-- G3-11　An order involving only an extension of time and costs need not be drawn up, but an order containing an unless order or other special direction must be drawn up promptly (O.42 rr.4(2)(a)(i), 5). <small style="opacity: 0.55">〔LG11U L753 "If the order only involves an extension"〕</small>
-*后果*
-- G3-12　An extension of a non-milestone date is granted only on the basis of an immediate unless order with a suitable sanction for further non-compliance (PD 5.2 para.41). <small style="opacity: 0.55">〔LG11U L555 "prescribing a suitable sanction should"〕</small>
-- G3-13　Because the applicant seeks an indulgence, the respondent ordinarily receives the costs of a time-extension application even if the opposition is unsuccessful. <small style="opacity: 0.55">〔LG11U L631 "Since the party seeking for an"〕</small>
-- G3-14　A respondent who unreasonably refuses consent or opposes an extension may be deprived of costs or ordered to pay the applicant’s costs (Asgain Co Ltd v Cheng Ka Yan). <small style="opacity: 0.55">〔LG11U L633 "litigation conduct in deciding what is"〕</small>
-
-**后果句**
-- G3-R1　The parties cannot move it by agreement. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-
-**期限句**
-- G3-T1　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
-- G3-T2　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
-- G3-T3　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
-
-**常见错误**
-- CMC、PTR、trial 或固定审期只能由法院按 exceptional circumstances 改动。
-- 便利或同意不足。
-- 对方可要求短延、分阶段交件及费用。<small style="opacity: 0.55">〔CO11 L741–L804 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
-
-**范文**
-
-**【普通短延】**
-
-The extension for [未完文件名称] from [原期限] to [请求的新日期] is supportable under O.3 r.5. Work on [尚欠的具体工作] can resume on [可开始补办日期] without disturbing [最近里程碑及日期]. Seek written agreement where permitted and otherwise apply promptly.
-
-**【反对空泛理由】**
-
-Being busy does not explain why [尚欠的具体工作] was left until now. Seek staged compliance and costs. Consider the history and actual prejudice as a whole (The Decurion).
-
-**【会移动里程碑】**
-
-The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1B consent is insufficient. The applicant must prove exceptional circumstances and explain why no shorter arrangement can preserve it.
-
-<small style="opacity: 0.55">〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
-
-
-> **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L741–L804 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
-
-**往届考法**
-- 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
-- 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
-- 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2023-07 Q2、2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3、2026-01 Q1）；G8 把审讯控制在估时内（证人或当事人临时患病、申请押后审讯）；J1 谁是真正胜方（子题内引用）；Master「算日方法」
-<!-- END:answer-block G3 -->
+> [!example]- 答题块 G3｜普通延期与里程碑 · 展开查看英文答案
+> <!-- BEGIN:answer-block G3 -->
+> **答题块 G3｜普通延期与里程碑**（本卡 0D.1 延长或缩短普通时限；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 先读原命令。制裁已生效转 G4。若只求改日期，先算每项新日期，再与 CMC、PTR 和审期比较。
+> - 普通期限先区分书面协议、consent summons 与争议申请（G3-15、G3-1）。法院指定的证人陈述交换期另看 G3-16。
+> - 说明是否及时申请、以往遵从情况、对方受到的损害和整体时间表（抄 G3-3）；提出分阶段遵从并承担讼费（抄 G3-4）
+> - 争议延期若迫使法院改审期，按 G3-9。若只影响 CMC 准备，说明实际影响并提较短方案（G3-17）。争议延期获批时看 G3-12。
+> - 是里程碑 → 须有特殊情况（抄 G3-5），并说明为何没有更短的延期或其他安排可保住该日期（抄 G3-6）；双方不能协议更改（抄 G3-R1）；整段答案见下方范文「会移动里程碑」
+> - 客户迟给指示，不构成特殊情况（抄 G3-7）；因证人不能出庭而改审讯日期的考虑因素见 G3-8
+> - 代表反对的一方：只说很忙解释不了什么（抄 G3-2）；整段答案见下方范文「反对空泛理由」
+> - 讼费：申请延期的一方通常付对方的讼费，即使对方反对失败（抄 G3-13）；对方不合理地拒绝同意的，可被剥夺讼费或要付讼费（抄 G3-14）
+> - 其他：令状有效期的延长只在特殊情况下（抄 G3-10）；含 unless order 的命令要尽快拟定（抄 G3-11）
+> 
+> **答题框架**（「延期申请会否获准」题整段写，先分里程碑与否）
+> 
+> 【非里程碑延期】
+> 
+> > A shorter extension to [date] would allow [work] to be completed before [CMC or trial]. The applicant must show sufficient grounds by explaining [delay], [work already done] and [remaining steps]. If the court grants the contested extension, it should impose a proportionate unless order under PD 5.2 para.41.
+> 
+> 【里程碑延期】
+> 
+> > The application faces a high threshold: moving a milestone date ([CMC／PTR／trial]) requires exceptional circumstances, and the applicant must show why no shorter extension or alternative arrangement can preserve the date. Late instructions from the client do not amount to exceptional circumstances. Here [对照事实]. The parties cannot agree a milestone change between themselves.
+> 
+> 【反对一方】
+> 
+> > Mere busyness or vague assertions of difficulty carry no weight; the opponent should test the explanation, the past record and the prejudice, but unreasonable refusal to consent may itself be penalised in costs.
+> 
+> **题面信号**：对方请求延期，或己方来不及在期限内完成，审期已定。
+> 
+> **规则要点**
+> - O.3 r.5 先查哪些文件期限可书面延长。
+> - 证据说明每项缺几天、已做工作、原因、先前遵令及对下游的影响。
+> - The Decurion 作整体权衡。<small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> 
+> **给分句**
+> *答题主线*
+> - G3-1　A short extension for [step] is supportable under O.3 r.5 if [specific work] can be completed by [date] without moving trial. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> - G3-2　Being busy alone explains little. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> - G3-3　Address promptness, past compliance, prejudice and the practical timetable as a whole (The Decurion). <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> - G3-4　Offer staged compliance and costs. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> - G3-5　For [milestone], O.25 r.1B requires exceptional circumstances. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> - G3-6　Show why no shorter extension or other arrangement would preserve it. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> *规则与依据*
+> - G3-7　Late instructions from the client do not constitute exceptional circumstances for varying a milestone date (PD 5.2 para.42). <small style="opacity: 0.55">〔LG11U L417 "NOT late instructions from client (para"〕</small>
+> *条件与测试*
+> - G3-8　An application to vary trial dates for witness unavailability requires consideration of the proceedings, alternative evidence methods, responsibility for the difficulty, importance and uniqueness of the evidence, efforts to find alternatives, prejudice, timing and administration of justice (Arko Ship Leasing Ltd v Winsmart International Shipping Ltd). <small style="opacity: 0.55">〔LG11U L511 "matters to be considered are set out in"〕</small>
+> *例外*
+> - G3-9　The court will not vary a non-milestone date if doing so changes the trial date or trial period (O.25 r.1B(7)). <small style="opacity: 0.55">〔LG11U L553 "but the Court will not grant such an"〕</small>
+> - G3-10　The court will entertain an extension of a writ’s validity only in exceptional circumstances where the interests of justice require it (Singh (Joginder) v Duport Harper Foundries Ltd). <small style="opacity: 0.55">〔LG11U L577 "While technically speaking the Court"〕</small>
+> - G3-11　An order involving only an extension of time and costs need not be drawn up, but an order containing an unless order or other special direction must be drawn up promptly (O.42 rr.4(2)(a)(i), 5). <small style="opacity: 0.55">〔LG11U L753 "If the order only involves an extension"〕</small>
+> *后果*
+> - G3-12　Where the parties cannot agree an extension of a non-milestone deadline, PD 5.2 para.41 requires any extension granted to carry an immediate unless order with a suitable sanction for further default. <small style="opacity: 0.55">〔LG11U L555 "prescribing a suitable sanction should"〕〔CL15AX L188 "Where the parties cannot agree on extension of time"〕</small>
+> - G3-13　Because the applicant seeks an indulgence, the respondent ordinarily receives the costs of a time-extension application even if the opposition is unsuccessful. <small style="opacity: 0.55">〔LG11U L631 "Since the party seeking for an"〕</small>
+> - G3-14　A respondent who unreasonably refuses consent or opposes an extension may be deprived of costs or ordered to pay the applicant’s costs (Asgain Co Ltd v Cheng Ka Yan). <small style="opacity: 0.55">〔LG11U L633 "litigation conduct in deciding what is"〕</small>
+> - G3-15　For an ordinary document deadline within O.3 r.5(3), written consent may suffice. For an agreed variation of the court’s non-milestone timetable, obtain an order by consent summons under O.25 r.1B(4) without disturbing a milestone. <small style="opacity: 0.55">〔O25 L103 "by way of a consent summons"〕〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕</small>
+> - G3-16　The parties cannot extend the court-ordered period for exchanging witness statements by correspondence alone. O.38 r.2A(2) excludes O.3 r.5(3). A court order is required. <small style="opacity: 0.55">〔CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
+> - G3-17　The proposed date of [date] falls after the CMC on [date]. The court would be unable to check [step] as planned. I would oppose the full period and propose [shorter date] to preserve the CMC. <small style="opacity: 0.55">〔SG10Q1 L37 "by 1 Jun 2026"〕〔SG10Q1 L38 "by 30 Jun 2026"〕〔SG10Q1 L39 "heard on 28 July 2026 at 9:30"〕〔SG10Q1 L224 "gives 4 August 2026"〕</small>
+> 
+> **后果句**
+> - G3-R1　The parties cannot move it by agreement. <small style="opacity: 0.55">〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> 
+> **期限句**
+> - G3-T1　O.3 r.2(2): Where the act is required to be done within a specified period after or from a specified date, the period begins immediately after that date. <small style="opacity: 0.55">〔R3 L23 "Where the act is required to be done within a specified peri"〕</small>
+> - G3-T2　O.3 r.2(3): Where the act is required to be done within or not less than a specified period before a specified date, the period ends immediately before that date. <small style="opacity: 0.55">〔R3 L25 "Where the act is required to be done within or not less than"〕</small>
+> - G3-T3　O.3 r.2(5): Where, apart from this paragraph, the period in question, being a period of 7 days or less, would include a specified day , that day shall be excluded. A specified day means a Saturday, a general holiday, a gale warning day, a black rainstorm warning day, or (where the act is to be done at an office of the Court) another day on which the office is closed (O.3 r.2(6)). <small style="opacity: 0.55">〔R3 L30 "specified day ( 指明日子 ) means"〕</small> <small style="opacity: 0.55">〔R3 L29 "Where, apart from this paragraph, the period in question, be"〕</small>
+> 
+> **常见错误**
+> - CMC、PTR、trial 或固定审期只能由法院按 exceptional circumstances 改动。
+> - 便利或同意不足。
+> - 对方可要求短延、分阶段交件及费用。<small style="opacity: 0.55">〔CO11 L842 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
+> 
+> **范文**
+> 
+> **【普通短延】**
+> 
+> The extension for [未完文件名称] from [原期限] to [请求的新日期] is supportable under O.3 r.5. Work on [尚欠的具体工作] can resume on [可开始补办日期] without disturbing [最近里程碑及日期]. Seek written agreement where permitted and otherwise apply promptly.
+> 
+> **【反对空泛理由】**
+> 
+> Being busy does not explain why [尚欠的具体工作] was left until now. Seek staged compliance and costs. Consider the history and actual prejudice as a whole (The Decurion).
+> 
+> **【会移动里程碑】**
+> 
+> The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1B consent is insufficient. The applicant must prove exceptional circumstances and explain why no shorter arrangement can preserve it.
+> 
+> <small style="opacity: 0.55">〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕〔O3 L61–L70 "Extensions, etc., of time (O. 3, r. 5)"〕〔O25 L95–L121 "Variation of case management timetable (O. 25, r. 1B)"〕〔CL11M L587–L615 "O.3 r.5 gives the court a broad and unrestricted discretion in considering whether extension of"〕</small>
+> 
+> **【同一传票申请两项延期 · SG10】**
+> 
+> The court is unlikely to grant both periods in full. The first request moves the applications deadline to 29 June, one day before exchange of witness statements. The second moves exchange to 4 August, after the CMC on 28 July. The fact that this is Alfred’s first application and his clean record favour a short extension, but he has not explained when he can give instructions. Under O.38 r.2A(2) the exchange deadline requires a court order. I would seek shorter dates on unless terms, keeping the CMC and asking Alfred to pay the application costs. <small style="opacity: 0.55">〔SG10Q1 L222 "with Alfred paying the costs"〕〔SG10Q1 L224 "gives 4 August 2026"〕〔CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small>
+> 
+> > **事实改变时**　If only one of two requested extensions puts the CMC at risk, propose different deadlines. Opposition to the longer request need not defeat the shorter one. <small style="opacity: 0.55">〔CO11 L842 "0D.2 法院如何决定准不准延期：The Decurion 与 Zi"〕〔J1 L138–L185 "结论：法院不会照所求全批。最可能的结果是缩短延期、附unless o"〕</small>
+> 
+> **往届考法**
+> - 2023-07 Q2：先谈共同估值或共同专家，证人期限另求协商或命令。 <small style="opacity: 0.55">〔PPC L34 "2023-07 Q2"·往届仅参考〕</small>
+> - 2025-01 Q3：改地址先看有无送达，普通延期不能自动移动 CMC。 <small style="opacity: 0.55">〔PPC L50 "2025-01 Q3"·往届仅参考〕</small>
+> - 2026-01 Q1：分开文件清单、TQ、毁损记录和延时。 <small style="opacity: 0.55">〔PPC L56 "2026-01 Q1"·往届仅参考〕</small>
+> 
+> **连带考点**：B8 期限计算（期限计算）；C1 诉答期限与关闭（2026-01 Q1）；C8 改令状与改认收（2025-01 Q3）；F1 自动披露与遗失（2026-01 Q1）；F8 专家与第二意见（2023-07 Q2、2025-01 Q3）；G1 诉答关闭至 CMS（2025-01 Q3、2026-01 Q1）；G8 把审讯控制在估时内（证人或当事人临时患病、申请押后审讯）；J1 谁是真正胜方（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G3 -->
 
 ### 0D.2 法院如何决定准不准延期：The Decurion 与 Zida 的判例标准
 
@@ -858,7 +910,7 @@ The proposed extension would displace [最近里程碑及日期]. Under O.25 r.1
 
 ## 0E. 违反 unless order：制裁自动生效（O.2 r.4）与 14 日内申请宽免（O.2 r.5）
 
-> **先用大白话分清两样东西。** unless order（若不遵守即受罚命令）是法院的「最后通牒令」：命令里写明要做什么、多久做完、做不完有什么后果（例如剔除答辩书、禁止提交某份证据）。O.2 r.4 让这个后果在违令那一刻**自动兑现**——守约方什么都不用做，法院也不用再开庭裁定；违令方唯一的回头路，是从违令日起 14 日内依 O.2 r.5 申请 relief from sanctions（宽免）。**和 [0D Extension of Time](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果) 怎么分？** [0D Extension of Time](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果) 处理「来不及做、期限未过或制裁未触发」；本节处理「已经违令、制裁已生效」。本节末提供程序流转与补救次序；另设 [0J.1 后果链总表](#0j1-不做或逾期的后果链总表索引)——全卡各程序环节"不做／逾期"集中查阅。延期、宽免与课堂应用见 [0D Extension of Time](#0d-extension-of-time申请延长或缩短期限的路径法院裁量与逾期后果)、[0E 违反 unless order](#0e-违反-unless-order制裁自动生效o2-r4与-14-日内申请宽免o2-r5) 与 [0K SG 实务应用与导师讲法](#0k-sg-实务应用与导师讲法)。 <small style="opacity: 0.55">〔CL11M L679 "any sanction for failure to comply imposed by the rule or court order has effect unless the party in default applies"；CL11M L681 "once a breach of the unless order occurs, the only recourse is to apply for relief from sanction"〕</small>
+**延伸假设。** 假设法院准予短延，并写明 Alfred 若未按新期限交换陈述，就不得依赖该份陈述。律师先读命令中的行为、期限和后果。期限未届时尽快履行或申请变更。期限届满仍未履行，指定的证据限制自动生效，不能据此推断整份 Defence 已被剔除。补交后仍须申请 relief。起算日是违令日，送达命令只在命令以送达为起点时影响原履行期限。 <small style="opacity: 0.55">〔CL11M L679 "any sanction for failure to comply imposed by the rule or court order has effect unless the party in default applies"；CL11M L681 "once a breach of the unless order occurs, the only recourse is to apply for relief from sanction"〕〔CL11M L683 "within 14 days of the failure"〕</small>
 
 ### 0E.1 Unless Order 的作出（Making of Order）、形式要求与相称性
 
@@ -888,72 +940,72 @@ relief from sanctions（制裁宽免）不是自动恢复——补交文件不�
 
 违令方可尽早补交欠缺文件，以证明迟延已受控制。补交本身不能解除已生效的制裁；须由法院批出 relief。
 
-<!-- BEGIN:answer-block G4 -->
-**答题块 G4｜Unless order 与宽免**（本卡 0E.3 relief from sanctions；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- unless order 的期限已经过了吗？
- - 过了，命令有自动的制裁 → 制裁在违反当日依 O.2 r.4 自动生效（抄 G4-1）；事后补做不能恢复已被剔除的诉状（抄 G4-R1）；整段答案见下方范文「自动制裁」
- - 要申请宽免 → 违反后 14 日内依 r.5 以传票加誓章申请，逾期的另申请延期（抄 G4-R2）；整段答案见下方范文「求宽免」
- - 附上已完成的步骤，解释责任和每段迟延，说明以往的遵从情况和怎样保住审讯（抄 G4-2）；提出承担讼费和短时间表（抄 G4-3）
- - 法院考虑所有情况，包括 O.2 r.5 的十项因素（抄 G4-6）；把实际损害与终止一宗可行的申索或抗辩相比较（抄 G4-4）
- - 命令没有自动后果 → 整段答案见下方范文「无自动后果」
-- 命令本身有没有问题？
- - 要求做某事的命令须写明送达后的期限（抄 G4-5）；不符合的，依该命令入的判决可被撤销（抄 G4-8）
- - 制裁须恰当并合乎比例（抄 G4-7）
-
-**题面信号**：命令写明逾期即剔除，律师晚了一天才交。
-
-**规则要点**
-- 核对义务、时间、送达和实际履行。
-- O.2 r.4 的指定制裁违令时自动生效。
-- r.5 自违令起 14 日内 summons 加誓章，逾期另求延期。<small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-
-**给分句**
-- G4-1　The stated sanction took effect automatically on [breach date] under O.2 r.4. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-- G4-2　Exhibit the completed step, explain responsibility and every delay, address previous compliance and show how the trial can be kept. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-- G4-3　Offer costs and a short timetable. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-- G4-4　Weigh the actual prejudice against terminating [identified viable claim or defence]. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-- G4-5　An order requiring a person to do an act must specify the time after service or another time within which the act is to be done (O.42 r.2(1)). <small style="opacity: 0.55">〔LG11U L645 "An unless order is a peremptory order"〕</small>
-- G4-6　On an application for relief from sanctions the court considers all the circumstances, including the ten factors in O.2 r.5, and may order the defaulting party to pay the costs. <small style="opacity: 0.55">〔CL11M L681 "once a breach of the unless order occurs, the only recourse is to apply for relief from sanction"〕〔CL11M L685 "Evidence in support (normally in the form of affidavit) of the application is expressed required by O.2 r.5(2)"〕</small>
-- G4-7　The sanction in an unless order must be appropriate and proportionate to the non-compliance (O.32 r.11B(3)). <small style="opacity: 0.55">〔LG11U L659 "Although there is no restriction on"〕</small>
-- G4-8　Failure to comply with O.42 r.2 may cause a judgment entered under the unless order to be set aside (Van Houten v Foodsafe Ltd). <small style="opacity: 0.55">〔LG11U L657 "Failure to observe the requirement of"〕</small>
-
-**后果句**
-- G4-R1　Late compliance alone cannot revive the pleading. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-- G4-R2　Apply within 14 days of the failure under r.5 by summons with sworn evidence and seek an extension if late. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-
-**期限句**
-- G4-T1　Master 期限表「Unless order」行（期限表；算日按 Master「算日方法」八步）：O.2 rr.4–5：制裁生效；违后 14 日申请 relief 记录违约日，不从知道日起；逾期核 EOT 并解释整段延误 <small style="opacity: 0.55">〔M1 L93 "Unless order"〕</small>
-
-**常见错误**
-- 立即补办，交代迅速性、故意、原因、过往、责任人、自诉能力、审期、违令和恢复对双方及司法公正的影响。
-- 对手证明无法补救的证据或排期损害。<small style="opacity: 0.55">〔CO11 L845–L880 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
-
-**范文**
-
-**【自动制裁】**
-
-The order required D to [要做的动作] by [指定截止日] and provided that “[明示制裁原文]”. Under O.2 r.4 the sanction took effect on default without a further order. Later compliance alone did not revive the case.
-
-**【求宽免】**
-
-Apply by summons with sworn evidence under r.5 by [违令后14日]. Exhibit compliance on [实际补办日], explain responsibility and each interval of delay, address prior compliance and show how [审期] can be kept. Offer costs. If late seek an extension as well.
-
-**【无自动后果】**
-
-The direction fixes time but specifies no automatic consequence. Identify any separate statutory sanction before seeking relief. Otherwise apply for extension or enforcement.
-
-<small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
-
-
-> **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L845–L880 "法院按 O.1B r.1(3) 可附条件（例如付款入法院），并写明不"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
-
-**往届考法**
-- 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
-
-**连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；F11 争议文件真伪（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:answer-block G4 -->
+> [!example]- 答题块 G4｜Unless order 与宽免 · 展开查看英文答案
+> <!-- BEGIN:answer-block G4 -->
+> **答题块 G4｜Unless order 与宽免**（本卡 0E.3 relief from sanctions；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - unless order 的期限已经过了吗？
+> - 过了，命令有自动的制裁 → 制裁在违反当日依 O.2 r.4 自动生效（抄 G4-1）；事后补做不能恢复已被剔除的诉状（抄 G4-R1）；整段答案见下方范文「自动制裁」
+> - 要申请宽免 → 违反后 14 日内依 r.5 以传票加誓章申请，逾期的另申请延期（抄 G4-R2）；整段答案见下方范文「求宽免」
+> - 附上已完成的步骤，解释责任和每段迟延，说明以往的遵从情况和怎样保住审讯（抄 G4-2）；提出承担讼费和短时间表（抄 G4-3）
+> - 法院考虑所有情况，包括 O.2 r.5 的十项因素（抄 G4-6）；把实际损害与终止一宗可行的申索或抗辩相比较（抄 G4-4）
+> - 命令没有自动后果 → 整段答案见下方范文「无自动后果」
+> - 命令本身有没有问题？
+> - 要求做某事的命令须写明送达后的期限（抄 G4-5）；不符合的，依该命令入的判决可被撤销（抄 G4-8）
+> - 制裁须恰当并合乎比例（抄 G4-7）
+> 
+> **题面信号**：命令写明逾期即剔除，律师晚了一天才交。
+> 
+> **规则要点**
+> - 核对义务、时间、送达和实际履行。
+> - O.2 r.4 的指定制裁违令时自动生效。
+> - r.5 自违令起 14 日内 summons 加誓章，逾期另求延期。<small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> 
+> **给分句**
+> - G4-1　The stated sanction took effect automatically on [breach date] under O.2 r.4. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> - G4-2　Exhibit the completed step, explain responsibility and every delay, address previous compliance and show how the trial can be kept. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> - G4-3　Offer costs and a short timetable. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> - G4-4　Weigh the actual prejudice against terminating [identified viable claim or defence]. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> - G4-5　An order requiring a person to do an act must specify the time after service or another time within which the act is to be done (O.42 r.2(1)). <small style="opacity: 0.55">〔LG11U L645 "An unless order is a peremptory order"〕</small>
+> - G4-6　On an application for relief from sanctions the court considers all the circumstances, including the ten factors in O.2 r.5, and may order the defaulting party to pay the costs. <small style="opacity: 0.55">〔CL11M L681 "once a breach of the unless order occurs, the only recourse is to apply for relief from sanction"〕〔CL11M L685 "Evidence in support (normally in the form of affidavit) of the application is expressed required by O.2 r.5(2)"〕</small>
+> - G4-7　The sanction in an unless order must be appropriate and proportionate to the non-compliance (O.32 r.11B(3)). <small style="opacity: 0.55">〔LG11U L659 "Although there is no restriction on"〕</small>
+> - G4-8　Failure to comply with O.42 r.2 may cause a judgment entered under the unless order to be set aside (Van Houten v Foodsafe Ltd). <small style="opacity: 0.55">〔LG11U L657 "Failure to observe the requirement of"〕</small>
+> 
+> **后果句**
+> - G4-R1　Late compliance alone cannot revive the pleading. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> - G4-R2　Apply within 14 days of the failure under r.5 by summons with sworn evidence and seek an extension if late. <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> 
+> **期限句**
+> - G4-T1　Master 期限表「Unless order」行（期限表；算日按 Master「算日方法」八步）：O.2 rr.4–5：制裁生效；违后 14 日申请 relief 记录违约日，不从知道日起；逾期核 EOT 并解释整段延误 <small style="opacity: 0.55">〔M1 L93 "Unless order"〕</small>
+> 
+> **常见错误**
+> - 立即补办，交代迅速性、故意、原因、过往、责任人、自诉能力、审期、违令和恢复对双方及司法公正的影响。
+> - 对手证明无法补救的证据或排期损害。<small style="opacity: 0.55">〔CO11 L917 "法院按 O.1B r.1(3) 可附条件（例如付款入法院）"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
+> 
+> **范文**
+> 
+> **【自动制裁】**
+> 
+> The order required D to [要做的动作] by [指定截止日] and provided that “[明示制裁原文]”. Under O.2 r.4 the sanction took effect on default without a further order. Later compliance alone did not revive the case.
+> 
+> **【求宽免】**
+> 
+> Apply by summons with sworn evidence under r.5 by [违令后14日]. Exhibit compliance on [实际补办日], explain responsibility and each interval of delay, address prior compliance and show how [审期] can be kept. Offer costs. If late seek an extension as well.
+> 
+> **【无自动后果】**
+> 
+> The direction fixes time but specifies no automatic consequence. Identify any separate statutory sanction before seeking relief. Otherwise apply for extension or enforcement.
+> 
+> <small style="opacity: 0.55">〔CL11M L673–L709 "“Sanctions have effect unless defaulting party obtains relief (O. 2, r. 4)"〕</small>
+> 
+> > **事实改变时**　If the original direction fixed a date but no automatic sanction applies, explain why ordinary extension or enforcement is the appropriate route. <small style="opacity: 0.55">〔CO11 L917 "法院按 O.1B r.1(3) 可附条件（例如付款入法院）"〕〔M1 L93 "O.2 rr.4–5：制裁生效；违后 14 日申请 relief"〕</small>
+> 
+> **往届考法**
+> - 2024-07 Q5：依题排除 PD 18.1，未成年人的和解仍须批准。 <small style="opacity: 0.55">〔PPC L47 "2024-07 Q5"·往届仅参考〕</small>
+> 
+> **连带考点**：A7 未成年人和解（2024-07 Q5）；B8 期限计算（期限计算）；D9 认责、失权与重新报价（先后程序：误认责任、unless 已过、想争责任又想和解、Dotcon 三次换工）；F11 争议文件真伪（2024-07 Q5、Dotcon 三次换工具）；I2 正式要约与付款（2024-07 Q5、先后程序：误认责任、unless 已过、想争责任又想和解）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G4 -->
 
 ### 0E.4 逾期违令→制裁生效→救济申请：程序流转与补救次序
 
@@ -1011,7 +1063,7 @@ stateDiagram-v2
 
 ## 0F. 审讯组织：PTR → Setting Down → Listing → Trial Bundles → 当日 → O.37
 
-**所处阶段**： 证据备齐、中间申请处理完，离实际开庭还差几步。**本节按实际次序说明每一步的内容：** ①Listing Questionnaire——各方逐项确认备审已完成（[0C Timetabling Question](#0c-timetabling-questionnaire-逐栏填写逻辑) 已对比：它是「查作业」，不是「报日程表」）；②PTR——法院认为有需要时开的「验收会」：确认案件真的可以开审、敲定开审日、校正审期，不是再定一次计划；③Setting down——向登记处交 Appendix D、文件册和费用，把案件正式挂进审讯名单，相当于「作业做完去窗口挂号排队领开庭日子」；④Listing——法院按估计审期把案件放进 Running List（三日以下短案，候叫开庭）或 Fixture List（较长或复杂案件，固定开审日）；⑤编 trial bundles 并在开审前至少 72 小时交存；⑥开审与 O.37 损害评定。列单人员定下名单及通知安排后，律师便可倒排 trial bundles 与证人到庭，最后按正审方向举证。 <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire (as set out in Appendix C of PD 5.2)"；CL15 L120 "a pre-trial review (“PTR”) will be held, in particular for “Fixture List” cases"；CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15AX L276 "at least 72 hours before the date fixed for the hearing (excluding Saturdays, Sundays and general holidays)"〕</small>
+**延伸假设。** 若付款争议仍须审讯，先查双方能否承认银行记录的真实性。即使认可文件真实，仍可能争执收款人和付款用途。律师据此决定传召谁、预计盘问多久、哪些文件值得编入 trial bundles。按命令办理 setting down，核实 listing。若法院另排 PTR，原告提前 3 clear days 交更新册，出庭代表解释最后的证人和庭时安排。开审后，再通过证人作供和盘问解决尚有争议的事实。 <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire (as set out in Appendix C of PD 5.2)"；CL15 L120 "a pre-trial review (“PTR”) will be held, in particular for “Fixture List” cases"；CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15AX L276 "at least 72 hours before the date fixed for the hearing (excluding Saturdays, Sundays and general holidays)"〕〔CL11M L483 "3 clear days"〕〔CL15 L340 "cross-examination of such witnesses"〕</small>
 
 ### 0F.1 PTR（审前覆核）：法院验收案件是否已可开审
 
@@ -1080,55 +1132,55 @@ setting down（排期开审）是把案件从「准备中」正式登记为「�
 
 **准备文件册就是控制后续成本。** 负责律师只收与争点有关且庭上会用的文件，按时序编目并贴标签；不应收与争点无关的往来函件、发票副本或重复草稿。*Ma Man Chun* 中，修改 SoC 后须重新处理 disclosure、witness statements 和 expert evidence。课堂以相对成本说明影响：pleadings 5、discovery 3–4、witness statements 2–3、experts 5、trial 80–100；讲师另用「正审为此前各阶段总和的 3–4 倍」概括成本差距。法院可令造成重做的一方承担由此浪费的费用。 <small style="opacity: 0.55">〔CAP-C15 L1561-L1594 "Now, if steps one, two, three, four."〕〔CAP-C15 L1516-L1558 "None of that was done. Paragraph 34."〕</small>
 
-<!-- BEGIN:answer-block G6 -->
-**答题块 G6｜PTR 与审讯文件**（本卡 0F.4 Trial bundles；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 审前覆核要处理什么？未完成的证据、同意的事实、传译和证人档期（抄 G6-1）；整段答案见下方范文「审前覆核」
- - 按时提交更新的文件册，遵从排期命令，确认是定期审讯还是轮候（抄 G6-2）
- - 原告没有在限期内排期 → 被告可排期或申请以不积极检控为由驳回（抄 G6-7）
-- 审讯文件册：同意编页、标出有争议的文件，依 PD 5.6 通常在审讯前至少 72 小时提交（抄 G6-3）；整段答案见下方范文「交册」
- - 放入文件册不等于证明文件内容属实（抄 G6-4）；文件册不当的，法院可押后审讯（抄 G6-8）
-- 有先决争点吗？尽早提出（抄 G6-6）；单独审理的争点已大致决定案件的，法院可驳回诉讼或作判决（抄 G6-5）
-
-**题面信号**：证人档期冲突、场次未定、文件堆积。
-
-**规则要点**
-- PTR 常在审前 8–10 周，提前更新资料。
-- 按法院命令 setting down、落实 running 或 fixture list。
-- 区分案管文件和 trial bundle。<small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-
-**给分句**
-- G6-1　At the pre-trial review identify outstanding evidence, agreed facts, interpreters and witness availability. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-- G6-2　Lodge the updated bundle in time, comply with the setting-down order and check whether a fixed date or a running list applies. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-- G6-3　Agree a paginated trial bundle, identify disputed documents and lodge it under PD 5.6 ordinarily at least 72 hours before trial, excluding the prescribed non-working periods. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-- G6-4　Inclusion does not by itself prove the truth of a document. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-- G6-5　If a separately tried issue substantially disposes of the action or makes trial unnecessary, the court may dismiss the action or give just judgment or order (O.33 r.7). <small style="opacity: 0.55">〔CL15 L116 "If it appears to the Court that the"〕</small>
-- G6-6　An application to determine a preliminary issue should be flagged and made as soon as possible because delay may lead the court to refuse to hear it. <small style="opacity: 0.55">〔CL15 L156 "Any application for determination of a"〕</small>
-- G6-7　If the plaintiff does not set down within the fixed period, the defendant may set down or apply to dismiss the action for want of prosecution (O.34 r.2(2)). <small style="opacity: 0.55">〔CL15 L190 "Where the plaintiff does not, within"〕</small>
-- G6-8　If unnecessary bundles are lodged, material parts are not identified, or necessary agreed facts or expert materials are absent, the court may adjourn the trial on its own motion (Ma Man Chun v Fu Ka Engineering & Construction Ltd). <small style="opacity: 0.55">〔CL15 L244 "If the court finds that there were"〕</small>
-
-**常见错误**
-- PD 5.6 通常开审前至少 72 小时交审讯册，核排除日及个别方向。
-- 争议文件标清，入册不自动证明内容。<small style="opacity: 0.55">〔CO11 L987–L1057 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
-
-**范文**
-
-**【审前覆核】**
-
-At the PTR on [PTR 日期] address [仍欠报告], secure attendance of [须到庭证人] and identify trial arrangements that keep [试期]. Comply with the setting-down directions and check the list in which the action is placed.
-
-**【交册】**
-
-Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小时后的交册日] under PD 5.6, subject to the actual directions. Inclusion alone does not prove the truth of a document.
-
-<small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
-
-
-> **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L987–L1057 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:answer-block G6 -->
+> [!example]- 答题块 G6｜PTR 与审讯文件 · 展开查看英文答案
+> <!-- BEGIN:answer-block G6 -->
+> **答题块 G6｜PTR 与审讯文件**（本卡 0F.4 Trial bundles；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 审前覆核要处理什么？未完成的证据、同意的事实、传译和证人档期（抄 G6-1）；整段答案见下方范文「审前覆核」
+> - 按时提交更新的文件册，遵从排期命令，确认是定期审讯还是轮候（抄 G6-2）
+> - 原告没有在限期内排期 → 被告可排期或申请以不积极检控为由驳回（抄 G6-7）
+> - 审讯文件册：同意编页、标出有争议的文件，依 PD 5.6 通常在审讯前至少 72 小时提交（抄 G6-3）；整段答案见下方范文「交册」
+> - 放入文件册不等于证明文件内容属实（抄 G6-4）；文件册不当的，法院可押后审讯（抄 G6-8）
+> - 有先决争点吗？尽早提出（抄 G6-6）；单独审理的争点已大致决定案件的，法院可驳回诉讼或作判决（抄 G6-5）
+> 
+> **题面信号**：证人档期冲突、场次未定、文件堆积。
+> 
+> **规则要点**
+> - PTR 常在审前 8–10 周，提前更新资料。
+> - 按法院命令 setting down、落实 running 或 fixture list。
+> - 区分案管文件和 trial bundle。<small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> 
+> **给分句**
+> - G6-1　At the pre-trial review identify outstanding evidence, agreed facts, interpreters and witness availability. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> - G6-2　Lodge the updated bundle in time, comply with the setting-down order and check whether a fixed date or a running list applies. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> - G6-3　Agree a paginated trial bundle, identify disputed documents and lodge it under PD 5.6 ordinarily at least 72 hours before trial, excluding the prescribed non-working periods. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> - G6-4　Inclusion does not by itself prove the truth of a document. <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> - G6-5　If a separately tried issue substantially disposes of the action or makes trial unnecessary, the court may dismiss the action or give just judgment or order (O.33 r.7). <small style="opacity: 0.55">〔CL15 L116 "If it appears to the Court that the"〕</small>
+> - G6-6　An application to determine a preliminary issue should be flagged and made as soon as possible because delay may lead the court to refuse to hear it. <small style="opacity: 0.55">〔CL15 L156 "Any application for determination of a"〕</small>
+> - G6-7　If the plaintiff does not set down within the fixed period, the defendant may set down or apply to dismiss the action for want of prosecution (O.34 r.2(2)). <small style="opacity: 0.55">〔CL15 L190 "Where the plaintiff does not, within"〕</small>
+> - G6-8　If unnecessary bundles are lodged, material parts are not identified, or necessary agreed facts or expert materials are absent, the court may adjourn the trial on its own motion (Ma Man Chun v Fu Ka Engineering & Construction Ltd). <small style="opacity: 0.55">〔CL15 L244 "If the court finds that there were"〕</small>
+> 
+> **常见错误**
+> - PD 5.6 通常开审前至少 72 小时交审讯册，核排除日及个别方向。
+> - 争议文件标清，入册不自动证明内容。<small style="opacity: 0.55">〔CO11 L1062 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> 
+> **范文**
+> 
+> **【审前覆核】**
+> 
+> At the PTR on [PTR 日期] address [仍欠报告], secure attendance of [须到庭证人] and identify trial arrangements that keep [试期]. Comply with the setting-down directions and check the list in which the action is placed.
+> 
+> **【交册】**
+> 
+> Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小时后的交册日] under PD 5.6, subject to the actual directions. Inclusion alone does not prove the truth of a document.
+> 
+> <small style="opacity: 0.55">〔CL15 L186–L250 "2. Time for setting down action (O. 34, r. 2)"〕</small>
+> 
+> > **事实改变时**　If authenticity remains disputed, place the document in the correct part of the bundle and preserve the notice and proof needed at trial. <small style="opacity: 0.55">〔CO11 L1062 "0F. 审讯组织：PTR → Setting Down → List"〕〔M1 L92–L94 "缺席可能暂时剔除 claim／counterclaim；依法核恢复"〕</small>
+> 
+> **连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G6 -->
 
 ### 0F.5 审讯当日：证据进入、方向、缺席、时间表
 
@@ -1160,123 +1212,123 @@ Agree a paginated bundle, mark disputed documents and lodge it by [倒排72小�
 
 **后果索引**：缺席 trial 的双方格局与 7 日撤销窗归并 [0J.1 后果链总表](#0j1-不做或逾期的后果链总表索引) 行 9。
 
-<!-- BEGIN:answer-block G7 -->
-**答题块 G7｜正审与缺席**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
+> [!example]- 答题块 G7｜正审与缺席 · 展开查看英文答案
+> <!-- BEGIN:answer-block G7 -->
+> **答题块 G7｜正审与缺席**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 对方证人的说法与己方不同吗？
+> - 还可以盘问 → 在盘问中把己方的相反版本明确向证人提出，让他回应（抄 G7-1）；整段答案见下方范文「尚可盘问」
+> - 已经漏问了 → 在结案陈词依赖严重指控之前，申请再传召该证人（抄 G7-2）；整段答案见下方范文「已漏问」
+> - 证人想补充证人陈述以外的内容 → 只有在有充分理由时才获准（抄 G7-5）
+> - 审讯时有人没出庭吗？
+> - 双方都没出庭 → 案件可被剔出审讯表，日后经法官指示可恢复（抄 G7-7）
+> - 原告缺席 → 法院可驳回申索，被告再证明其反申索（抄 G7-8）
+> - 己方缺席而对方取得判决 → 审讯后 7 日内依 O.35 r.2 申请撤销（抄 G7-3）；解释缺席、提出能改变结果的证据、说明及时申请，以及怎样以讼费或指示弥补重审对对方的影响（抄 G7-4）；整段答案见下方范文「缺席判决」
+> - 被命令出庭接受盘问的宣誓人没有出庭 → 未经许可不能使用其誓章（抄 G7-6）
+> 
+> **题面信号**：对方证人说谎、关键版本未在盘问提出，或一方没有出庭。
+> 
+> **规则要点**
+> - 主问争点避免 leading，盘问依 Browne v Dunn 提出相反版本给证人解释，复问限处理盘问所生事项。<small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> 
+> **给分句**
+> - G7-1　Put [contrary version] squarely to [witness] in cross-examination so that the witness can respond (Browne v Dunn). <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> - G7-2　If omitted, seek recall before relying on a serious allegation in closing. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> - G7-3　If judgment was given after trial in the client’s absence, apply under O.35 r.2 within seven days after trial. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> - G7-4　Explain the absence, evidence capable of changing the result, promptness and how costs or directions can cure the prejudice of a retrial. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> - G7-5　Leave to amplify or add new matters may be granted only if there is good reason not to confine the witness to the witness statement (O.38 r.2A(7A)). <small style="opacity: 0.55">〔CL15 L384 "A) The Court may grant leave under"〕</small>
+> - G7-6　Where a deponent ordered to attend for cross-examination does not attend, the affidavit may not be used without leave (O.38 r.2(3)). <small style="opacity: 0.55">〔CL15 L348 "In any cause or matter begun by"〕</small>
+> - G7-7　If neither party appears when the trial is called, the action may be struck out of the list, without prejudice to restoration on a judge’s direction (O.35 r.1(1)). <small style="opacity: 0.55">〔CL15 L464 "If, when the trial of an action is"〕</small>
+> - G7-8　Where the plaintiff is absent at trial, the court may dismiss the claim, leaving the defendant to prove any counterclaim (Chan Yuet Ying v Wong Choi Hung). <small style="opacity: 0.55">〔CL15 L470 "The converse is true where a plaintiff"〕</small>
+> 
+> **期限句**
+> - G7-T1　Master 期限表「Trial bundle／缺席」行（期限表；算日按 Master「算日方法」八步）：PD 5.6 ¶8 通常 ≥72 小时；O.35 r.2 申请一般审后 7 日 Bundle 排除周六日和公众假期；缺席从 trial 算，不等 seal <small style="opacity: 0.55">〔M1 L94 "Trial bundle／缺席"〕</small>
+> 
+> **常见错误**
+> - 缺席一方应按 O.35 r.2 一般审后 7 日内求撤销。
+> - 说明原因、发现后行动、可争案件及重审损害，不能套用 O.13。<small style="opacity: 0.55">〔CO11 L1185 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
+> 
+> **范文**
+> 
+> **【尚可盘问】**
+> 
+> Put to [证人姓名] expressly that [我方相反版本的完整一句]. Under Browne v Dunn the witness must have an opportunity to answer before we attack the account in closing.
+> 
+> **【已漏问】**
+> 
+> Seek recall of [证人姓名] and permission to put the point before relying on the omitted allegation.
+> 
+> **【缺席判决】**
+> 
+> The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7日期限], explain the absence and prompt action, and exhibit [改变结果的文件] to show why reopening could affect the result. Address wasted costs and retrial prejudice.
+> 
+> <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
+> 
+> > **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L1185 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
+> 
+> **连带考点**：B8 期限计算（期限计算）；F7 新证人与传闻（证人陈述未签署、没有 statement of truth；）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+> <!-- END:answer-block G7 -->
 
-**判断次序**
-- 对方证人的说法与己方不同吗？
- - 还可以盘问 → 在盘问中把己方的相反版本明确向证人提出，让他回应（抄 G7-1）；整段答案见下方范文「尚可盘问」
- - 已经漏问了 → 在结案陈词依赖严重指控之前，申请再传召该证人（抄 G7-2）；整段答案见下方范文「已漏问」
-- 证人想补充证人陈述以外的内容 → 只有在有充分理由时才获准（抄 G7-5）
-- 审讯时有人没出庭吗？
- - 双方都没出庭 → 案件可被剔出审讯表，日后经法官指示可恢复（抄 G7-7）
- - 原告缺席 → 法院可驳回申索，被告再证明其反申索（抄 G7-8）
- - 己方缺席而对方取得判决 → 审讯后 7 日内依 O.35 r.2 申请撤销（抄 G7-3）；解释缺席、提出能改变结果的证据、说明及时申请，以及怎样以讼费或指示弥补重审对对方的影响（抄 G7-4）；整段答案见下方范文「缺席判决」
-- 被命令出庭接受盘问的宣誓人没有出庭 → 未经许可不能使用其誓章（抄 G7-6）
-
-**题面信号**：对方证人说谎、关键版本未在盘问提出，或一方没有出庭。
-
-**规则要点**
-- 主问争点避免 leading，盘问依 Browne v Dunn 提出相反版本给证人解释，复问限处理盘问所生事项。<small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-
-**给分句**
-- G7-1　Put [contrary version] squarely to [witness] in cross-examination so that the witness can respond (Browne v Dunn). <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-- G7-2　If omitted, seek recall before relying on a serious allegation in closing. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-- G7-3　If judgment was given after trial in the client’s absence, apply under O.35 r.2 within seven days after trial. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-- G7-4　Explain the absence, evidence capable of changing the result, promptness and how costs or directions can cure the prejudice of a retrial. <small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-- G7-5　Leave to amplify or add new matters may be granted only if there is good reason not to confine the witness to the witness statement (O.38 r.2A(7A)). <small style="opacity: 0.55">〔CL15 L384 "A) The Court may grant leave under"〕</small>
-- G7-6　Where a deponent ordered to attend for cross-examination does not attend, the affidavit may not be used without leave (O.38 r.2(3)). <small style="opacity: 0.55">〔CL15 L348 "In any cause or matter begun by"〕</small>
-- G7-7　If neither party appears when the trial is called, the action may be struck out of the list, without prejudice to restoration on a judge’s direction (O.35 r.1(1)). <small style="opacity: 0.55">〔CL15 L464 "If, when the trial of an action is"〕</small>
-- G7-8　Where the plaintiff is absent at trial, the court may dismiss the claim, leaving the defendant to prove any counterclaim (Chan Yuet Ying v Wong Choi Hung). <small style="opacity: 0.55">〔CL15 L470 "The converse is true where a plaintiff"〕</small>
-
-**期限句**
-- G7-T1　Master 期限表「Trial bundle／缺席」行（期限表；算日按 Master「算日方法」八步）：PD 5.6 ¶8 通常 ≥72 小时；O.35 r.2 申请一般审后 7 日 Bundle 排除周六日和公众假期；缺席从 trial 算，不等 seal <small style="opacity: 0.55">〔M1 L94 "Trial bundle／缺席"〕</small>
-
-**常见错误**
-- 缺席一方应按 O.35 r.2 一般审后 7 日内求撤销。
-- 说明原因、发现后行动、可争案件及重审损害，不能套用 O.13。<small style="opacity: 0.55">〔CO11 L1115–L1150 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
-
-**范文**
-
-**【尚可盘问】**
-
-Put to [证人姓名] expressly that [我方相反版本的完整一句]. Under Browne v Dunn the witness must have an opportunity to answer before we attack the account in closing.
-
-**【已漏问】**
-
-Seek recall of [证人姓名] and permission to put the point before relying on the omitted allegation.
-
-**【缺席判决】**
-
-The judgment followed trial on [审讯日期]. Apply under O.35 r.2 by [审后7日期限], explain the absence and prompt action, and exhibit [改变结果的文件] to show why reopening could affect the result. Address wasted costs and retrial prejudice.
-
-<small style="opacity: 0.55">〔CL15 L344–L405 "The Court may, at or before the trial of an action begun by writ, order"〕〔CL15 L466–L487 "(2) If, when the trial of an action is called on, one party does not"〕</small>
-
-
-> **事实改变时**　Identify the actual proposition not put and why it mattered. Ask for a chance to cure the omission before inviting an adverse finding. <small style="opacity: 0.55">〔CO11 L1115–L1150 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕〔M1 L94 "请求方向、及时申请 set aside，并说明不出庭原因与实质案件"〕</small>
-
-**连带考点**：B8 期限计算（期限计算）；F7 新证人与传闻（证人陈述未签署、没有 statement of truth；）；M1 聆案官上诉（子题内引用）；Master「算日方法」
-<!-- END:answer-block G7 -->
-
-<!-- BEGIN:answer-block G8 -->
-**答题块 G8｜把审讯控制在估时内**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
-
-**判断次序**
-- 审讯会超出估时吗？
- - 是 → 依 O.35 r.3A 提出有时间限制的审讯安排（抄 G8-1）：每个争点分配给一名证人、删去重复、限制盘问和陈词时间，为真正的新事项预留时间（抄 G8-2）；整段答案见下方范文「审期不足」
- - 法院可自行限制盘问和口头陈词的时间（抄 G8-5）；要加审讯日的，须由同一名法官续审（抄 G8-6）
-- 证人或当事人临时患病，一方申请押后审讯吗？
- - 是 → 提供不能出庭的证据，说明他的证言为何重要（抄 G8-3）；先考虑调换证人次序，保住审讯日期（抄 G8-4）；整段答案见下方范文「患病要求延期」
- - 真的不能出庭、证据重要、押后造成的不公可用讼费弥补的，法官应在适当条件下押后（抄 G8-8）；指出讼费不能弥补的损害（抄 G8-R1）
- - 因迟交实质申请而须押后的一方，通常要承担讼费后果，可能按弥偿基准（抄 G8-9）
-- 审讯临近才申请修订 → 须解释并证明迟延合理，法院衡量损害与修订的重要性（抄 G8-7）
-
-**题面信号**：审讯将超时、多人重复作证，或证人、当事人临时患病，一方申请押后审讯。
-
-**规则要点**
-- O.35 r.3A 可在审前或审中限制盘问、复问、主问时间，按争点限证人数、口头陈词和全案时间，允许调整。
-- 给法官可行分配。<small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-
-**给分句**
-- G8-1　Propose a timed trial plan under O.35 r.3A. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-- G8-2　Allocate each contested issue to a witness, eliminate repetition, cap examination and submissions and reserve time for genuinely new matters. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-- G8-3　If illness prevents attendance, produce evidence of the inability to attend and explain why the testimony matters. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-- G8-4　Consider changing the order of witnesses before losing the fixture. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-- G8-5　Under O.35 r.3A and O.1B r.2 the court may, of its own motion, limit the time for examination and cross-examination of witnesses and for oral submissions. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕</small>
-- G8-6　If additional dates are required to complete a trial, the continuation must be fixed before the same trial judge. <small style="opacity: 0.55">〔CL15 L566 "Obviously, if more date(s) are required"〕</small>
-- G8-7　A late amendment requires explanation and justification for delay, with prejudice balanced against its importance (China Shanshui Cement Group Ltd v Zhang Caikui). <small style="opacity: 0.55">〔CL15 L506 "Normally, leave to amend a pleading"〕</small>
-- G8-8　If illness genuinely prevents attendance, the evidence is material and important, and no injustice incapable of compensation by costs results, the judge should adjourn on appropriate terms (Dick v Piller). <small style="opacity: 0.55">〔CL15 L512 "When a witness in, or a fortiori a"〕</small>
-- G8-9　A party whose late substantive application necessitates an adjournment will ordinarily bear costs consequences, potentially on an indemnity basis (Gotland Enterprises Ltd v Kwok Chi Yau). <small style="opacity: 0.55">〔CL15 L504 "s late application for substantive"〕</small>
-
-**后果句**
-- G8-R1　Identify any prejudice which costs cannot cure. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-
-**常见错误**
-- 延期须证不能出庭属实、证言重要和替代安排为何不行。
-- 对方说明证人流失等不能以费用补偿的损害。<small style="opacity: 0.55">〔CO11 L1115–L1144 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
-
-**范文**
-
-**【审期不足】**
-
-Under O.35 r.3A the court may act on its own initiative. The [就此作证人数] witnesses on [争点] would use [原来估时] although only [实际可用日数] days are available. Limit repetitive witnesses, examination, cross-examination, re-examination and submissions. Allocate time by issue.
-
-**【患病要求延期】**
-
-Produce the medical evidence dated [医疗记录日期] explaining why [不能出席者姓名] cannot attend. Identify the evidence on [争点] that no other witness can give. Consider reordering witnesses and whether costs could cure the prejudice of an adjournment.
-
-<small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
-
-
-> **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L1115–L1144 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
-
-**往届考法**
-- 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
-- 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
-- 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
-
-**连带考点**：D6 简易判决入口（2023-01 Q3）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；G3 普通延期与里程碑（证人或当事人临时患病、申请押后审讯）；I2 正式要约与付款（2024-07 Q4）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I8 连续报价计算（2022-08 Q5）；J2 中间费用词义（2024-07 Q4）
-<!-- END:answer-block G8 -->
+> [!example]- 答题块 G8｜把审讯控制在估时内 · 展开查看英文答案
+> <!-- BEGIN:answer-block G8 -->
+> **答题块 G8｜把审讯控制在估时内**（本卡 0F.5 审讯当日；考试时在 EX01-K 同号子题下抄写）
+> 
+> **判断次序**
+> - 审讯会超出估时吗？
+> - 是 → 依 O.35 r.3A 提出有时间限制的审讯安排（抄 G8-1）：每个争点分配给一名证人、删去重复、限制盘问和陈词时间，为真正的新事项预留时间（抄 G8-2）；整段答案见下方范文「审期不足」
+> - 法院可自行限制盘问和口头陈词的时间（抄 G8-5）；要加审讯日的，须由同一名法官续审（抄 G8-6）
+> - 证人或当事人临时患病，一方申请押后审讯吗？
+> - 是 → 提供不能出庭的证据，说明他的证言为何重要（抄 G8-3）；先考虑调换证人次序，保住审讯日期（抄 G8-4）；整段答案见下方范文「患病要求延期」
+> - 真的不能出庭、证据重要、押后造成的不公可用讼费弥补的，法官应在适当条件下押后（抄 G8-8）；指出讼费不能弥补的损害（抄 G8-R1）
+> - 因迟交实质申请而须押后的一方，通常要承担讼费后果，可能按弥偿基准（抄 G8-9）
+> - 审讯临近才申请修订 → 须解释并证明迟延合理，法院衡量损害与修订的重要性（抄 G8-7）
+> 
+> **题面信号**：审讯将超时、多人重复作证，或证人、当事人临时患病，一方申请押后审讯。
+> 
+> **规则要点**
+> - O.35 r.3A 可在审前或审中限制盘问、复问、主问时间，按争点限证人数、口头陈词和全案时间，允许调整。
+> - 给法官可行分配。<small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> 
+> **给分句**
+> - G8-1　Propose a timed trial plan under O.35 r.3A. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> - G8-2　Allocate each contested issue to a witness, eliminate repetition, cap examination and submissions and reserve time for genuinely new matters. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> - G8-3　If illness prevents attendance, produce evidence of the inability to attend and explain why the testimony matters. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> - G8-4　Consider changing the order of witnesses before losing the fixture. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> - G8-5　Under O.35 r.3A and O.1B r.2 the court may, of its own motion, limit the time for examination and cross-examination of witnesses and for oral submissions. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M23-01 p.2·往届仅参考〕</small>
+> - G8-6　If additional dates are required to complete a trial, the continuation must be fixed before the same trial judge. <small style="opacity: 0.55">〔CL15 L566 "Obviously, if more date(s) are required"〕</small>
+> - G8-7　A late amendment requires explanation and justification for delay, with prejudice balanced against its importance (China Shanshui Cement Group Ltd v Zhang Caikui). <small style="opacity: 0.55">〔CL15 L506 "Normally, leave to amend a pleading"〕</small>
+> - G8-8　If illness genuinely prevents attendance, the evidence is material and important, and no injustice incapable of compensation by costs results, the judge should adjourn on appropriate terms (Dick v Piller). <small style="opacity: 0.55">〔CL15 L512 "When a witness in, or a fortiori a"〕</small>
+> - G8-9　A party whose late substantive application necessitates an adjournment will ordinarily bear costs consequences, potentially on an indemnity basis (Gotland Enterprises Ltd v Kwok Chi Yau). <small style="opacity: 0.55">〔CL15 L504 "s late application for substantive"〕</small>
+> 
+> **后果句**
+> - G8-R1　Identify any prejudice which costs cannot cure. <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> 
+> **常见错误**
+> - 延期须证不能出庭属实、证言重要和替代安排为何不行。
+> - 对方说明证人流失等不能以费用补偿的损害。<small style="opacity: 0.55">〔CO11 L1185 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+> 
+> **范文**
+> 
+> **【审期不足】**
+> 
+> Under O.35 r.3A the court may act on its own initiative. The [就此作证人数] witnesses on [争点] would use [原来估时] although only [实际可用日数] days are available. Limit repetitive witnesses, examination, cross-examination, re-examination and submissions. Allocate time by issue.
+> 
+> **【患病要求延期】**
+> 
+> Produce the medical evidence dated [医疗记录日期] explaining why [不能出席者姓名] cannot attend. Identify the evidence on [争点] that no other witness can give. Consider reordering witnesses and whether costs could cure the prejudice of an adjournment.
+> 
+> <small style="opacity: 0.55">〔CL15 L510–L532 "The “vicissitudes of life”, such as the illness of a party or the absence of"〕</small>
+> 
+> > **事实改变时**　If the time estimate is unrealistic, propose which witnesses can be dispensed with or limited on each issue rather than simply requesting more days. <small style="opacity: 0.55">〔CO11 L1185 "Writ action 在 O.38 r.1（正审证人举证）下原则上"〕</small>
+> 
+> **往届考法**
+> - 2022-08 Q5：重置付款和审讯假设，每次重算比较日。 <small style="opacity: 0.55">〔PPC L27 "2022-08 Q5"·往届仅参考〕</small>
+> - 2023-01 Q3：诽谤先排除 O.14，再给具体时间限制。 <small style="opacity: 0.55">〔PPC L30 "2023-01 Q3"·往届仅参考〕</small>
+> - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
+> 
+> **连带考点**：D6 简易判决入口（2023-01 Q3）；E2 讼费担保（2024-07 Q4）；F3 检视、真实性及使用（2024-07 Q4）；G3 普通延期与里程碑（证人或当事人临时患病、申请押后审讯）；I2 正式要约与付款（2024-07 Q4）；I3 接受、撤回及提款（2022-08 Q5）；I4 被告付款与判决（2022-08 Q5）；I8 连续报价计算（2022-08 Q5）；J2 中间费用词义（2024-07 Q4）
+> <!-- END:answer-block G8 -->
 
 ### 0F.6 责任／赔偿分拆与 O.37 损害评定
 
@@ -1286,6 +1338,8 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 ### 0F.7 判令与命令基础：O.42／PD 16.1 在本卡位置（交叉 LG07 卡）
 
 - 判令形式：O.42 r.2(1) 作为的命令明载期限（unless 的形式根源，见 0E.1）；O.42 r.4(2)(a)(i) 仅延期／仅含 r.4(3) 所列行为且无特别条款的命令无须起草；O.42 r.5 其余命令由发起申请一方起草并尽快呈批（unless 属起草之列）；PD 16.1：呈批应尽早参与并不迟于宣判后 7 日、律师亲签、登记处改动不服可约 Practice Master。 <small style="opacity: 0.55">〔CL11M L753 "If the order only involves an extension of time and costs, it is not required to draw up"〕〔CL11M L753 "e.g. unless order being made, it must be drawn up by the applicant as soon as reasonably practicable"〕〔CL15AX L370 "submitted for approval as soon as practicable but in any case not later than 7 days after the pronouncement"；CL15AX L372 "Draft orders will only be accepted by the Court if signed personally by a solicitor"〕</small>
+
+**判决从哪天生效？** 依 O.42 r.3，判令从其所载日期生效，通常是宣告或作出之日。法院另定较早或较迟日期时按指定日。计算金钱判决时，先查判前酌情利息（高院 HCO s.48、区院 DCO s.49），再按判令及适用利率另算未清偿判债的判后单利（高院 HCO s.49、区院 DCO s.50）。查 EX01-K L5-5。 <small style="opacity: 0.55">〔O42 L34 "takes effect from the day of its date"〕〔O42 L36 "some other earlier or later day"〕〔LG5V L360 "discretionary interest under s 48 HCO"〕〔CFR L65 "8.000%（2026-04-01"〕</small>
 
 **处理讼费。** 申请 summary assessment 的律师应带 statement of costs，让法官在庭上逐项核算；不遵 PD 14.3 ¶8 的后果见 *Cortland Enterprises*。课堂举的费用回收量级是 party-and-party 约 50–70%，common fund 约 70% 至 80% 多，indemnity basis 约 80% 多至 100%。法官可用 indemnity costs 反映须受非难的行为；法院不按这些百分比自动计费，实际基准及评定规则见 CO17 §3。 <small style="opacity: 0.55">〔CAP-C15 L2868-L2879 "So that is something we'll discuss more in civil advocacy."〕〔CAP-C15 L2881-L2893 "Okay. Still with Cortland Enterprises, paragraph 40."〕〔CAP-C15 L2827-L2863 "Are you always right? So just to remind you, in case I've not said it before."〕</small>
 - **细节承担**：命令起草、审批、盖印、送达与备案的主体规则在 CO07 卡§3.3（含 O.42 r.3 命令日期即宣判日、r.5(5)(6) 起草权与盖印、r.5A 同意命令与 Consent Summons 的两路、PD 16.1 的叙文要件）；本卡不复制。
@@ -1329,29 +1383,18 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 
 ## 0H. 实务操作清单：文书、送达与时限倒排
 
-先以实际事件确定起算点，再核适用规则和个案命令。法院指定的期限、送达方式与普通规则不同时，按实际命令操作。先从目标日期倒排；确定日期后，按下表顺序办理。
-
-| 步骤 | 应备文书及操作 |
-| --- | --- |
-| 确定诉答终结 | 锁定 deemed close；其后 28 日内完成 Timetabling Questionnaire 与相应文件 |
-| 取得案件管理指示 | 原告按各方共识交 consent summons 或发 CMS。法院决定是否作 order nisi，或安排 CMC。 |
-| 变更期限或制裁救济 | 先核是否 milestone；制裁已生效时及时按 O.2 r.5 申请，通常 14 日内 |
-| 审前复核与排期 | 按指示完成 Listing Questionnaire、PTR、setting down 与 listing |
-| 最后备审 | 按 PD 5.6 的适用时限交存 trial bundles；从审讯时间倒排证据、文件册及到庭安排 |
-
-- **文书包**：各方按 PD 5.2 Appendix A 备 Timetabling Questionnaire 和适用的 Mediation Certificate；原告依共识情况备 consent summons 或 CMS。律师另备 Listing Questionnaire、适用的 Certificate of Counsel、CMC／PTR bundle，以及法院准许后用于 setting down 的 Appendix D。
-- **倒排。** 从 close of pleadings 起计 TQ 的 28 日。CMC 前须分别登记 Listing Questionnaire 的 7 日与 CMC bundle（PD 5.2 ¶26：不少于 3 clear days；大纲概括为 at least 3 days，见 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)）；PTR 更新文件册也须至少提前 3 clear days。trial bundles 须按 PD 5.6 ¶8 至少提前 72 小时交存，不计周六、周日和公众假期。
+**先找最后一份已生效的命令。** 把每项义务的责任人、原期限、实际完成日期和违令后果写在同一行。§0H 核日期与交件，§0I 核案卷能否支持申请，§0J 查已发生的后果和补救。
 
 > **Exam / Drafting Formulation:** "The Applicant seeks relief from sanctions and relies on the explanation, remedial steps and proposed timetable in the supporting affirmation."
 
 ### 程序交接与具体步骤
 
-> 本节把案件从诉答终结到开审，按程序时序拆成十一步；每步的"触发 → 行动 → 产出"三问落到 0B／0F 对应小节，引注回主节不重复抄写。
+**办案顺序**　先核关闭日，再看书面指示与已排会议。第 8、9 项按法院实际安排办理。
 
 1. 各方在 deemed close of pleadings 后 28 日内填写 A–O 栏，提交并送达 Timetabling Questionnaire 与 Mediation Certificate，另附适用的概要。各方先磋商 directions 和 timetable，但磋商不得延误提交。 <small style="opacity: 0.55">〔CL11M L159 "the Timetabling Questionnaire together with the Mediation Certificate shall be filed with the Court"；CL11M L179 "each and every party shall complete a Timetabling Questionnaire (as set out in Appendix A"；CL15AX L52 "the process of consultation must not delay the filing"〕</small>
 2. 各方就 directions 达成一致时，原告依 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days) 所列窗口提交 consent summons；如同时请求排期，须附 Certificate of Counsel。法院审阅后可按同意条款给指示。 <small style="opacity: 0.55">〔CL11M L275 "procure and file a Consent Summons containing the agreed Directions or Timetable"；CL15AX L66 "shall be attached to the consent summons referred to in paragraph 13 a certificate prepared by trial counsel"〕</small>
 3. 各方未达成一致、被告未交问卷或有当事人亲身应诉时，原告依 PD 5.2 Appendix B 在适用的 14 日期内发出 CMS，并预留至少 14 日至 return date。原告不申请时，被告可发 CMS 或依 O.25 申请驳回。 <small style="opacity: 0.55">〔CL11M L295 "take out a summons (referred to as a Case Management Summons)"；CL11M L303 "If the Plaintiff does not take out a Case Management Summons"〕</small>
-4. 法院收到问卷与 CMS 后，如无需口头聆讯，可用 Court Note 发出 order nisi，定下 CMC 和会前时表。各方可在 14 日内申请变更；无人申请时，命令转为 absolute。 <small style="opacity: 0.55">〔CL11M L311 "by an order nisi (i.e. a temporary order made in writing by way of a Court Note"；CL11M L319 "failing which the order nisi and the directions therein becomes absolute"〕</small>
+4. 法院收到问卷与 CMS 后，如无需口头聆讯，可用 Court Note 发出 order nisi，定下备审时表，必要时另定 CMC。各方可在 14 日内申请变更；无人申请时，命令转为 absolute。 <small style="opacity: 0.55">〔CL11M L311 "by an order nisi (i.e. a temporary order made in writing by way of a Court Note"；CL11M L319 "failing which the order nisi and the directions therein becomes absolute"〕</small>
 5. 各方须在 CMC 前至少 7 日提交并送达 Appendix C 的 Listing Questionnaire。经办律师签署，并在 Section B 解释 Section A 的 No，写明备审进度、预计审期及传译需求。 <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire"；APPC L38 "You MUST provide an explanation in Section B if you answer “No”"〕</small>
 6. 原告按 PD 5.2 ¶26 向法院交存 CMC bundle。期限以 PD 原文 not less than 3 clear days 为准，大纲的 at least 3 days 是概括，见 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)。册内列入 pleadings、witness statements、expert reports 和 trial bundle 的草拟索引；后续 CMC 或 PTR 可更新并重用，并在索引标明更新部分。 <small style="opacity: 0.55">〔CL11M L433 "the Plaintiff shall lodge the Case Management Conference bundle"；CL11M L443 "should be updated and re-used at subsequent Case Management Conferences"；CL11T L72 "at least three days before the case management conference"；CL15AX L134 "Not less than 3 clear days before the date fixed for a CMC"〕</small>
 7. 各方参加作为 milestone 的 CMC，由 Master 或 Judge 核查备审进度。法院可更新时表、附加 unless 条款，或定下 PTR、trial date 或 trial period。 <small style="opacity: 0.55">〔CL11M L461 "review the parties’ preparation of the case for trial"；CL11M L467 "adjourn the Case Management Conference to another date, or fix a date for the Pre-Trial Review"；CL15AX L138 "It is not a second opportunity for the parties to ask for directions"〕</small>
@@ -1365,7 +1408,7 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 | 规则节点 | 凝结后的规则或边界 | 明确出处 |
 | --- | --- | --- |
 | 集中申请 | 应尽可能在案件管理传票（CMS）阶段一并提出所需的中间事项。 | <small style="opacity: 0.55">〔CL15 L70 "practicable apply at the time fixed for determination of the"〕</small> |
-| 后续请求 | CMS 之后、审讯之前的中间事项须按相应规则正式安排，不能靠随意口头追加。 | <small style="opacity: 0.55">〔CL15 L74 "Any application subsequent to the case management summons and before"〕</small> |
+| 后续请求 | CMS 之后、判决之前的中间事项须按相应规则正式安排，不能靠随意口头追加。 | <small style="opacity: 0.55">〔CL15 L74 "Any application subsequent to the case management summons and before"〕</small> |
 | 三类里程碑 | 里程碑日期专指案件管理会议、PTR 与审讯三类，而不是一个泛称的截止日期。 | <small style="opacity: 0.55">〔CL15 L76 "that the 3 milestone dates are (i) case"〕</small> |
 | 时间表问卷 | 讲义要求当事人填写排期问卷（Timetabling Questionnaire），并在 CMS 中争取所需的方向。 | <small style="opacity: 0.55">〔CL15 L78 "r.1(1) the Timetabling Questionnaire needs to be filled out by"〕</small> |
 | Running List 状态 | Running List 案件在法庭信纳备审步骤全部完成之前，不会被列入 Warned List。 | <small style="opacity: 0.55">〔CL15 L264 "Warned List) until the court is satisfied that all"〕</small> |
@@ -1377,50 +1420,44 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 | 专家时序 | 是否需要专家以及专家的身份，应在问卷或 CMC 等阶段及早提出。 | <small style="opacity: 0.55">〔CL12 L160 "will first state their need to call expert evidence (and the"〕</small> |
 | 证据持续更新 | 新的相关文件到手后须持续考虑披露（discovery）；审讯准备不是一次封包后就不再更新。 | <small style="opacity: 0.55">〔CL8 L40 "has a continuous duty to discover documents. This"〕</small> |
 
-**本届规则补充与操作边界注**：
-1. 当事人先核 close of pleadings 后 28 日交 TQ，再分别核 consent summons 与 CMS 的 14 日算法（[0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)）。order nisi 的 14 日从作出日起算。CMC 前 7 日交 Listing Questionnaire；PTR 文件册提前 3 clear days；CMC bundle 的 3 日与 3 clear days 两说见 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)。trial bundles 按 PD 5.6 ¶8 至少提前 72 小时。 <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire"；CL11M L275 "procure and file a Consent Summons"；CL11M L319 "failing which the order nisi and the directions therein becomes absolute"；CL11M L423 "each party shall file and serve their Listing Questionnaire"；CL11M L433 "the Plaintiff shall lodge the Case Management Conference bundle"；CL15AX L276 "at least 72 hours before the date fixed for the hearing"〕</small>
-2. 原告通过 CMS 把不一致的 directions 提交法院；法院若需要查核备审进度，可安排 CMC，并将其列为 milestone（[0B.3 法院收到问卷后的两种处置与"同意≠批准"](#0b3-法院收到问卷后的两种处置与同意批准)、[0B.6 里程碑日期 vs 非里程碑日期](#0b6-里程碑日期-vs-非里程碑日期更改规则对照)）。
+**交接时容易漏掉的事项**
+1. 查清法院指定的实际会议日。CMC 前各方至少提前 7 日存档及送达 LQ，原告提前至少 3 clear days 交册。PTR 更新册另倒排 3 clear days。正审文件册按 PD 5.6 倒排 72 小时。 <small style="opacity: 0.55">〔CL11M L179 "each and every party shall complete a Timetabling Questionnaire"；CL11M L275 "procure and file a Consent Summons"；CL11M L319 "failing which the order nisi and the directions therein becomes absolute"；CL11M L423 "each party shall file and serve their Listing Questionnaire"；CL11M L433 "the Plaintiff shall lodge the Case Management Conference bundle"；CL15AX L276 "at least 72 hours before the date fixed for the hearing"〕〔CL15AX L121 "each party shall file and serve the Listing Questionnaire at Appendix C"〕〔CL15AX L133 "the plaintiff shall lodge with the Court a bundle"〕</small>
+2. 记录书面命令作出日。若无人要求变更，仍要执行其中已定的会议日期。
 3. 当事人在 O.38 r.2A 指定的证人陈述交换期内不能仅凭书面同意延期，因为该条排除 O.3 r.5(3)；仍可向法院申请。若改期将触及 milestone，适用 O.25 r.1B(2)、(3) 的 exceptional circumstances 门槛。 <small style="opacity: 0.55">〔CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."；CL11M L553 "the Court will not grant such an application if it changes a trial date or trial period (O.25 r.1B(7))"〕</small>
 4. **RHC 与 RDC 的分布线**——条文号在区院并非同一套：O.25 的问卷／nisi／缺席链条按 RDC r.1(3)(5)／r.2(4)-(6)／r.4 布局（0B.7）；PD 5.7 与 PD 7.1 不适用区院（区院的 Running List 仅三类案件、有任一方无律师即剔出）。 <small style="opacity: 0.55">〔OLD-LG11O L176 "RHC O.25 r.1(1B),(4); RDC O.25 r.1(3),(5)"·往届仅参考；CL15AX L598 "do not apply to proceedings in the District Court."〕</small>
 5. 缺席 PTR 时先核适用法院的 O.25 及三个月恢复路径；逾期交 trial bundle 时，法院可押后，评税时也可拒绝不必要的编册成本。见 [0J.1 不做或逾期的后果链总表](#0j1-不做或逾期的后果链总表索引) 第 6 行、8。
 
 ### 《法条 + 实务指示（PD）+ 条例》全流程按时间顺序解码表
 
-| 推进阶段 | 法条 / PD 编号 | 这一条具体在管什么（通俗规则 + 核心数字） | 违令后果 / 关联反杀法条 |
-| :--- | :--- | :--- | :--- |
-| **0. 起点与总则** | **`O.18 r.20`** | **诉答关闭 (`Close of Pleadings`)**：最后一份诉状（Defence 或 Reply）送达满 **14 日**自动关闭，正式启动案件管理秒表。 | 同时触发 **14 日**自动披露 (`O.24 r.2`) 与 **28 **交问卷 (`O.25 r.1`)。 |
-| ⬆️ | **`O.1A r.1–3`** | **CJR 基本目标 (`Underlying Objectives`)**：高效、合乎成本、公平分配法庭资源；当事人及律师负有协助法院推进的法定义务。 | 法院一切延期与宽免裁量的底层标尺。 |
-| **1. 问卷与传票**<br/>(定备审时间表) | **`O.25 r.1(1)(a)`**<br/>+ **`PD 5.2 App A`** | **28 日交时间表问卷 (`TQ`)**：诉答关闭后 **28 日内**，各方须存档并送达填妥的 TQ，规划披露、证人、专家及审讯估算。 | 依 **`O.25 r.1(3)`**，此 28 日属刚性期限，**严禁各方协议延长**。 |
-| ⬆️ | **`PD 31 ¶9`** | **调解证书 (`Mediation Certificate`)**：与 TQ **同步**存档送达，由律师及当事人签认已知悉调解途径及拒绝调解的讼费风险。 | 无合理理由拒绝调解（`unreasonable refusal`），正审后即使胜诉亦可遭剥夺讼费。 |
-| ⬆️ | **`O.25 r.1(1)(b)`** | **随后 14 日拍板窗口（诉答关闭后第 42 日前）**<br/>① 各方谈妥时间表 → 原告交 **同意传票 (`Consent Summons`)**；<br/>② 谈不拢或有人未交 TQ → 原告须发 **案件管理传票 (`CMS`)**（须留至少 14 日通知期）。 | ① **原告既不交 TQ 亦不发传票**：依 **`O.25 r.1(4)`** 诉讼**自动搁置 (`Automatically stayed`)**；<br/>② **被告不交 TQ**：依 **`O.25 r.1(5)`** 原告仍须按期发 CMS 请法院下令制裁被告。 |
-| **2. 暂准命令与 CMC** | **`O.25 r.1A`**<br/>+ **`PD 5.2 ¶11`** | **书面暂准命令 (`Order Nisi`)**：法院认为无需口头聆讯即可定时间表时，直接下达暂准指示；**14 日内**各方均未申请变更，即自动转为正式命令 (`Absolute`)，**免去召开首次 CMC 聆讯**。 | 若任一方在 **14 日内**发传票申请变更 (`apply to vary`)，则转入内庭口头聆讯。 |
-| ⬆️ | **`O.25 r.1B(1)-(2)`**<br/>+ **`PD 5.2 ¶14–16`** | **案件管理会议 (`CMC`)**：案情复杂或有分歧时召开口头聆讯<br/>• 会前 **至少 7 日**：交存 **排期审讯问卷 (`Listing Questionnaire`, App B)**；<br/>• 会前交存 **`CMC Bundle`**（at least 3 days 与 3 clear days 并列，见 [0B.2 每一步交什么文书、期限几天](#0b2-每一步交什么文书期限几天28-日14-日7-日3-clear-days)）。 | 依 **`O.25 r.7`**，各方须在 CMS/CMC 阶段集中提出所有已知的中间申请（如改诉状、特定披露、专家许可）。 |
-| **3. 期限更改与违令救济** | **`O.25 r.1B(3)`** | **非里程碑日期 (`Non-milestone dates`) 协议顺延**：披露等常规备审期限，只要**不牵动任何里程碑日期**，可先书面同意。法院按 O.38 r.2A 指定的证人陈述交换期除外，O.3 r.5(3) 不适用，须向法院申请（[0B.6 里程碑日期 vs 非里程碑日期](#0b6-里程碑日期-vs-非里程碑日期更改规则对照)、[0D.6 本届课堂三因素与往届延期评分说法](#0d6-本届课堂三因素与往届延期评分说法)）。 | 若会波及里程碑日期，协议无效，必须向法院申请。 |
-| ⬆️ | **`O.3 r.5`** | **普通期限的法院延期申请 (`Time Summons`)**：对方不同意顺延非里程碑期限时，需延期方须在期限届满前（或届满后）发传票向法院申请延期。 | 法院按 *The Decurion* 衡量迟延原因、对审期影响及不公风险；通常判申请方付此次传票讼费。 |
-| ⬆️ | **`O.25 r.1B(8)`** | **三大里程碑日期 (`Milestone Dates`：专指 `CMC`、`PTR`、`Trial`)**：各方**绝对不得**协议变更；法院除非信纳存在 **`exceptional circumstances`（极端例外情况）**，否则不得批准更改（`r.1B(9)` 禁止以诉状未完或尚有中间申请为由改期）。 | 律师排期冲突、漏看日历或普通业务繁忙均**不构成**极端例外情况。 |
-| ⬆️ | **`O.1B r.1(3)`**<br/>+ **`O.2 r.4`** | **限时命令 (`Unless Order`) 与制裁自动生效**：法院针对违令方下达“除非在 X 日前完成某步骤，否则剔除申索/抗辩或禁交某证据”的最后通牒；一旦逾期，**预设制裁依 `O.2 r.4` 自动生效**，守约方无需再发传票确认。 | 若原告申索被自动剔除，被告可直接申请登记判决并追讨全案讼费。 |
-| ⬆️ | **`O.2 r.5`** | **14 日内申请宽免制裁 (`Relief from Sanctions`)**：违令方必须在自动生效命令送达后 **14 日**，以**传票 + 支持誓章**向法院申请宽免，法院按 `r.5(1)(a)-(j)` 十项因素（及 *Zida* 案原则）严格审查。 | 超过 14 日窗口才申请，救援难度呈指数级上升。 |
-| ⬆️ | **`O.25 r.1C`** | **缺席 CMC 或 PTR 的自动暂时剔除**：一方在 CMC 或 PTR 聆讯缺席，法院可**暂时剔除 (`provisionally strike out`)** 其申索或抗辩。 | 缺席方须在剔除令起 **3 个月内**凭充分理由申请恢复；满 3 个月未申请则剔除变为终局。 |
-| **4. 审前覆核与挂号入表** | **`PD 5.2 ¶21–24`** | **审前覆核 (`PTR`)**：预计审期超 5 日的案件，通常在开审前 **8–10 周**召开，核查备审指示是否全部落实。<br/>• 会前 **至少 7 日**：交 `Listing Questionnaire` + **出庭大律师证明书 (`Certificate of Counsel`, App C)**；<br/>• 会前 **3 clear days**：交 `PTR Bundle`。 | 若备审仍未完成，法官可在 PTR 下达严厉的 `Unless Order` 或即席判处不利讼费。 |
-| ⬆️ | **`O.34 r.1–3`**<br/>+ **`PD 5.2 App D`** | **排期入表 (`Setting Down for Trial`)**：备审步骤完成后，原告在法院指定期限内向登记处递交排期要求书及 **两套** 规定文件束（`O.34 Bundle`），正式挂号将案件列入 **`Fixture List`（固定审期表）** 或 **`Running List`（流动审期表）**。 | 依 **`O.34 r.2(2)`**，若原告逾期未办入表，被告可自行代办，或申请以迟延推进为由**驳回原告诉讼 (`dismiss for want of prosecution`)**。<br/>依 **`O.34 r.8`**，入表后若和解须立即 (`forthwith`) 通知登记处。 |
-| **5. 交卷、正审与判决** | **`PD 5.2 ¶31–35`** | **审讯文件束 (`Trial Bundles`) 与开案陈词**：原告须在开审前 **至少 72 小时**（依 `O.3 r.2` 不计周六、周日及公假）交存装订文件束（单册上限 **250 页**，多卷须备 `Core Bundle`）及原告开案陈词。 | 文件束未按期合规交存，法院可押后开庭并判违责方按弥偿基准赔付浪的讼费（Wasted costs）。 |
-| ⬆️ | **`O.35 r.1 & r.2`** | **正审缺席处理与 7 日恢复窗 (`Non-attendance at Trial`)**：<br/>• `r.1`：双方缺席则案件从审讯表除名；原告缺席则驳回申索；被告缺席则原告单方举证拿判决。<br/>• **`r.2`**：缺席败诉方须在**审讯结束后 7 日内**发传票申请撤销判决并恢复审讯。 | 申请恢复须证明缺席有充分理由（如突发重病而非故意翘庭），且重审不会对守约方造成讼费无法弥补的损害。 |
-| ⬆️ | **`O.35 r.7`**<br/>+ **`O.38 r.2A`** | **正审程序与证人作供**：<br/>• `O.35 r.7`：原告开案陈词 → 原告证人 → 被告证人 → 被告结案 → 原告结案。<br/>• `O.38 r.2A`：证人当庭认领书面陈述书即直接作为主问证词 (`Examination-in-chief`)；盘问须守 *Browne v Dunn* (`Put case`) 规则。 | 未按期交换书面陈述书的证人，依 `O.38 r.2A(7)` **未经法院许不得在正审传召出庭**。 |
-| ⬆️ | **`O.42 r.3`**<br/>+ **`HCO s.48/49`** | **判决生效与利息**：<br/>• `O.42 r.3`：判决自法官**当庭宣告 (`pronounced`) 之日**起生效。<br/>• `HCO s.48`（区院 `DCO s.49`）：判前利息（由法院裁量）。<br/>• `HCO s.49`（区院 `DCO s.50`）：判后利息（按法定判定利率自动计至付清日）。 | 区域法院同套案件管理与审讯规则由 **`RDC O.25 / O.34 / O.35`** 及 **`PD 27`** 平行承接。 |
+| 案卷中看见什么 | 从哪天算、由谁处理 | 处理结果与答题位置 |
+| --- | --- | --- |
+
+| 最后送达的诉答 | 有 Reply 时从其送达后数 14 日。仅有 Defence to Counterclaim 时从该文书送达后数 14 日。两者皆无时从 Defence 送达后数 28 日。 | 从关闭日并行算 14 日交换清单、28 日交 TQ 和适用调解证书。C1、F1、G1。 <small style="opacity: 0.55">〔O18 L256 "at the expiration of 14 days after service of the reply"〕〔O18 L258 "expiration of 28 days after service of the defence"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔O25 L18 "within 28 days after the pleadings"〕</small> |
+| 全部同意且各方有律师 | 原告比较收齐被告 TQ 后第 14 日与交卷期满日。 | 较早日或之前提交 consent summons 请法院批准。G1-2。 <small style="opacity: 0.55">〔CL15AX L64 "within 14 days after receiving the Timetabling Questionnaire from all defendants"〕</small> |
+| 分歧、缺卷或有人亲自诉讼 | 原告从收齐问卷与交卷期届满两者较早之日后数 14 日发 CMS，回讯至少相隔 14 日。 | 原告漏交 TQ 或未按规定发 CMS，被告可发 CMS 或申请驳回。法院可把驳回申请作 CMS 处理。G1-3 至 G1-10。 <small style="opacity: 0.55">〔O25 L53 "the defendant or any defendant may"〕〔CL15AX L88 "must take out a case management summons for directions"〕</small> |
+| order nisi | 异议方从作出后数 14 日申请变更，法院聆讯 CMS。 | 无人申请则转 absolute，仍须出席命令已定的 CMC。G1-5。 <small style="opacity: 0.55">〔CL11M L319 "failing which the order nisi and the directions therein becomes absolute (i.e. final)"〕〔CL11M L321 "The Court shall, on an application to vary the order nisi, hear the Case Management Summons (O.25 r.1A(6))"〕〔CL11T L44 "The court might have faxed you the court note a day later."〕</small> |
+| 法院已定 CMC | 各方提前至少 7 日交 Appendix C 并送达。原告至少提前 3 clear days 交 CMC bundle。 | 核履行、承认、ADR 和庭时。Appendix B 用于 CMS。G5。 <small style="opacity: 0.55">〔CL15AX L121 "each party shall file and serve the Listing Questionnaire at Appendix C"〕〔CL15AX L133 "the plaintiff shall lodge with the Court a bundle"〕</small> |
+| 时间不够 | 普通案管日期按 O.25 r.1B(4)–(7) 办理。争议申请须有 sufficient grounds。 | 改 CMC、PTR、trial date 或 trial period 须有 exceptional circumstances。证人陈述交换另查 G3-16。 <small style="opacity: 0.55">〔O25 L101 "unless there are exceptional circumstances"〕〔CL15 L362 "Order 3, rule 5(3) shall not apply to any period specified by the Court under this paragraph."〕</small> |
+| 自动制裁已发生 | 违令方自违令起 14 日内用传票和证据求 relief，超期另求延期。 | 补做不能单独解除制裁。G4。 <small style="opacity: 0.55">〔CL11M L683 "within 14 days of the failure"〕</small> |
+| 缺席 CMC 或 PTR | 法院暂时剔除缺席原告的申索或缺席被告的反申索。申请人须在会议日起三个月届满前证明有充分理由求恢复。 | 未及时申请或遭拒，相关请求在三个月届满时驳回，对方获该项讼费。G5。 <small style="opacity: 0.55">〔O25 L126 "the Court shall provisionally strike out the defendant’s counterclaim"〕〔O25 L128 "before the expiry of 3 months"〕</small> |
+| 准备开审 | 依令办理 O.34 setting down 和 listing。若安排 PTR，通常在审前 8–10 周。 | 原告依 PD 5.6 通常至少提前 72 小时交 trial bundles，不计周六、周日和公众假期。G6。 <small style="opacity: 0.55">〔CL11M L423 "each party shall file and serve their Listing Questionnaire (as set out in Appendix C of PD 5.2)"；CL15 L120 "a pre-trial review (“PTR”) will be held, in particular for “Fixture List” cases"；CL15 L206 "The request for setting down is done by filing Appendix D as attached to PD 5.2."；CL15AX L276 "at least 72 hours before the date fixed for the hearing (excluding Saturdays, Sundays and general holidays)"〕〔CL11M L483 "3 clear days"〕〔CL15 L340 "cross-examination of such witnesses"〕</small> |
+| 缺席 trial | 双方未到，法院可摘牌，另求恢复。一方未到，法院可继续审讯，到庭方仍须证明请求。 | 若缺席下已作判决、命令或裁决，按 O.35 r.2 在审讯后 7 日内申请撤销。G7。 <small style="opacity: 0.55">〔CL15 L464 "neither party appears"〕〔CL15 L476 "within 7 days after the trial"〕</small> |
+
+**审讯中的分工**　律师按 O.35 r.7 安排开案、证人作供和结案。证人陈述按指示作为主问证词，盘问时须给证人回应相反版本的机会。判令生效和利息另查 §0F.7，区院程序查 §0B.7。 <small style="opacity: 0.55">〔CL15 L340 "cross-examination of such witnesses"〕</small>
 
 ### 0I. 攻防与执行前核对
 
 #### 0I.1 申请人或原告的准备与核对
 
-申请人提交现实可行的 timetable；如需变更，交代原因、进度和对 milestone 的影响。
+申请人把原命令、履行记录、尚欠工作及最早完成日一并交给法院。若请求较短延期，列明新日期怎样保留证人交换和庭期。
 
 #### 0I.2 答辩人、被告与第三方的应对
 
-对方可核迟延缘由、已浪费费用和审期影响，并提出较短延期或附条件方向。
+对方逐项说明受损之处，例如未能在 CMC 前核实证人版本。若短延能解决问题，提出具体替代日期和相称的违令后果。
 
 #### 0I.3 签署、送达或执行前的最终核对
 
-区分延期、变更里程碑和 relief from sanctions；递交前对照实际命令及法院已批准的日期。
+送达前确认请求与现状一致。拟延未到期的步骤、追溯延长已过的普通期限、解除已生效制裁，各须写明相应请求及支持事实。
 
 #### 核对项目及缺口补救
 
@@ -1569,7 +1606,6 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 #### 3. 导师课堂讲法与考场上不能出错之处（Tutor's Takeaways）
 - **开审前核对证人到庭。** 出庭大律师与事务律师应确认每名证人的日期和交通住宿。凡个案需要 subpoena ad testificandum，另核适用的传召和送达要求。
 
-
 ### 往届知识卷讲评补读（2026-12-11）
 
 以下各条出自往届知识卷讲评录像字幕（自动转写，引文照录原字），属往届评分说法，只作参照，不替代本届讲义与本届考试安排。
@@ -1591,6 +1627,10 @@ Produce the medical evidence dated [医疗记录日期] explaining why [不能�
 > [!abstract]- 审计留痕：材料矩阵、待核事项与历史修订记录
 > 
 
+> **2026-12-20 初学者阅读路径。** 在速读定位层补入诉答、证据准备、案件管理与中间申请的区分，并用 SG10 Jocelyn 案展示文件清单与 TQ 从同一 `close of pleadings` 并行起算；重画本卡地图以显示两条起步期限线、案件管理方向及延期／制裁分支。同步修改 G1、G5、G9 答题块并汇编至 EX01-K；更新考试用《四 制度卡册》的 G 卡章节。改前文件与编译、纸本差异保存在 `_workspace/backup-2026-12-20-co11-learning/`。
+>
+> **学习版复核**　校正 §0H、案件管理会议和延期答法。原表的统一 42 日、自动搁置、命令送达起算宽免及剔除 Defence 等说法撤回。备份见 _workspace/backup-2026-12-20-cg-study-final。
+>
 > **2026-12-13 用语清理。** 框架词节名（第一性原理、控制闸门、顺向推进、反馈机制、横向联动、建模闸门表）与压缩标签（暗礁、红线、铁律、死穴、打法、武器、弹药、兜底、黄金、死线等）改为白话描述，同名锚点全库同步；无出处的速查行标「待核」。见 `_workspace/backup-2026-12-13-plain-language/`，改前备份同目录。
 >
 > **2026-12-11 收尾。** CMC bundle 期限按 PD 5.2 ¶26 原文（not less than 3 clear days）裁决，改去「两说并列」（4 处）；新增往届知识卷讲评补读 3 条与 Set 1 题库 2 条。见 `_workspace/backup-2026-12-11-condensation-finish/CHANGELOG.md`，改前备份同目录。
