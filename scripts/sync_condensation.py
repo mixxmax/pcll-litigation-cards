@@ -76,13 +76,16 @@ def strip_md_inline(text: str) -> str:
     return text.strip()
 
 
-def heading_id_map(body: str) -> dict:
-    """Map normalized heading text -> slug id, mirroring Starlight's
-    per-document dedup (-1, -2 ...)."""
+def heading_id_map(body: str):
+    """Return (normalized-text map, sub-question code map) -> slug ids,
+    mirroring Starlight's per-document dedup (-1, -2 ...).
+    The code map indexes headings whose text starts with a question code
+    like "G1" so stale anchors from renamed headings can still resolve."""
     import unicodedata
     def norm(s: str) -> str:
         return re.sub(r'[^\w一-鿿]', '', s).lower()
     mapping = {}
+    code_map = {}
     counts = {}
     for m in re.finditer(r'^(#{1,6})\s+(.+?)\s*#*\s*$', body, re.M):
         text = strip_md_inline(m.group(2))
@@ -92,15 +95,20 @@ def heading_id_map(body: str) -> dict:
         if n:
             sid = f'{sid}-{n}'
         mapping.setdefault(norm(text), sid)
-    return mapping
+        cm = re.match(r'^([A-Z]{1,2}\d{1,2})\s', text)
+        if cm and cm.group(1) not in code_map:
+            code_map[cm.group(1)] = sid
+    return mapping, code_map
 
 
 def rewrite_heading_anchors(body: str) -> str:
     """Rewrite Obsidian-style in-page anchors (#A5 诉前信与调解, possibly
     percent-encoded) to the slug ids Starlight actually generates, so
-    in-content index links jump correctly."""
+    in-content index links jump correctly. When the anchor text matches
+    no current heading (e.g. the heading was renamed), fall back to the
+    sub-question code prefix (B3, D2, ...) which is the stable identity."""
     from urllib.parse import unquote
-    mapping = heading_id_map(body)
+    mapping, code_map = heading_id_map(body)
     if not mapping:
         return body
     def norm(s: str) -> str:
@@ -111,6 +119,10 @@ def rewrite_heading_anchors(body: str) -> str:
             return m.group(0)
         anchor = unquote(target[1:])
         sid = mapping.get(norm(anchor))
+        if not sid:
+            cm = re.match(r'^([A-Z]{1,2}\d{1,2})\b', anchor.strip())
+            if cm and cm.group(1) in code_map:
+                sid = code_map[cm.group(1)]
         if not sid:
             return m.group(0)
         return f'[{label}](#{sid})'
