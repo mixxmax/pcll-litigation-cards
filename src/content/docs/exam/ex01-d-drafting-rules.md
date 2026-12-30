@@ -498,7 +498,6 @@ updated: "2026-12-18"
 
 **范文**（本届 Drafting Review 官方 Sample Statement of Claim：往届 2025-08 卷，书面合约、婚礼背景板货品连安装）
 
-> [!quote] 本届官方范文逐字引录（Sample Statement of Claim 第 13 段）
 > 13. By reason of the matters pleaded above, the Plaintiff
 > 13.1. claims a refund of the Deposit under the Agreement; and
 > 13.2. has suffered loss and damages as follows:
