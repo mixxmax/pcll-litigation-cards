@@ -419,7 +419,7 @@ EX02-K 模板
 | 题面事实及英文信号 | 法律判断与操作 | 英文段号 |
 | --- | --- | --- |
 | 合同由公司订立，损失由公司承受 | 公司以自己名义起诉。签名人仅代表公司签署且无 **personal guarantee**，不把董事列为被告；签发前核对合同与商业登记。 | 1＋1.1 |
-| 对方以 **business / firm name** 经营，登记显示公司或个人为东主 | 被告写成“东主全名 trading as 商号”（商号本身不能作被告）。 | 2 |
+| 对方以 **business / firm name** 经营 | 已知独资东主写「东主全名 trading as 商号」（`2`）；未知独资东主姓名但符合 **O.81 r.9**（在港以非本人姓名经营）可直接以商号被诉，勿错过时效（`2.1`）。合伙查 O.81 r.1；公司用商业名称须查明真正法人主体。 | 2（未知独资东主加 2.1） |
 | 表面签约人为已披露 **principal**（本人）签字 | 更正标题起诉该本人，勿按签名人个人姓名 **issue Writ**。 | 3 |
 | 申索人为 **minor**（未满 18 岁） | 未成年人自己是原告，但须由诉讼代表代为起诉（O.80 r.2），标题写“未成年人 by 成年人 as **next friend**”。**Legal aid** 经济审查看未成年人本人资源，不看 next friend 资产（见 [A6](#a6-费用与诉讼资格)）。 | 1.2 |
 
@@ -444,7 +444,7 @@ EX02-K 模板
 
 | 题面事实及英文信号 | 法律判断与操作 | 英文段号 |
 | --- | --- | --- |
-| 向客户取已签署合同、商业登记及公司查册 | 查册显示公司与商号关系，标题用东主全名（只有商号无东主先不起诉）。 | 6 |
+| 向客户取已签署合同、商业登记及公司查册 | 查册显示东主身份用「东主全名 trading as 商号」；若时效紧迫且只知独资商号未查清个人姓名，依 **O.81 r.9** 可先以商号起诉，勿白白错过时效。 | 6（时效紧迫加 2.1） |
 | 向客户取本金、损失及已到期 **contractual interest** 计算 | 先核申索种类及是否只求金钱。属 SCT 管辖且不超过 HK$75,000 的先选 SCT。普通合约或侵权申索超过该额至 HK$3,000,000 选 DC。再高则选 CFI 或先获指示放弃超额部分。 | 6.1 |
 | 向客户问是否另有 **injunction**、**declaration** 或 **personal guarantee** | 有非金钱救济时不因本金 ≤ HK$75,000 放进 SCT；若追究董事个人责任，查个人担保、以个人身份订约或独立侵权的依据。 | 6.2 |
 
@@ -467,6 +467,10 @@ The plaintiff is [minor], suing by [adult] as next friend under O.80 r.2. I woul
 **A1.2　商号**
 
 The defendant should be named “[full name of the proprietor] trading as [business name]”. A business name is not a legal person. The business registration and company search identify [proprietor] as the person who carries on that business.
+
+**A1.2.1　商号（不知独资经营者姓名，O.81 r.9）**
+
+Although the business name has no separate legal personality, an individual carrying on business within Hong Kong under a name other than his own may be sued in that business name under O.81 r.9. I would not allow limitation to expire merely because the proprietor’s personal name has not yet been confirmed.
 
 **A1.3　签名人是代理人**
 
@@ -502,7 +506,7 @@ The claim is above the District Court limit. Transfer under s.44 requires the pa
 
 **A1.6　东主身份**
 
-I would obtain the signed contract, the business registration and a company search. If they identify [proprietor] as trading under [business name], I would sue in that form. If they show only the business name, I would not issue until the proprietor is identified.
+I would obtain the signed contract, the business registration and a company search. If they identify [proprietor] as trading under [business name], I would sue in that form. If they show only a business name carried on by an individual in Hong Kong and limitation is imminent, I would sue in the business name under O.81 r.9 rather than letting limitation expire.
 
 **A1.6.1　总额**
 
@@ -5272,7 +5276,9 @@ Applying for specific discovery is not appropriate for the applicant. First, bec
 
 - **Norwich Pharmacal order**：中介即使不知情，但卷入（mixed up in）表面不法交易并持有识别不法者或追踪款项所需资料时，可申请此命令。须说明其他查询已失败、只索取必要资料，并承诺支付合理遵从费用。注意此命令只给资料，不冻结账户也不确定实益拥有权（冻结见 [H6](#h6-mareva-冻结)）。
 - 只是 **mere witness**（独立证人），不适用 Norwich Pharmacal；审讯出示文件改用 **subpoena duces tecum**。诉讼已开始且文件在对方手上的，见 [F4](#f4-特定披露)。
-- **Pre-action / third-party discovery**：起诉前向将来的当事人要文件，用 **originating summons** 依 **HCO s.41**；向第三方要，用 **summons** 依 **HCO s.42**（均须附 **affidavit**）。范围窄于 *Peruvian Guano*：只限与可能申索 **directly relevant** 且可能用作证据或支持／不利一方的文件。依此法定机制披露不违反私隐条例（PDPO）。
+- **Pre-action vs Non-party discovery（必须拆开两套程序）**：
+ - **诉前披露（HCO s.41, O.24 r.7A(1)）**：诉讼开始前向**很可能成为当事人**的人索取，用 **originating summons (Form 10)**（列被申请人为被告）附 **affidavit**；适用较窄的 **directly relevant** 门槛（s.41(2)），并须证 **necessity**（O.24 r.8）。
+ - **诉讼开始后第三方披露（HCO s.42(1), O.24 r.7A(2)）**：诉讼开始后向**案外人（non-party）**索取，用 **summons** 附 **affidavit**，须**亲自送达（personal service）案外人**并送达**除申请人以外的所有诉讼当事人**；适用较广的 ***Peruvian Guano* relevance**，同样须证 **necessity**（O.24 r.8）。依此法定机制披露不违反私隐条例（PDPO）。
 
 **先看问句。** 问中介是否卷入交易，看**表一**。问起诉前或向第三方要文件，看**表二**。
 
@@ -5284,13 +5290,12 @@ Applying for specific discovery is not appropriate for the applicant. First, bec
 | 只是 **mere witness**（独立证人） | 不申请此命令；审讯出示用 **subpoena duces tecum** 或其他非当事人途径。 | 2 |
 | 还想冻结账户或确定实益拥有权 | **Norwich Pharmacal** 做不到。 | 3 |
 
-**表二　Pre-action & Third-party discovery (HCO ss.41–42)**
+**表二　Pre-action (s.41) vs Non-party discovery (s.42)**
 
 | 题面事实及英文信号 | 法律判断与操作 | 英文段号 |
 | --- | --- | --- |
-| 向 **likely party to subsequent proceedings** 索取文件 | **Originating summons** 附 **affidavit**，说明为何其很可能成为当事人（**HCO s.41**）。 | 4 |
-| 向 **non-party**（第三方）索取文件 | **Summons** 附 **affidavit**（**HCO s.42**）。 | 4.1 |
-| 文件范围（与 *Peruvian Guano* 比较） | 须与可能申索 **directly relevant** 且可能依赖为证据或支持／不利一方，范围较窄（s.41(2)）。 | 5 |
+| 诉讼开始前，向 **likely party** 索取文件 | **Originating summons (Form 10)** 附 **affidavit**（列其为被告，**HCO s.41**, O.24 r.7A(1)）；须证 **directly relevant**（s.41(2)）及 **necessity**（O.24 r.8）。 | 4＋5 |
+| 诉讼开始后，向 **non-party**（案外人）索取文件 | **Summons** 附 **affidavit**（**HCO s.42(1)**, O.24 r.7A(2)），**亲自送达案外人**及**所有其他当事人**；适用较广 *Peruvian Guano* 相关性及 **necessity**（O.24 r.8）。 | 4.1＋5.0 |
 | 对方担心违反 **PDPO**（《个人资料（私隐）条例》） | 按此法定机制披露，不构成违反（*Tse Lai Yin Lily v IO of Albert House*）。 | 5.1 |
 
 **英文作答段落**
@@ -5311,13 +5316,17 @@ The order obtains information only. It does not freeze the account. It does not 
 
 Proceedings have not been started. I would apply by originating summons under section 41 of the High Court Ordinance, with an affidavit stating why [respondent] is likely to become a party (O.24 r.7A).
 
-**F5.4.1　向第三方**
+**F5.4.1　向第三方（Non-party discovery, HCO s.42）**
 
-[Person] is a third party and is not the prospective defendant. I would apply by summons under section 42, with a supporting affidavit.
+[Person] is a non-party to existing proceedings. I would apply by summons under s.42(1) of the High Court Ordinance and O.24 r.7A(2), serving the summons personally on [non-party] and on every other party to the proceedings. The supporting affidavit would identify the documents, explain their relevance to [issue] and establish that [non-party] is likely to have or have had them in its possession, custody or power. I would also demonstrate why disclosure is necessary for disposing fairly of the proceedings or saving costs (O.24 r.8).
 
-**F5.5　范围较窄**
+**F5.5　诉前披露的较窄相关性（HCO s.41(2)）**
 
-I would limit the request to documents directly relevant to an issue arising, or likely to arise, out of the potential claim, and likely to be relied on in evidence or to support or adversely affect a party’s case (HCO s.41(2)). That is narrower than the test used for discovery against a party.
+For pre-action discovery under s.41, I would limit the request to documents directly relevant to an issue arising, or likely to arise, out of the potential claim, and likely to be relied on in evidence or to support or adversely affect a party’s case (HCO s.41(2)), and show necessity under O.24 r.8. That is narrower than the test used for discovery against a party.
+
+**F5.5.0　第三方披露的相关性与必要性（HCO s.42(1)）**
+
+For non-party discovery after proceedings have begun under s.42(1), the broader Peruvian Guano test of relevance applies rather than the narrower directly relevant test under s.41(2), though the court must still refuse disclosure unless satisfied that it is necessary for disposing fairly of the cause or matter or for saving costs (O.24 r.8).
 
 **F5.5.1　私隐条例**
 
@@ -5338,7 +5347,7 @@ Disclosure by the third party under this statutory mechanism does not contravene
 **Interrogatories（质问书，O.26）用来让对方承认一项事实**，从而省去证人和证明。问题须与 **pleaded issues** 相关（相关性同 discovery），且为 **disposing fairly / saving costs** 所必需。
 
 - 不能用来问对方如何证明、不能当作 **cross-examination**，也不能问范围不清或涉及 **privilege** 的问题；要账册或文件本身用 **discovery**，不用 interrogatories。
-- 未经命令的质问，可 **serve without leave** 最多 **2 times**；反对须在 **14 days** 内提出；答复 **affidavit** 须给不少于 **28 days**（两段都长于 7 日，送达日不计入，周六及公众假期计入）。
+- 未经命令的质问，可 **serve without leave** 最多 **2 times**；一般反对须在 **14 days** 内**向法院申请 vary or withdraw**（O.26 r.3(2)，仅发信反对无效）；若涉及 **privilege**，可在答复中依 **O.26 r.5(1)** 提出特权异议；答复 **affidavit** 须给不少于 **28 days**（两段都长于 7 日，送达日不计入，周六及公众假期计入）。
 
 **先看问句。** 问能不能问、怎样问，看**表一**。问 **failure to answer** 的后果，看**表二**。
 
@@ -5348,7 +5357,8 @@ Disclosure by the third party under this statutory mechanism does not contravene
 | --- | --- | --- |
 | 询问重要事实是否发生，承认后可省去证人 | 发出针对性 **interrogatories**（可就双方之间争议发出）。 | 1 |
 | 想要的是 **documents / records** | 用 **discovery**；**specific discovery** 条件见 [F4](#f4-特定披露)。 | 2 |
-| 问对方如何证明、**cross-examination**、或 **oppressive** | 收问方在 **14 days** 内 **object**。 | 3 |
+| 问对方如何证明、**cross-examination**、不相关或 **oppressive** | 收问方须在 **14 days** 内**向法院申请 vary or withdraw**（O.26 r.3(2)），发信反对无效。 | 3 |
+| 回答将侵犯 **privilege**（法律专业保密特权） | 依 **O.26 r.5(1)** 在答复中就该具体问题明确提出特权异议，不必先申请撤回。 | 3.1 |
 | 尚未有法院命令 | **serve without leave** 最多两次；答复须以 **affidavit** 作出，给予时间不少于送达后 **28 days**。 | 4 |
 | 问是否 **appropriate / advisable** 发出（申请人策略权衡） | 权衡锁定关键事实省证人 vs 属索取文件或盘问性质遭反对并浪费讼费。 | 8.1（建议）或 8.2（不建议） |
 
@@ -5372,13 +5382,17 @@ I would serve a focused interrogatory asking whether [fact] occurred. It relates
 
 What is required is [record]. I would not ask for it by interrogatory. I would use discovery.
 
-**F6.3　压迫或盘问**
+**F6.3　压迫、不相关或盘问（14 日内向法院申请）**
 
-The questions ask how [party] will prove the case, or they cross-examine [party], or their extent is oppressive. I would object within 14 days after service. The day of service is not counted. Saturdays and general holidays inside the 14 days are counted.
+The questions ask how [party] will prove the case, or they cross-examine [party], or are irrelevant or oppressive. I would apply to the court within 14 days after service under O.26 r.3(2) for the interrogatories to be varied or withdrawn. A letter objecting to the questions does not itself obtain that relief. The day of service is not counted, and Saturdays and general holidays inside the 14 days are counted.
+
+**F6.3.1　特权异议（O.26 r.5(1)）**
+
+In respect of interrogatory [number], I would expressly claim privilege in the answer under O.26 r.5(1), identifying the basis of the privilege without disclosing the protected information.
 
 **F6.4　两次和 28 日**
 
-These are the first or second interrogatories. Leave is not required. The time stated for the answer is at least 28 days from service. [Party] must answer each question by affidavit within that time, unless the court orders the interrogatories to be varied or withdrawn (O.26 rr.2(2), 3(2)).
+These are the first or second interrogatories. Leave is not required. The time stated for the answer is at least 28 days from service. [Party] must answer each question by affidavit within that time (subject to any privilege objection under O.26 r.5(1)), unless the court orders the interrogatories to be varied or withdrawn (O.26 rr.2(2), 3(2)).
 
 **F6.5　未经命令而不回答**
 
@@ -5408,7 +5422,7 @@ Serving interrogatories is appropriate for the applicant. First, the questions a
 
 **F6.8.2　不建议发出（Not appropriate）**
 
-Serving interrogatories is not appropriate for the applicant. First, where the questions seek documents, cross-examination, or matters already covered by pleadings and witness statements, they fall outside O.26 r.1. Second, the opponent can properly object within 14 days, and any follow-up summons risks dismissal with adverse costs and wasted time. Third, duplicating existing evidence procedures is disproportionate to the applicant’s objective of preparing efficiently for trial. The applicant should instead use discovery for documents (O.24) or address disputed facts through witness statements and cross-examination at trial.
+Serving interrogatories is not appropriate for the applicant. First, where the questions seek documents, cross-examination, or matters already covered by pleadings and witness statements, they fall outside O.26 r.1. Second, the opponent can properly apply to the court within 14 days under O.26 r.3(2) to vary or withdraw them (or claim privilege in the answer under O.26 r.5(1)), and any follow-up summons risks dismissal with adverse costs and wasted time. Third, duplicating existing evidence procedures is disproportionate to the applicant’s objective of preparing efficiently for trial. The applicant should instead use discovery for documents (O.24) or address disputed facts through witness statements and cross-examination at trial.
 
 **连带考点**（题目同时问到才转）
 
@@ -9579,7 +9593,9 @@ A party subject to a summary assessment may have the costs taxed, but may face f
 
 - **Company JD**：依 **O.48** 命令 **examination**（讯问）能解释账目和资产转移的高级人员（写明出示簿册、送达命令、在 Master 席前讯问；只找出资产，不使其负个人责任）。
 - **Individual JD**：可讯问债务人，并考虑 **O.49B** 的出庭措施（O.49B 命令直接向 **Court of Appeal** 上诉，见 [M1](#m1-聆案官上诉)）。
-- **Imprisonment (Form 105)**：JD 不遵守分期付款命令时，只有 **judgment creditor (JC)** 可申请监禁（法院不主动，因监禁期间生活费由债权人负担）。须 **beyond reasonable doubt** 证明三项之一：有能力支付而不付、处分资产以逃避清偿、或故意不作充分披露（单纯无力清偿不够）。最长 **3 months**，不消灭判决债务。
+- **Imprisonment（两条独立路径，勿混用）**：
+ - **路径 A — 讯问后直接监禁（`O.49B r.1B(1)`）**：完成 O.49B r.1A 或 O.48 讯问后，JC 须 **beyond reasonable doubt** 证明三项之一（有能力支付而不付、处分资产以逃避清偿、或故意不作充分披露；单纯无力清偿不够），法院可判监禁最长 **3 months**（**Form 104**，须在 **open court** 作出，r.1B(7)）；此路径不应直接套用 r.1B(3) 的 Form 105。
+ - **路径 B — 违反付款/分期命令后申请监禁（`O.49B r.1B(3)`）**：JD 违反 r.1B(2) 下的付款/分期命令时，只有 **JC** 可用 **Form 105**（r.1B(5)）提出申请（法院不主动，因监禁期间生活费由债权人负担），并须给 JD 至少 **2 clear days' notice**；除非 JD 证明 **good cause**，否则可判监禁最长 **3 months**（Form 104，open court；每次违反或持续违反均可再判，r.1B(3)(b)）。两条路径的监禁均**不消灭判决债务**（O.49B r.1C）。
 - **Contempt**：不按讯问命令出席可构成藐视。须先向法官 **ex parte** 申请 **leave**（附 statement 和 affidavit），批出后 **14 days** 内将 **originating summons** 排期，并在聆讯前至少 **8 clear days** **personal service**（14 日长于 7 日，许可日不计入、周六计入；8 clear days 排除两端、中间周六计入）。
 
 **先看问句。** 问讯问谁、监禁门槛，看**表一**。问不出庭和 **costs**，看**表二**。
@@ -9591,7 +9607,8 @@ A party subject to a summary assessment may have the costs taxed, but may face f
 | 尚欠余额未核，或已有 **stay of execution** | 先核余额和暂缓；暂缓仍在则不开始讯问。 | 1 |
 | **company debtor**，查账目与资产转移 | 依 **O.48** 命令讯问能解释的高级人员（写明簿册、送达、在 Master 席前讯问）；该人员不因此承担公司债务。 | 2＋2.1 |
 | **individual JD**，找出可清偿财产 | 考虑 **examination** 及 **O.49B** 出庭措施。 | 3 |
-| 个人不遵守分期付款命令，JC 申请 **imprisonment** | 最多 **3 months**，只用 **Form 105**，法院不主动；须 **beyond reasonable doubt** 证明三项之一（无力清偿本身不够）；监禁不消灭债务。 | 4＋4.1＋4.2 |
+| 讯问后发现有能力不付／逃避／故意不披露（**O.49B r.1B(1)**） | 须 **beyond reasonable doubt** 证明三项之一（无力清偿不够）；可判最长 **3 months**（**Form 104**，**open court**，不消灭债务；勿直接套用 Form 105）。 | 4.1＋4.2 |
+| 个人违反 r.1B(2) 付款／分期命令，JC 申请监禁（**O.49B r.1B(3)**） | 只有 JC 可用 **Form 105** 申请（法院不主动），给至少 **2 clear days' notice**；除非 JD 证 **good cause**，可判最长 **3 months**（**Form 104**，**open court**，**O.49B r.1C** 不消灭债务）。 | 4＋4.2 末句 |
 
 **表二　不出庭和 Costs**
 
@@ -9623,13 +9640,13 @@ The examination identifies assets. It does not make [officer] personally liable 
 
 [Debtor] is an individual and the judgment is for money. I would consider an examination of what property and receivables are now available to meet HK$[sum], and the attendance measures under O.49B.
 
-**L1.4　分期命令没有遵守**
+**L1.4　违反付款／分期命令后的监禁申请（O.49B r.1B(3)）**
 
-[Debtor] has defaulted on the instalment order. Only the judgment creditor may apply for imprisonment, and the court will not act of its own motion, because the creditor must maintain [debtor] during the imprisonment (Hung Kai Finance). The application is by Form 105. The maximum is three months (O.49B r.1B(3), (5)).
+[Debtor] has failed to comply with the payment or instalment order made under O.49B r.1B(2). Only the judgment creditor may apply for imprisonment, and the court will not act of its own motion, because the creditor must maintain [debtor] during the imprisonment (Hung Kai Finance). The application is made in Form 105 (O.49B r.1B(5)) on not less than two clear days’ notice to [debtor]. Unless [debtor] shows good cause, the court may order imprisonment for up to three months in Form 104 in open court (O.49B r.1B(3)–(4), (7)), and may do so on each failure or more than once for a continuing failure (r.1B(3)(b)).
 
-**L1.4.1　须证明的三项**
+**L1.4.1　讯问后的监禁门槛（O.49B r.1B(1)）**
 
-I would prove beyond reasonable doubt one of the three limbs in O.49B r.1B(1): [debtor] was able to pay and did not, [debtor] disposed of assets to avoid satisfaction, or [debtor] wilfully failed to make a full disclosure (Citibank NA v Chow Tat Sang).
+Following an examination under O.49B r.1A or O.48, I would prove beyond reasonable doubt one of the three limbs in O.49B r.1B(1): [debtor] was able to satisfy the judgment wholly or partly and did not, [debtor] disposed of assets to avoid satisfaction, or [debtor] wilfully failed to make a full disclosure or answer questions (Citibank NA v Chow Tat Sang). The court may then order imprisonment up to three months in Form 104 in open court (O.49B r.1B(4), (7)); Form 105 under r.1B(3) is for breach of a payment order rather than this limb.
 
 **L1.4.2　无力清偿不是理由**
 
@@ -10018,7 +10035,7 @@ The charge attaches only to [debtor]’s share, and a sale of the whole property
 | 公司，**statutory demand** ≥ HK$10,000 送达注册办事处 3 星期未付 | 可视为 **insolvent**；有实质争议同样不用此途径施压。 | 9 |
 | **winding-up / bankruptcy** 已开始 | 先查 **stay**、优先次序和 **proof of debt**，再花个别执行费用；呈请后政策见 [L6](#l6-境外存款与集体清偿)。 | 10 |
 | 普通执行不可行（如将来股息或租金） | 可申请 **equitable execution (receiver)**，比较申索额、可收金额与委任成本。 | 11 |
-| 金钱判决写明付款期限，对方不付 | **committal** 或 **writ of sequestration** 才可用：命令须 **personal service** 并背书 **penal notice**（对公司高级人员须亲自送达该人）。 | 12 |
+| 金钱判决写明付款期限，或命令作为／不作为（**committal / sequestration**） | 须核 **O.45 rr.5–7**：积极作为/付款须在**届满前**亲自送达附 **penal notice** 命令（及任何改期命令）；禁止令知悉可依 **r.7(6)**；对公司高级人员须另亲自送达；**sequestration** 须先取 **leave**；必要时依 **r.7(7)** 申免除送达。 | 12 |
 
 **英文作答段落**
 
@@ -10088,9 +10105,9 @@ Collective insolvency proceedings have started. I would check the stay, the orde
 
 Ordinary execution cannot reach [future dividends or rents]. I would consider a receiver by way of equitable execution (O.51 r.1). The court looks at the sum claimed, the sum the receiver is likely to obtain, and the probable cost of the appointment (Karaha Bodas).
 
-**L5.12　写明付款期限的判决**
+**L5.12　Committal 与 Writ of Sequestration 的执行前提（O.45 rr.5–7）**
 
-The judgment orders payment by [date] and [debtor] has not paid. Committal or sequestration is available only because a time for payment is specified (O.45 r.1(1)(e)–(f)). I would serve the order personally and endorse it with a penal notice (O.45 r.7(2), (4)). An officer of the company can be committed, or have property sequestrated, only if the order was also served on that officer personally (O.45 r.5(1), r.7(3)).
+The judgment orders payment by [date] (or requires a positive act within a fixed time) and [debtor] has not complied. Committal or a writ of sequestration is available only where the order specifies a time for payment or doing the act (O.45 r.1(1)(e)–(f)) and, for a writ of sequestration, with leave of the court (O.46 r.5; O.45 r.5). Under O.45 r.7(2) and (4), a copy of the order endorsed with a penal notice must ordinarily be served personally before the expiry of the time limited for compliance (together with any order extending or abridging that time). For a prohibitory order, the court may enforce it despite lack of personal service if satisfied the person had notice of the order pending service (O.45 r.7(6)). An officer of a company can be committed, or have property sequestrated, only if the order was also served personally on that officer (O.45 r.5(1), r.7(3)), unless the court dispenses with service where it thinks it just to do so (O.45 r.7(7)).
 
 **连带考点**（题目同时问到才转）
 
