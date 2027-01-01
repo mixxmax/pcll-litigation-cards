@@ -245,7 +245,7 @@ flowchart TD
 
 Injunction 是衡平救济，申请人须有支持救济的权利基础。法院可禁止当事人实施指定行为（prohibitory injunction），或命其采取指定行动（mandatory injunction）。(1) **Interlocutory injunction：** 法院在最终裁定权利前暂时保护有关利益。(2) **Permanent injunction：** 法院在确定实体权利后作最终命令。高等法院及区域法院分别依 HCO（Cap. 4）s.21L 与 DCO（Cap. 336）s.52B（禁制令及委任 receiver 的权力），在认为 just or convenient 时批令，并可施加公正条款。HCO s.21L(3)（保全香港境内资产）授权法院限制当事人移走或以其他方式处置在港资产，无论当事人是否身在香港、在港居住或在港有居籍。 <small style="opacity: 0.55">〔CL13 L66 "an injunction is an order of the Court that requires a party"；CL13 L68 "remedy, and not to be confused as a cause of action in itself."〕〔CL13 L72 "may by order (whether interlocutory or final) grant an injunction or appoint a receiver"；CL13 L76 "shall be exercisable in cases where that party is, as well as in cases"〕〔CL13 L68 "remedy, and not to be confused as a cause of action in itself."〕</small>
 
-普通 interlocutory applications 通常可由 Master 处理；RHC O.32 r.11(1)(d) 与 RDC O.32 r.16(1)(d)（Registrar 与 Master 的管辖限制）原则上把 O.29 Part I（临时禁制令及财产临时保全）的申请排除在 Registrar 和 Master 的权限之外，申请人须向 Judge 提出。法院若须在实体权利尚未裁定前，以可藐视执行的命令限制一方行动或财产处置，须先判断有无批令依据，以及限制范围和条件是否相称。(1) **各方已同意条款：** 依 RHC O.32 r.11(2) 或 RDC O.32 r.16(2)，Registrar 或 Master 可按约定条款批出 injunction，或作财产 detention、custody 或 preservation order。(2) **执行阶段的附随禁制令：** Master 可依 O.50 r.9（charging order 的附随禁制令）或 O.51 r.2（委任 receiver 作 equitable execution 的附随禁制令）批令，范围仅及于相关执行措施所需。[RHC O.32、O.50、O.51](https://www.wipo.int/wipolex/en/legislation/details/6248)；[RDC 对应规则](https://www.wipo.int/wipolex/en/legislation/details/6276)。 <small style="opacity: 0.55">往届 · 〔CL13 L78 "excludes the Registrar and masters under O 29 Pt I."〕〔OLD-SET3L13 L378 "not the Registrar and master (unless by consent of the parties)"·往届仅参考〕〔CL13 L910 "Why are injunctions expressly sought before judges and not masters?"〕〔CL13 L78 "excludes the Registrar and masters under O 29 Pt I."〕</small>
+普通 interlocutory applications 通常可由 Master 处理；RHC O.32 r.11(1)(d) 与 RDC O.32 r.16(1)(d)（Registrar 与 Master 的管辖限制）原则上把 O.29 Part I（临时禁制令及财产临时保全）的申请排除在 Registrar 和 Master 的权限之外，申请人须向 Judge 提出。法院若须在实体权利尚未裁定前，以可藐视执行的命令限制一方行动或财产处置，须先判断有无批令依据，以及限制范围和条件是否相称。(1) **各方已同意条款：** 依 RHC O.32 r.11(2) 或 RDC O.32 r.16(2)，Registrar 或 Master 可按约定条款批出 injunction，或作财产 detention、custody 或 preservation order。(2) **执行阶段的附随禁制令：** Master 可依 O.50 r.9（charging order 的附随禁制令）或 O.51 r.2（委任 receiver 作 equitable execution 的附随禁制令）批令，范围仅及于相关执行措施所需。[RHC O.32、O.50、O.51](https://www.wipo.int/wipolex/en/legislation/details/6248)；[RDC 对应规则](https://www.wipo.int/wipolex/en/legislation/details/6276)。 <small style="opacity: 0.55">往届 · 〔CL13 L78 "excludes the Registrar and masters under O 29 Pt I."〕〔OLD-SET3L13 L378 "not the Registrar and master (unless by consent of the parties)"·往届仅参考〕〔CL13 L910 "Why are injunctions expressly sought before judges and not masters?"〕</small>
 
 (1) **依附香港实体诉讼的禁制令：** 申请人原则上须指出针对被告、可在实体诉讼中主张的法律或衡平权利（Mercedes-Benz v Leiduck；Xinyuan）。(2) **为域外程序申请 free-standing interim relief：** 自 2009 年 4 月 2 日起，原告可依 HCO s.21M（支援域外程序的临时救济）和 RHC O.29 r.8A（提出该申请的程序），为已经或拟在香港以外开始、且可产生能在港执行的判决的诉讼求令。法院可依 HCO ss.21L、21M 批出临时保护，即使香港没有相应实体诉讼或无权审理实体争议；但若欠缺实体管辖使批令 unjust or inconvenient，法院可依 s.21M(4) 拒绝。[HCO ss.21L–21N](https://www.wipo.int/wipolex/en/legislation/details/6311)。 <small style="opacity: 0.55">〔CL13 L80 "to grant interim injunctions in aid of substantive proceedings commenced outside"〕〔CL13 L528 "interim relief is sought in aid of proceedings outside of Hong Kong"；OLD-SET3L13 L31 "a “free-standing” interlocutory injunction"·往届仅参考〕〔CL13 L80 "to grant interim injunctions in aid of substantive proceedings commenced outside"；CL13 L528 "- 26. Usually the issue of a writ or originating summons and the swearing of"〕</small>
 
@@ -409,8 +409,8 @@ Mandatory injunction 命被告积极改变现状；一旦执行，后来胜诉�
 
 **判断次序**
 - 申请的禁令是要求对方做某事，还是禁止他做某事？
- - 要求对方做某事（例如拆除、恢复原状）→ 须有很高的把握或强的表面证据，因为对方即使胜诉也可能无法复原（抄 H2-3）；强制性临时济助属例外（抄 H2-R1）；整段答案见下方范文「实质强制」
- - 只是禁止将来的行为 → 一般只问有没有须审讯的严肃争议，不在中间阶段裁决是非（抄 H2-1），看 H1；整段答案见下方范文「仅阻止未来行为」
+ - 要求对方召回已售货品、拆除、恢复或撤销已经完成的行为 → 实质属强制令，须有很高的把握或强的表面证据，因为对方即使胜诉也可能无法复原（抄 H2-3）；强制性临时济助属例外（抄 H2-R1）；整段答案见下方范文「实质强制」
+ - 只是禁止尚未发生的行为，或禁止继续销售已上市产品（维持现状） → 仍属禁止性禁令，一般只问有没有须审讯的严肃争议，不在中间阶段裁决是非（抄 H2-1），按 H1 处理；整段答案见下方范文「仅阻止未来行为」
 - 临时命令会实际终结整个争议吗？
  - 会 → 法院可要求申请人证明在审讯中至少可能胜诉（抄 H2-2）；整段答案见下方范文「会实际终结争议」
 
@@ -454,7 +454,7 @@ The event on [一次性活动日期] will have passed before trial. An interim d
 > **长题需要展开时**
 > The order is mandatory in substance because D must [undo completed act]. The court ordinarily needs a high degree of assurance that it will prove right at trial. For [unlaunched product] a prohibitory order would preserve the existing position. If interim relief would effectively dispose of the action before trial, explain why P is at least likely to succeed at trial. Compare the cost of reversal, P’s delay and whether an expedited trial would create less risk of injustice. <small style="opacity: 0.55">〔CL13 L234–L249 "Where there is (1) no real dispute regarding the facts (2) there is agreement by"〕</small>
 
-> **事实改变时**　If both products can be considered separately, refuse relief for the established line without necessarily refusing protection against the imminent launch. <small style="opacity: 0.55">〔CO13 L267–L314 "若仅有名义赔偿的基础，或强制履行的负担显著超出申请人所得利益，法院可"〕〔J2 L222–L236 "The difficulties differ. For Hero One and Two, the main problems are delay and the"〕</small>
+> **事实改变时**　I would assess each product separately. For the existing product line, the court can restrain continuing sales on a prohibitory basis under *American Cyanamid*, although delay, quantifiable loss and disruption to existing arrangements may weigh against relief (whereas ordering a recall of stock already sold would be mandatory in substance and require the higher threshold). For the proposed launch, P must establish a sufficiently real threat of infringement and the need for immediate protection. <small style="opacity: 0.55">〔CO13 L267–L314 "若仅有名义赔偿的基础，或强制履行的负担显著超出申请人所得利益，法院可"〕〔J2 L222–L236 "The difficulties differ. For Hero One and Two, the main problems are delay and the"〕</small>
 
 **往届考法**
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
@@ -590,7 +590,7 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
 - 要不要通知对方？
  - 一般做法 → 以双方传票申请（抄 H3-1）
  - 紧急 → 可凭誓章单方申请；按 PD 11.1 回答两个问题：是否等不及一般聆讯，通知会不会让对方转移资产或销毁证据（抄 H3-1、H3-2）
- - 短时间通知仍能保护标的 → 给对方实际的通知，法院可以「有通知的单方」方式聆讯（抄 H3-3）；整段答案见下方范文「短通知可行」
+ - 短时间通知仍能保护标的 → 给对方实际的通知，按 **ex parte on notice**（PD 11.1 ¶¶7, 27, 32(3), 36）七步处理：送达传票草稿、誓章及命令草稿 → 呈交文件册 → 聆讯（对方到场反对则按 opposed ex parte）→ 单方命令通常判 **costs reserved**（PD 11.1 ¶39）→ 订定 **return date**（高院通常周五 10:00 a.m.，PD 5.3 ¶¶1.1, 2.2；*Pickwick International*）→ 立即送达命令与证据（抄 H3-3）；整段答案见下方范文「短通知可行」
  - 通知会使济助落空 → 不通知；整段答案见下方范文「通知会使救济落空」
 - 还没有起诉吗？
  - 紧急时可在起诉前批出禁令，条件是承诺随即发出令状或原诉传票（抄 H3-5）
@@ -614,7 +614,7 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
 **给分句**
 - H3-1　The usual route is an inter partes summons. In an urgent case the applicant may apply ex parte on affidavit; if proceedings cannot first be issued, the applicant must explain why and may produce a draft writ and statement of claim. <small style="opacity: 0.55">往届对照 · 〔CL13 L160 "such application may be made ex parte on affidavit but, except as aforesaid"；CL13 L162 "except where the case is one of urgency"〕〔OLD-SET3L13 L386 "customary to attach draft writ + S/C for court’s reference"·往届仅参考〕〔CL13 L158 "whether or not a claim for the injunction was included"；CL13 L162 "(3) The plaintiff may not make such an application before the issue of the writ"〕〔CL13 L162 "(3) The plaintiff may not make such an application before the issue of the writ"；CL13 L528 "- 26. Usually the issue of a writ or originating summons and the swearing of"〕</small>
 - H3-2　Under PD 11.1 ¶7 the applicant must address two questions: whether the order is needed before an ordinary hearing can be listed, and whether notice would enable the respondent to dissipate assets or destroy evidence. <small style="opacity: 0.55">往届对照 · 〔CL13 L460 "or by reason of a need for secrecy, particularly where a Mareva or Anton Piller order is"〕〔CL13 L516 "because of confidentiality, requires an ex parte hearing but does not necessarily require an immediate order"〕〔CL13 L462 "known as “ex parte on notice”"〕〔OLD-SET3L13 L384 "justified in cases of extreme urgency"·往届仅参考〕〔CL13 L454 "(ii) O 29 rr 1(2) and (3) state that only"〕〔CL13 L514 "an urgent application which requires an immediate order"〕〔CAP-C13B L495-L547 "Now, by the wording of this PD, you can see, in fact there are two kinds of ex parte"〕</small>
-- H3-3　If short notice can still protect the subject matter, the applicant should give the respondent practical notice; the court may then hear the application ex parte on notice. <small style="opacity: 0.55">往届对照 · 〔CL13 L460 "or by reason of a need for secrecy, particularly where a Mareva or Anton Piller order is"〕〔CL13 L516 "because of confidentiality, requires an ex parte hearing but does not necessarily require an immediate order"〕〔CL13 L462 "known as “ex parte on notice”"〕〔OLD-SET3L13 L384 "justified in cases of extreme urgency"·往届仅参考〕〔CL13 L454 "(ii) O 29 rr 1(2) and (3) state that only"〕〔CL13 L514 "an urgent application which requires an immediate order"〕〔CAP-C13B L495-L547 "Now, by the wording of this PD, you can see, in fact there are two kinds of ex parte"〕</small>
+- H3-3　If short notice can still protect the subject matter, apply ex parte on notice (PD 11.1 ¶¶7, 27, 32(3), 36): (1) give short informal notice as soon as practicable; (2) serve the draft summons, supporting affidavit(s) and draft order; (3) lodge the papers and bundle; (4) attend the hearing (proceeding as opposed ex parte if D attends and opposes); (5) expect costs of the ex parte stage to be reserved (PD 11.1 ¶39); (6) obtain a return date, normally Friday at 10:00 a.m. in the High Court (PD 5.3 ¶¶1.1, 2.2; Pickwick International); and (7) serve the sealed order and evidence forthwith. <small style="opacity: 0.55">往届对照 · 〔CL13 L460 "or by reason of a need for secrecy, particularly where a Mareva or Anton Piller order is"〕〔CL13 L516 "because of confidentiality, requires an ex parte hearing but does not necessarily require an immediate order"〕〔CL13 L462 "known as “ex parte on notice”"〕〔OLD-SET3L13 L384 "justified in cases of extreme urgency"·往届仅参考〕〔CL13 L454 "(ii) O 29 rr 1(2) and (3) state that only"〕〔CL13 L514 "an urgent application which requires an immediate order"〕〔CAP-C13B L495-L547 "Now, by the wording of this PD, you can see, in fact there are two kinds of ex parte"〕</small>
 - H3-4　Any party may apply for an injunction before or after trial even if the injunction was not claimed in the originating process (O.29 r.1(1)). <small style="opacity: 0.55">〔CL13 L158 "s writ, originating summons,"〕</small>
 - H3-5　Before proceedings are issued, an urgent injunction may be granted on terms providing for issue of the writ or originating summons (O.29 r.1(3)). <small style="opacity: 0.55">〔CL13 L162 "The plaintiff may not make such an"〕</small>
 
@@ -632,7 +632,7 @@ PD 11.1 ¶7 下，申请人以两个事实问题决定排期及通知。 (1) **�
 
 **【短通知可行】**
 
-Seek an urgent hearing before a Judge ex parte on notice. [迫近事件及时刻] prevents ordinary notice, but D can be told at [可以通知对方的最快时间] without defeating the relief.
+Seek an urgent hearing before a Judge ex parte on notice (PD 11.1 ¶¶7, 27, 32(3), 36). [迫近事件及时刻] prevents ordinary notice, but D can be told at [可以通知对方的最快时间] without defeating the relief. Serve the draft summons, affidavit(s) and draft order, lodge the bundle, expect costs reserved (PD 11.1 ¶39), and obtain a return date (normally Friday 10:00 a.m. in the High Court under PD 5.3 ¶¶1.1, 2.2; Pickwick International).
 
 **【通知会使救济落空】**
 
@@ -640,7 +640,7 @@ Proceed without notice. [能证明该能力的记录] shows that D can move [预
 
 **【接程序段】**
 
-File the writ or give the urgent undertaking to issue, supporting affidavit, skeleton, draft order and return summons. Offer the undertaking as to damages. Serve the order and papers promptly and return inter partes on [拟复讯日].
+File the writ or give the urgent undertaking to issue, supporting affidavit, skeleton, draft order and return summons. Offer the undertaking as to damages. Costs of the ex parte stage are normally reserved to the return day or trial judge (PD 11.1 ¶39). Serve the sealed order and evidence promptly and return inter partes on [拟复讯日] (Friday 10:00 a.m. in the High Court), where the court will decide continuation and both the reserved costs and the return-hearing costs.
 
 <small style="opacity: 0.55">〔CL13 L380–L426 "With regard to the issue of disclosure by the plaintiff of alleged confidential information, I"〕〔K2 L130–L137 "issue the Writ (or if extremely urgent- undertaking to issue Writ with draft Writ) and"〕</small>
 
@@ -876,7 +876,7 @@ The transfer on [可核的异常转款日期] to [出售后资金去向] follows
 
 若原告以证据指出第三方名下资产实益属于主要被告，法院可把该资产纳入 Mareva injunction。若第三方提出有事实支持的产权异议，法院须判断能否在中间阶段公平地解决归属；若不宜在该阶段裁断，可先保全并指示提前单独审理归属，或保留至正审；法院须衡量原告、被告与第三方各自会承受的后果（SCF Finance v Masri）。冻结额度仍以有证据支持的申索额为限。 <small style="opacity: 0.55">〔CL13 L710 "the amount which the plaintiff’s claim is prima facie justifiable"〕</small>
 
-(1) **命令何时生效：** Domestic 或 worldwide Mareva injunction 一经法官宣告即生效，约束命令所列资产的此后处置。(2) **生效前已完成的处置：** 命令没有 retrospective effect；原告不能把批令前已完成的转移当作违令。若原告既无 proprietary claim 也无权 tracing，法院可拒绝以 Mareva 为由要求披露批令前的资产状况（Zhejiang Provincial Railway）。(3) **何时可追究 contempt：** 申请人须 forthwith 向被告送达，并通知持有受令资产的银行。第三方知悉条款后应尽合理努力保全资产；第三方若明知条款而故意协助被告违令，才可据此追究其 contempt。法官宣告决定命令何时生效；送达或其他知悉证据用于证明该第三方在协助处置时已知道命令。 <small style="opacity: 0.55">〔CL13 L618 "no retrospective effect and is effective from the time of the making or service"〕〔CL13 L736 "takes effect from the moment it is pronounced"〕〔CL13 L736 "takes effect from the moment it is pronounced"〕</small>
+(1) **命令何时生效：** Domestic 或 worldwide Mareva injunction 一经法官宣告即生效，约束命令所列资产的此后处置。(2) **生效前已完成的处置：** 命令没有 retrospective effect；原告不能把批令前已完成的转移当作违令。若原告既无 proprietary claim 也无权 tracing，法院可拒绝以 Mareva 为由要求披露批令前的资产状况（Zhejiang Provincial Railway）。(3) **何时可追究 contempt：** 申请人须 forthwith 向被告送达，并通知持有受令资产的银行。第三方知悉条款后应尽合理努力保全资产；第三方若明知条款而故意协助被告违令，才可据此追究其 contempt。法官宣告决定命令何时生效；送达或其他知悉证据用于证明该第三方在协助处置时已知道命令。 <small style="opacity: 0.55">〔CL13 L618 "no retrospective effect and is effective from the time of the making or service"〕〔CL13 L736 "takes effect from the moment it is pronounced"〕</small>
 
 ### 0E.4 全球冻结及判后延续
 
@@ -1178,7 +1178,7 @@ RHC O.29 r.2（诉讼标的的 detention、custody、preservation 或 inspection
 
 (1) **O.29 r.2 preservation order：** 若可通过通知对方并限制处分、保存或检查标的而保护公正审讯，申请人应走通常的 inter partes 路线。 (2) **Search order：** 若通知会使证据在法院能够听取双方前消失，申请人才可凭 [0G.3 搜索令的证据门槛](#0g3-搜索令的证据门槛) 的较高门槛请求法院命被告准入。搜查一经执行不能复原，因此法院须先确认较窄的保存措施不能解决危险。Island Records 中，被告获知诉讼便清走存货并否认曾持有存货，说明通知为何会挫败保全。 <small style="opacity: 0.55">〔CAP-C13D L537-L547 "Rule two is a preservation order. All right, so we know that the origin of it was"〕</small>
 
-若婚礼相册并无被毁或被转移的真实危险，法院可依 O.29 r.2 命令保存相册，无须准许搜查（Overholt）；原告不能以誓章中夸大的措辞把普通保全变成 search order。Knit Studio 中，原告只需取回自己的羊毛衫以防货物出口；法院准许进入指定地点取回已识别的货物，无须授权搜寻其他材料。O.29 r.3 容许取样、观察或实验；r.6 适用于受留置权限制的财产追还；r.7A 可用于诉前检视、拍摄或保管。 <small style="opacity: 0.55">〔📄CL13AX p.7–8 §4.014〕〔📄CL13AX p.8 §4.015〕〔CL13 L898 "As per Rules of the High Court O 29:"〕〔CL13 L898 "As per Rules of the High Court O 29:"〕</small>
+若婚礼相册并无被毁或被转移的真实危险，法院可依 O.29 r.2 命令保存相册，无须准许搜查（Overholt）；原告不能以誓章中夸大的措辞把普通保全变成 search order。Knit Studio 中，原告只需取回自己的羊毛衫以防货物出口；法院准许进入指定地点取回已识别的货物，无须授权搜寻其他材料。O.29 r.3 容许取样、观察或实验；r.6 适用于受留置权限制的财产追还；r.7A 可用于诉前检视、拍摄或保管。 <small style="opacity: 0.55">〔📄CL13AX p.7–8 §4.014〕〔📄CL13AX p.8 §4.015〕〔CL13 L898 "As per Rules of the High Court O 29:"〕</small>
 
 ### 0G.3 搜索令的证据门槛
 
@@ -1302,7 +1302,7 @@ Use the PD 11.2 safeguards and an independent supervising solicitor. Confine acc
 
 被告通常依 O.32 r.6（撤销或变更 ex parte order），以 summons 和支持证据通知原告后申请 variation 或 discharge；情况真正紧急时才可请求 ex parte 处理（Hallmark）。被告若主张 material non-disclosure，须指出遗漏的诉因事实、当事人关系或其他会改变法院判断的材料。Refco 容许法院补载遗漏的 undertaking as to damages，使因命令受损的一方仍可申请执行承诺。若搜索已完成，被告仍可请求法院即时规管材料后续用途；若原令有效性仅影响赔偿，则可留待正审处理。 <small style="opacity: 0.55">〔CL13 L822 "the right to discharge or vary the order by way of an urgent application"〕〔📄CL13AX p.31 §4.083〕〔📄CL13AX p.32–33〕〔📄CL13AX p.26–27 §4.064；📄CL13AX p.57〕</small>
 
-(1) **受令者未履行 disclosure：** 被告违反 search order 中的披露条款时，原告可申请 committal；正审已定期或已开始，法院仍可审理违令，包括被告是否销毁了本须披露的文件（Willwin）。 (2) **已搜索，变更或撤销申请未决：** 执行团队仍须按原令保管及限制使用材料，直至法院另作指示。法院若已有措施保障隐私，而暂停又会让证据继续被滥用，可维持保全（Gaming Partners）。 (3) **原 ex parte order 的披露争议：** 已完成的搜索不能倒转；法院可在 inter partes 聆讯立即规管未来用途。若剩余争议只决定原告须否按 undertaking as to damages 赔偿，法院通常留待正审，由审讯法官在盘问后处理 material non-disclosure（Dormeuil；Steeltex）。 <small style="opacity: 0.55">〔📄CL13AX2 p.5〕〔📄CL13AX2 p.5〕〔📄CL13AX2 p.6〕〔📄CL13AX p.27 §4.065〕</small>
+(1) **受令者未履行 disclosure：** 被告违反 search order 中的披露条款时，原告可申请 committal；正审已定期或已开始，法院仍可审理违令，包括被告是否销毁了本须披露的文件（Willwin）。 (2) **已搜索，变更或撤销申请未决：** 执行团队仍须按原令保管及限制使用材料，直至法院另作指示。法院若已有措施保障隐私，而暂停又会让证据继续被滥用，可维持保全（Gaming Partners）。 (3) **原 ex parte order 的披露争议：** 已完成的搜索不能倒转；法院可在 inter partes 聆讯立即规管未来用途。若剩余争议只决定原告须否按 undertaking as to damages 赔偿，法院通常留待正审，由审讯法官在盘问后处理 material non-disclosure（Dormeuil；Steeltex）。 <small style="opacity: 0.55">〔📄CL13AX2 p.5〕〔📄CL13AX2 p.6〕〔📄CL13AX p.27 §4.065〕</small>
 
 (1) **普通特权：** 搜索涉及可能使个人被检控的文件或答复时，当事人须亲自主张 privilege against self-incrimination，并说明真实的检控风险（Downie v Coe）。若检控机关已作有约束力的承诺不使用被索取的材料，且承诺消除了相关风险，当事人不能仅凭假设的风险拒绝遵令（Istel v Tully）。 <small style="opacity: 0.55">〔📄CL13AX p.30 §4.078〕</small>
 
@@ -1416,7 +1416,7 @@ flowchart TD
 | 路径 | 申请人准备的文书 |
 |---|---|
 | inter partes | 申请人通常先发出 writ，再发出和送达 summons 及支持誓章，并按 PD 5.3 的 court bundle 与 skeleton argument 时限备卷。若聆讯另受 PD 5.4（非正审传票及内庭上诉的备审指引）规管——即非禁制令的争议传票——申请人须照其要求备卷：skeleton argument 与案例清单每案必备，申请方连同 hearing bundles 最迟聆讯前 72 小时、答辩方最迟 48 小时递交并存档（不计周六、周日及公众假期，机制详见 CO07）。讲义幻灯原句写作「PD 5.4/4.2」而 Word 讲义只写 PD 5.4，「4.2」所指不明，见 open O-L8。 <small style="opacity: 0.55">〔P54 L102 "Skeleton arguments and lists of authorities must be lodged"〕〔P54 L146 "at least 72 hours before the hearing"〕〔P54 L148 "at least 48 hours before the hearing"〕</small> <small style="opacity: 0.55">〔CL13 L414 "(a) Issue of a writ;"〕〔CL13 L412 "In summary, for an inter partes application for an interlocutory injunction"〕〔CL13 L418 "(c) Affidavit in support;"〕〔CL13 L420 "as a matter of practice and PD 5.4, a skeleton argument."〕</small> |
-| ex parte | 申请人通常先发出 writ，准备支持誓章、skeleton argument、draft order，以及供 return date 使用的 draft summons。若紧急到来不及发出 writ，申请人须说明原因并承诺按命令发出，见 [0D.5 PD 11.1](#0d5-pd-111排期文书与披露方式)。 <small style="opacity: 0.55">〔CL13 L592 "(a) Issue of a writ;"〕〔CL13 L594 "(b) Affidavit in support;"〕〔CL13 L590 "In summary, for an ex parte application for an interlocutory injunction"〕〔CL13 L590 "In summary, for an ex parte application for an interlocutory injunction"〕〔CL13 L600 "a draft summons for a return date hearing."〕</small> |
+| ex parte | 申请人通常先发出 writ，准备支持誓章、skeleton argument、draft order，以及供 return date 使用的 draft summons。若紧急到来不及发出 writ，申请人须说明原因并承诺按命令发出，见 [0D.5 PD 11.1](#0d5-pd-111排期文书与披露方式)。 <small style="opacity: 0.55">〔CL13 L592 "(a) Issue of a writ;"〕〔CL13 L594 "(b) Affidavit in support;"〕〔CL13 L590 "In summary, for an ex parte application for an interlocutory injunction"〕〔CL13 L600 "a draft summons for a return date hearing."〕</small> |
 
 ### 0H.3 Undertaking 清单（申请人在单方程序通常要给法院什么）
 
@@ -1449,7 +1449,7 @@ Search order 还须核对 PD 11.2 Schedules 3–4。原告在 Schedule 3 承诺�
 
 - PD 5.3 下，审期内 summons day 通常为周五 10:00；若周五是公众假期，该周改为周四。 (1) **通知及 return date：** 能给对方 2 clear days 通知时，Clerk of Court 在 summons 标示下一个 summons day；若 ex parte order 在距该日不足 2 clear days 时批出，法院通常把复讯定在批令后的第二个 summons day。Norman Hui 的课堂算例以周二 10:00 作为准备周五聆讯的时点。 (2) **聆讯材料：** 依 PD 5.3 ¶7.1.3、¶7.3，court bundles 至少在聆讯前 24 小时交付，能提早则提前 48 小时；申请人的 skeleton argument 须于聆讯前第二天 9:30 前存档并送交法官书记与被告；被告的回应须在聆讯前一天 14:30 前存档并送交法官书记及申请人。[PD 5.3 ¶¶1–2、7](https://www.wipo.int/wipolex/en/text/350756)。 <small style="opacity: 0.55">〔CL13 L422 "* Since “Summons Day” is a weekly event taking place normally on Friday 10:00 am"〕〔CL13 L406 "“1.1 In future each Friday during term will be a summons day. The return dates"〕〔CL13 L408 "2.1 The Clerk of Court will mark on the summonses for all injunction applications the"〕〔CAP-C13A L1827-L1828 "You must apply, if at all, for an interlocutory injunction no later than Tuesday"〕〔CL13 L406 "each Friday during term will be a summons day"；CL13 L410 "2.2 The judge granting an ex parte injunction will determine on which summons day the"〕</small>
 - 法官在第一次聆讯可就誓章证据给 directions 后押后、批出 consent order，或指示 speedy trial。若该日是 ex parte order 的 return date，被告也可请求 discharge 或 variation。Equitable owner 的加入当事人问题见 [0B.1 禁制令的性质、权源与管辖](#0b1-禁制令的性质权源与管辖)，skeleton argument 见 [0H.2 两套文书包](#0h2-两套文书包)。 <small style="opacity: 0.55">〔CL13 L424 "** The first hearing at an inter partes hearing may result in an adjournment with"〕〔CL13 L428 "It should be noted that it is possible for the owner of an equitable interest"〕〔CL13 L430 "A party seeking a permanent injunction must claim it in their pleadings as a form"〕〔CL13S1 L259 "As a matter of practice and PD 5.4/4.2, a skeleton argument"〕</small>
-- Search order 的标准安排另以命令作出及送达后 2 clear days 届满来定首个 summons day。法院通常预留 30 分钟作 directions；若法官已在实际命令定日，应依该日办理。 <small style="opacity: 0.55">〔📄CL13AX p.53〕〔📄CL13AX p.53〕</small>
+- Search order 的标准安排另以命令作出及送达后 2 clear days 届满来定首个 summons day。法院通常预留 30 分钟作 directions；若法官已在实际命令定日，应依该日办理。 <small style="opacity: 0.55">〔📄CL13AX p.53〕</small>
 - 区域法院依 PD 27 ¶30、¶30A 对 PD 11.1、PD 11.2 和 PD 5.3 作适当调整，由 Listing Officer 履行相应职能。[0K.2 SG08](#0k2-sg08assignment-3内部汇款欺诈与本地-mareva-支持誓章起草) 示范如何按 SG08 的假定日期计算。 <small style="opacity: 0.55">〔P27 L137 "apply with suitable adaptations to the District Court"〕</small>
 
 > **Exam / Drafting Formulation:** "The application shall be listed for an inter partes hearing on [date], with liberty to apply to vary or discharge this order on notice."

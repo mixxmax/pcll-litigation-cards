@@ -372,7 +372,7 @@ flowchart TD
 > - ¶16 分歧时收齐或届满两日起各加 14 日取较早。<small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
 > 
 > **给分句**
-> - G1-1　File and serve the timetabling questionnaire by [close plus 28 days] with the mediation certificate where applicable. This period runs in parallel with the 14-day list-of-documents period; neither step waits for the other. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔R25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕</small>
+> - G1-1　File and serve the timetabling questionnaire by [close plus 28 days] under O.25 r.1(1), and where PD 31 applies file the Mediation Certificate at the same time under paragraph 9 of PD 31. This period runs in parallel with the 14-day list-of-documents period; neither step waits for the other. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔O24 L22 "within 14 days after the pleadings in the action are deemed to be closed"〕〔R25 L18 "within 28 days after the pleadings in an action to which this rule applies are deemed to be closed"〕</small>
 > - G1-2　If all parties are represented and agree, P must file the consent summons by the earlier of [receipt of all defendants’ TQs + 14 days] and [expiry of their filing period] (PD 5.2 para.13). <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔CL15AX L64 "within 14 days after receiving the Timetabling Questionnaire from all defendants"〕</small>
 > - G1-3　If directions remain disputed, a defendant fails to file or a party acts in person, P must issue a CMS within 14 days after the earlier of receipt of all defendants’ TQs and expiry of their time to file and serve (PD 5.2 paras.16–17). <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕〔CL15AX L88 "must take out a case management summons for directions"〕</small>
 > - G1-4　Allow at least 14 days to the return date. <small style="opacity: 0.55">〔CL11M L245–L302 "Upon receiving the Mediation Notice, the Respondent should respond to the Applicant by way of"〕</small>
@@ -380,7 +380,7 @@ flowchart TD
 > - G1-6　Before filing the timetabling questionnaire, the parties must consult on the proposed case-management directions and timetable, without delaying filing (PD 5.2 para.8). <small style="opacity: 0.55">〔LG11U L181 "The parties shall consult each other"〕</small>
 > - G1-7　A case management summons must set out agreed directions and timetable as well as each party’s proposals for matters not agreed (PD 5.2 para.18). <small style="opacity: 0.55">〔LG11U L299 "all directions and timetable that can"〕</small>
 > - G1-8　On a defendant’s dismissal application, the court may dismiss on just terms or treat the application as a case management summons (O.25 r.1(5)). <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
-> - G1-9　If the plaintiff does not file a timetabling questionnaire or take out a case management summons, the defendant may take out a case management summons or apply to dismiss the action (O.25 r.1(4)). <small style="opacity: 0.55">〔LG11U L201 "If the Plaintiff does not file a"〕</small> <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
+> - G1-9　Only where the plaintiff fails to file a timetabling questionnaire or take out a case management summons may the defendant take out a case management summons or apply to dismiss the action (O.25 r.1(4)); if a defendant fails to file a TQ, the plaintiff issues a CMS. <small style="opacity: 0.55">〔LG11U L201 "If the Plaintiff does not file a"〕</small> <small style="opacity: 0.55">〔LG11U L303 "If the Plaintiff does not take out a"〕</small>
 > - G1-10　The court may decline to hear a case management summons unless the timetabling questionnaire has been filed (Faith Bright Development Ltd v Ng Kwok Kuen). <small style="opacity: 0.55">〔LG11U L305 "Any party to an action may take out a"〕</small>
 > 
 > **期限句**
@@ -397,7 +397,7 @@ flowchart TD
 > **所需文件**（「CMS／排期前须交什么文件」题逐份列，每份写期限；漏交后果见末行）
 > 
 > 1. **排期问卷（timetabling questionnaire）**：诉答关闭后 28 日内提交并送达；提交前须先与对方商议指示与时间表，但不得因此延迟提交（抄 G1-1、G1-6）。
-> 2. **调解证明书（mediation certificate）**：适用时随排期问卷一并提交。
+> 2. **调解证明书（mediation certificate）**：凡 PD 31 适用，依 **PD 31 para.9** 与排期问卷同时（诉答关闭后 28 日内）提交（抄 G1-1）。
 > 3. **同意传票（consent summons）**：各方对指示全部同意时，在 PD 5.2 第 13 段所定较早期限前提交（抄 G1-2）。
 > 4. **案件管理传票（case management summons）**：有分歧或有人未交问卷时，原告在收到全部问卷或期限届满（取较早者）后 14 日内发出，回讯日至少相隔 14 日；传票须列明已同意的指示及各方对未同意事项的建议（抄 G1-3、G1-4、G1-7）。
 > 5. 漏交后果：原告不交问卷或未按规定发 CMS的，被告可自行取传票或申请驳回（抄 G1-9）；法院可拒聆未附问卷的传票（抄 G1-10）。
@@ -406,7 +406,7 @@ flowchart TD
 > 
 > **【问卷】**
 > 
-> Pleadings closed on [date]. Each party must exchange its list by [close + 14 days] and file and serve its TQ by [close + 28 days]. File the mediation certificate with the TQ where applicable.
+> Pleadings closed on [date]. Each party must exchange its list by [close + 14 days] and file and serve its TQ by [close + 28 days] under O.25 r.1(1). Where PD 31 applies, file the Mediation Certificate at the same time under PD 31 para.9.
 > 
 > **【全同意】**
 > 
@@ -561,7 +561,7 @@ CJR 要求法院按 O.1A r.1 的 underlying objectives 管理案件。法院须�
 法院把 CMC、PTR 和 trial 列为 milestone dates，前面的准备步骤才能按同一张时表推进。普通文件期限先按 O.3 r.5 核对；法院时表中的 non-milestone step 则按 O.25 r.1B 及 PD 5.2 处理。若延期会更改 trial date 或 trial period，即使理由充分，法院也不能以普通延期绕过 milestone 的门槛（往届材料另有示例）。 <small style="opacity: 0.55">〔CL11M L617 "the Court is likely to refuse the extension or shorten the extension granted so that the milestone dates would not be affected"〕〔OLD-SET3L11 L435 "the requesting party may apply for variation, but the court shall not vary unless sufficient grounds"·往届仅参考；OLD-SET3L11 L437 "the court shall not vary the non-milestone date"·往届仅参考〕</small>
 
 **后果索引**：私改 non-milestone、到期不求延的后果链见 [0J.1 后果链总表](#0j1-不做或逾期的后果链总表索引) 行 3、行 4；exceptional circumstances 的举证说法另见 0D.2。
-> **Exam / Drafting Formulation:** "The parties must propose a realistic timetable that advances the action toward trial consistently with the underlying objectives." <small style="opacity: 0.55">〔📄CL11 第“PART K: Variation of Case Management Timetable”节〕〔CL15 L76 "Trial preparation matters are also to be read together with"〕〔📄CL11 第“PART K: Variation of Case Management Timetable”节〕〔📄CL11 第“PART K”及“Part L: Extension of Time”节〕〔CL15 L362 "Order 3, rule 5(3) shall not apply"〕</small>
+> **Exam / Drafting Formulation:** "The parties must propose a realistic timetable that advances the action toward trial consistently with the underlying objectives." <small style="opacity: 0.55">〔📄CL11 第“PART K: Variation of Case Management Timetable”节〕〔CL15 L76 "Trial preparation matters are also to be read together with"〕〔📄CL11 第“PART K”及“Part L: Extension of Time”节〕〔CL15 L362 "Order 3, rule 5(3) shall not apply"〕</small>
 
 ### 0B.7 高院（RHC）与区域法院（RDC）条文号对照
 
@@ -1332,7 +1332,7 @@ setting down（排期开审）是把案件从「准备中」正式登记为「�
 
 ### 0F.6 责任／赔偿分拆与 O.37 损害评定
 
-- **法院先问 preliminary issue 能否实质缩小正审。** 申请人依 O.33 r.3（分别审理争点）或 O.14A（先决法律问题）提出具体问题，说明每种答案会否终结全案或消除后续取证。对方可指出需要重听同一批证人、分拆会增加证人压力或会因上诉拖延余下审讯。法院一般避免拆开 liability 和 quantum；主张分拆者须证明节省的费用和时间大于重复准备及损害（*Rise Tall Developments v Yeuk Man*）。问题如未清楚界定、事实与法律交织或必须依赖假设事实，不宜分拆（*Lee Yiu Kwan*／*Netwell*；课堂 ASR 作 *Lee Yu Kwon*）。SG04 Contract Case 的导师口头是另一层：split trial 是节省时间与讼费的一种安排，但 It might not succeed；该案责任、因果与量额都归结到专家证据、彼此关联，故不认为该案适宜分拆。「把责任与赔偿分开审理」出自学生发言；"play a mistake" 转写存疑。这是该案课堂意见，不取代上句讲义规则。 <small style="opacity: 0.55">〔SG4TQ L161 "split trial 是节省时间与讼费的一种安排"；SG4TQ L161 "It might not succeed"；SG4TQ L161 "故不认为适宜分拆"〕</small> <small style="opacity: 0.55">〔CL15 L653 "Notably, split trials on liability and quantum should be avoided."；OLD-SET3L15 L663 "The party which seeks such a departure from hearing both a trial on liability and quantum bears the burden of such proof"·往届仅参考〕〔CL15 L162 "there should be no hypothetical facts and where the issues of fact are interwoven with the legal issues raised"；CL15 L156 "should be flagged and applied for the parties as soon as possible"〕〔CL15 L100 "Subject to the provisions of these rules, the place of"〕〔CL15 L154 "Under special circumstances, there may eventually arise a summons for"〕〔CL15 L154 "Under special circumstances, there may eventually arise a summons for"〕〔CAP-C15 L1033-L1075 "So under special circumstances, there may be eventually a rise of summons for"〕</small>
+- **法院先问 preliminary issue 能否实质缩小正审。** 申请人依 O.33 r.3（分别审理争点）或 O.14A（先决法律问题）提出具体问题，说明每种答案会否终结全案或消除后续取证。对方可指出需要重听同一批证人、分拆会增加证人压力或会因上诉拖延余下审讯。法院一般避免拆开 liability 和 quantum；主张分拆者须证明节省的费用和时间大于重复准备及损害（*Rise Tall Developments v Yeuk Man*）。问题如未清楚界定、事实与法律交织或必须依赖假设事实，不宜分拆（*Lee Yiu Kwan*／*Netwell*；课堂 ASR 作 *Lee Yu Kwon*）。SG04 Contract Case 的导师口头是另一层：split trial 是节省时间与讼费的一种安排，但 It might not succeed；该案责任、因果与量额都归结到专家证据、彼此关联，故不认为该案适宜分拆。「把责任与赔偿分开审理」出自学生发言；"play a mistake" 转写存疑。这是该案课堂意见，不取代上句讲义规则。 <small style="opacity: 0.55">〔SG4TQ L161 "split trial 是节省时间与讼费的一种安排"；SG4TQ L161 "It might not succeed"；SG4TQ L161 "故不认为适宜分拆"〕</small> <small style="opacity: 0.55">〔CL15 L653 "Notably, split trials on liability and quantum should be avoided."；OLD-SET3L15 L663 "The party which seeks such a departure from hearing both a trial on liability and quantum bears the burden of such proof"·往届仅参考〕〔CL15 L162 "there should be no hypothetical facts and where the issues of fact are interwoven with the legal issues raised"；CL15 L156 "should be flagged and applied for the parties as soon as possible"〕〔CL15 L100 "Subject to the provisions of these rules, the place of"〕〔CL15 L154 "Under special circumstances, there may eventually arise a summons for"〕〔CAP-C15 L1033-L1075 "So under special circumstances, there may be eventually a rise of summons for"〕</small>
 - **已有 liability 判决而金额未定时，进入 O.37 r.1。** 若判令写明 damages to be assessed 而未指定方式，由聆案官评定；胜方须在开庭前 7 日通知对方，并证明金额。法院未另定时，适用 14 日 disclosure、其后 7 日查阅，以及 6 周内交换 witness statements 的 directions。需证人到庭或提交文件时，可用 writ of subpoena 强制传召。 <small style="opacity: 0.55">〔CL15 L631 "the damages shall, subject to the provisions of this Order, be assessed by a master"；CL15 L633 "the following directions shall, unless the Court directs otherwise, take effect automatically"〕〔CL15 L649 "may be compelled by writ of subpoena"〕</small>
 
 ### 0F.7 判令与命令基础：O.42／PD 16.1 在本卡位置（交叉 LG07 卡）

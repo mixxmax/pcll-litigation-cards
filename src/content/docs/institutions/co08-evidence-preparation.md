@@ -90,7 +90,7 @@ SG课表安排:
 | Privilege against self-incrimination（自陷罪特权） | 免自证己罪（含配偶）的宪法性特权，须以誓章及时主张。 EO (Cap.8) s.65(1)(a) [0D](#0d-异议与特权without-prejudice法律专业特权与自陷罪特权)。 <small style="opacity: 0.55">〔CL8 L40 "must be specifically claimed by filing an affidavit"〕</small> |
 | Form 27 誓章 | 对方在 CMS 前要求时，14 日内确认清单真确的誓章。 O.24 r.2(7)、r.5(3) [0C](#0c-o24-自动披露范围peruvian-guano-说法与-list-of-documents-结构)。 <small style="opacity: 0.55">〔CL8 L40 "in the form of RHC Appendix, Form 27"〕</small> |
 | Witness statement（WS，证人陈述） | 事实证人的庭前书面主问证据：依据 RHC O.38 r.2A，由证人亲自签署、全面载明其将于审讯庭上陈述的全部事实事项的法定文件；开庭时通常作为主问证言并直接接受对方盘问。 O.38 r.2A [0G](#0g-implied-undertaking披露文件的使用边界与解除)。 <small style="opacity: 0.55">〔CL12 L86 "a document including all matters which a witness is going to say at trial"〕</small> |
-| Statement of truth（SoT，属实声明） | 证言真实的法定签署担保：依据 RHC O.41A，由当事人或证人在诉答文书及证人陈述书末尾亲自签署的声明，确认内容完全真确；若签署人明知内容虚假仍签署，将构成刑事藐视法庭。 O.41A [0G](#0g-implied-undertaking披露文件的使用边界与解除)。 <small style="opacity: 0.55">〔CL12 L88 "include a statement of truth signed by the witness: O.41A"〕</small> |
+| Statement of truth（SoT，属实声明） | 证言真实的法定签署担保：依据 RHC O.41A，由当事人或证人在诉答文书及证人陈述书末尾亲自签署的声明，确认内容完全真确；若签署人明知内容虚假仍签署，将构成藐视法庭，须经法官许可方能提起交付羁押程序，并可处罚款或监禁（O.41A r.9(1)–(3)）。 O.41A [0G](#0g-implied-undertaking披露文件的使用边界与解除)。 <small style="opacity: 0.55">〔CL12 L88 "include a statement of truth signed by the witness: O.41A"〕</small> |
 | Stand as evidence-in-chief | 证人陈述书直接替代庭上主问的常规命令：法庭依据 RHC O.38 r.2A(7) 裁定以已交换的证人陈述书直接作为主问证据；开庭时证人无需在庭上朗读重复证言，出庭确认签名后直接接受对方律师盘问。 O.38 r.2A(7) [0G](#0g-implied-undertaking披露文件的使用边界与解除)。 <small style="opacity: 0.55">〔CL12 L66 "ordered to “stand as evidence in chief”."〕</small> |
 | Subpoena ad testificandum | 强制证人出庭作证的令状。 O.38 r.14 [0G](#0g-implied-undertaking披露文件的使用边界与解除)。 <small style="opacity: 0.55">〔CL12 L128 "Subpoena ad testificandum: O.38 r.14"〕</small> |
 | Subpoena duces tecum | 强制证人携文件出庭的令状，门槛严于 specific discovery。 O.38 r.14 [0F](#0f-补充清单further--better-list-与-specific-discovery)。 <small style="opacity: 0.55">〔CL8 L70 "requires the production of documents"〕</small> |
@@ -386,7 +386,7 @@ flowchart TD
  - 与诉状中的争议有关，或可能帮助一方推进己方或打击对方 → 要列（抄 F1-1、F1-7、F1-12）
  - 法院可限制披露范围，只限直接相关的文件（抄 F1-8）；争议较窄或较次要时常会限制（抄 F1-13）
  - 文件在客户实际掌控之下（不论法律上是否有权）→ 也算（抄 F1-6）
-- 什么时候交换清单？诉答关闭后 14 日内（抄 F1-2、F1-9）
+- 什么时候交换清单？诉答关闭后 14 日内（抄 F1-2、F1-9），但第三方程序（O.16 r.4）、陆上车辆碰撞或预期碰撞事故被告（O.24 r.2(2)）及法定罚款追讨（r.2(3)）属法定例外（抄 F1-14）
 - 列在哪一栏？
  - 现在持有、不反对出示 → 附表一第一部分；反对出示的（例如有特权）→ 附表一第二部分（抄 F1-10）；整段答案见下方范文「现仍持有」
  - 曾经持有、现已不在（例如原件已销毁）→ 附表二，写明何时、怎样失去和现在可能在哪里（抄 F1-3、F1-11）；找副本，查能否取得银行记录（抄 F1-4）；有副本的，副本另列在附表一第一部分（抄 F1-5）；整段答案见下方范文「原件已失」
@@ -408,7 +408,7 @@ flowchart TD
 
 【首次漏列】
 
-> The document should have been listed; file and serve a supplemental List of Documents verified by affidavit without delay.
+> Discovery is a continuing obligation throughout the proceedings up to trial (*Vernon v Bosley (No 2)*). The document should have been listed; file and serve a supplemental List of Documents verified by affidavit without delay.
 
 **题面信号**：诉答已关闭，有已销毁凭证、私人手机或不利报告。
 
@@ -434,6 +434,7 @@ flowchart TD
 *条件与测试*
 - F1-12　A document is relevant if it is reasonable to suppose that it contains information which may enable the party either to advance his own case or to damage that of his adversary, or which may fairly lead him to a train of inquiry having either consequence (Peruvian Guano). <small style="opacity: 0.55">〔CL8 L20 "advance his own case or to damage"〕</small>
 - F1-13　There is no hard and fast rule restricting discovery, but restriction usually occurs where the issue is peripheral or the scope of dispute is narrow, often with reliance on the underlying objectives in O.1A (Sunny Tadjudin v Bank of America NA). <small style="opacity: 0.55">〔CL8 L25 "the scope of dispute on a particular issue is narrow"〕</small>
+- F1-14　Automatic discovery under O.24 r.2 does not apply automatically to all proceedings: it does not apply to third party (or fourth and subsequent party) proceedings, where directions are governed by O.16 r.4 (O.24 r.2(1)); unless the court otherwise orders, a defendant in an action arising from an accident on land caused by a collision or apprehended collision involving a vehicle need not make automatic discovery to the plaintiff (O.24 r.2(2)); a defendant in an action to recover a statutory penalty need not make automatic discovery (O.24 r.2(3)); and counterclaims are adjusted under O.24 r.2(4).
 
 **期限句**
 - F1-T1　(1) Subject to the provisions of this rule and of rule 4 , the parties to an action between whom pleadings are closed must make discovery by exchanging lists of documents and, accordingly, each party must, within 14 days after the pleadings in the action are deemed to be closed as between him and any other party, make and serve on that other party a list of the documents which are or have been in <small style="opacity: 0.55">〔R24 L22 "(1) Subject to the provisions of this rule and of rule 4 , t"〕</small>　Master 期限表「自动披露」行（期限表；算日按 Master「算日方法」八步）
@@ -454,7 +455,7 @@ Identify [文件名] in Schedule 2, stating that it was last held on [最后持�
 
 **【首次漏列】**
 
-Serve a supplemental list now. Destruction of the original did not remove the duty to account for a previously controlled document.
+Discovery is a continuing obligation throughout the proceedings up to trial (Vernon v Bosley (No 2)). Serve a supplemental list verified by affidavit now. Destruction of the original did not remove the duty to account for a previously controlled document.
 
 <small style="opacity: 0.55">〔J1 L103–L137 "结论：转账凭证须披露，原件毁了也要披露。Jocelyn要在文件清单里"〕〔O24 L15–L39 "Mutual discovery of documents (O. 24, r. 1)"〕〔O24 L54–L70 "Form of list and affidavit (O. 24, r. 5)"〕〔CL8 L20–L31 "Civil Litigation Large Group 8: Di"〕</small>
 
@@ -845,7 +846,7 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
  - 清单所列的文件，未在诉状中或 21 日内以通知否认真伪 → 视为真实（抄 F11-6）
  - 诉状中没有否认 → 依 O.27 r.4 发出通知，指明文件、不承认其真伪、要求在审讯中证明（抄 F11-2）；期限从查阅或查阅期届满（取较迟者）起 21 日（抄 F11-3）；整段答案见下方范文「清单中已有，诉状未否认」
  - 诉状中已否认 → 整段答案见下方范文「诉状已否认真伪」
- - 收到对方依 r.5 发出的通知 → 送达后 21 日内回应，否则视为承认（抄 F11-4）；整段答案见下方范文「收到 r.5 通知」
+ - 收到对方依 r.5 发出的通知 → 送达后 21 日内回应，除非法院另有命令（unless the court otherwise orders, O.27 r.5(3)），否则视为承认；逾期可向法院申请许可或延期（抄 F11-4）；整段答案见下方范文「收到 r.5 通知」
 - 承认文件是真的，只争内容是否属实 → 内容能否证明主张另行判断（抄 F11-5）；整段答案见下方范文「承认文件是真的，只争内容是否属实」
 
 **题面信号**：对方持有的文件（招股书、签名、合约副本）被指伪造或被改动，客户想在审讯中争议真伪。
@@ -858,7 +859,7 @@ Do not use [正文提及文件名称] for that collateral purpose merely because
 - F11-1　Identify the disputed version and check whether authenticity was denied in the pleading. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - F11-2　If not, serve notice under O.27 r.4 specifying the document, denying admission of authenticity and requiring proof at trial. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - F11-3　Calculate 21 days from the later of inspection and expiry of the inspection period. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
-- F11-4　For a separate notice under r.5 respond within 21 days of service to avoid deemed admission. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
+- F11-4　For a separate notice under r.5 respond within 21 days of service; unless the court otherwise orders, failure to serve a notice of non-admission within 21 days results in a deemed admission of authenticity under O.27 r.5(3) (apply for leave or an extension if out of time). <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - F11-5　Determine separately whether the contents prove the allegation. <small style="opacity: 0.55">往届对照 · 〔O27 L27–L49 "Admission and production of documents specified in list of documents (O. 27, r. 4)"〕〔📄OLD-M23-07 p.3·往届仅参考〕</small>
 - F11-6　A document listed in a List of Documents is deemed authentic unless authenticity is disputed in the pleadings or by notice served within 21 days after inspection or after the time limited for inspection, whichever is later (O.27 r.4). <small style="opacity: 0.55">〔CL8 L45 "21 days after the time limited for inspection"〕</small>
 
@@ -882,7 +883,7 @@ Authenticity of [争议版本名称及日期] has already been denied in the ple
 
 **【收到 r.5 通知】**
 
-For a document outside r.4, respond under r.5 by [另行 notice 送达后21日] or risk deemed admission. Authenticity and the truth of the contents remain different issues.
+For a document outside r.4, respond under r.5 by [另行 notice 送达后21日]. Unless the court otherwise orders, failure to serve a notice of non-admission within 21 days results in a deemed admission of authenticity under O.27 r.5(3) (if out of time, apply for leave or an extension). Authenticity and the truth of the contents remain different issues.
 
 
 **【承认文件是真的，只争内容是否属实】**
@@ -1139,8 +1140,9 @@ Interrogatories 要求对方（而非潜在证人）宣誓回答；问题须围�
  - 这个命令只取得资料，不冻结账户，也不确定实益拥有权（抄 F5-4、F5-5）；常见例子见 F5-6
  - 说明其他查询为何失败，只要求必要的资料，并提出支付合理的遵从费用（抄 F5-R1、F5-10）
  - 只是独立证人 → 不适用 Norwich Pharmacal；整段答案见下方范文「只是独立证人」
-- 起诉前要取得将来对方或第三方的文件吗？
- - 依法例第 41 条以原诉传票申请，第 42 条以传票申请，都要附誓章（抄 F5-7）；只限与可能的申索直接相关、可能作为证据使用的文件（抄 F5-9）
+- 起诉前要取得将来对方或诉讼后要向第三方取得文件吗？
+ - 诉前针对将来可能成为当事人的人（HCO s.41）：以原诉传票（Form 10）附誓章申请（O.24 r.7A(1)），相关性限于 **directly relevant**（s.41(2)），并须证明 necessity（O.24 r.8）（抄 F5-7、F5-9）
+ - 诉后针对现有诉讼的案外人（HCO s.42(1)）：以传票（summons）**亲自送达案外人**并送达**所有其他诉讼当事人**，附誓章（O.24 r.7A(2)），适用较广的 *Peruvian Guano* 相关性并须证明 necessity（O.24 r.8）（抄 F5-7）
  - 第三方依法定机制披露，不违反个人资料私隐条例（抄 F5-8）
 
 **程序步骤框架**（「怎样取得第三方手中资料」题按步编号写）
@@ -1149,9 +1151,9 @@ Interrogatories 要求对方（而非潜在证人）宣誓回答；问题须围�
 
 > (1) Show that the respondent ([银行／中介]) was mixed up in the wrongdoing, even if innocently — a mere independent witness is not enough. (2) Explain why other means of inquiry have failed, and confine the request to the information necessary to identify the wrongdoer or trace the funds. (3) Offer to pay the respondent's reasonable compliance costs. (4) Note the limits: the order gives information only — it does not freeze accounts or determine beneficial ownership.
 
-【起诉前披露】
+【诉前披露（s.41）与诉后第三方披露（s.42）】
 
-> For pre-action documents, apply by originating summons under s.41 (against the prospective party) or by summons under s.42 (against a third party), supported by affidavit; only documents directly relevant to the likely claim and likely to be evidence will be ordered. Statutory disclosure by a third party does not breach the Personal Data (Privacy) Ordinance.
+> For pre-action discovery against a prospective party under HCO s.41 and O.24 r.7A(1), apply by originating summons in Form 10 with an affidavit; documents must be directly relevant to an issue arising out of the potential claim (s.41(2)) and necessary under O.24 r.8. For non-party discovery in existing proceedings under HCO s.42(1) and O.24 r.7A(2), apply by summons served personally on the non-party and on every other party, establishing *Peruvian Guano* relevance, possession/custody/power and necessity under O.24 r.8. Statutory disclosure by a third party does not breach the Personal Data (Privacy) Ordinance.
 
 **题面信号**：银行知道收款户身份，未能识别被告，或诉前需文件。
 
@@ -1166,7 +1168,7 @@ Interrogatories 要求对方（而非潜在证人）宣誓回答；问题须围�
 - F5-4　The order obtains information. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
 - F5-5　It neither freezes the account nor establishes beneficial ownership. <small style="opacity: 0.55">〔CL8 L65–L70 "39. The RHC provides ways to enable parties to seek discovery of documents so that"〕〔O24 L79–L97 "Application under section 41 or 42(1) of the Ordinance (O. 24, r. 7A)"〕</small>
 - F5-6　Typical Norwich Pharmacal situations include disclosure by customs officers of importers, by an internet service provider of users distributing copyright material, or by banks or professionals of the whereabouts of money for tracing (Bankers Trust v Shapira). <small style="opacity: 0.55">〔CL8 L70 "whereabouts of money"〕</small>
-- F5-7　A section 41 application is made by originating summons and a section 42 application by summons, each with a supporting affidavit; for section 41 the affidavit must state why the respondent is likely to become a party, and otherwise the basis is the same as specific discovery (O.24 r.7A). <small style="opacity: 0.55">〔CL8 L65 "originating summons (s.41) or summons"〕</small>
+- F5-7　Under s.41 of the High Court Ordinance and O.24 r.7A(1), a pre-action application against a prospective party is made by originating summons in Form 10 with an affidavit stating why the respondent is likely to become a party and establishing direct relevance (s.41(2)) and necessity (O.24 r.8). By contrast, a non-party discovery application in existing proceedings under s.42(1) and O.24 r.7A(2) is made by summons served personally on the non-party and on every other party to the proceedings, establishing relevance under the wider Peruvian Guano test, possession/custody/power, and necessity for disposing fairly or saving costs (O.24 r.8). <small style="opacity: 0.55">〔CL8 L65 "originating summons (s.41) or summons"〕</small>
 - F5-8　Disclosure by a third party under the statutory mechanism does not contravene the Personal Data (Privacy) Ordinance (Tse Lai Yin Lily v IO of Albert House). <small style="opacity: 0.55">〔CL8 L65 "does not contravene the Personal Data"〕</small>
 - F5-9　Pre-action discovery is limited to documents directly relevant to an issue arising or likely to arise out of the potential claim and likely to be relied on in evidence or to support or adversely affect a party's case; it is narrower than the Peruvian Guano test (HCO s.41(2)). <small style="opacity: 0.55">〔CL8 L65 "much more restricted than the Peruvian Guano"〕</small>
 - F5-10　An applicant for a Norwich Pharmacal order usually has to pay the respondent's costs of complying with the order. <small style="opacity: 0.55">〔CL8 L70 "pay costs of the respondent"〕</small>
@@ -1242,7 +1244,8 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 - 质问的规则
  - 可就双方之间的任何争议发出（抄 F6-9）；须与诉状中的争议有关，符合与披露相同的相关性标准（抄 F6-5）
  - 不能用来问对方怎样证明其案、盘问对方，或范围不清的问题（抄 F6-6）
-- 代表收到质问的一方 → 在 14 日内对压迫性或无关的问题提出反对（抄 F6-3）；须以誓章在质问所定的时间内回答（抄 F6-10）；整段答案见下方范文「答辩方」
+- 代表收到质问的一方 → 在 14 日内**向法院申请**变更或撤回（O.26 r.3(2)），仅发信反对无效（抄 F6-3）；若回答将侵犯 privilege，在答复中就特定问题提出特权异议（O.26 r.5(1)）（抄 F6-12）；须以誓章在质问所定的时间内回答（抄 F6-10）；整段答案见下方范文「答辩方」
+- 以质问取得证人身份及地址后，若证人不愿合作 → 发出 `subpoena ad testificandum`（Form 28，O.38 r.14）强制出庭，不能仅建议索取 witness statement（抄 F6-13）
 - 对方不回答 → 未经法院命令的质问，可申请剔除或入判等制裁（抄 F6-7）；已有命令的，可控以藐视法庭（抄 F6-8）
  - 命令可只送达对方律师；律师收到命令须通知客户，否则本人也可被交付羁押（抄 F6-11）
 - 对方另外违反披露指示 → 依 O.24 r.16 申请遵从，定明期限和适当制裁（抄 F6-4）
@@ -1256,7 +1259,7 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 **给分句**
 - F6-1　Serve a focused interrogatory asking whether [material fact] occurred. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-2　An admission would remove the need for [witness or proof]. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
-- F6-3　The recipient should challenge oppressive or irrelevant questions within the applicable 14-day period. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
+- F6-3　The recipient should apply to the court within 14 days after service under O.26 r.3(2) for the interrogatories to be varied or withdrawn; a letter objecting to the questions does not itself obtain that relief. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-4　For a separate breach of a discovery direction seek compliance under O.24 r.16, with a precise deadline and proportionate sanction if necessary. <small style="opacity: 0.55">〔O26 L15–L49 "Discovery by interrogatories (O. 26, r. 1)"〕〔O24 L160–L182 "Use of documents (O. 24, r. 14A)"〕</small>
 - F6-5　Interrogatories are allowed where they seek information relating to an issue between the parties as revealed in the pleadings, satisfy the same relevance test as discovery, and are necessary for disposing of the matter fairly or for saving costs (O.26 r.1(1)). <small style="opacity: 0.55">〔CL8 L75 "necessary for disposing of the matter fairly"〕</small>
 - F6-6　Interrogatories cannot be used to obtain information on how the party is to prove its case, to cross-examine the other party on a particular point, or where the extent of the questions is oppressive. <small style="opacity: 0.55">〔CL8 L75 "how the party is to prove its case"〕</small>
@@ -1265,6 +1268,8 @@ F&BP 针对 pleadings——补全对方的"故事"，答案成为 pleading 一�
 - F6-9　A party may serve on any other party interrogatories relating to any matter in question between them (O.26 r.1(1)); interrogatories may be served twice without leave, objection is taken within 14 days, and at least 28 days is allowed for the answer on affidavit. <small style="opacity: 0.55">〔R26 L16 "serve on any other party interrogatories relating to any mat"〕</small><small style="opacity: 0.55">〔CL8 L80 "The time allowed must be at least 28 days from the date of service."〕</small>
 - F6-10　Unless the Court orders variation or withdrawal, the receiving party must answer each interrogatory by affidavit within the time stated in the interrogatories, which must allow at least 28 days from service (O.26 rr.2(2), 3(2)). <small style="opacity: 0.55">〔CL8 L80 "at least 28 days from the date of service"〕</small>
 - F6-11　Service of an order to answer interrogatories on the party’s solicitor is sufficient to found an application for committal, although the party may show that he had no notice or knowledge of the order; a solicitor who without reasonable excuse fails to notify the client of the order is himself liable to committal (O.26 r.6(3)–(4); the same applies to discovery orders under O.24 r.16(3)–(4)). <small style="opacity: 0.55">〔R26 L73 "Service on a party’s solicitor of an order to answer interrogatories"〕〔R26 L75 "fails without reasonable excuse to give notice thereof to his client"〕〔R24 L183 "Service on a party’s solicitor of an order for discovery"〕</small>
+- F6-12　In respect of interrogatory [number], I would expressly claim privilege in the answer under O.26 r.5(1), identifying the basis of the privilege without disclosing the protected information.
+- F6-13　Having obtained the witness’s identity by interrogatories (and address by interrogatories or specific discovery), where the witness is unwilling to cooperate voluntarily, merely requesting a witness statement is insufficient. I would issue and serve a subpoena ad testificandum in Form 28 under O.38 r.14 to compel attendance at trial (or first seek voluntary cooperation if willingness is not yet known).
 
 **常见错误**
 - 不得借 interrogatories 打探证据、特权或盘问。
@@ -1278,7 +1283,7 @@ Ask by interrogatory whether [待确认的单一事实]. An admission would disp
 
 **【答辩方】**
 
-Apply by [反对期限] to challenge the oppressive questions. They demand the evidence by which the case will be proved rather than a necessary admission of fact.
+Apply to the court within 14 days after service by [反对期限] under O.26 r.3(2) to vary or withdraw the oppressive questions (a letter objecting does not suffice). They demand the evidence by which the case will be proved rather than a necessary admission of fact. Where an answer would infringe privilege, expressly claim privilege in the answer under O.26 r.5(1) without disclosing protected information.
 
 **【其实索文件】**
 

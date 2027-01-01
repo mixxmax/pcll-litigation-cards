@@ -479,88 +479,55 @@ stateDiagram-v2
 <!-- BEGIN:answer-block D1 -->
 **答题块 D1｜未认收与不拟抗辩**（本卡 0C.1 原告依 O.13 申请默认判决；考试时在 EX01-K 同号子题下抄写）
 
-**判断次序**
-- 先计算最早可以入判的日期：送达日见 B4，送达方式是否有效见 B2、B3、B5，认收期限见 B7，日期计算方法见 B8。送达无效时不能入判；已经入判的，转入 D3 处理。
-- 被告在认收期限内做了什么？
- - 没有认收 → 期限届满后，如果申索属于 O.13 的适用范围，原告可以依 as of right 入判（抄 D1-13）
- - 先查登记处，确认没有拟抗辩通知，并证明令状已经妥为送达（抄 D1-1）；写明期限届满的具体日期（抄 D1-2）；订明期限的含义见 D1-14
- - 入判范围包括定额申索、未定额损害赔偿、交还货物、收回土地及这些请求的组合（抄 D1-9）；定额部分作最终判决，未定额部分作待评估的中间判决（抄 D1-3）；其他救济在送达诉状后依 r.6 处理（抄 D1-4）
- - 送达后一年未采取任何步骤 → 入判前必须先向被告发出一个月的通知（抄 D1-15）
- - 整段答案见下方范文「无人认收且查档仍无抗辩通知」
- - 认收并表明不打算抗辩 → 原告可以入判（看 D1-14 的订明期限）
- - 被告承认责任、只想避免抗辩讼费 → 应认收并表明不抗辩（抄 D1-11）；只有需要分期付款时才使用 O.13A 的 Form 16（抄 D1-10，详见 D4）
- - 整段答案见下方范文「及时明示不抗辩」
-- 证明送达时，可以使用被告的认收书、送达誓章，或被告律师在令状上的背书（抄 D1-8）
- - 以邮寄或投入信箱方式送达的，誓章应说明原告认为令状会在 7 日内为被告所知悉（抄 D1-6），并说明邮件没有被退回（抄 D1-7）；如果法院认为该意见不合理，可以拒绝入判（抄 D1-12）
-- 入判前应核对承认表格和利息计算（抄 D1-5）；选择适用的救济句式，见下方范文「选适用的救济句」
+| 考官问法或案情 | 依次选段（本题内） |
+| --- | --- |
+| 送达有疑问 | 1 |
+| 有效送达后问最早日期 | 未认收选 2.1，明示不抗辩选 2.2，迟交选 2.3 |
+| 问判决类型 | 3 |
+| 所需文书 | 4 |
+| 长期停顿 | 5 |
 
-**所需文件**（回答「申请缺席判决需要什么文件」时，应逐份列出文件并说明其作用；漏列一份即属程序缺陷）
+**从题面取值**　送达证据、认收期限、查档日、每项救济的计价方式。 先按 B2–B5 核送达，再按 B7、B8 算日期。已表示拟抗辩转 D2，已入判转 D3。
 
-1. **入判传票**：按申索类别写明判决形态；定额申索请求 final judgment，未定额损害赔偿请求 interlocutory judgment（damages to be assessed），并附承认表格核对结果和利息计算。
-2. **送达证明**（三选一）：被告的认收书、送达誓章，或被告律师在令状上的背书。以邮寄或投入信箱方式送达的，送达誓章必须载明「原告认为令状会在 7 日内为被告所知悉」的意见，并述明邮件没有退回；如果缺少该意见或邮件已经退回，法院可以拒绝入判。
-3. **O.13A 自认表格送达证明**：按 PD 24.1 第 8 段，誓章须证明相关 O.13A 表格已随令状及认收书一并送达。
-4. **登记处查档**：确认认收期限已经届满且没有拟抗辩通知，并写明期限届满日。
-5. **收回土地案件的附加文件**：原告应提交律师证明书或誓章，声明本诉讼不包含 O.88 抵押收楼救济；在对所有被告取得判决前，不得对单一被告执行。
-6. 如果送达后逾一年未采取任何步骤，原告在入判前必须先向被告发出一个月的通知。 <small style="opacity: 0.55">〔LG6V L335 "the affidavit must state that in P's opinion, the Writ would come to D's knowledge within 7 days"〕〔LG6V L339 "the affidavit of service should also depose to the fact that the relevant statutory forms under O.13A"〕〔LG6R L756 "producing a certificate by his solicitor"〕</small>
+**D1.1　送达未证实 · 家属代收**
 
-**程序步骤框架**
+I would not enter judgment merely because [period] has elapsed. Delivery to [relative] does not of itself establish service on [D]. I would obtain the server’s account, check authority and any substituted service order, and establish valid service before calculating the deadline. <small style="opacity: 0.55">〔LG6QA2 L68 "A: Under O.13 r.7, you cannot enter judg"〕</small>
 
-【无认收：O.13 入判步骤】
+**D1.2.1　未认收**
 
-> (1) Search the Registry and confirm that no notice of intention to defend has been filed and that the prescribed time for acknowledging service expired on [届满日]. (2) Prove service by [the acknowledgement of service／the affidavit of service／the endorsement of the defendant's solicitors on the writ]; where service was by post or letterbox, the affidavit states the plaintiff's belief that the writ would come to the defendant's knowledge within 7 days and that it was not returned, and deposes that the O.13A forms were served with the writ (PD 24.1 para 8). (3) File the request for judgment: final judgment for the liquidated sum of HK$[金额] with interest and costs; interlocutory judgment with damages to be assessed for the unliquidated part. (4) For possession of land, produce the solicitor's certificate that no O.88 relief is claimed. <small style="opacity: 0.55">〔LG6V L335 "the affidavit must state that in P's opinion"〕</small>
+Service was effective on [date]. The prescribed period under O.13 r.6A expired on [date]. Subject to proof of due service and a fresh Registry search confirming no notice of intention to defend, P may enter judgment as of right under rr.1–5 from [first available day]. For ordinary local service allow 14 days including the day of service. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕〔LG6S L220 "O.13, r.6A (Prescribed time)"〕〔LG6V L251 "If D fails to file any A/S within 14 day"〕</small>
 
-**题面信号**：被告收到令状后沉默，或交回不拟抗辩的 AOS。
+**D1.2.2　明示不抗辩**
 
-**规则要点**
-- 核查送达是否有效、认收期限是否已经届满，以及是否已有迟交的拟抗辩通知。
-- 被告依 O.13 r.6A 及时明示不抗辩时，以登记处收到该通知之日为订明期限。
-- 依 r.7 核查认收情况，并核查证明送达的誓章或律师在令状上的签收。 <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
+The Registry received D’s acknowledgment stating no intention to contest on [date]. That is the prescribed time under O.13 r.6A. D need not incur the expense of a Defence. For a liquidated debt, use O.13A Form 16 if D admits liability and seeks time or instalments. A decision simply not to defend does not require that procedure. <small style="opacity: 0.55">往届对照 · 〔LG6S L220 "O.13, r.6A (Prescribed time)"〕〔📄OLD-M24-01 p.1·往届仅参考〕〔LG6S L52 "Not available if D already indicates no intention to defend in A/S"〕〔R12 L56 "has indicated in the acknowledgment an intention to contest "〕</small>
 
-**给分句**
-*答题主线*
-- D1-1　P may enter judgment under O.13 only after checking the registry for a notice of intention to defend and proving due service under r.7. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-- D1-2　The prescribed time expired on [date] under r.6A. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-- D1-3　Enter final judgment for [liquidated demand] and interlocutory judgment for damages to be assessed for [unquantified loss]. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-- D1-4　Deal with any other relief under r.6 after serving the pleading as required. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-- D1-5　Check the accompanying admission forms and the computation of interest before entry. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
-*规则与依据*
-- D1-6　Where the writ was served by post or insertion through the letter box, the affidavit must state the plaintiff’s opinion that it would have come to the defendant’s knowledge within seven days (O.13 r.7). <small style="opacity: 0.55">〔LG6V L335 "If the service of the Writ is by post or"〕</small>
-- D1-7　Where service was by post, the affidavit or affirmation of service must also state that the letter has not been returned undelivered (O.10 r.1(3)(b)). <small style="opacity: 0.55">〔LG6QA2 L48 "Affirmation of service — filed by the pl"〕</small>
-- D1-8　Under O.13 r.7, service may be shown by the defendant’s acknowledgment of service, an affidavit proving due service, or a writ endorsed by the defendant’s solicitor confirming service. <small style="opacity: 0.55">〔LG6QA2 L68 "A: Under O.13 r.7, you cannot enter judg"〕</small>
-*条件与测试*
-- D1-9　Default judgment in default of acknowledgment is available only for liquidated claims, unliquidated damages, detention of goods, recovery of land, or a mixture of those claims (O.13 rr.1–5). <small style="opacity: 0.55">〔LG6V L253 "P can only obtain default judgment for 4"〕</small>
-- D1-10　Use O.13A (Form 16) only where the defendant needs time to pay or wishes to propose instalments; a past marking scheme treated an O.13A admission as the wrong answer where the defendant simply did not intend to contest. <small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.1·往届仅参考〕</small>
-*例外*
-- D1-11　A defendant who accepts the claim and does not wish to incur the costs of a defence should acknowledge service and indicate in the acknowledgment that it does not intend to contest the proceedings; O.13A is not available once the defendant has indicated in the acknowledgment that it does not intend to defend. <small style="opacity: 0.55">〔LG6S L52 "Not available if D already indicates no intention to defend in A/S"〕</small><small style="opacity: 0.55">〔R12 L56 "has indicated in the acknowledgment an intention to contest "〕</small><small style="opacity: 0.55">往届对照 · 〔📄OLD-M24-01 p.1·往届仅参考〕</small>
-*后果*
-- D1-12　If the court considers the plaintiff’s opinion about notice within seven days unreasonable, it may hold service improper and refuse default judgment (Law Kwok Hung v Tse Ping Man). <small style="opacity: 0.55">〔LG6V L337 "P’s opinion must be reasonable. If the C"〕</small>
-*期限与程序*
-- D1-13　If the defendant fails to acknowledge service within 14 days after service, the plaintiff may enter default judgment as of right where the claim falls within O.13. <small style="opacity: 0.55">〔LG6V L251 "If D fails to file any A/S within 14 day"〕</small>
-- D1-14　The prescribed time under O.13 is the time limited for acknowledgment of service or, if the defendant returns an acknowledgment stating no intention to contest, the date it is received at the Registry (O.13 r.6A). <small style="opacity: 0.55">〔LG6S L220 "O.13, r.6A (Prescribed time)"〕</small>
-- D1-15　If a year has elapsed since service of the writ and the plaintiff has taken no step, a month’s notice of intention to proceed must be given before signing default judgment (O.3 r.6). <small style="opacity: 0.55">〔LG6S L306 "- Judgment in default may be signed at a"〕</small>
+**D1.2.3　入判前迟交认收**
 
-**常见错误**
-- 对于定额债务，应请求 final judgment；对于未定额损害赔偿，应先请求 interlocutory judgment，再依 O.37 处理评定。
-- 混合请求应逐项对照 r.5；其他救济应转入 r.6 处理，登记处不能直接作出禁制令。 <small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔LG6V L253 "P can only obtain default judgment for 4"〕〔LG6S L304 "was only sealed by the court … after the two defendants had actually acknowledged service"〕</small>
 
-**范文**
+**D1.3.1　定额、待评估或混合**
 
-**【无人认收且查档仍无抗辩通知】**
+The agreed amount less payments received is ascertainable. Enter final judgment for HK$[debt] under O.13 r.1 with applicable interest and costs. [Loss of profits or replacement loss] requires proof even if quantified in the pleading. Enter interlocutory judgment under r.2 with damages assessed under O.37. If both are claimed, separate them under r.5. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕〔LG6V L253 "P can only obtain default judgment for 4"〕</small>
 
-Once due service is proved under O.13 r.7, P can enter judgment after the prescribed time expired on [AOS 届满日]. The registry check confirms [拟抗辩通知是否缺失].
+**D1.3.2　其他救济**
 
-**【及时明示不抗辩】**
+O.13 rr.3–5 also cover detention of goods, recovery of land and qualifying combinations. Where the writ includes other relief such as an injunction or an account, serve the required pleading and proceed under r.6. The Registry cannot simply enter that relief. <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕〔LG6V L253 "P can only obtain default judgment for 4"〕〔LG6S L304 "was only sealed by the court … after the two defendants had actually acknowledged service"〕</small>
 
-The registry received D’s acknowledgment declining to contest on [收到明确不抗辩通知日]. That is the prescribed date under O.13 r.6A. P does not have to await [AOS 届满日].
+**D1.4.1　入判文件与查档**
 
-**【选适用的救济句】**
+Lodge the request for the appropriate judgment with the Registry search and calculation of interest and costs. Prove service under O.13 r.7 by the acknowledgment, an affidavit of service or D’s solicitor’s endorsement on the writ. Where applicable, confirm on affidavit that the prescribed O.13A forms accompanied the writ and acknowledgment form (PD 24.1 para.8). <small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕〔LG6QA2 L68 "A: Under O.13 r.7, you cannot enter judg"〕〔LG6V L335 "the affidavit must state that in P's opinion"〕</small>
 
-Enter final judgment for the liquidated HK$[定额本金]. For [未定额损失项目], seek interlocutory judgment with damages to be assessed under O.37.
+**D1.4.2　邮寄或信箱 · 追加**
 
-<small style="opacity: 0.55">〔R6 L772–L784 "6A. Prescribed time (O. 13, r. 6A)"〕〔R6 L706–L771 "You must tick either item A or complete item B and file the form in"〕</small>
+State on affidavit why P believes the writ would have come to D’s knowledge within seven days. For post confirm that it was not returned undelivered (O.10 r.1(3)(b)). An unreasonable belief may lead to refusal of judgment (Law Kwok Hung v Tse Ping Man). <small style="opacity: 0.55">〔LG6V L335 "If the service of the Writ is by post or"〕〔LG6QA2 L48 "Affirmation of service — filed by the pl"〕〔LG6V L337 "P’s opinion must be reasonable. If the C"〕</small>
 
+**D1.4.3　收回土地 · 追加**
 
-> **事实改变时**　If D filed a late acknowledgment indicating an intention to defend before entry, check the live Defence position instead of treating the original silence as continuing. <small style="opacity: 0.55">〔CO06 L403–L441 "禁制令、交出账目等 rr.1–4 之外的申索不得直接签判，须按 r."〕</small>
+Produce a solicitor’s certificate or affidavit confirming that no O.88 mortgage relief is claimed. Check judgment against all defendants before enforcing possession against any one of them. <small style="opacity: 0.55">〔LG6V L335 "the affidavit must state that in P's opinion"〕</small>
+
+**D1.5　送达后停顿一年**
+
+If a year has elapsed since service of the writ and the plaintiff has taken no step, a month’s notice of intention to proceed must be given before signing default judgment (O.3 r.6). <small style="opacity: 0.55">〔LG6V L335 "the affidavit must state that in P's opinion, the Writ would come to D's knowledge within 7 days"〕〔LG6V L339 "the affidavit of service should also depose to the fact that the relevant statutory forms under O.13A"〕〔LG6R L756 "producing a certificate by his solicitor"〕〔LG6S L306 "- Judgment in default may be signed at a"〕</small>
 
 **往届考法**
 - 2022-08 Q1：考生需要把入判种类与相应救济联系起来，并在撤销问题中另行判断该判决是否属于 regular。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
@@ -612,61 +579,33 @@ sequenceDiagram
 <!-- BEGIN:answer-block D2 -->
 **答题块 D2｜未交 Defence**（本卡 0C.2 原告依 O.19 申请默认判决；考试时在 EX01-K 同号子题下抄写）
 
-**判断次序**
-- 先计算抗辩期限：认收期限见 B7，抗辩书期限见 C1，两个完整日的计算方法见 B8。
-- 被告已认收并表明拟抗辩，但逾期没有交抗辩书吗？
- - 是 → 依 O.19 入判（抄 D2-R1）；入判前再确认抗辩书仍未送达（抄 D2-3）
-- 入判前要不要先发两个完整日的书面通知？
- - 一般需要 → 送达给被告的记录律师或被告本人，至少留出两个完整日，并提交送达誓章（抄 D2-1）；整段答案见下方范文「通常须预告」
- - 无须通知的情形：法院已定出或延长抗辩期限，或者被告没有律师、也没有香港送达地址（抄 D2-2、D2-8）；整段答案见下方范文「法院已定或已延抗辩期限」或「既无律师也无本地送达地址」
-- 申索属于哪一类？
- - 属于 O.19 rr.2–5 所列范围 → 原告可以取得与各项申索相应的判决（抄 D2-4）
- - 不属于该范围 → 原告必须以传票加誓章向法院申请判决（抄 D2-5）；还要证明令状已经妥为送达（抄 D2-6）；实务上可以用一份誓章说明从送达到聆讯的每一步（抄 D2-7）
+| 考官问法或案情 | 依次选段（本题内） |
+| --- | --- |
+| 已表示抗辩却没交 Defence | 1、2、3 |
+| 问预告例外 | 2.2 |
+| 漏预告已入判 | 4 |
 
-**题面信号**：有拟抗辩 AOS，后来逾期，或原告没有回应反申索。
+**从题面取值**　拟抗辩通知、原期限、法院延期令、通知收件人及日期。 分别记认收或反申索存档日、答辩届满日、通知送达日和拟入判日。
 
-**规则要点**
-- 先计算 O.18 的抗辩截止日及是否存在延期。
-- 依 O.19 r.8A(1)，应向被申请入判的一方发出书面预告；如该方有律师代理，则送达其记录律师，留出 2 clear days，并存档送达誓章。 <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
+**D2.1　确认失责**
 
-**给分句**
-- D2-1　Serve written notice of intention to enter judgment on [solicitor of record or D], allow at least two clear days and file an affidavit of service. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
-- D2-2　Check r.8A(2) for a court order prescribing or extending time or an unrepresented party with no local service address. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
-- D2-3　Recheck that the pleading remains outstanding before entry. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
-- D2-4　Where the writ contains two or more claims within O.19 rr.2–5 and no other claim, the plaintiff may enter the judgment appropriate to each claim (O.19 r.6). <small style="opacity: 0.55">〔LG6V L301 "Mixed claims falling with rr.2-5: O.19 r"〕</small>
-- D2-5　For a claim outside O.19 rr.2–5, the plaintiff must apply to the court for judgment by summons supported by affidavit (O.19 r.7). <small style="opacity: 0.55">〔LG6S L213 "O.19, r.7 (Other claims)"〕</small>
-- D2-6　For an O.19 application, the plaintiff must also prove due service of the writ so that the court is satisfied the proceedings were properly brought to the defendant’s attention. <small style="opacity: 0.55">〔LG6QA2 L16 "A: No — an affidavit of service is impor"〕</small>
-- D2-7　In practice, the plaintiff may file an affidavit covering every step taken from service of the writ to the hearing so that the court has the full picture before entering default judgment. <small style="opacity: 0.55">〔LG6QA2 L64 "In practice, we usually file an affidavi"〕</small>
-- D2-8　The two-clear-day notice is not required where the defendant failed to give notice of intention to defend or is unrepresented and has no Hong Kong address for service (O.19 r.8A(2)). <small style="opacity: 0.55">〔LG6V L321 "Note: This requirement is not necessary"〕</small>
+[D] indicated an intention to defend on [date] but failed to serve the Defence by [O.18 deadline as extended]. O.19 applies. If the default concerns a counterclaim, identify the party required to defend it and calculate that deadline separately. Absence of any notice of intention to defend ordinarily leads to O.13. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕〔CO06 L547 "participant P as 原告 (Plaintiff)"〕</small>
 
-**后果句**
-- D2-R1　Use O.19 because D indicated an intention to defend but failed to serve a Defence by [date]. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
+**D2.2.1　普通预告**
 
-**期限句**
-- D2-T1　after such acknowledgment of service or counterclaim has been filed, and not less than 2 clear days before entering judgment, the party intending to enter judgment has served notice in writing of his intention to do so on the party against whom judgment is sought or, if that party is legally represented, on his solicitor; <small style="opacity: 0.55">〔R19 L68 "after such acknowledgment of service or counterclaim has bee"〕</small>　Master 期限表「O.13／19 default」行（期限表；算日按 Master「算日方法」八步）
+After filing of the acknowledgment or counterclaim, serve written notice of intention to enter judgment on [solicitor on record or unrepresented party] on [date]. A pre-action threat does not suffice. Allow at least two clear days under O.19 r.8A(1), prove service by affidavit and recheck for a Defence. Entry can first occur on [date]. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕〔R19 L68 "after such acknowledgment of service or counterclaim has bee"〕〔CO06 L547 "participant P as 原告 (Plaintiff)"〕</small>
 
-**常见错误**
-- r.8A(2) 明文例外是法院已命令指定或延长有关抗辩期限，或被告没有诉讼记录律师且没有提供境内送达地址。
-- 未认收的情形通常应依 O.13 处理。 <small style="opacity: 0.55">〔CO06 L559–L584 "participant P as 原告 (Plaintiff)"〕</small>
+**D2.2.2　法定例外 · 两个理由择一**
 
-**范文**
+The notice requirement is displaced under O.19 r.8A(2) because [under r.8A(2)(a), the court prescribed or extended the relevant period / under r.8A(2)(b), the party has neither a solicitor on record nor an address for service within the jurisdiction]. A private extension alone does not establish the first exception. Confirm expiry and continuing default. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕〔LG6V L321 "Note: This requirement is not necessary"〕</small>
 
-**【通常须预告】**
+**D2.3　判决形式及证明**
 
-D indicated an intention to defend on [拟抗辩通知日] but failed to serve a Defence by [Defence 届满日]. Under O.19 r.8A serve written notice on [记录律师或本人姓名]. Service on [书面通知送达日] permits entry no earlier than [留足两个净日后可入判日]. File an affidavit of service and check again before entry.
+Where the writ contains two or more claims within O.19 rr.2–5 and no other claim, the plaintiff may enter the judgment appropriate to each claim (O.19 r.6). For a claim outside O.19 rr.2–5, the plaintiff must apply to the court for judgment by summons supported by affidavit (O.19 r.7). Prove due service of the writ. I would exhibit a chronology covering service, acknowledgment, the deadline, any court order, notice and continuing default up to the hearing. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕〔LG6V L301 "Mixed claims falling with rr.2-5: O.19 r"〕〔LG6S L213 "O.19, r.7 (Other claims)"〕〔LG6QA2 L16 "A: No — an affidavit of service is impor"〕〔LG6QA2 L64 "In practice, we usually file an affidavi"〕</small>
 
-**【法院已定或已延抗辩期限】**
+**D2.4　已入判 · 代表被告**
 
-The court itself prescribed or extended the defence deadline to [Defence 届满日]. The notice requirement is displaced by r.8A(2)(a), but P must still establish default.
-
-**【既无律师也无本地送达地址】**
-
-The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record nor a local address for service.
-
-<small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
-
-
-> **事实改变时**　Do not confuse a letter threatening proceedings before issue with the written notice required after notice of intention to defend. <small style="opacity: 0.55">〔CO06 L559–L584 "participant P as 原告 (Plaintiff)"〕</small>
+No exception applies. Only [number] clear days elapsed between service of the notice and entry. I would challenge regularity under O.19 r.9 and exhibit the notice, proof of service and sealed judgment. <small style="opacity: 0.55">〔R6 L896–L916 "8A. Notice of intention to enter judgment (O. 19, r. 8A)"〕〔O19 L60–L79 "Default of defence to counterclaim (O. 19, r. 8)"〕</small>
 
 **连带考点**：B8 期限计算（期限计算）；D1 未认收与不拟抗辩（被告不应讼，想尽快入判）；D3 撤销缺席判决（O.19 入判警告）；Master「算日方法」
 <!-- END:answer-block D2 -->
@@ -714,7 +653,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
  - 承认时间：原则上应在抗辩期限前承认；即使逾期，只要原告尚未取得缺席判决，被告仍可承认（抄 D4-8）
 - 原告收到承认后应如何回应？原告应在 14 日内回应，否则诉讼中止（抄 D4-R1）
  - 先写结论，说明被告已经承认的范围（抄 D4-1）；再按情形选择表格：全部债务用 Form 16A、部分承认用 Form 16B、只承认责任用 Form 16D、接受报价用 Form 16E（抄 D4-2）
- - 全部或部分承认定额申索 → 如果原告接受部分承认作为全数清偿，诉讼终结；如果不接受，诉讼作为有抗辩的案件继续（抄 D4-10）。不同意金额时，原告应明确说明并保留余额（抄 D4-4）；整段答案见下方范文「定额全认或部分」
+ - 全部或部分承认定额申索 → 若原告接受部分承认作为全部清偿，应在 14 日内提交并送达 Form 16B 并请求法院入判（区分接受、请求入判、入判与清偿，不能写成接受后诉讼即自动终结）；若拒绝该部分并继续追讨全额，亦须提交并送达 Form 16B 表明拒绝并保留余额（抄 D4-10）；若接受金额但反对被告的付款／分期方案，须提交 Form 16B 表明接受金额但反对付款方案，由法院依 r.9 裁定（抄 D4-3、D4-4）；整段答案见下方范文「定额全认或部分」
  - 只承认未定额申索的责任 → 原告可以请求责任判决，损害赔偿另行评定（抄 D4-11）；整段答案见下方范文「仅认未定额责任」
  - 承认责任并报价或要求分期 → 如果原告接受报价，法院按承认或报价的金额入判（抄 D4-12）；如果争议只涉及付款条件，由法院根据财务证据裁定（抄 D4-3）；整段答案见下方范文「认责兼报价或分期」
 - 判决后
@@ -733,7 +672,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 - D4-1　D has admitted [sum or liability] under O.13A. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-2　Use [16A for the whole debt, 16B for part, 16D for liability alone or 16E for an offered sum]. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 - D4-3　If the dispute concerns payment terms, seek determination on the financial evidence under r.9. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
-- D4-4　If P disputes the amount offered in full satisfaction, say so expressly and preserve the disputed balance. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
+- D4-4　Under O.13A r.5, where D admits part of a liquidated claim in full satisfaction, P has three options within 14 days using Form 16B: (1) file and serve Form 16B accepting the sum in full satisfaction and request judgment to be entered (acceptance and entry of judgment are distinct from satisfaction of the judgment); (2) file and serve Form 16B rejecting the sum and preserving the disputed balance so the action proceeds as a defended claim; or (3) file and serve Form 16B accepting the sum but objecting to D’s payment proposal so the court determines the terms under r.9. <small style="opacity: 0.55">〔LG6V L205–L307 "D admitting the whole of an unliquidated claim"〕</small>
 *规则与依据*
 - D4-5　In an unliquidated claim Form 16C is used either to admit liability only (O.13A r.6) or to admit liability and offer a stated sum in satisfaction (O.13A r.7); in the second case the plaintiff may accept the sum, or reject it and request judgment on liability with damages to be assessed, by Form 16E. <small style="opacity: 0.55">〔LG6R L164 "the defendant admits liability but does not offer to pay a liquidated amount of money in satisfaction of the claim"〕〔LG6R L172 "The plaintiff may obtain judgment by filing in the Registry a request in Form No. 16D in Appendix A"〕〔LG6V L213 "If there is no such acceptance within 14 days, action stayed until he does: O.13A r.6(4)"〕〔LG6V L219 "admission puts forward a figure (which may be equal or less than P's claim): O.13A r.7(1)(c)"〕〔LG6V L223 "I admit liability for the claim and offer to pay XXX in satisfaction of the claim"〕〔LG6V L225 "Using RHC Appendix, Form 16E, P can"〕〔LG6V L233 "If no notice filed within 14 days, action stayed: O.13A r.7(4)"〕</small>
 - D4-6　A defendant who admits a money claim files an admission in Form 16 (liquidated claim) or Form 16C (unliquidated claim) in the Registry and serves a copy of the admission on the plaintiff (O.13A r.4(2)). <small style="opacity: 0.55">〔LG6V L169 "D makes an admission by filing the appropriate standard form"〕</small><small style="opacity: 0.55">〔LG6R L82 "filing in the Registry an admission in Form No. 16 in Appendix A"〕</small><small style="opacity: 0.55">〔LG6R L84 "serving a copy of the admission on the plaintiff"〕</small>
@@ -770,7 +709,7 @@ The two conditions in r.8A(2)(b) are met. D has neither a solicitor of record no
 
 **【定额全认或部分】**
 
-For the [索款是否已算定] demand D admitted HK$[承认额] on Form 16. Having received it on [原告收表日期], P should respond by [收后14日]. Use Form 16A for full admission or Form 16B for part. Otherwise proceedings are stayed pending response.
+For the [索款是否已算定] demand D admitted HK$[承认额] on Form 16. Having received it on [原告收表日期], P should file and serve a response within 14 days by [收后14日]: use Form 16A for full admission, or Form 16B for a part admission (stating whether P accepts the sum in full satisfaction and requests judgment, rejects the sum to preserve the balance, or accepts the sum while objecting to D’s payment proposal under O.13A r.5). Acceptance and entry of judgment are distinct from satisfaction of the judgment. Otherwise proceedings are stayed pending response.
 
 **【仅认未定额责任】**
 
@@ -964,81 +903,72 @@ graph TD
 <!-- BEGIN:answer-block D3 -->
 **答题块 D3｜撤销缺席判决**（本卡 0E.2 被告申请撤销默认判决；考试时在 EX01-K 同号子题下抄写）
 
-**判断次序**
-- 该默认判决的程序是否存在问题？以下任何一项成立，即属于程序有问题的不规则判决：
- - 入判时，被告认收或提交抗辩书的期限尚未届满（认收期限看 B7，抗辩期限看 C1）
- - 令状没有有效送达（判断标准抄 D3-10、D3-11）；各种送达方式是否有效看 B2、B3、B5，送达不当的后果看 B9
- - 原告入判前，没有按 O.19 的要求提前两个完整日书面通知被告（规则看 D2）
- - 入判申请虽在认收期限后提出，但盖印前被告已经认收（抄 D3-8）
-- 程序有问题（不规则判决）
- - 先下结论：抄 D3-1，把方括号换成上述缺失的程序要件
- - 再写该项对应的规则（引用上一层括号内注明的规则或答题句）
- - 后果：法院应依 ex debito justitiae 撤销，不审查被告是否存在抗辩理由（抄 D3-6）
- - 但法院保留剩余裁量权，在情节需要时可以拒绝撤销或附加条件（抄 D3-7）
- - 整段答案见下方范文「判决早于截止日」或「O.19 漏必要预告」
-- 程序没有问题（规则判决）
- - 先下结论：被告的抗辩具有真实胜诉前景，抄 D3-2，把方括号换成支持抗辩的文件和争点
- - 规则：法院行使裁量，主要审查是否存在真实抗辩，也会考虑迟延原因（抄 D3-13、D3-12）
- - 被告应提交抗辩书草稿并解释迟延（抄 D3-3），并愿意承担讼费（抄 D3-4）
- - 整段答案见下方范文「规则入判」
-- 两种情形下均应处理
- - 立即申请暂缓执行判决（抄 D3-R1）
- - 讼费承担：不规则判决通常由原告支付，规则判决通常由被告支付（抄 D3-14）
- - 附加条件：原告可以要求法院附加条件（抄 D3-5），法院也可以施加条件（抄 D3-9）
+| 考官问法或案情 | 依次选段（本题内） |
+| --- | --- |
+| 问类型 | 1 |
+| 程序瑕疵 | 按过早入判、送达或迟交认收选 2.1–2.3，再写 3 |
+| 正常入判 | 4.1，按证据选 4.2 或 4.3，再写 5 |
+| 申请步骤 | 6 |
+| 代理原告 | 7 |
+| 假设已成功 | 只写 8 |
 
-**题面信号**：法院已入判，被告称从未收件、时间未到或有真实抗辩。
+**从题面取值**　判决依据、送达证据、首次知悉日、申请日、同期文件、对方具体损害。 先读判决注明的失责种类。撤销理由和暂缓执行分开请求。
 
-**规则要点**
-- 先核查 r.7 要求的证明、期限是否届满、是否缺少必要预告，以及入判是否在规则范围内。
-- 如果判决属于程序上的 irregular，应请求 set aside as of right。
-- 如果判决属于 regular，应依 O.13 r.9 或 O.19 r.9 申请撤销，并证明抗辩具有 real prospect of success。 <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+**D3.1　判决类型与救济**
 
-**给分句**
-*答题主线*
-- D3-1　Entry was irregular because [mandatory prerequisite] was missing. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-2　Alternatively, [record] gives D a real prospect of defending [issue]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-3　Exhibit the draft Defence and explain both the original default and every material period since discovery. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-4　Offer prompt service and the costs thrown away. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-- D3-5　P may seek conditions to address demonstrated prejudice. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
-*规则与依据*
-- D3-6　An irregular judgment may be set aside ex debito justitiae (as of right) without considering the merits of the defence (Po Kwong Marble Factory v Wah Yee Decoration). <small style="opacity: 0.55">〔LG6S L310 "D can set aside irregular judgment ex debito justitiae (as of right) without considering merits of defence"〕</small>
-- D3-7　The court nevertheless retains a residual discretion to decline to set aside an irregular judgment, or to impose terms, where the circumstances call for it (Po Kwong Marble; Russell Peter Brown v Lehman; Seres Properties v Lee Hock Pun [2025] HKCFI 5750). <small style="opacity: 0.55">〔CFR L40 "retains a residual discretion to decline to set aside an irregular default judgment"〕</small> <small style="opacity: 0.55">往届对照 · 〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕</small>
-- D3-8　A default judgment applied for after expiry of the acknowledgment period but sealed after the defendant had actually acknowledged service may be set aside (Kwan Tat Chung v Ho Cheuk Kwan). <small style="opacity: 0.55">〔LG6S L304 "- Kwan Tat Chung v. Ho Cheuk Kwan (HCPI"〕</small>
-- D3-9　The court may set aside a default judgment on such terms as it thinks just (O.13 r.9; O.19 r.9). <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕</small>
-*条件与测试*
-- D3-10　The test for regularity of service is whether the writ was brought to the defendant’s notice, not merely whether it was delivered to the usual or last known address (Chu Kam Lun v Yap Lisa Susanto). <small style="opacity: 0.55">〔LG6V L382 "The test for regularity of service is th"〕</small>
-- D3-11　The court will usually accept a defendant’s convincing evidence that it did not know of the writ unless that assertion is not credible (BOC(HK) Ltd v Cheung King Fung). <small style="opacity: 0.55">〔LG6V L384 "D can assert that he did not know the ex"〕</small>
-- D3-12　In deciding whether to set aside a regular judgment, the court considers the nature of and reasons for default, the defendant’s conduct and delay, and any prejudice to third parties (Wong Pak v Ng Po Chui). <small style="opacity: 0.55">〔LG6V L412 "The Court is to consider the nature of a"〕</small>
-- D3-13　The most important consideration is whether the defendant shows a potential defence with a real prospect of success or some degree of conviction, not merely an arguable defence (Young Bing Ching v Chow Yung Fong). <small style="opacity: 0.55">〔LG6V L416 "Potential defence = The Court has to for"〕</small>
-*后果*
-- D3-14　Where an irregular default judgment is set aside, the plaintiff ordinarily pays the defendant’s costs; where a regular default judgment is set aside, the defendant ordinarily pays the plaintiff’s costs of obtaining and setting it aside. <small style="opacity: 0.55">〔LG6V L394 "Costs of setting aside the default judgm"〕</small> <small style="opacity: 0.55">〔LG6V L418 "Costs = D to pay P’s costs for obtaining"〕</small>
+This is [final judgment for HK$… / interlocutory judgment with damages to be assessed]. Apply to set it aside under O.13 r.9 for default of notice of intention to defend or O.19 r.9 for default of Defence. The court may impose just terms. Seek an immediate stay of execution pending determination. <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
-**后果句**
-- D3-R1　Apply immediately by summons for a stay and to set aside under [O.13 r.9 or O.19 r.9]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+**D3.2.1　入判过早或漏通知**
 
-**常见错误**
-- 被告应立即申请 stay。
-- 被告应提交原始信件、拟抗辩及宣誓时间表，并解释从违约发生到知悉判决、再从知悉判决到提出申请的两个期间。
-- 原告可能以被告存在拖延、证据可能已经流失，以及被告仅作空泛否认为由反对撤销。<small style="opacity: 0.55">〔CO06 L866–L910 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+I would check proof of service under O.13 r.7 for default of acknowledgment. Entry on [date] was premature because [D] had until [date] to respond. Alternatively, where O.19 r.8A applied, P failed to give the requisite written notice and neither exception in r.8A(2) applied. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
-**范文**
+**D3.2.2　送达有争议**
 
-**【判决早于截止日】**
+For personal address service, examine whether the writ came to D’s notice (Chu Kam Lun v Yap Lisa Susanto). The court will usually accept a defendant’s convincing evidence that it did not know of the writ unless that assertion is not credible (BOC(HK) Ltd v Cheung King Fung). For a company, establish whether service was effective at the registered office before relying on lack of actual notice. <small style="opacity: 0.55">〔LG6V L382 "The test for regularity of service is th"〕〔LG6V L384 "D can assert that he did not know the ex"〕</small>
 
-The judgment of [入判日] was premature. D had until [真正截止日]. Seek a stay and setting aside as of right by summons with the service evidence.
+**D3.2.3　申请后、盖印前已认收**
 
-**【O.19 漏必要预告】**
+A default judgment applied for after expiry of the acknowledgment period but sealed after the defendant had actually acknowledged service may be set aside (Kwan Tat Chung v Ho Cheuk Kwan). <small style="opacity: 0.55">〔LG6S L304 "- Kwan Tat Chung v. Ho Cheuk Kwan (HCPI"〕</small>
 
-No r.8A exception applies. P entered judgment without the required written notice and proof. D should seek to set it aside under O.19 r.9.
+**D3.3　不规则入判的效果**
 
-**【规则入判】**
+An irregular judgment may be set aside ex debito justitiae (as of right) without considering the merits of the defence (Po Kwong Marble Factory v Wah Yee Decoration). The court nevertheless retains a residual discretion to decline to set aside an irregular judgment, or to impose terms, where the circumstances call for it (Po Kwong Marble; Russell Peter Brown v Lehman; Seres Properties v Lee Hock Pun [2025] HKCFI 5750). I would address any suggestion that D caused the defect and put forward the merits in the alternative. <small style="opacity: 0.55">往届对照 · 〔LG6S L310 "D can set aside irregular judgment ex debito justitiae (as of right) without considering merits of defence"〕〔CFR L40 "retains a residual discretion to decline to set aside an irregular default judgment"〕〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
 
-Apply promptly under the applicable setting-aside rule. D learned of judgment on [何时得知判决] and applied on [申请日]. The entry “[文件中反驳欠款或责任的原话]” in [同期文件及日期] contradicts P’s case and gives D a real prospect of defending it. Exhibit the draft Defence, explain both periods of delay and offer costs thrown away.
+**D3.4.1　规则入判 · 解释两个期间**
 
-<small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+The court has discretion to avoid injustice (L&M Specialist Construction). [Event] explains the initial default. D learned of the judgment on [date], took [step] on [date] and applied on [date]. I would account for every intervening period and address D’s conduct, delay and prejudice to third parties (Wong Pak v Ng Po Chui). Failure to monitor correspondence weighs against D. <small style="opacity: 0.55">〔LG6V L410 "avoid injustice to D"〕〔LG6V L412 "the nature of and the reasons for default"〕〔LG6V L412 "The Court is to consider the nature of a"〕</small>
 
+**D3.4.2　胜算 · 有同期证据**
 
-> **事实改变时**　If service was regular, an affidavit saying only that D was busy will not demonstrate a defence. Identify the disputed transaction and exhibit the contemporary record. <small style="opacity: 0.55">〔CO06 L866–L910 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+The most important consideration is whether the defendant shows a potential defence with a real prospect of success or some degree of conviction, not merely an arguable defence (Young Bing Ching v Chow Yung Fong). The entry “[words]” in [record and date] supports [performance] and contradicts [alleged breach]. Where goods were rejected, show conformity with [term] as well as delivery and explain why rejection was unjustified. <small style="opacity: 0.55">〔LG6V L416 "Potential defence = The Court has to for"〕〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+
+**D3.4.3　仅否认或只争部分金额**
+
+A bare denial leaves [specific allegation] unanswered. I would obtain [contemporaneous record] and instructions from [person with direct knowledge]. If only HK$[amount] is disputed, I would seek relief limited to that part and explain why the balance is unaffected. Being busy does not establish a defence on the merits. <small style="opacity: 0.55">〔LG6V L360 "The Court can set aside any judgment as"〕〔LG6V L416 "Potential defence = The Court has to for"〕〔CO06 L837 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+
+**D3.5　预测结果 · 迟延可由条件补救**
+
+On balance, I would seek a conditional order. The prompt response after learning of the judgment and the supporting records favour reopening the dispute. The earlier failure to monitor correspondence weighs against D, but the expense of repeating [step] can be met by costs. If the missing evidence can no longer be recovered, P has a stronger objection. I would offer prompt service of the Defence and payment of the costs thrown away. <small style="opacity: 0.55">〔LG6V L412 "The Court is to consider the nature of a"〕〔LG6V L416 "Potential defence = The Court has to for"〕〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕</small>
+
+**D3.6　申请步骤与证物**
+
+I would immediately issue an inter partes summons in the action, supported by an affidavit or affirmation exhibiting the writ, service records, original correspondence, sealed judgment, chronology, proposed Defence and documents supporting it. Serve P and address both periods of delay. Seek a stay expressly if enforcement is threatened. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕〔CO06 L837 "0E. Setting Aside Default Judgment"〕〔D07 L27–L60 "最了解判决如何被取得及抗辩内容的人（范本与 2024-01 讲评都是"〕</small>
+
+**D3.7.1　原告遇到有力程序异议**
+
+I would not oppose the summons merely because [D] has disclosed no defence on the merits. Unless [P] can prove valid service or identify a reason for exercising the residual discretion, I would agree to setting aside, arrange effective service and seek a timetable for the Defence. <small style="opacity: 0.55">往届对照 · 〔LG6S L310 "D can set aside irregular judgment ex debito justitiae (as of right) without considering merits of defence"〕〔CFR L40 "retains a residual discretion to decline to set aside an irregular default judgment"〕〔LG6V L390 "as of right without considering the merits"〕〔SG6Q2 L22 "slightly out of date"〕〔SG6Q2 L22 "the court retained its residual discretion to decline to set aside"〕〔MKNOTE L38 "subject to residual discretion of the Court"·往届仅参考〕</small>
+
+**D3.7.2　原告反对规则入判被撤销**
+
+I would oppose on the basis of [unexplained delay], [gap in the defence] and [lost evidence or other prejudice]. If relief is granted, I would seek a short deadline, costs and a proportionate condition addressing [risk]. <small style="opacity: 0.55">〔LG6V L350–L424 "To protect D’s assets, solution for D = setting aside the default judgment + perhaps"〕〔R6 L914–L916 "9. Setting aside judgment (O. 19, r. 9)"〕〔LG6V L412 "The Court is to consider the nature of a"〕</small>
+
+**D3.8.1　成功后的命令**
+
+I would seek an order setting aside the judgment dated [date], with leave to defend and directions to serve the Defence by [date] and any Reply thereafter. Payment into court requires separate justification. <small style="opacity: 0.55">〔LG6V L402 "D to pay a certain sum of money"〕〔LG6V L394 "Costs of setting aside the default judgm"〕〔LG6V L418 "Costs = D to pay P’s costs for obtaining"〕</small>
+
+**D3.8.2　讼费 · 只选对应一句**
+
+Where an irregular default judgment is set aside, the plaintiff ordinarily pays the defendant’s costs; where a regular default judgment is set aside, the defendant ordinarily pays the plaintiff’s costs of obtaining and setting it aside. <small style="opacity: 0.55">〔LG6V L394 "Costs of setting aside the default judgm"〕〔LG6V L418 "Costs = D to pay P’s costs for obtaining"〕</small>
 
 **往届考法**
 - 2022-08 Q1：考生需要把默认判决的类型与相应救济联系起来，并在撤销问题中另行判断该判决是否属于 regular。 <small style="opacity: 0.55">〔PPC L23 "2022-08 Q1"·往届仅参考〕</small>
@@ -1096,7 +1026,7 @@ Apply promptly under the applicable setting-aside rule. D learned of judgment on
 1. **两个前提（r.1(1)）**：(i) 诉讼以 writ 开始，且 **SoC 已送达**被告；(ii) 被告已提交 **AOS 表明抗辩意向**。如果缺少第 (ii) 项，原告通常应考虑更简单的默认判决程序（见 0C.1）。 <small style="opacity: 0.55">〔CL9 L72 "a statement of claim has been served on a defendant and that defendant has given notice of intention to defend the action"；CL9 L125 "otherwise judgment in default will be sought as an even simpler means of obtaining relief"〕</small>
 2. **三种诉求形态（r.1(1) 尾部）**：被告对请求整体没有抗辩、对请求的某一部分没有抗辩，或除赔偿金额外没有抗辩。第三种情形会产生“责任先行判决、金额另行评定”的 interlocutory judgment，并可与 O.29 interim payment 配合使用（0G.7）。 <small style="opacity: 0.55">〔CL9 L72 "or has no defence to such a claim or part except as to the amount of any damages claimed"；OLD-SET3L9 L168 "For unliquidated claims 🡪 only interlocutory judgment (damages to be assessed)"·往届仅参考〕</small>
 3. **排除类别（r.1(2)）**：libel、slander、malicious prosecution、false imprisonment、seduction，以及 Admiralty action in rem。课堂对诽谤类排除的解释是：诽谤是唯一可能由陪审团审讯的民事案种，客观旁观者会如何评价相关内容属于事实问题，因此天然存在应审争点；例外条文应作狭义解释（Tan Eng Guan；Wavefront）。**r.1(3)**：O.86／O.88 案件不适用本程序，因为两者各有自己的简易程序；库内没有进一步展开材料，已登记为 open item O-J3。 <small style="opacity: 0.55">〔CL9 L76 "an action which includes a claim by the plaintiff for libel, slander, malicious prosecution, false imprisonment or seduction"；CL9 L79 "an Admiralty action in rem"〕〔CAP-C9 L2245 "is the only kind of civil action where potentially at trial there might be an impaneled jury"；CAP-C9 L2257 "There is naturally a triable issue. Correct."〕〔CL9 L89 "the reason for the exceptions are to be construed narrowly"〕〔CL9 L81 "This Order shall not apply to an action to which Order 86 or Order 88 applies"；OLD-SET3L9 L184 "application can be made even before D has acknowledged service of the writ"·往届仅参考〕</small>
-4. **Crown 不适用**：由 Crown 提起或针对 Crown 提起的任何程序，均不得申请 O.14 简易判决（O.77 r.7(1)；Jades' Realm）。 <small style="opacity: 0.55">〔CL9 L137 "No application for summary judgment shall be made against the Crown in any proceedings brought by or against the Crown"〕</small>
+4. **Crown 不适用**：在由 Crown 提起或针对 Crown 提起的任何程序中，均不得**针对 Crown** 申请 O.14 简易判决（Crown 作为原告时可申请，仅不得 against the Crown；O.77 r.7(1)；Jades' Realm）。 <small style="opacity: 0.55">〔CL9 L137 "No application for summary judgment shall be made against the Crown in any proceedings brought by or against the Crown"〕</small>
 5. **fraud 例外已删除（2021-12-01 起）**：经 RHC／RDC 2021 年修订规则，包含 fraud 指称的请求也可以在诉讼早期申请不经审讯的判决；大纲前段保留的旧例外文字不得当作现行门槛（更新说法见 0F.1）。新规下可能适用的情形包括：被告以 fraud 取得款项，而原告现主张该款项以 constructive trust 为其持有（Barco）。**反向门槛仍然存在**：如果被告以 fraud 作为抗辩，被告须提出足够确切、指向 fraud 的事实（Wallingford v Mutual Society，Lord Blackburn）。 <small style="opacity: 0.55">〔CL9 L97 "As of 1 December 2021, the Rules of the High Court (Amendment) Rules 2021"；CL9 L99 "The “fraud exception” has now been removed"〕〔CL9 L99 "sums of money now being held on constructive trust as property for the plaintiff"〕〔CL9 L101 "such an extent definite facts pointing to fraud as to satisfy the Judge"〕</small>
 6. **请求类型边界**：过失损害赔偿请求只有在责任不存在争议时才可能适用简易判决，即使在该情形下也很少获准（Dummer v Brown；对照 Wong Tai、Yam Kwok Kit 两案均未判给简易判决）。 <small style="opacity: 0.55">〔CL9 L103 "Summary judgment can be invoked in actions for damages for negligence but only if liability is not in issue and even then quite rarely"〕</small>
 

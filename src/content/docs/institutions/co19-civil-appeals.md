@@ -288,12 +288,12 @@ Apply to the trial judge under RDC O.58 r.2 with draft grounds by [适用首个�
 
 **给分句**
 - M1-1　Appeal as of right to a Judge in Chambers under O.58 r.1. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
-- M1-2　Issue the notice within 14 days after the Master’s decision and serve all other parties within five days after issue. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
+- M1-2　Unless the court otherwise orders, issue the notice within 14 days after the Master’s decision and serve all other parties within five days after issue; the appeal cannot be heard sooner than two clear days after service (RHC/RDC O.58 r.1(3)). <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-3　Allow at least two clear days after service. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-4　The appellant opens a rehearing. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-5　The Judge may consider but is not bound by the Master’s view. <small style="opacity: 0.55">〔K1 L46–L58 "No leave is required: an interlocutory decision of a Master (e.g. specific discovery) is appealed"〕〔O58 L15–L26 "Appeals from certain decisions of masters to a judge in chambers (O. 58, r. 1)"〕〔📄CL19 p.2〕</small>
 - M1-6　An appeal from a Master lies to the Court of Appeal, not a judge in chambers, only for the non-interlocutory decisions listed in O.58 r.2: trials under O.14 r.6(2) or O.36 r.1, assessments of damages, O.84A r.3, O.49B, winding-up or bankruptcy petitions and O.17 r.11(2) issues. <small style="opacity: 0.55">〔R58 L28 "An appeal shall lie to the Court of Appeal from any judgment, order or decision (other than an interlocutory"〕</small>
-- M1-7　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (O.58 r.1(5)). <small style="opacity: 0.55">〔LG19MD L73 "No further evidence (other than"〕</small>
+- M1-7　On an appeal from a master, no further evidence may be received except evidence of matters occurring after the decision or where special grounds exist (RHC O.58 r.1(5) / RDC O.58 r.1(4)). <small style="opacity: 0.55">〔LG19MD L73 "No further evidence (other than"〕</small>
 - M1-8　No appeal lies at all from a Registrar’s decision under O.5 r.6 or O.12 r.1 on the mode of representation — whether giving or refusing leave for a director to represent the corporation, or revoking such leave; do not frame it as a 14-day as-of-right appeal. <small style="opacity: 0.55">〔R5 L20 "No appeal shall lie from an order of the Registrar under paragraph (3) giving or refusing leave"〕〔R12 L25 "No appeal shall lie from an order of the Registrar under paragraph (2A) giving or refusing leave"〕〔LG19MD L114 "save for the exceptions under O.5, r.6 [right to sue in person] and O.12, r.1 [mode of acknowledging service]"〕</small>
 
 **后果句**
@@ -558,7 +558,7 @@ Seek leave to adduce [新文件名称]. Despite [原审取证尝试], it became 
 
 **【一直可搜到】**
 
-[新文件名称] was searchable in the appellant’s own files before trial. Later discovery on [发现日] does not establish reasonable diligence.
+[新文件名称] was searchable in the appellant’s own files before trial. Later discovery on [发现日] does not establish reasonable diligence. The first condition fails, so the *Ladd v Marshall* test is not satisfied and importance or credibility cannot rescue it under the ordinary test; the evidence will only be admitted if the appellant brings the case within the exceptional residual discretion (strong public interest) or the fraud exception.
 
 **【上诉才提的新论点】**
 
@@ -566,7 +566,7 @@ Resist the point under Flywin if it would have required evidence the respondent 
 
 **【聆案官上诉中的新证据】**
 
-On an appeal from the Master to the Judge in Chambers, O.58 r.1(5) admits no further evidence, other than evidence of matters occurring after the Master’s decision, except on special grounds. [新文件名称] predates the decision and was not put before the Master by either party. No special ground explains why it could not have been produced then, so [the appellant] should not be permitted to rely on it. <small style="opacity: 0.55">往届对照 · 〔O58 L25 "may be received on the hearing of an appeal under this rule except on special grounds"〕〔OLD-R25 L27 "no further evidence may be received on appeal"·往届仅参考〕</small>
+On an appeal from the Master to the Judge in Chambers (or District Judge), RHC O.58 r.1(5) / RDC O.58 r.1(4) admits no further evidence, other than evidence of matters occurring after the Master’s decision, except on special grounds. [新文件名称] predates the decision and was not put before the Master by either party. No special ground explains why it could not have been produced then, so [the appellant] should not be permitted to rely on it. <small style="opacity: 0.55">往届对照 · 〔O58 L25 "may be received on the hearing of an appeal under this rule except on special grounds"〕〔OLD-R25 L27 "no further evidence may be received on appeal"·往届仅参考〕</small>
 
 
 <small style="opacity: 0.55">〔📄CL19 p.3〕〔📄CL19 p.15〕〔O59 L228–L242 "At any time after an appeal has been set down in accordance with rule 5"〕</small>
@@ -644,7 +644,7 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
  - 代表申请暂缓的一方 → 至少要有可争辩的上诉（抄 M5-7）；出示财务或资产处置的证据，说明不暂缓的话上诉胜诉也会落空（抄 M5-2）；整段答案见下方范文「要求暂缓」
  - 代表反对的一方 → 把这种损害与胜方享有判决成果的权利相衡量，并要求付款入法院或提供担保（抄 M5-3）；整段答案见下方范文「反对暂缓」
 - 已经过了上诉期限吗？
- - 是 → 另行申请延期，指出延期的权力，解释迟延的长短和原因、上诉理据和对对方的影响（抄 M5-4）；终局判决的上诉期已过的，向上诉庭申请延期（抄 M5-6）；整段答案见下方范文「已过期限」
+ - 是 → 先向原审法院依 O.59 r.15（连同 O.59 r.14(4)）申请延期（除非向原审申请不可能或不切实际），解释迟延的长短和原因、发现后迅速行动、上诉理据和对对方的影响（抄 M5-4、M5-6）；整段答案见下方范文「已过期限」
  - 迟延是因为新发现的证据 → 在同一申请中一并依 Ladd v Marshall 申请提出该证据（抄 M5-5）；看 M4
 
 **题面信号**：已上诉，胜方要执行，败方错过期限。
@@ -660,7 +660,7 @@ Ladd v Marshall 管证据，Flywin 管论点。〔CAP-C19 L875 "So one is about 
 - M5-3　Balance that prejudice against the winner’s entitlement to the fruits of judgment and offer payment into court or security. <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
 - M5-4　If out of time, identify the power to extend and explain the length and reasons for delay, merits and prejudice in a separate application. <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
 - M5-5　If the delay is explained by newly discovered evidence, include the Ladd v Marshall application to adduce that evidence in the same application, because the late discovery is the reason for the delay. <small style="opacity: 0.55">往届对照 · 〔📄PP2301S p.4·往届仅参考〕</small>
-- M5-6　Where time for appealing a final judgment has expired, apply to the Court of Appeal for an extension of time (O.59 r.15; a past marking scheme describes this as an originating summons to the Court of Appeal seeking leave to appeal out of time), showing good reasons, a reasonable explanation, short delay and no serious prejudice. <small style="opacity: 0.55">〔📄CL19 p.11〕〔CV19-KN L16 "此时门槛不只是 reasonable prospect，而是 real prospect"〕</small><small style="opacity: 0.55">〔R59 L336 "Without prejudice to the power of the Court of Appeal or a s"〕</small>
+- M5-6　Where time for appealing a final judgment has expired, first apply to the court below under O.59 r.15 (read with O.59 r.14(4)) for an extension of time to serve the notice of appeal, unless applying to the court below is impossible or impracticable, showing good reasons, a reasonable explanation for the entire delay, prompt action upon discovery, reasonable prospects of success, and no irremediable prejudice. <small style="opacity: 0.55">〔📄CL19 p.11〕〔CV19-KN L16 "此时门槛不只是 reasonable prospect，而是 real prospect"〕</small><small style="opacity: 0.55">〔R59 L336 "Without prejudice to the power of the Court of Appeal or a s"〕</small>
 - M5-7　An applicant for a stay pending appeal must demonstrate at least an arguable appeal. <small style="opacity: 0.55">〔LG19MD L87 "The appellant must demonstrate that he"〕</small>
 - M5-8　Apply for the stay in the first instance to the master or judge who made the order: he has heard the argument and can best assess the prospects of the appeal (Source View Development v Café Happy Post). <small style="opacity: 0.55">〔CV19-SV L10 "以传票向作出命令的聆案官"〕</small>
 - M5-9　Under O.59 r.14(4) an application that may be made either to the court below or to the Court of Appeal must not be made in the first instance to the Court of Appeal, unless special circumstances make it impossible or impracticable to apply to the court below. <small style="opacity: 0.55">〔R59 L312 "it shall not be made in the first instance to the Court of Appeal"〕〔R59 L312 "impossible or impracticable to apply to the court below"〕</small>
@@ -685,7 +685,7 @@ The respondent can repay. The proposed appeal does not justify withholding the u
 
 **【已过期限】**
 
-Also identify the power to extend. Account for the entire [逾期长度] delay and the steps taken since discovery on [发现误期日期]. Address merits and specific prejudice.
+I would first apply to the court below under O.59 r.15 (read with O.59 r.14(4)) for an extension of time to serve the notice of appeal, unless applying below is impossible or impracticable. The deadline expired on [date]. The delay of [逾期长度] resulted from [reason], and [client] acted promptly upon discovering [发现误期日期]. The proposed appeal has reasonable prospects because [identified error]. The respondent would suffer no irremediable prejudice, and any additional expense could be compensated by costs.
 
 <small style="opacity: 0.55">〔O59 L288–L297 "Stay of execution, etc. (O. 59, r. 13)"〕〔📄CL19 p.28〕</small>
 
@@ -718,7 +718,7 @@ Also identify the power to extend. Account for the entire [逾期长度] delay a
 
 **给分句**
 - M7-1　If this is an appeal to the Court of Appeal, first request security by letter. <small style="opacity: 0.55">往届对照 · 〔DC58 L14–L23 "Appeals from master to judge in chambers (O. 58, r. 1)"〕〔O59 L242 "The Court of Appeal may, in special circumstances, order that such security shall be given"〕〔📄OLD-M24-01 p.2·往届仅参考〕</small>
-- M7-2　If the security condition is not satisfied within three months, leave is rescinded and the application stands dismissed with costs to the respondent (PD 2.3 Schedule 1). <small style="opacity: 0.55">〔LG19MD L588 "In default of the applicant complying"〕</small>
+- M7-2　For leave to appeal to the Court of Final Appeal, if the security condition (or agreed security within seven days) is not satisfied within three months, leave is rescinded and the application stands dismissed with costs to the respondent (PD 2.3 Schedule 1); by contrast, default on security for costs ordered by the Court of Appeal under O.59 r.10(5) is governed by the terms of that court’s order (such as a stay or unless order), not PD 2.3 Schedule 1. <small style="opacity: 0.55">〔LG19MD L588 "In default of the applicant complying"〕</small>
 - M7-3　The standard CFA leave order requires the applicant, within 14 days, to pay HK$400,000 into court for each respondent as security for prosecution of the appeal and costs (PD 2.3 Schedule 1). <small style="opacity: 0.55">〔LG19MD L459 "on condition that the applicant do"〕</small>
 
 **后果句**
