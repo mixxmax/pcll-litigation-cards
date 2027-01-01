@@ -855,6 +855,13 @@ P obtained [the same amount / less] on a like-for-like comparison. Rule 24 requi
 
 ## 7. Calderbank 与排除规则
 
+> [!tip] 和解工具选择与接拒策略利弊（Advice 对照）
+> | 方案 | 优势（Pros） | 风险与代价（Cons） |
+> |---|---|---|
+> | **`O.22` Sanctioned Offer / Payment** | 胜过/打平触发 `rr.23–24` 强力讼费与最高加 10% 利息，保护确定性最高 | 须严守格式、28 日/14 日不撤回期及纯金钱付款入庭要求；未用尽 `O.22` 则 `Calderbank` 被 `O.62 r.5(1)(d)` 排除 |
+> | **`Calderbank` 信（WPSATC）** | 可容纳分期、非金钱救济、第三方履约、各自承担讼费或上诉提议（*Ryder Industries*） | 讼费后果全归法院裁量，无 `O.22` 自动加息；若本可用 `O.22` 却不用则不得采纳 |
+> | **受要约人面对 `< 28 日` 临开审报价** | 接受可锁定和解并依 `O.22 r.20` 取回至接受日讼费 | 若未就讼费达成协议须法院许可（`rr.15(2)(a), 16(2)(a)`）；拒接则在审讯未胜过报价时承担 `r.23` 惩罚 |
+
 **Calderbank 信是保留讼费权利的和解信。** *Calderbank v Calderbank* [1976] Fam 93 容许当事人在实体问题解决后出示保留讼费的和解信，供法院决定讼费。〔📄CL14 第79段〕
 
 **能用 O.22 取得同等保障而不用的当事人，通常不能依赖 Calderbank 信。** O.62 r.5(1)(d)：若要约人作出要约时本可用 sanctioned payment 或 offer 保护其讼费地位，法院不可考虑该 Calderbank 信。〔R62 L105 "the Court may not take the offer into account"〕〔📄CL14 第147段〕〔CAP-C14 L1294-L1297 "Okay. So there's an exclusionary rule. Um, it says colder bank letters may not be"〕

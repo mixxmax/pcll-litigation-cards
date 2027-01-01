@@ -1650,6 +1650,13 @@ Personal attendance is preferable if the outcome turns on [证人姓名]’s cre
 
 ##### 0G.5.5 专家会议、联合声明与 SJE
 
+> [!tip] 专家选路利弊快查：SJE vs 各自专家 vs 申请第二专家（Advice 对照）
+> | 选路 | 优势（Pros） | 风险与代价（Cons） |
+> |---|---|---|
+> | **SJE（`O.38 r.4A`）** | 争点窄、金额小或技术成熟时大幅省费省时 | 当事人失去单方控制权；SJE 意见分量极重（虽非终局 *Coopers Payen*） |
+> | **各自独立专家（`O.38 r.36`）** | 高额或高度争议案件中保留独立检验与盘问空间 | 费用高、审前须开无损权益会议并出联合声明（`r.38`） |
+> | **申请第二专家（*Daimler AG v Leiduck*）** | SJE 或己方前专家意见明显有重大疏漏时可补救 | 须证理由非 *fanciful*，法院严防 *expert shopping*，可能命披露旧报告且不得拖延审期 |
+
 - **专家会议（r.38）**：法院可指示专家于审前作 **without prejudice** 会议，识别证据中真正有争部分，并可备**联合声明**列明同意与不同意之处；会议价值：法院按逻辑与一致性取舍（*Chinachem* para.491）；往届笔记引 *Leung Wai Kee*：联合声明须**说明不同意之理由**，只复述分歧结论即违反专家首要职责（往届学生稿，仅参考）。 <small style="opacity: 0.55">〔CL12 L200 "direct “without prejudice” meetings between the experts prior to trial"；CL12R L430 "for the purpose of identifying those parts of their evidence which are in issue"〕〔CL12 L208 "decide whose expert evidence to prefer, based on the logic and consistency"〕〔OLD-SET3L12 L415 "state the reasons for any non-agreement"·往届仅参考〕</small>
 - **SJE（O.38 r.4A）**：法院可命两方以上共委**单一联合专家**，争议人选时法院可从双方名单挑选或指定选法；纵一方不同意，法院经考虑（争点可否预定、争议程度、申索价值与分聘成本比较、已聘专家费用、选人与指示困难）并给其陈词机会后仍可任命。 <small style="opacity: 0.55">〔CL12 L210 "The Court can appoint (or the parties can agree on their own) a single joint expert"；CL12R L142 "order 2 or more parties to the action to appoint a single joint expert witness"；CL12R L156 "whether the issues requiring expert evidence can readily be identified in advance"〕</small>
 - **SJE 适用情景**：争点窄、申索金额低、知识领域成熟无需取样多种意见、复杂案件可共委 lead expert 汇总各方专家意见、PI 案件。 <small style="opacity: 0.55">〔CL12 L212 "Single joint expert (SJE) is useful in the following situations:-"〕</small>
@@ -1947,6 +1954,19 @@ Private advice from [拟聘专家姓名] may help frame questions. It does not b
 | **X：专家链**（live issue、许可、独立性） | 技术争点浮现；对方申报 SJE | 自有专家还是同意 SJE？ | PD 5.2 §20 三项申报（专业领域、专家姓名、精确争点）；守则＋SoT＋37C 声明齐备 | 未许可不得援引（r.36）。 <small style="opacity: 0.55">〔CL12R L368 "Except with the leave of the Court or where all parties agree, no expert evidence may be adduced"〕</small> | 反驳 SJE 须非 fanciful（0K.5）；越界段落可剔除 |
 
 **四类常见实务失误（重点防范）**：(1) 把"不相关/不在手"当特权问题讨论——先 discoverable 后 privilege（字幕说法）；(2) 把 Sch I Part 2 当"不列清单"；(3) 把 WS 当证据本身——未到庭不采纳；(4) 把聘专家当获许可——leave 是独立闸。 <small style="opacity: 0.55">〔CAP-C8 L865 "they are not discoverable in the first place"〕〔CL8 L40 "privileged documents must still be listed"〕〔CL12 L124 "if a witness is ultimately not called at trial, the Court will not consider the witness statement"〕〔CL12 L68 "The Court’s leave is required to adduce expert evidence."〕</small>
+
+## 横向事实触发速查表（防挂一漏万）
+
+> 当题面出现以下复合事实标签时，横向扫一遍本表，避免只顾清单栏位而漏掉特权、隐含承诺或诉状修改前置。
+
+| 横向事实标签 | 清单／栏位（0C） | 特权／查阅／承诺（0D–0E） | 特定／第三方披露（0F） | 证人／专家（0G） |
+|---|---|---|---|---|
+| **原件损毁／电子记录** | 电子记录/照片属文件（`Cap. 1 s.3`）；**正本入 Sch II，副本入 Sch I Pt 1** | 副本本身无特权则仍须供查阅 | 可要求誓章交代遗失经过（`O.24 r.7`） | 审讯册不等于证明内容属实（另查 `O.27 r.4`） |
+| **案外人／中介持有** | 不列本方清单 | 按法定机制披露不违私隐条例 | 卷入不法→*Norwich Pharmacal*；诉前将来当事人→`HCO s.41`/`DCO s.47A`；诉后第三方→`s.42`/`s.47B` | 审讯时调文件→*subpoena duces tecum*（`O.38 r.14`） |
+| **内部律师／既存商业文件** | 正文与附件分开判断 | 内部律师商业行政≠LPP（*CITIC Pacific*）；既存文件转交律师**不获特权**（*Ventouris*） | — | — |
+| **证人不合作／离港** | — | 真实性通知（21 日 `O.27 r.4`）≠内容属实 | 缺地址可向对方发 `O.26` 或第三方 `s.42` | 拒签 WS→`O.38 r.2A(5)` 指示；拒出庭→*subpoena ad testificandum*；在境外→**PD 29 视像** |
+| **拟补新事实／与诉状矛盾** | 先看是否与诉状争点相关 | — | — | 拟改诉状先查 `O.18 r.12A`；不能改则不相关、**无须披露** |
+| **不诚实证据／虚假属实声明** | — | — | — | 明知虚假仍签 SoT（`O.41A r.9`）→须法官许可提起藐视，可处罚款或监禁 |
 
 ## 0J. 程序失误及其后果
 

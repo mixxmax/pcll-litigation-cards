@@ -73,9 +73,10 @@ flowchart TD
  C --> D
  D -->|债务人货物| E["第4.1节–4.4 fi fa<br>可扣范围·interpleader·扣押售卖"]
  E -.->|债务人反击| E2["第4.5节 暂缓执行"]
- D -->|第三人欠债或存款| F["第5.2节–5.3 garnishee<br>条件·nisi·送达"]
- F --> F2["第5.4节 return day<br>作或拒作 absolute"]
- D -->|土地证券法院存款| G["第6.2节 charging nisi"]
+ D -->|第三人欠债或存款| F["第5.2节–5.3 garnishee（EX01-K L3）<br>条件·nisi·送达"]
+ F --> F2["第5.4节 return day（EX01-K L3）<br>作或拒作 absolute"]
+ F -.->|境外存款或清盘/破产介入| K["第5.5节 第6.5节 第7节（EX01-K L6）<br>境外存款·破产清盘（须实际收款）·集体清偿"]
+ D -->|土地证券法院存款| G["第6.2节 charging nisi（EX01-K L4）"]
  G --> G2["第6.3节 absolute 的裁量"]
  G2 --> G3["第6.4节 效力与优先<br>第6.2节 申请售卖"]
  D -->|现金流等权益| H["第7节 接管人"]
@@ -84,7 +85,7 @@ flowchart TD
  G3 --> I
  H --> I
  I --> J{"偿付不足或资不抵债"}
- J --> K["第5.5节 第6.5节 第7节<br>破产清盘与集体清偿"]
+ J --> K
  I -.->|某环节出错| L["第8节 后果链总表"]
 ```
 
@@ -98,9 +99,9 @@ flowchart TD
 | O.49B 确保到场 | [2.6](#26-o49b-特有确保债务人到场) |
 | 资产→手段 | [3](#3-选择手段从财产倒推) |
 | fi fa | [4.1](#41-性质与可扣范围) · [4.2](#42-只能扣债务人的货物所有权与-interpleader) · [4.3](#43-签发与约束时点) · [4.4](#44-扣押与售卖) · [4.5 暂缓](#45-债务人的抵御暂缓执行o47-r1) |
-| garnishee | [5.2](#52-成立条件o49-r11) · [5.3](#53-程序先-nisi再-absolute) · [5.4](#54-return-day法院为何会拒作-absolute) · [5.5](#55-债务人破产或清盘时) |
-| charging order | [6.2](#62-程序) · [6.3](#63-absolute-的裁量) · [6.4](#64-押记的效力与优先次序) · [6.5](#65-债务人破产或清盘时) |
-| 接管人、破产清盘 | [7](#7-其他手段与集体清偿) |
+| garnishee（L3 / 境外存款与破产清盘→L6） | [5.2](#52-成立条件o49-r11) · [5.3](#53-程序先-nisi再-absolute) · [5.4](#54-return-day法院为何会拒作-absolute) · [5.5（→L6）](#55-债务人破产或清盘时) |
+| charging order（L4） | [6.2](#62-程序) · [6.3](#63-absolute-的裁量) · [6.4](#64-押记的效力与优先次序) · [6.5](#65-债务人破产或清盘时) |
+| 接管人、境外存款与破产清盘（L6） | [7](#7-其他手段与集体清偿) |
 | 出错的后果 | [8](#8-后果链总表) |
 
 | 任务 | 定位 | 产物 |
@@ -121,12 +122,13 @@ flowchart TD
 起草卷对应文书：EX01-D 八 规则 / EX02-D 模板 · EX01-D 九 规则 / EX02-D 模板。
 
 | 本卡章节 | EX01-K 子题 |
-| --- | --- |
-| [5. Garnishee：扣第三人欠债务人的钱](#5-garnishee扣第三人欠债务人的钱) | H10 冻结解除及判后追收 · L3 银行扣债 · L6 境外存款与集体清偿 |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [5. Garnishee：扣第三人欠债务人的钱](#5-garnishee扣第三人欠债务人的钱) | H10 冻结解除及判后追收 · L3 Garnishee 银行扣债 · L6 境外存款与集体清偿 |
 | [1. 执行的起点：判决不会自动兑现](#1-执行的起点判决不会自动兑现) | L1 判后资产与问询 |
 | [4. Fi fa：扣押并变卖债务人的货物](#4-fi-fa扣押并变卖债务人的货物) | L2 扣押动产 |
 | [6. Charging order：先设担保，再申请售卖](#6-charging-order先设担保再申请售卖) | L4 押记与出售 |
 | [3. 选择手段：从财产倒推](#3-选择手段从财产倒推) | L5 收款策略与竞合 |
+| [7. 其他手段与集体清偿](#7-其他手段与集体清偿) | L6 境外存款与集体清偿 |
 | [8. 后果链总表](#8-后果链总表) | L5 收款策略与竞合 |
 
 ## 1. 执行的起点：判决不会自动兑现
@@ -351,6 +353,14 @@ call-over hearing 通常发出标准指示，例如在问询前不迟于 21 日�
 ### 3.1 顺序看事实，不按一张固定清单
 
 往届 2024-07 知识卷讲评里，讲者回忆自己教过的执行题：要的是优先次序，不是把 charging order 和银行账户程序逐项写满。他以房屋为例，charging order 只是押记，并不出售物业；先查按揭之后还剩多少权益，不值得就不做。学生问一份 SG10 的优先次序是否每次照用。讲者的回答是视事实而定。转写里的 “debit in the card in the bank” 和 “you can't achieve first” 含混，不写成规则。可以确定的后句是：账户为借方时，不申请 garnishee。〔REV47 L1948 "which one you should go for first"·往届仅参考〕〔REV47 L1963 "the charging order is just a charge"·往届仅参考〕〔REV47 L1966 "how much equity is left first"·往届仅参考〕〔REV47 L2074 "It depends on the facts"·往届仅参考〕〔REV47 L2077 "debit in the card in the bank"·往届仅参考〕〔REV47 L2080 "Of course you don't go for the garnish"·往届仅参考〕
+
+> [!tip] 债权人选手段与清盘的利弊快查（Advice 题收口）
+> | 手段 | 优势（Pros） | 风险与代价（Cons） |
+> |---|---|---|
+> | **Garnishee（O.49）** | 变现最快、成本低 | 仅限单独实益贷方余额；须**实际收款**方能对抗清盘/破产（s.269/s.45） |
+> | **Fi fa（O.47）** | 直接扣卖债务人动产 | 搬运仓储费高、HK$10,000 豁免、租购/第三方易引 O.17 interpleader |
+> | **Charging order（O.50）** | 锁死物业/股份再融资；土地于 nisi 即完成（s.269） | 不直接变现，须另依 O.88 申售；受制于在先按揭及婚姻居所/共有人 |
+> | **破产／清盘呈请** | 施压大、防竞争债权人抢跑 | 债务有实质争议属滥用程序；进入集体程序后本方仅按 *pari passu* 分配 |
 
 <!-- BEGIN:answer-block L5 -->
 **答题块 L5｜收款策略与竞合**（本卡 3.1 顺序看事实；考试时在 EX01-K 同号子题下抄写）
@@ -769,11 +779,19 @@ The old transfer does not establish a current credit balance. An overdrawn accou
 
 > A charging order is available only over the judgment debtor's beneficial interest in land, securities or funds in court, and only for a liquidated sum. Three facts decide whether it is worthwhile: (1) the equity remaining after prior charges — [按揭余额与估值]: if there is no equity the application is pointless; (2) whether the debtor has already contracted to sell — if so the beneficial interest has passed to the purchaser (Tse Fook Choy, Joey Callan v Kwong On Bank Ltd); (3) whether the spouse has applied for ancillary relief over the matrimonial home — an absolute order is usually refused in that case (Harman v Glencross). Interest held on trust for a third party cannot be charged. Further instructions needed: [产权登记与名义], [按揭余额], [婚姻状况与任何附属济助申请].
 
-【程序步骤】
+【程序步骤（Charging Order 完整答题块）】
 
-> (1) Apply ex parte under O.50 for an order nisi with an affidavit deposing to the judgment, the amount outstanding, known creditors, the debtor's title and existing charges. (2) Register the order nisi and serve the order nisi together with the supporting affidavit on the judgment debtor, and on any other creditors as directed by the court under O.50 r.2(2), at least 7 days before the hearing; unregistered orders are ineffective against subsequent bona fide purchasers or mortgagees for value. (3) At the hearing address any prejudice to other creditors before the order is made absolute, then re-register and serve the absolute order. (4) To realise the security, apply separately by originating summons with affidavit under O.50 r.9A and O.88 for an order for sale.
+> (1) **Order nisi (O.50 r.1(2)–(3)):** Apply *ex parte* under O.50 for a charging order *nisi* over the debtor’s beneficial interest in the property/securities, supported by an affidavit deposing to the judgment, the unpaid balance, known creditors, evidence of the debtor’s title and prior encumbrances, and verifying beneficial ownership (O.50 r.1(3)(d)). Once granted, the *order nisi* imposes an interim charge (and renders any subsequent disposition of charged securities invalid against the creditor under O.50 r.5(1)). (2) **Registration & service (O.50 r.2; LRO s.3(2)):** Promptly register the *order nisi* against the land (unregistered orders are void against subsequent *bona fide* purchasers or mortgagees for value under LRO s.3(2)), and serve the *order nisi* together with the supporting affidavit on the judgment debtor and any other creditors directed by the court under O.50 r.2(2) at least 7 days before the return day (unless otherwise directed). (3) **Return day & order absolute (HCO s.20(3), s.20B(3)):** At the hearing, if the debtor fails to show cause (burden on the debtor; subject to the court’s discretion under HCO s.20(3), any prejudice to other creditors or intervening liquidation under *Roberts Petroleum*, and any matrimonial ancillary relief transfer under *Chan Ting Wai* / *Harman v Glencross*), the order is made *absolute*, creating an equitable charge and making the creditor a secured creditor (HCO s.20B(3)). Then re-register (noting the 5-year renewal requirement under LRO s.17) and serve the *absolute* order on the debtor and affected parties. (4) **Realisation by sale (O.50 r.9A; O.88):** An *absolute* order does not itself order a sale; to realise the security, apply separately by **originating summons** with a supporting affidavit under O.50 r.9A and O.88 for an order for sale (or, if only a co-owner’s share is charged and sale of the whole property is refused, apply for a receiver by way of equitable execution under O.51 r.1: *Chan Ching Kit Katherine*).
 
 **题面信号**：查到楼宇或证券，但有按揭、共同业主或代持；判定债务人与配偶联权共有、已按揭的婚姻居所能否执行。
+
+> [!tip] 应对 `Order Nisi` 转向 `Absolute` 的可选路径与利弊（被执行人／共有人／竞争债权人）
+> | 客户身份与可选路径 | 优势（Pros） | 风险与限制（Cons） |
+> |---|---|---|
+> | **被执行人／共有人**：return day 举证反对（O.49 r.4 / HCO s.20(3)） | 代价最低；若有无实益权益、已先签约出售或婚姻居所附属济助（*Chan Ting Wai*），可保住资产 | 举证责任在债务人；单纯无力偿债不足以阻挡（*Roberts Petroleum*） |
+> | **被执行人**：协商分期／替代担保／申请暂缓执行（O.47 r.1） | 避免账户被冻死或物业折价强拍，维持正常经营或家庭居住 | 须交完整资力证据，且受制于债权人同意或法院裁量 |
+> | **被执行人**主动自愿清盘／破产 | 法律上可触发 *pari passu* 阻止个别债权人拿 `absolute` | **等于公司自杀**（丧失控制权、全面清算解散），除非附属于真实可行的 `Scheme` 重组 |
+> | **其他竞争债权人**提出清盘呈请 | 依 *Roberts Petroleum* 及 `s.269`/`s.45` 有效防止对手抢先取得优先担保 | 须自身持有无争议到期债权，且清盘后全体无担保债权人按 *pari passu* 均分 |
 
 **规则要点**
 - 先查实益份额、登记负担和残值。
@@ -836,7 +854,7 @@ The prior charge appears to exhaust the equity. Obtain a redemption figure befor
 - 2024-01 Q4：公司与个人分别查法援，披露资料不得随意公开，再查证人及物业净值。 <small style="opacity: 0.55">〔PPC L41 "2024-01 Q4"·往届仅参考〕</small>
 - 2025-08 Q2：证据开示、费用、新证据、押记与出售按小问转换。 <small style="opacity: 0.55">〔PPC L53 "2025-08 Q2"·往届仅参考〕</small>
 
-**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；L2 扣押动产（合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙经营的铺位及店内货物）；L3 银行扣债（第三债务人与押记的绝对命令）；L5 收款策略与竞合（想执行公司董事或债务人配偶的财产）；L6 境外存款与集体清偿（第三债务人与押记的绝对命令）；M4 新证据与新论点（2025-08 Q2）
+**连带考点**：A6 费用与诉讼资格（2024-01 Q4）；F3 检视、真实性及使用（2024-01 Q4）；F4 特定披露（2025-08 Q2）；F6 质问与不遵从（2024-01 Q4）；F10 证人不愿作证（2024-01 Q4）；J2 中间费用词义（2025-08 Q2）；L2 扣押动产（合伙经营的铺位或合伙财产、制度＋补充资料：执行合伙经营的铺位及店内货物）；L3 Garnishee 银行扣债（第三债务人与押记的绝对命令）；L5 收款策略与竞合（想执行公司董事或债务人配偶的财产）；L6 境外存款与集体清偿（第三债务人与押记的绝对命令）；M4 新证据与新论点（2025-08 Q2）
 <!-- END:answer-block L4 -->
 
 ### 6.4 押记的效力与优先次序
@@ -931,7 +949,7 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 - 2023-01 Q5：从撤销转日本定存，再处理新讯息及上诉延时。 <small style="opacity: 0.55">〔PPC L32 "2023-01 Q5"·往届仅参考〕</small>
 - 2024-07 Q1：已付款是主抗辩，追索收款人是备选，清盘传闻仍须核实。 <small style="opacity: 0.55">〔PPC L43 "2024-07 Q1"·往届仅参考〕</small>
 
-**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；L3 银行扣债（第三债务人与押记的绝对命令）；L4 押记与出售（第三债务人与押记的绝对命令）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
+**连带考点**：A7 未成年人和解（未成年人及清盘）；C2 逐段回应与 Reply（2024-07 Q1）；C4 第三方与分担（2024-07 Q1）；D3 撤销缺席判决（2023-01 Q5）；L3 Garnishee 银行扣债（第三债务人与押记的绝对命令）；L4 押记与出售（第三债务人与押记的绝对命令）；M4 新证据与新论点（2023-01 Q5）；M5 Stay 与逾期（2023-01 Q5）
 <!-- END:answer-block L6 -->
 
 ### 7.1 衡平执行接管人（receiver by way of equitable execution）
@@ -990,6 +1008,18 @@ Examine the effect of the step taken on [清盘呈请或决议日期] before pur
 | Form 105 | Application for order for imprisonment in default of payment | O.49B r.1B（讲义：r.1B(5)） | §2.5 |
 
 表格标题依据：<small style="opacity: 0.55">〔RAPPA L12 "No. 53"〕〔RAPPA L13 "No. 54"〕〔RAPPA L17 "No. 64"〕〔RAPPA L18 "No. 65"〕〔RAPPA L19 "No. 66 "〕〔RAPPA L20 "No. 66A"〕〔RAPPA L21 "No. 67"〕〔RAPPA L22 "No. 75"〕〔RAPPA L23 "No. 76"〕〔RAPPA L24 "No. 82"〕〔RAPPA L25 "No. 83"〕〔RAPPA L26 "No. 84"〕〔RAPPA L27 "No. 85"〕〔RAPPA L28 "No. 102"〕〔RAPPA L29 "No. 103"〕〔RAPPA L30 "No. 104"〕〔RAPPA L31 "No. 105"〕〔CL18 L62 "form no.104"〕</small>。Forms 55、58–62（其他 fi fa 变体）在平台文本中未能定位，未列。
+
+### 7.4 横向事实触发速查表（防挂一漏万）
+
+> 当题面出现以下复合事实标签时，横向扫一遍本表，避免只查单一工具章节而漏掉跨工具的小雷点（具体条文与判例见对应章节）。
+
+| 横向事实标签 | 问询（O.48/49B） | Fi fa（O.47） | Garnishee（O.49） | Charging / Sale（O.50/88） | 其他／保全／清偿 |
+|---|---|---|---|---|---|
+| **婚姻／配偶** | 查是否近期转移资产给配偶（r.1B(1)） | 不可扣配偶私产；共同家居易触发 O.17 interpleader；受养家人必要衣物寝具合计 HK$10,000 豁免 | **联名户口直接不可扣**（*CCIG Credit*） | 区分 JT/TIC 与实益份额；`nisi` 须送达**占用婚房配偶**（r.2）；有离婚/附属济助移交家事法庭（*Chan Ting Wai*）；强拍考量无辜配偶（O.88） | 整屋不准售可申 O.51 接管人收租金份额；Mareva 留家庭生活费例外 |
+| **公司／董事／股东** | 公司用 O.48 问董事；个人用 O.49B | 不可拿个人判令扣公司车/设备（*Salomon*） | 公司户与个人户严格分开 | 个人判债可押公司股份，但先查公司净值 | 积极命令/藐视公司高管须**另行亲自送达**该高管（O.45 r.7(3)） |
+| **合伙／租铺** | 查合伙权益与租约归属 | 租用处所不可执行；仅扣债务人自有且无租购争议货物 | — | 查物业是租是买、登记在个人还是合伙名义 | — |
+| **资不抵债／清盘破产** | — | 查是否有暂缓或集体程序接管 | **仅传闻不拒作 absolute**（*Rooke*）；已呈请不再优先；须**实际收款**方完成（s.269/s.45） | 土地以 **`nisi`** 为完成（s.269），但已开清盘可借裁量拒作 `absolute`（*Roberts Petroleum*） | 无争议 ≥HK$10,000 可发法定要求书（21 日）；有争议勿滥用呈请 |
+| **境外资产／存款** | 查境外资产与近期汇款 | 香港执达吏不可赴境外扣货 | 不能单凭本地有分行扣境外存款（须当地法可解除，*Société Eram*） | 境外不动产须问当地承认与执行 | 全球冻结（WFO）仅约束被告本人，不直接拘束外国银行 |
 
 ## 8. 后果链总表
 
