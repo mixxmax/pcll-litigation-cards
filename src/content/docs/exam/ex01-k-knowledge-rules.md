@@ -73,13 +73,13 @@ EX02-K 模板
 | Statement of Claim (SoC)、Defence、Reply 期限，close of pleadings（诉答关闭） | [C1](#c1-诉答期限与关闭) |
 | 是否须交 Reply、implied joinder of issue | [C2](#c2-逐段回应与-reply) |
 | Set-off（抵销）、Counterclaim（反申索） | [C3](#c3-抵销与反申索) |
-| 制造商/分包商/joint tortfeasor、contribution（分担）& indemnity（弥偿） | [C4](#c4-第三方与分担) · [C9](#c9-直接被告与第三方) |
-| Third Party Notice（第三方通知）、第三方是否出庭 | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
-| Further and better particulars（进一步详情）、fraud 未详述 | [C5](#c5-详情与剔除) |
+| 制造商/分包商/joint tortfeasor、contribution（分担）& indemnity（弥偿） | [C8](#c8-第三方与分担) · [C9](#c9-直接被告与第三方) |
+| Third Party Notice（第三方通知）、第三方是否出庭 | [C8](#c8-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| Further and better particulars（进一步详情）、fraud 未详述 | [C4](#c4-详情与剔除) |
 | Amendment of pleadings（修改诉状）、post-limitation amendment、joinder of parties | [C6](#c6-修改与过时效) |
 | Inconsistent pleading、alternative defence（选择性抗辩） | [C6](#c6-修改与过时效) |
-| Strike out pleading（O.18 r.19 剔除诉状）、abuse of process（滥用程序） | [C7](#c7-剔除与滥用) |
-| Misnomer（当事人名称/地址写错）、withdraw/amend AOS（认收误勾） | [C8](#c8-改令状与改认收) |
+| Strike out pleading（O.18 r.19 剔除诉状）、abuse of process（滥用程序） | [C5](#c5-剔除与滥用) |
+| Misnomer（当事人名称/地址写错）、withdraw/amend AOS（认收误勾） | [C7](#c7-改令状与改认收) |
 
 **审讯前取得判决**
 
@@ -111,21 +111,21 @@ EX02-K 模板
 | --- | --- |
 | Discovery & inspection（几份文件应否披露、Schedule I Part 1 / Part 2 / Schedule II） | [F0](#f0-先认文件类型披露题入口) |
 | List of documents（文件清单）的交换期限与格式 | [F1](#f1-自动披露与遗失) · [G1](#g1-诉答关闭至-cms) |
-| Electronic documents（网上视频、录音）：须否披露、admissibility | [F0](#f0-先认文件类型披露题入口) · [F1](#f1-自动披露与遗失) · [F7](#f7-新证人与传闻) · [F8](#f8-专家与第二意见) |
+| Electronic documents（网上视频、录音）：须否披露、admissibility | [F0](#f0-先认文件类型披露题入口) · [F1](#f1-自动披露与遗失) · [F9](#f9-新证人与传闻) · [F12](#f12-专家与第二意见) |
 | 文件已销毁或遗失（Schedule II）、supplemental list of documents | [F1](#f1-自动披露与遗失) |
 | Legal professional privilege (LPP)、litigation privilege、without prejudice、内部调查 | [F2](#f2-保密与法律特权) |
 | In-house counsel、inadvertent disclosure（误发）、waiver of privilege（特权丧失） | [F2](#f2-保密与法律特权) |
 | Implied undertaking（默示承诺）、collateral use（外传或用于别的程序） | [F3](#f3-检视真实性及使用) |
-| Specific discovery（O.24 r.7 特定披露、对方漏列文件） | [F4](#f4-特定披露) |
-| Third-party discovery / Norwich Pharmacal order、pre-action discovery（诉前披露） | [F5](#f5-第三方资料) |
-| Interrogatories（O.26 质问书） | [F6](#f6-质问与不遵从) |
-| Witness statement（证人陈述）、hearsay evidence（传闻证据） | [F7](#f7-新证人与传闻) |
-| Statement of truth 未签署、补充或扩充 witness statement（amplify） | [F7](#f7-新证人与传闻) · [G7](#g7-正审与缺席) |
-| Expert evidence（专家证据）、single joint expert、second expert opinion | [F8](#f8-专家与第二意见) |
-| Affidavit verifying list of documents（对方整份清单不可靠） | [F9](#f9-清单不全与宣誓核实) |
+| Specific discovery（O.24 r.7 特定披露、对方漏列文件） | [F5](#f5-特定披露) |
+| Third-party discovery / Norwich Pharmacal order、pre-action discovery（诉前披露） | [F7](#f7-第三方资料) |
+| Interrogatories（O.26 质问书） | [F8](#f8-质问与不遵从) |
+| Witness statement（证人陈述）、hearsay evidence（传闻证据） | [F9](#f9-新证人与传闻) |
+| Statement of truth 未签署、补充或扩充 witness statement（amplify） | [F9](#f9-新证人与传闻) · [G7](#g7-正审与缺席) |
+| Expert evidence（专家证据）、single joint expert、second expert opinion | [F12](#f12-专家与第二意见) |
+| Affidavit verifying list of documents（对方整份清单不可靠） | [F6](#f6-清单不全与宣誓核实) |
 | Subpoena（writ of subpoena ad testificandum / duces tecum，证人不愿作证） | [F10](#f10-证人不愿作证) |
-| Authenticity of documents（文件被指伪造、notice to prove） | [F11](#f11-争议文件真伪) |
-| Witness abroad（证人在境外）、video conferencing / letter of request | [F12](#f12-证人在境外) |
+| Authenticity of documents（文件被指伪造、notice to prove） | [F4](#f4-争议文件真伪) |
+| Witness abroad（证人在境外）、video conferencing / letter of request | [F11](#f11-证人在境外) |
 
 **案件管理与审讯**
 
@@ -164,14 +164,14 @@ EX02-K 模板
 
 | 题面关键词 | 子题 |
 | --- | --- |
-| Without prejudice save as to costs、Calderbank letter | [I1](#i1-和解通信) · [I6](#i6-calderbank-与正式制度) |
-| Sanctioned offer / sanctioned payment（O.22）、Form 23（付款入法院） | [I2](#i2-正式要约与付款) |
-| Nominal offer（象征性金额）、drop-hands offer（双方撤回各自承担讼费） | [I2](#i2-正式要约与付款) · [I6](#i6-calderbank-与正式制度) |
-| Late acceptance（逾期接受 O.22 offer/payment）、withdrawal | [I3](#i3-接受撤回及提款) |
-| Better than / beat the payment（判决与付款比较、interest） | [I8](#i8-连续报价计算) → [I4](#i4-被告付款与判决)（有两份以上提议或需逐份算利息时先做 I8） |
-| Costs order nisi、vary costs order（要求变更讼费命令） | [I4](#i4-被告付款与判决) · [J7](#j7-费用获判评定与支付) · [J2](#j2-中间费用词义) |
-| Plaintiff's sanctioned offer（原告的要约、enhanced interest） | [I5](#i5-原告要约与平局)（有两份以上提议时先做 [I8](#i8-连续报价计算)） |
-| Discontinuance（O.21 撤诉、撤去一名被告） | [I7](#i7-撤诉与重诉) |
+| Without prejudice save as to costs、Calderbank letter | [I1](#i1-和解通信) · [I2](#i2-calderbank-与正式制度) |
+| Sanctioned offer / sanctioned payment（O.22）、Form 23（付款入法院） | [I3](#i3-正式要约与付款) |
+| Nominal offer（象征性金额）、drop-hands offer（双方撤回各自承担讼费） | [I3](#i3-正式要约与付款) · [I2](#i2-calderbank-与正式制度) |
+| Late acceptance（逾期接受 O.22 offer/payment）、withdrawal | [I4](#i4-接受撤回及提款) |
+| Better than / beat the payment（判决与付款比较、interest） | [I7](#i7-连续报价计算) → [I5](#i5-被告付款与判决)（有两份以上提议或需逐份算利息时先做 I7） |
+| Costs order nisi、vary costs order（要求变更讼费命令） | [I5](#i5-被告付款与判决) · [J7](#j7-费用获判评定与支付) · [J2](#j2-中间费用词义) |
+| Plaintiff's sanctioned offer（原告的要约、enhanced interest） | [I6](#i6-原告要约与平局)（有两份以上提议时先做 [I7](#i7-连续报价计算)） |
+| Discontinuance（O.21 撤诉、撤去一名被告） | [I8](#i8-撤诉与重诉) |
 
 **讼费**
 
@@ -203,16 +203,16 @@ EX02-K 模板
 
 | 题面关键词 | 子题 |
 | --- | --- |
-| Appeal from Master（O.58 r.1 聆案官决定） | [M1](#m1-聆案官上诉) |
-| Appeal from CFI Judge / District Court（原讼法庭法官或区域法院决定） | [M2](#m2-cfi-法官与区院上诉) |
-| Leave to appeal（许可门槛）、findings of fact（事实认定）、exercise of discretion | [M3](#m3-许可事实与裁量) |
-| Fresh evidence on appeal（Ladd v Marshall）、new point on appeal | [M4](#m4-新证据与新论点) |
-| Two-tier appeal（Master → Judge → Court of Appeal） | [M1](#m1-聆案官上诉) · [M2](#m2-cfi-法官与区院上诉) · [M3](#m3-许可事实与裁量) · [M9](#m9-许可之后的上诉程序) |
-| Stay of execution pending appeal（暂缓执行）、out of time appeal（逾期上诉） | [M5](#m5-stay-与逾期) |
-| Court of Final Appeal (CFA)、respondent's notice（被上诉人另争理由） | [M6](#m6-被上诉人与终审法院) |
-| Security for costs of appeal（上诉讼费担保） | [M7](#m7-上诉讼费担保) |
-| Order not yet sealed（宣判后命令尚未盖印） | [M8](#m8-宣判后未盖印) |
-| Notice of appeal（获准许可后至上诉聆讯的步骤） | [M9](#m9-许可之后的上诉程序) |
+| Appeal from Master（O.58 r.1 聆案官决定） | [M2](#m2-聆案官上诉) |
+| Appeal from CFI Judge / District Court（原讼法庭法官或区域法院决定） | [M3](#m3-cfi-法官与区院上诉) |
+| Leave to appeal（许可门槛）、findings of fact（事实认定）、exercise of discretion | [M4](#m4-许可事实与裁量) |
+| Fresh evidence on appeal（Ladd v Marshall）、new point on appeal | [M6](#m6-新证据与新论点) |
+| Two-tier appeal（Master → Judge → Court of Appeal） | [M2](#m2-聆案官上诉) · [M3](#m3-cfi-法官与区院上诉) · [M4](#m4-许可事实与裁量) · [M5](#m5-许可之后的上诉程序) |
+| Stay of execution pending appeal（暂缓执行）、out of time appeal（逾期上诉） | [M7](#m7-stay-与逾期) |
+| Court of Final Appeal (CFA)、respondent's notice（被上诉人另争理由） | [M9](#m9-被上诉人与终审法院) |
+| Security for costs of appeal（上诉讼费担保） | [M8](#m8-上诉讼费担保) |
+| Order not yet sealed（宣判后命令尚未盖印） | [M1](#m1-宣判后未盖印) |
+| Notice of appeal（获准许可后至上诉聆讯的步骤） | [M5](#m5-许可之后的上诉程序) |
 
 ## 术语对照
 
@@ -249,7 +249,7 @@ EX02-K 模板
 | 尽快追回欠款、先给对方压力 | 先发诉前信并给合理期限；对方仍不付，按金额选法院发令状；有承认或无可争辩的抗辩时走缺席判决、承认或简易判决 | [A5](#a5-诉前信与调解) · [A1](#a1-诉权与法院) · [D1](#d1-未认收与不拟抗辩) · [D4](#d4-正式承认与分期) · [D6](#d6-简易判决入口) |
 | 时效快到期，来不及准备 | 先发保护性令状停止时效；令状 12 个月内送达，送达时钟独立起算 | [A2](#a2-时效与保护性令状) · [B1](#b1-令状有效期与续期) |
 | 担心发诉前信会让对方转移资产 | 不先发信，直接考虑单方 Mareva 或专有禁制令 | [H6](#h6-mareva-冻结) · [H7](#h7-财产权收款公司与银行) · [A5](#a5-诉前信与调解) |
-| 起诉前就要拿到将来当事人或涉案第三方的文件 | 向将来可能成为当事人的人依 HCO s.41（O.24 r.7A(1) 原诉传票 Form 10）申请诉前披露；第三方参与了不法行为的，考虑 Norwich Pharmacal（注意：HCO s.42 仅适用于起诉后向案外人申请第三方披露） | [F5](#f5-第三方资料) |
+| 起诉前就要拿到将来当事人或涉案第三方的文件 | 向将来可能成为当事人的人依 HCO s.41（O.24 r.7A(1) 原诉传票 Form 10）申请诉前披露；第三方参与了不法行为的，考虑 Norwich Pharmacal（注意：HCO s.42 仅适用于起诉后向案外人申请第三方披露） | [F7](#f7-第三方资料) |
 
 ### 送达与管辖
 
@@ -276,19 +276,19 @@ EX02-K 模板
 | --- | --- | --- |
 | 被告要抵减原告的获判金额 | 以 set-off 抗辩（O.18 r.17） | [C3](#c3-抵销与反申索) |
 | 被告要原告付回款项 | 在抗辩书中加入反申索（O.15 r.2） | [C3](#c3-抵销与反申索) |
-| 被告要第三人承担责任 | writ 案在送达抗辩书前可免许可发出第三方通知；已送达抗辩书或不是 writ 案须许可（O.16 r.1） | [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) |
-| 原告想直接向被告提出的第三方追偿 | 申请追加该第三方为被告（O.15），而非依赖被告的第三方通知 | [C9](#c9-直接被告与第三方) · [C4](#c4-第三方与分担) |
-| 己方诉状要改 | 按 O.20 修改；涉及时效届满的新诉因另核条件 | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
-| 对方诉状含糊或不成立 | 先要求详情；仍不成立的申请剔除（O.18 r.19） | [C5](#c5-详情与剔除) · [C7](#c7-剔除与滥用) |
+| 被告要第三人承担责任 | writ 案在送达抗辩书前可免许可发出第三方通知；已送达抗辩书或不是 writ 案须许可（O.16 r.1） | [C8](#c8-第三方与分担) · [C10](#c10-第三方通知后的程序) |
+| 原告想直接向被告提出的第三方追偿 | 申请追加该第三方为被告（O.15），而非依赖被告的第三方通知 | [C9](#c9-直接被告与第三方) · [C8](#c8-第三方与分担) |
+| 己方诉状要改 | 按 O.20 修改；涉及时效届满的新诉因另核条件 | [C6](#c6-修改与过时效) · [C7](#c7-改令状与改认收) |
+| 对方诉状含糊或不成立 | 先要求详情；仍不成立的申请剔除（O.18 r.19） | [C4](#c4-详情与剔除) · [C5](#c5-剔除与滥用) |
 
 ### 证据与披露
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 拿到对方漏列的文件 | 先发函要求，再以传票及誓章依 O.24 r.7 申请特定披露 | [F4](#f4-特定披露) · [F9](#f9-清单不全与宣誓核实) |
+| 拿到对方漏列的文件 | 先发函要求，再以传票及誓章依 O.24 r.7 申请特定披露 | [F5](#f5-特定披露) · [F6](#f6-清单不全与宣誓核实) |
 | 不让对方看到己方的某些文件 | 判断是否属法律意见特权、诉讼特权或 WP；保密本身不是特权 | [F0](#f0-先认文件类型披露题入口) · [F2](#f2-保密与法律特权) |
-| 让不愿作证的证人出庭 | 先联络取证人陈述；不愿意的发 subpoena；地址不明的以质问或特定披露取得 | [F10](#f10-证人不愿作证) · [F6](#f6-质问与不遵从) |
-| 需要专家证据 | 先取得法院许可；考虑单一联合专家 | [F8](#f8-专家与第二意见) |
+| 让不愿作证的证人出庭 | 先联络取证人陈述；不愿意的发 subpoena；地址不明的以质问或特定披露取得 | [F10](#f10-证人不愿作证) · [F8](#f8-质问与不遵从) |
+| 需要专家证据 | 先取得法院许可；考虑单一联合专家 | [F12](#f12-专家与第二意见) |
 | 想把对方披露的文件用于别的程序 | 受 implied undertaking 约束，须先取得许可 | [F3](#f3-检视真实性及使用) |
 
 ### 案件管理与审讯
@@ -318,10 +318,10 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 | [I2](#i2-正式要约与付款) · [I5](#i5-原告要约与平局) · [I8](#i8-连续报价计算) |
-| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 | [I6](#i6-calderbank-与正式制度) · [I7](#i7-撤诉与重诉) |
+| 想和解，同时给对方讼费压力 | 作出 sanctioned offer 或 payment（O.22）；对方不接受而判决结果不如该要约时，承担讼费及利息后果 | [I3](#i3-正式要约与付款) · [I6](#i6-原告要约与平局) · [I7](#i7-连续报价计算) |
+| 双方都撤回、各自承担讼费 | 只能用 Calderbank 信，O.22 没有这种安排 | [I2](#i2-calderbank-与正式制度) · [I8](#i8-撤诉与重诉) |
 | 和解分期付款，要保密且违约即可执行 | 以 Tomlin Order 结案，不用一般终止通知 | [E3](#e3-命令和解及执行措辞) · [I1](#i1-和解通信) |
-| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 | [I3](#i3-接受撤回及提款) |
+| 对方接受了付款后 | 依 O.22 r.17 以 Form 25 申请取款 | [I4](#i4-接受撤回及提款) |
 
 ### 讼费
 
@@ -340,8 +340,8 @@ EX02-K 模板
 
 | 客户想要 | 可用的程序（条件见子题） | 子题 |
 | --- | --- | --- |
-| 推翻聆案官的决定 | 向法官上诉；注意期限与新证据限制 | [M1](#m1-聆案官上诉) · [M4](#m4-新证据与新论点) |
-| 上诉期间暂停执行判决 | 申请 stay，须证明有特别理由 | [M5](#m5-stay-与逾期) |
+| 推翻聆案官的决定 | 向法官上诉；注意期限与新证据限制 | [M2](#m2-聆案官上诉) · [M6](#m6-新证据与新论点) |
+| 上诉期间暂停执行判决 | 申请 stay，须证明有特别理由 | [M7](#m7-stay-与逾期) |
 
 ## 常见组合（一问多点时按此查）
 
@@ -354,16 +354,16 @@ EX02-K 模板
 | 制度＋期限：诉答各期限与诉答关闭 | C1 → B8；Master「Defence」「诉答关闭」行 | [C1](#c1-诉答期限与关闭) · [B8](#b8-期限计算) | 2023-07 Q4(a) |
 | 制度＋期限：被告认收后逾期不交抗辩书，原告入判 | B7 → C1 → B8 → D2 | [B7](#b7-认收送达与管辖权异议) · [C1](#c1-诉答期限与关闭) · [B8](#b8-期限计算) · [D2](#d2-未交-defence) | — |
 | 制度＋期限：诉答关闭后的排期问卷与案件管理传票 | C1 → G1 → B8 | [C1](#c1-诉答期限与关闭) · [G1](#g1-诉答关闭至-cms) · [B8](#b8-期限计算) | 2026-01 Q1 |
-| 制度＋讼费：多份要约或付款，判决后的讼费与利息命令 | I8 → I4／I5 → J3 | [I8](#i8-连续报价计算) · [I4](#i4-被告付款与判决) · [I5](#i5-原告要约与平局) · [J3](#j3-讼费基础及即时评定) | 2022-08 Q5 |
-| 先后程序：误认责任、unless 已过、想争责任又想和解 | D9 → G4 → I2 | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [I2](#i2-正式要约与付款) | 2023-07 Q5(b) |
-| 制度＋讼费：逾期接受付款后的讼费与利息命令 | I3 →（有两份以上提议时 I8）→ I4 → J3 | [I3](#i3-接受撤回及提款) · [I8](#i8-连续报价计算) · [I4](#i4-被告付款与判决) · [J3](#j3-讼费基础及即时评定) | 2023-07 Q4(c) |
+| 制度＋讼费：多份要约或付款，判决后的讼费与利息命令 | I7 → I5／I6 → J3 | [I7](#i7-连续报价计算) · [I5](#i5-被告付款与判决) · [I6](#i6-原告要约与平局) · [J3](#j3-讼费基础及即时评定) | 2022-08 Q5 |
+| 先后程序：误认责任、unless 已过、想争责任又想和解 | D9 → G4 → I3 | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [I3](#i3-正式要约与付款) | 2023-07 Q5(b) |
+| 制度＋讼费：逾期接受付款后的讼费与利息命令 | I4 →（有两份以上提议时 I7）→ I5 → J3 | [I4](#i4-接受撤回及提款) · [I7](#i7-连续报价计算) · [I5](#i5-被告付款与判决) · [J3](#j3-讼费基础及即时评定) | 2023-07 Q4(c) |
 | 制度＋补充资料：能否执行联权共有、已按揭的物业 | L4（题型 4 第 5 段） | [L4](#l4-押记与出售) | 2024-01 Q4(d) |
 | 制度＋文件：Mareva 申请须披露什么、命令送达谁 | H4 → H6 → H8 | [H4](#h4-充分披露与撤令) · [H6](#h6-mareva-冻结) · [H8](#h8-令后转账与藐视) | 2025-08 Q3 |
-| 制度＋期限：上诉许可与上诉通知的各个时钟 | M1／M2 → M9 → B8 | [M1](#m1-聆案官上诉) · [M9](#m9-许可之后的上诉程序) · [B8](#b8-期限计算) | 2025-08 Q4 |
-| 境外送达＋认收＋抗辩期限＋第三方通知 | B6 → B7 → C1 → C4 → C10；Master 算日方法 | [B6](#b6-境外送达) · [B7](#b7-认收送达与管辖权异议) · [C1](#c1-诉答期限与关闭) · [C4](#c4-第三方与分担) · [C10](#c10-第三方通知后的程序) | 2025-01 Q1(c) |
-| 网上视频或录音：能否加入诉状、须否披露、能否作为证据 | C6 → F1 → F7 → F8 | [C6](#c6-修改与过时效) · [F1](#f1-自动披露与遗失) · [F7](#f7-新证人与传闻) · [F8](#f8-专家与第二意见) | 2024-01 Q5(b) |
+| 制度＋期限：上诉许可与上诉通知的各个时钟 | M2／M3 → M5 → B8 | [M2](#m2-聆案官上诉) · [M5](#m5-许可之后的上诉程序) · [B8](#b8-期限计算) | 2025-08 Q4 |
+| 境外送达＋认收＋抗辩期限＋第三方通知 | B6 → B7 → C1 → C8 → C10；Master 算日方法 | [B6](#b6-境外送达) · [B7](#b7-认收送达与管辖权异议) · [C1](#c1-诉答期限与关闭) · [C8](#c8-第三方与分担) · [C10](#c10-第三方通知后的程序) | 2025-01 Q1(c) |
+| 网上视频或录音：能否加入诉状、须否披露、能否作为证据 | C6 → F1 → F9 → F12 | [C6](#c6-修改与过时效) · [F1](#f1-自动披露与遗失) · [F9](#f9-新证人与传闻) · [F12](#f12-专家与第二意见) | 2024-01 Q5(b) |
 | 欠款大部分无争议：诉状部分承认＋余额简易判决＋中期付款 | D5 → D6 → D8 | [D5](#d5-承认事实直接入判) · [D6](#d6-简易判决入口) · [D8](#d8-中期付款) | — |
-| 聆案官决定 → 向法官上诉 → 再向上诉庭（须许可） | M1 → M2 → M3 → M9 | [M1](#m1-聆案官上诉) · [M2](#m2-cfi-法官与区院上诉) · [M3](#m3-许可事实与裁量) · [M9](#m9-许可之后的上诉程序) | — |
+| 聆案官决定 → 向法官上诉 → 再向上诉庭（须许可） | M2 → M3 → M4 → M5 | [M2](#m2-聆案官上诉) · [M3](#m3-cfi-法官与区院上诉) · [M4](#m4-许可事实与裁量) · [M5](#m5-许可之后的上诉程序) | — |
 | 制度＋补充资料：执行合伙经营的铺位及店内货物 | L4 → L2（题型 4 第 5 段） | [L4](#l4-押记与出售) · [L2](#l2-扣押动产) | 2024-01 Q4(e) |
 
 ### 联合模板（最高频组合，按调用顺序写，衔接句照抄）
@@ -377,7 +377,7 @@ EX02-K 模板
 
 **【逾期接受付款 → 讼费命令】**（往届 2023-07 Q4(c)、2024-01 Q5(c) 同型）
 
-> 先翻 I3 定接受是否需许可、许可后通常费用规则；再翻 I4「命令段框架」按触发结果选段；金额比较大或多份要约的，先用 I8 计算表填数。三段式衔接：接受效力（I3）→ 比较与触发（I8 表）→ 命令全段（I4）。
+> 先翻 I4 定接受是否需许可、许可后通常费用规则；再翻 I5「命令段框架」按触发结果选段；金额比较大或多份要约的，先用 I7 计算表填数。三段式衔接：接受效力（I4）→ 比较与触发（I7 表）→ 命令全段（I5）。
 
 **【Mareva 申请或反对】**（往届 2023-01 Q4、2025-08 Q3 同型）
 
@@ -1780,7 +1780,7 @@ Each claim in the writ is one which, by a written law, the Court of First Instan
 
 - 域内方法不可行、人却在境外：[B5](#b5-替代送达)
 - 认收和管辖权异议：[B7](#b7-认收送达与管辖权异议)
-- 第三方通知怎样使用必要当事人这一项：[C4](#c4-第三方与分担)
+- 第三方通知怎样使用必要当事人这一项：[C8](#c8-第三方与分担)
 <!-- END:compiled B6 -->
 
 
@@ -2168,9 +2168,9 @@ Service was valid. [Defendant]’s complaint is that Hong Kong should not hear t
 
 - **Level 4（实质事实 - Material Facts）**：支撑 Level 3 每一项要件的具体事实（**即必须写入 SOC 的内容**）。
 - C1、C2 先看需答哪份文书。只争执 Defence 可依 implied joinder，要抗辩反申索则须实际答辩。
-- C3、C4、C9、C10 先核谁向谁要判决。先查 O.15 r.3 再决定是否用 O.16。
-- C5、C7 区分欠缺详情、需要证据和诉因在法律上不能成立。
-- C6、C8 区分修改对象。改变已诉版本须说明依据，另查时效及是否需许可。
+- C3、C8、C9、C10 先核谁向谁要判决。先查 O.15 r.3 再决定是否用 O.16。
+- C4、C5 区分欠缺详情、需要证据和诉因在法律上不能成立。
+- C6、C7 区分修改对象。改变已诉版本须说明依据，另查时效及是否需许可。
 
 ### C1 诉答期限与关闭
 
@@ -2514,305 +2514,26 @@ Judgment has been given for [plaintiff], or the action has been stayed, disconti
 **连带考点**（题目同时问到才转）
 
 - 简易判决：[D6](#d6-简易判决入口)
-- 向案外人追偿：[C4](#c4-第三方与分担)
+- 向案外人追偿：[C8](#c8-第三方与分担)
 <!-- END:compiled C3 -->
 
 
-### C4 第三方与分担
+### C4 详情与剔除
 
 <!-- BEGIN:compiled C4 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
-**制度卡**：C 卡 · 0F.5 O.16入口、实体基础及许可（CO04-05-10；制度依据，详见该节）
-
-**判断次序**
-- **1. 厘清两层责任结构**：
- - 原告 P 向被告 D1 索赔；D1 可一面否认责任，一面主张即使 P 胜诉，也应由第三方承担全部或部分损失（法院在同一诉讼中处理两层责任）（→ **C4.1＋C4.3.1＋C4.3.2**）。
- - **原则**：D1 向第三方追偿，通常**不会减少** P 有权向 D1 追讨的金额（→ **C4.1＋C4.4.1**）。
-- **2. 先认人，再按表选路径**（D1 = 我方被告，D2 = 已在案另一被告，T = 尚未加入的第三人）：
- - 选文书和追偿依据 → **表一**；（→ **C4.2＋C4.2.1＋C4.2.2＋C4.2.3＋C4.3.1＋C4.3.2**）
- - 能否现在发出及送达 → **表二**；（→ **C4.5＋C4.5.1＋C4.5.2＋C4.5.3＋C4.5.4**）
- - 失责、入判、执行 → **表三**；（→ **C4.6.2＋C4.6.3＋C4.7.2**）
- - 胜算先取结论再补理由 → **表四**；缺什么资料 → **表五**（→ **C4.8.1＋C4.8.2＋C4.8.4＋C4.9.1＋C4.10**）。
-
-**表一　钱原来是谁的损失？D 要向谁追讨？**
-
-| 先核对案卷中的关系 | 这项事实怎样决定文书或请求 | 英文段号 |
-| --- | --- | --- |
-| D1 要赔给 P 的钱，还是 D1 自己蒙受的损失？ | 例如两车相撞，D1 希望 D2 分担须赔给 P 的人身伤害，属于追偿。若 D1 要 P 和 D2 赔偿 D1 自己的车损，先查能否一起反申索。两笔损失可在同一案中分别处理。 | 1。交通事故加 3.2.1 |
-| D1 对 P 有反申索，D2 已在案 | 若 D2 与 P 对反申索标的共同向 D1 负责，或 D1 向 D2 要求的救济与原诉标的相关，可依 O.15 r.3 把 D2 加入反申索。能以反申索提出该请求，O.16 r.8(2) 就排除另发分担通知。 | 2.1。只符合第二项用 2.1.1 |
-| D2 已在案，但这项请求不能用反申索提出 | D1 已表明拟抗辩且请求符合 O.16 r.8(1)，可无须许可向 D2 发通知，写明理由或待决问题。D2 已认收原诉就不必再认收。不要套用下表针对新当事人 T 的许可期限。 | 2＋2.2 |
-| T 未在案，D 已向 P 反申索 | O.15 r.3 也允许把符合上述联系的 T 加入反申索。若 D 只要 T 承担 P 追讨的损失，继续看下列 third party notice 的依据。 | 加入反申索用 2.3；追偿选下列理由 |
-| 合同或法例约定 T 须补偿 D | 依 O.16 r.1(1)(a) 请求 indemnity。先找出弥偿条款，再证明具体风险和损失落入条款。分包商负责安装本身不能证明承诺全额弥偿。 | 3.1。分包加 3.1.1 |
-| D 和 T 可能都对 P 的同一损害负责 | 依 Cap.377 s.3(1) 请求 contribution，以 O.16 r.1(1)(a) 提出。法院按 s.4 比较责任，公平分配，可免除一方或判完全弥偿。条款只覆盖部分损失，余下部分另证同一损害，不能重复获偿。 | 3.2＋3.2.2。部分覆盖加 3.2.3；问性质加 3.3 |
-| 只有 T 在场的证据，还不知道 T 做了什么 | 找出 T 的行为、责任依据和因果关系。若职员滑倒但未碰到底座，仅凭两件事同时发生，无法认定其雇主须分担雕塑损失。 | 8.1.1＋3.2.4，取证用 9.7、9.8 |
-| 不是分担或弥偿，但 D 想取得与 P 所求实质相同的救济 | r.1(1)(b) 要求救济与原诉标的相关且实质相同。仅属同一项目不够。若还有应共同裁定的问题，可加下一行。 | 3.5 |
-| 同一争点也须在 P 或 D 与 T 之间裁定 | 依 r.1(1)(c) 具体指出该问题及为何应一并裁定。若既无弥偿或分担，也无相同救济或共同争点，不能发第三方通知。 | 有共同争点用 3.6；三项均无用 3.4 |
-| P 想向 T 直接收钱 | 通知只使 T 面对 D 的请求，不会替 P 建立诉因。P 须凭自己的诉因向 T 索赔。先回答通知的效果，再转 [C9](#c9-直接被告与第三方)。 | 4.1 |
-
-**表二　D 现在能否发出第三方通知？发出后怎样送达？**
-
-| 程序进度 | D 还要做什么 | 英文段号 |
-| --- | --- | --- |
-| 刚收到 writ，D 尚未正式表明拟抗辩 | 先提交载明拟抗辩的认收书。O.16 r.1(1) 的前提尚未满足，单凭申请发出许可不能补上。查明 Defence 期限，不因调查 T 而误期。 | 5＋9.3 |
-| D 已表明拟抗辩，以 writ 起诉，尚未向 P 送达 Defence | 此时发出 third party notice 无须许可。看的是送达 Defence 的时间，不是写好或存档的时间。 | 5.1 |
-| D 已送达 Defence，或主案并非以 writ 起诉 | 依 r.2 申请许可，可先 ex parte，法院可要求发 summons。誓章写明 P 所求、主案进度、对 T 的具体请求或争点及事实、T 姓名地址。迟申请另解释原因。 | 5.2 |
-| 通知准备送达 | 请求救济用 Form 20，只求裁定问题用 Form 21。随附原诉文书、已送达的诉状及调整后的 Form 14。在港认收通常为 14 日，包含送达日。算日见 [B8](#b8-期限计算)、Third Party Notice。 | 5.3 |
-| 须向境外的 T 送达 | 即使发出通知无须许可，向境外送达仍须另查 O.11。说明 T 为何是适当或必要一方，再转 [B6](#b6-境外送达)。 | 5.4 |
-
-**表三　T 收到通知后，谁能取得判决？什么时候能执行？**
-
-| 发生了什么 | 分清认责、入判和执行 | 英文段号 |
-| --- | --- | --- |
-| T 表明拟抗辩 | D 须向其余各方送达 summons 申请 directions。若 T 没有收到该传票，T 自表明拟抗辩起至少 7 日后可自行申请指示或撤销通知。后续转 [C10](#c10-第三方通知后的程序)。 | 6.1 |
-| T 未表明拟抗辩，或经命令仍未送达 Defence | r.5(1)(a) 视 T 承认通知内的请求。主案裁决在与通知相关的范围内约束 T。此时还不能断言 D 已有可执行的判决。 | 6.2 |
-| 上一行成立，且 P 在主案已对 D 取得缺席判决 | 依 r.5(1)(b)，D 清偿后可就 contribution 入判。清偿前入判须许可。若求通知内其他救济，包括 indemnity，另须许可。 | 6.2.1 |
-| 主案经审讯裁决，或未经审讯解决 | 依 r.7(1)，法院可在审讯时或之后决定 D 与 T 间的判决。未经审讯解决时，以 summons 申请。若 P 败诉而 D 只为转嫁责任，通常已无追偿需要。 | 6.3；P 败诉用 7.1 |
-| D 已取得对 T 的分担或弥偿判决 | 按 r.7(2)，D 通常须先清偿同一债务或损害的付款责任，才可强制执行，除非法院许可。P 不能因 D 无资力就执行 D 对 T 的判决。 | 7.2 |
-| 问 P 与 T 的披露，或第三方程序讼费 | P 虽未参加 D 对 T 的请求，法院仍可命 P 与 T 互相披露或质问。讼费通常随结果，法院可按公正需要另作命令。 | 披露 4.2，讼费 7.3 |
-
-**表四　问胜算时，先回答客户真正想知道的结果**
-
-| 决定性事实 | 应给的初步建议 | 英文段号 |
-| --- | --- | --- |
-| 双方责任有记录支持，或仍缺关键因果证据 | 同一损害及双方责任可证，分担有合理胜算。若仅知 T 在现场，暂不承诺能追回。发出通知是否需要许可另按表二判断。 | 8.1 或 8.1.1，再写 3.2.2 |
-| 弥偿条款明确覆盖该项风险 | 按条款范围追偿。条款只覆盖部分时，余下部分要另证 T 对同一损害负责。 | 8.2；余款加 3.2.3 |
-| 损失不同，且没有弥偿、相同救济或共同争点 | 代理 D 时不建议发出。代理 T 时，通知未发就反对许可，已发则申请撤销。 | 8.3 或 8.3.1 |
-| 对已在案的 D2 可提出反申索 | r.8(2) 排除分担通知。D1 应在反申索加入 D2。 | 8.4，再按联系选 2.1 或 2.1.1 |
-| 送达 Defence 后才找到 T | 说明为何现在才发现、共同审理能否节省时间、是否要押后审讯。迟延影响获准加入的机会，不改变 T 对损失的实体责任。 | 8.5；程序加 5.2 |
-
-**表五　还要向谁索取什么？**
-
-| 资料来源 | 可能怎样改变建议 | 英文段号 |
-| --- | --- | --- |
-| 客户的合同、弥偿条款、分工及免责条款 | 风险受保就依约追偿；不受保则另查分担权。 | 9.1 |
-| 经办律师的诉状及损失明细 | 同一损害才考虑分担；另项损失须找其他请求依据。 | 9.2 |
-| 经办律师的主案文书、认收及送达记录 | 已拟抗辩且 writ 案尚未送达 Defence，可免许可发出；已送达则先申请许可。 | 9.3 |
-| 客户提供的 T 住址和实际所在地 | 能在港送达就按域内程序；须在境外送达另求许可。 | 9.4 |
-| 主案当事人名单和各自的请求 | 已在案先查是否须反申索；P 要直接收款时另查其本人的诉因。 | 9.5 |
-| 相关事件、判决、协议日期和已知抗辩 | 核实请求是否及时。若有时效争议，先处理起算及抗辩。 | 9.6 |
-| 客户、场地管理人或承包商提供的人员、雇佣、工作和控制记录 | 查明谁负有相关责任。职员当时在执行职务与纯属私人行为，追偿对象可能不同。 | 9.7 |
-| 现场负责人保存的 CCTV、照片、证人及安装检验记录 | 能证明接触、碰撞或其他致损行为才支持因果关系；若损失全因我方施工，分担理由减弱。 | 9.8 |
-
-**刚接到令状，事故原因还不明。** 先用 8.1.1 说明尚缺因果证据，再用 3.2.4 和 3.2.2 说明若证明共同责任可追回多少。接着写 5，待 D 正式表明拟抗辩后按 5.1、5.3 和 6.1 交代程序。另问资料时取 9.7、9.8。若查明员工并未导致损害，不要照抄两人均负责任的结论。
-
-**英文作答段落**　D 为我方被告。涉及共同被告时改称 D1、D2。只取与本案相符的段落。
-
-<!-- EX01-K 独立编辑。依据 CO04-05-10 §0F.2–0F.6 与答题块 C4。O.16 r.1(2) 的免许可时点采用口径核查表：送达抗辩书之前发出。往届 MARK 笔记所称“另案再合并”不写入可见答案。运行 _workspace/compile_blocks.py 会覆盖本节。 -->
-<!-- CO04-05-10 §0F；库内 RHC O15 L36–53、O16 L16–60、L74–109。Cap.377 ss.3–4 及因果、人员与记录：SG10 Q3(a) L86、L226–230。 -->
-
-**C4.1　先分原告的损失与被告自己的损失**
-
-I would distinguish D’s claim to recover what it may have to pay P from D’s own claim for [separate loss]. The former may justify contribution or indemnity. For the latter I would consider a counterclaim against P and any other proper party (O.16 r.1(1)(a); O.15 rr.2–3).
-
-**C4.2　现有当事人之间如何选择**
-
-Where D can make the claim against an existing party by counterclaim, O.16 r.8(2) excludes a notice under r.8(1).
-
-**C4.2.1　D2 与 P 共同负责**
-
-D1 should join D2 to the counterclaim against P under O.15 r.3 because both are liable to D1 for [subject matter of the counterclaim]. I would add D2 to the title and serve D2 with the counterclaim within the period for serving the Defence on P. O.16 r.8(2) excludes a contribution notice.
-
-**C4.2.1.1　请求与原诉相关**
-
-D1 is counterclaiming against P. The relief sought against D2 concerns [original subject matter], so I would join D2 under O.15 r.3 even without joint liability. A notice under O.16 r.8 is therefore excluded.
-
-**C4.2.2　不能反申索时向现有当事人发通知**
-
-Having given notice of intention to defend, D1 may issue and serve a notice without leave under O.16 r.8(1). I would state the nature and grounds of [claim] or identify [connected question]. Under r.8(3), no further acknowledgment is needed if the recipient has already acknowledged service in the action or is a plaintiff.
-
-**C4.2.3　将尚未在案的 T 加入反申索**
-
-D is counterclaiming against P and seeks [connected relief] from T. Under O.15 r.3 I would add T to the title, issue the counterclaim out of the Registry and serve T with the sealed copy endorsed with Form 17, the modified Form 14, the originating process and the other pleadings already served.
-
-**C4.3.1　合同或法定弥偿**
-
-I would issue a third party notice under O.16 r.1(1)(a) seeking an indemnity under [clause or statutory provision]. It covers [specified risk], and P’s claim arises from [event within that risk]. Recovery is limited by the terms of the indemnity.
-
-**C4.3.1.1　分包工作**
-
-The indemnity is in the subcontract for [installation or supply]. I would limit the notice to the cost of putting right [defective work] allocated to the subcontractor (O.16 r.1(1)(a)).
-
-**C4.3.2　同一损害的分担**
-
-I would claim contribution from T under s.3(1) of the Civil Liability (Contribution) Ordinance (Cap.377) by a third party notice under O.16 r.1(1)(a). D and T are each liable to P for [same damage] because [D’s act] and [T’s act] both contributed to it. This does not reduce P’s rights against D.
-
-**C4.3.2.1　两名驾驶人**
-
-Both drivers are liable for the same injury to P arising from [collision]. D1 may seek contribution for P’s injury. D1’s own vehicle damage is a separate loss. If P and D2 are jointly liable to D1 for it, I would pursue that loss by counterclaim against both (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1); O.16 r.1(1)(a); O.15 r.3).
-
-**C4.3.2.2　如何定分担额**
-
-Under s.4(1) of Cap.377, the court fixes a just and equitable contribution having regard to the extent of each person’s responsibility for the damage. Under s.4(2), it may exempt a person from contribution or direct a complete indemnity.
-
-**C4.3.2.3　条款仅覆盖部分**
-
-I would seek an indemnity for [covered loss] and contribution for [uncovered balance] to the extent that T is also liable for that damage. D cannot recover the same loss twice (O.16 r.1(1)(a); Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1)).
-
-**C4.3.2.4　尚待证明共同责任**
-
-If the evidence establishes that T is also liable to P for the same damage, D may seek contribution from T under s.3(1) of Cap.377 by a third party notice under O.16 r.1(1)(a). This would not reduce D’s liability to P.
-
-**C4.3.3　分担的性质**
-
-Contribution rests on general principles of justice and does not arise from contract, although a contract may limit or qualify it (Dering v Earl of Winchelsea). I would plead any contractual limit separately from the statutory right.
-
-**C4.3.4　没有适用的第三方请求**
-
-I would not issue a third party notice. T owes no indemnity and [distinct loss] differs from [damage claimed by P]. The relief is not substantially the same and there is no connected question requiring determination with T. None of O.16 r.1(1)(a)–(c) applies.
-
-**C4.3.5　实质相同的救济**
-
-I would rely on O.16 r.1(1)(b). The relief sought against [person] relates to [subject matter of the action] and is substantially the same as [relief claimed by P]. A shared connection with the same company is not enough.
-
-**C4.3.6　共同问题**
-
-I would issue Form 21 under O.16 r.1(1)(c) identifying [precise question]. The court must determine that question between P and D, and it should also be determined between [party] and T because [connection with original subject matter].
-
-**C4.4.1　通知不给原告直接判决**
-
-By O.16 r.1(3), [person] is treated as sued by D, not by P. The notice creates no claim between P and [person]. If P wants judgment against [person], P must join [person] as a defendant and plead P’s own cause of action.
-
-**C4.4.2　原告与第三方之间的披露**
-
-P is not a party to the third party proceedings. The court may nevertheless order discovery or interrogatories between P and [person] (Eden v Weardale). I would apply for that order if [identified documents] are needed to decide the common question.
-
-**C4.5　尚未表示拟抗辩**
-
-I would first file the acknowledgment giving notice of intention to defend, as required by O.16 r.1(1). I would protect the Defence deadline while investigating T’s involvement.
-
-**C4.5.1　发出前已正式表示拟抗辩**
-
-Once D has given notice of intention to defend in this writ action, D can issue the third party notice without leave before serving the Defence on P (O.16 r.1(1)–(2)). I would issue it within that window if the facts support the claim.
-
-**C4.5.2　须申请发出许可**
-
-I would apply for leave under O.16 r.2. The application may be made ex parte, although the court may direct a summons. My affidavit would state the nature of P’s claim, the stage reached, D’s proposed claim or the precise issue for determination and the facts supporting it, and T’s name and address. I would explain [reason for delay] and issue within any period directed by the court.
-
-**C4.5.3　通知内容和送达**
-
-I would use Form 20 for relief or Form 21 for determination of a question, stating P’s claim and the grounds of D’s claim or the issue to be decided. Under O.16 r.3, I would serve it with the writ or originating summons, pleadings already served and a modified Form 14. For local service the ordinary acknowledgment period is 14 days including the day of service.
-
-**C4.5.4　境外送达**
-
-I would separately seek leave for service out under O.16 r.3(4) and O.11, showing why [T] is a necessary or proper party to the proceedings against D. Permission to issue the notice does not itself authorise service abroad.
-
-**C4.6.1　拟抗辩后的指示**
-
-Once T gives notice of intention to defend, D must apply for directions under O.16 r.4 by summons served on all other parties. I would seek directions for determining [common issues] and apportionment. If no such summons is served on T, T may, no earlier than seven days after giving that notice, apply by summons served on all other parties for directions or to set aside the notice.
-
-**C4.6.2　T 失责的直接效果**
-
-Under O.16 r.5(1)(a), T is deemed to admit the claim in the notice if T fails to give notice of intention to defend or fails to serve a defence when ordered. T is bound by any decision or judgment in the action, including a consent judgment, so far as relevant to the notice.
-
-**C4.6.2.1　主案亦有缺席判决**
-
-If P has obtained default judgment against D, O.16 r.5(1)(b) allows D to enter judgment against T for contribution after satisfying P’s judgment, or before satisfaction with leave. D needs leave for any other relief claimed in the notice, including an indemnity.
-
-**C4.6.3　通常如何入判**
-
-Under O.16 r.7(1), the court may enter the appropriate judgment between D and T at or after trial. If the main action was determined otherwise than by trial, I would apply by summons.
-
-**C4.7.1　原告败诉**
-
-If P’s claim fails, a third party claim which exists only to pass on D’s liability may no longer be viable. I would not continue it unless [person] has a separate issue which survives that result (O.16 r.1(3)).
-
-**C4.7.2　先清偿再执行**
-
-Under O.16 r.7(2)–(3), D normally must discharge the liability for the same debt or damage before enforcing a contribution or indemnity judgment against T. I would seek leave for earlier execution. The recovery belongs to D. D’s insolvency does not give P a right to enforce D’s judgment against T.
-
-**C4.7.3　讼费**
-
-I would ask the court to make such order for the costs of the third party proceedings as the justice of the case requires. The order normally follows the event, but it need not do so.
-
-**C4.8.1　胜算 · 同一损害有证据**
-
-D has reasonable prospects of recovering a contribution. [Record] shows how T’s breach of [duty] contributed to the very damage for which P seeks to hold D liable. The amount recoverable will depend on their respective responsibility (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1); O.16 r.1(1)(a)).
-
-**C4.8.1.1　胜算 · 只有在场证据**
-
-There is a potential contribution claim, but I cannot yet establish that T contributed to [damage]. Presence at the scene alone does not prove causation. If [record] shows that [act] caused or contributed to the damage, I would pursue T. If D’s own work was the sole cause, that claim is unlikely to succeed (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1)).
-
-**C4.8.2　胜算 · 弥偿**
-
-The indemnity claim has reasonable prospects because [clause] expressly covers liability arising from [work] and P seeks compensation for [loss within that risk]. I would check whether [exclusion or limit] restricts recovery (O.16 r.1(1)(a)).
-
-**C4.8.3　无适用依据**
-
-I would not issue a third party notice. [Distinct loss] is not the damage for which P sues D and T owes no indemnity. Neither substantially identical relief nor a common issue arises. The commercial connection alone does not satisfy O.16 r.1.
-
-**C4.8.3.1　代表 T 反对**
-
-I would oppose leave or, if the notice has already been issued, apply to set it aside under O.16 r.6 with costs. T owes no indemnity, [distinct loss] is different from P’s damage, and there is neither substantially identical relief nor a question requiring determination with T.
-
-**C4.8.4　胜算 · 改用反申索**
-
-D1 cannot use a contribution notice because this claim can be made by counterclaim under O.15 r.3. I would join D2 to the counterclaim instead.
-
-**C4.8.5　迟发通知的许可前景**
-
-Leave is reasonably likely if [new evidence] first identified T on [date], D acted promptly and the common issues can be tried together without disturbing [trial date]. Unexplained delay that would force an adjournment weighs against leave. An explanation for delay cannot cure the absence of a claim or issue within O.16 r.1.
-
-**C4.9.1　条款范围**
-
-I would obtain the contract, the allocation of work and any indemnity, exemption or limitation clauses. If the indemnity covers P’s claim, I would seek reimbursement within its limits. Otherwise I would investigate whether D and T are liable for the same damage.
-
-**C4.9.2　是不是同一损害**
-
-I would obtain the statement of claim and compare [damage claimed by P] with [loss attributed to the other person]. The same damage supports contribution. A distinct loss does not.
-
-**C4.9.3　许可时点**
-
-I would obtain the originating process, the acknowledgment and the records of service of the writ and Defence. I would check the Defence deadline. D must first give notice of intention to defend. In a writ action D may then issue without leave before serving the Defence. If the Defence has been served or the action was not begun by writ, I would seek leave (O.16 r.1(1)–(2)).
-
-**C4.9.4　送达地点**
-
-I would ask for T’s address and confirm where service can actually be effected. If T can be served in Hong Kong, I would arrange local service. If service abroad is required, I would first seek leave under O.11.
-
-**C4.9.5　当事人及请求**
-
-I would check the title and pleadings to identify the parties, any counterclaim by D against P and any cause of action P has against T. For an existing party I would test whether a counterclaim excludes a notice. P needs a claim of its own to obtain judgment against T (O.15 r.3; O.16 r.8(2)).
-
-**C4.9.6　时效与抗辩**
-
-I would obtain the dates of [relevant events], any judgment or settlement and the defences already raised. I would check limitation for each proposed claim and act promptly to preserve it. If time appears to have expired, I would address any available answer to the limitation defence before advising on recovery.
-
-**C4.9.7　责任主体**
-
-I would ask who employed [individual], what duties were being performed and who controlled [site or activity]. If the act occurred in the course of employment, I would investigate the employer’s liability. A purely personal act would call for a different basis of recovery.
-
-**C4.9.8　因果证据**
-
-I would obtain CCTV footage, photographs, witness accounts and the installation and inspection records. Evidence that [act] contributed to [damage] would support contribution. Evidence that D’s installation alone caused the loss would undermine it.
-
-**C4.10　策略评估：发出 Third Party Notice 是否合适（四层分析）**
-
-In advising whether [defendant] should issue a third-party notice against [T], I would weigh four considerations. First, on threshold and prospects, [defendant] must have a viable claim for contribution or indemnity (or substantially the same question/issue) against [T] under O.16 r.1 or the Civil Liability (Contribution) Ordinance (Cap. 377), and obtain leave if the Defence has already been served. Second, on timing and cost-benefit, joining [T] avoids multiplicity of proceedings and binds [T] to the main findings, but adds interlocutory steps, discovery and costs and risks delaying the main action. Third, on tactical risk, [T] may dispute liability, align with [plaintiff] on causation, or seek costs against [defendant] if the third-party claim fails, exposing [defendant] to two sets of adverse costs. Fourth, as an alternative, if the third-party claim is premature or separable, or [T] is insolvent, [defendant] may defend the main action first and pursue a separate contribution action later (within the two-year limitation period under s.6(1) of the Limitation Ordinance).
-
-**连带考点**（只在题目同时问到该事项时才转）
-
-- 抵销或向原告反申索：[C3](#c3-抵销与反申索)
-- 原告要直接判决：[C9](#c9-直接被告与第三方)
-- 通知后的程序：[C10](#c10-第三方通知后的程序)
-- 域外送达：[B6](#b6-境外送达)；认收与管辖权：[B7](#b7-认收送达与管辖权异议)；算日：[B8](#b8-期限计算)
-- 多方和解的可执行条款：[E3](#e3-命令和解及执行措辞)；第三方程序的讼费基础：[J3](#j3-讼费基础及即时评定)
-<!-- END:compiled C4 -->
-
-
-### C5 详情与剔除
-
-<!-- BEGIN:compiled C5 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
 **制度卡**：C 卡 · 0G.4 进一步及更详细详情（CO04-05-10；制度依据，详见该节）
 
 **判断次序**
 - **1. 先定性质（缺必要事实 vs 缺证据 vs 根本无诉因）**：
- - 缺的是**已写下的事实不够清楚** → 索取进一步详情（F&BP）；欺诈/失实陈述须写明谁、对谁、何时、何地、说了什么及为何失实（→ **C5.1**）。
- - 索取**证据**或替对方补造诉因 → **不能**用 F&BP（→ **C5.2**）。
- - 所述事实即使全部属实也**没有诉因** → 转走剔除程序（[C7](#c7-剔除与滥用)），不要再要详情（→ **C5.4**）。
+ - 缺的是**已写下的事实不够清楚** → 索取进一步详情（F&BP）；欺诈/失实陈述须写明谁、对谁、何时、何地、说了什么及为何失实（→ **C4.1**）。
+ - 索取**证据**或替对方补造诉因 → **不能**用 F&BP（→ **C4.2**）。
+ - 所述事实即使全部属实也**没有诉因** → 转走剔除程序（[C5](#c5-剔除与滥用)），不要再要详情（→ **C4.4**）。
 - **2. 走法定申请步骤（O.18 r.12）**：
- - **先去信**（`r.12(6)`，指明段落）→ 未先去信，法院可拒绝其后申请（*Law Wing Ping*）（→ **C5.5.1**）。
- - 抗辩书送达**前**：除非为能答辩或有特别理由，通常不会命令提供详情（`r.12(5)`）（→ **C5.3**）。
- - 对方拒绝 → 依 `r.12(3A)` 申请命令，并说明详情为公正处理或节省讼费所必需（`r.12(3B)`）（→ **C5.5**）。
+ - **先去信**（`r.12(6)`，指明段落）→ 未先去信，法院可拒绝其后申请（*Law Wing Ping*）（→ **C4.5.1**）。
+ - 抗辩书送达**前**：除非为能答辩或有特别理由，通常不会命令提供详情（`r.12(5)`）（→ **C4.3**）。
+ - 对方拒绝 → 依 `r.12(3A)` 申请命令，并说明详情为公正处理或节省讼费所必需（`r.12(3B)`）（→ **C4.5**）。
 - **3. 对方不遵从命令**：
- - 可再申请附带后果命令（unless order）；命令已生效后的宽免见 [G4](#g4-unless-order-与宽免)（→ **C5.6**）。
+ - 可再申请附带后果命令（unless order）；命令已生效后的宽免见 [G4](#g4-unless-order-与宽免)（→ **C4.6**）。
 
 **先看问句。** 问缺的是事实还是证据，看**表一**。问对方不给、或不遵从命令，看**表二**。
 
@@ -2839,46 +2560,130 @@ In advising whether [defendant] should issue a third-party notice against [T], I
 
 <!-- 先去信不是申请必然失败的法定前提。Law Wing Ping：没有先行函件，法院可以拒绝申请。14 日或 7 日的回复期限，给分句没有写，不另造。 -->
 
-**C5.1　缺少事实**
+**C4.1　缺少事实**
 
 Paragraph [number] alleges a false statement about [matter] but does not identify the occasion. I would write under O.18 r.12(6) and ask who made each representation, to whom, when, where, in what terms, and why it was false. Without those facts the defendant cannot identify the transaction or plead a response.
 
-**C5.2　只想要证据**
+**C4.2　只想要证据**
 
 The pleaded transaction can already be identified. A demand for the witness accounts by which the plaintiff intends to prove it would seek evidence, not particulars. I would not make that demand (O.18 r.12).
 
-**C5.3　抗辩书尚未送达**
+**C4.3　抗辩书尚未送达**
 
 The defence has not been served. Further and better particulars are not normally ordered before then, unless they are necessary or desirable to enable the defendant to plead, or there is some other special reason (O.18 r.12(5)).
 
-**C5.4　即使属实也没有诉因**
+**C4.4　即使属实也没有诉因**
 
 Even if every fact in the pleading is true, it discloses no cause of action. I would not ask for particulars of it (O.18 r.19(1)(a)).
 
-**C5.5　拒绝之后申请命令**
+**C4.5　拒绝之后申请命令**
 
 The plaintiff has refused the request. There were several dealings during [period], and the defendant cannot tell which occasion to admit or deny. I would apply under r.12(3A). The particulars are necessary for the fair disposal of the case or for saving costs (r.12(3B)).
 
-**C5.5.1　没有先去信**
+**C4.5.1　没有先去信**
 
 No letter was sent before the summons. The court may refuse the application (Law Wing Ping v Prudential Insurance Co Ltd).
 
-**C5.6　不遵从命令**
+**C4.6　不遵从命令**
 
 [Party] has not complied with the order for particulars. A further order may be made on an unless basis (Tenzer v Goh).
 
-**C5.6.1　审讯时的证据**
+**C4.6.1　审讯时的证据**
 
 The allegation remains unparticularised. The court may refuse permission to adduce evidence of it at trial (Discreet Ltd v Cubiertas y Mzov SA).
 
-**C5.7　刑事定罪**
+**C4.7　刑事定罪**
 
 A relevant conviction has been proved. The defendant is taken to have committed the offence and its constituent acts unless the contrary is proved (EO s.62(2)).
 
 **连带考点**（题目同时问到才转）
 
-- 即使属实也不成立：[C7](#c7-剔除与滥用)
+- 即使属实也不成立：[C5](#c5-剔除与滥用)
 - 详情命令已经生效：[G4](#g4-unless-order-与宽免)
+<!-- END:compiled C4 -->
+
+### C5 剔除与滥用
+
+<!-- BEGIN:compiled C5 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
+**制度卡**：C 卡 · 0G.5 诉答修改（CO04-05-10；制度依据，详见该节）
+
+**判断次序**
+- **1. 先查能否用较窄命令替代（勿直接剔除）**：
+ - 仅因未写清某次交易 → 先索取详情（[C4](#c4-详情与剔除)）（→ **C5.4**）。
+ - 详情或修订即可补救、或存在真正事实争议 → 申请较窄命令或走 [D6](#d6-简易判决入口) 简易判决，不用剔除（→ **C5.4＋C5.4.1＋C5.5**）。
+- **2. 选定 O.18 r.19(1) 四项剔除理由（严格分开用，仅限清楚明显、必然失败的案件）**：
+ - `(1)(a)` 无合理诉因或抗辩：把所述事实放到最高仍不成立；**只看诉状，不接纳证据（`r.19(2)`）**（→ **C5.1＋C5.1.1**）。
+ - `(1)(b)` scandalous、frivolous 或 vexatious → **可附誓章**（→ **C5.2**）。
+ - `(1)(c)` 妨碍、困扰或延误公平审讯 → **可附誓章**（→ **C5.2.1**）。
+ - `(1)(d)` 滥用程序 → **可附誓章**（→ **C5.2.2**）。
+- **3. 履行程序前通知（PD 19.1 第 5 段）**：
+ - 聆讯前至少 **5 个 clear working days** 书面告知对方申请的大致理由（发信日、聆讯日及非工作日均不计入）（→ **C5.3**）。
+
+**先看问句。** 问用哪一项、能不能看证据，看**表一**。问是不是该用较窄的命令，看**表二**。
+
+**表一　四项分开**
+
+| 诉状的问题 | 用哪一项 | 英文段号 |
+| --- | --- | --- |
+| 所述事实全部属实，仍然缺少诉因或抗辩 | 第 (1)(a) 项。只看诉状。不接纳证据。双方传票，不附誓章。 | 1 |
+| 还有些微胜诉可能，或事实有真正争议 | 不剔除。这项权力只用于清楚明显、必然失败的案件。 | 1.1 |
+| scandalous、frivolous 或 vexatious | 第 (1)(b) 项，附证据。 | 2 |
+| 妨碍、困扰或延误公平审讯 | 第 (1)(c) 项，附证据。 | 2.1 |
+| 已经有裁决，又把同一争点再诉 | 第 (1)(d) 项。指出先前裁决和实际的滥用，附证据。 | 2.2 |
+| 依 (a)、(b)、(c) 或 (d) 任何一项申请剔除 | 聆讯前至少 5 个 clear working days 书面告知大致理由（PD 19.1 第 5 段）。两端不计入，非工作日不计入。 | 3 |
+
+**表二　不要用剔除代替别的程序**
+
+| 缺陷能不能补 | 做法 | 英文段号 |
+| --- | --- | --- |
+| 补上详情或作有限度的修订就能成立 | 申请该较窄的命令。不就有争议的事实作简易裁决。 | 4 |
+| 缺的是证据，不是诉状不能成立 | 不用第 (1)(a) 项。 | 4.1 |
+
+**英文作答段落**
+
+<!-- 5 个 clear working days 按 PD 19.1 第 5 段的用语：两端不计入，非工作日不计入。没有把它改写成 O.3 的 5 个 clear days。 -->
+
+**C5.1　即使属实也不成立**
+
+I would strike out paragraph [number] under O.18 r.19(1)(a). Even taken at its highest, it does not plead [missing ingredient]. No evidence is admissible on that limb (r.19(2)). I would issue an inter partes summons without an affidavit. The power is drastic and is used sparingly, only in a plain and obvious case (New China Hong Kong Group Ltd v Ng Kwai Kai Kenneth).
+
+**C5.1.1　还有些微机会**
+
+The pleading is not bound to fail. A slim chance of success is enough to defeat the application. I would not strike it out (O.18 r.19(1)(a); *New China Hong Kong Group Ltd v Ng Kwai Kai Kenneth*).
+
+**C5.2　scandalous、frivolous 或 vexatious**
+
+I would rely on O.18 r.19(1)(b) and support it by affidavit. I would not use evidence admitted for this limb to prove limb (a).
+
+**C5.2.1　妨碍公平审讯**
+
+The pleading would prejudice, embarrass or delay the fair trial. I would rely on r.19(1)(c) and support it by affidavit.
+
+**C5.2.2　重复诉讼**
+
+I would rely separately on abuse of process under r.19(1)(d). I would produce the determination in [action] and identify [issue] as the issue already decided.
+
+**C5.3　五个完整工作日**
+
+The hearing is on [date]. I would write to the respondent with the broad grounds at least five clear working days before that day (PD 19.1 paragraph 5). The day of the letter and the hearing day are not counted. A day that is not a working day is not counted.
+
+**C5.4　可以补救**
+
+Particulars, or a properly limited amendment, can cure the defect. I would seek that narrower order. The court should not decide this disputed fact by striking out the pleading (O.18 r.12; O.20 r.5).
+
+**C5.4.1　缺的是证据**
+
+The defect is that the evidence has not yet been produced. The pleading, taken at its highest, is sustainable. Limb (a) is the wrong route (O.18 r.19(1)(a), (2)).
+
+**C5.5　策略评估：申请 Striking Out（O.18 r.19）是否合适（四层分析）**
+
+In advising whether to apply to strike out under O.18 r.19, I would weigh four considerations. First, on threshold and prospects, striking out is a draconian power reserved for plain and obvious cases where the pleading is bound to fail; if any triable issue or curable defect exists, the application will fail. Second, on timing and cost-benefit, success disposes of the claim or issue early and saves trial costs, whereas failure incurs wasted hearing costs and delays the main timetable. Third, on tactical risk, the opponent may cure the defect by amendment—resulting in no strike-out and adverse or wasted costs—and the application may prematurely educate the opponent on weaknesses in its case. Fourth, as alternatives, I would consider requesting Further and Better Particulars under O.18 r.12, seeking a targeted amendment, or applying for summary judgment under O.14 (where affidavit evidence on the merits is admissible, unlike r.19(1)(a)).
+
+**连带考点**（题目同时问到才转）
+
+- 先要详情：[C4](#c4-详情与剔除)
+- 修订：[C6](#c6-修改与过时效)
+- 简易判决：[D6](#d6-简易判决入口)
 <!-- END:compiled C5 -->
 
 ### C6 修改与过时效
@@ -2897,7 +2702,7 @@ A relevant conviction has been proved. The defendant is taken to have committed 
 | 案卷中的程序状态 | 下一步 | 英文段号 |
 | --- | --- | --- |
 | 诉答未关闭，本方这份诉状尚未用过免许可修改权 | 普通修改可依 O.20 r.3 改一次并送达对方。对方依 r.4 可在送达后 14 日内申请不准修改。 | 1 |
-| 全体当事人书面同意，修改不增减或替换当事人 | 依 r.12 在任何阶段修改。若拟更换当事人，不能仅靠协议，另查 [C8](#c8-改令状与改认收)。 | 普通修改 2；换人 2.1 |
+| 全体当事人书面同意，修改不增减或替换当事人 | 依 r.12 在任何阶段修改。若拟更换当事人，不能仅靠协议，另查 [C7](#c7-改令状与改认收)。 | 普通修改 2；换人 2.1 |
 | 诉答已关闭或已用过一次，且没有可用的书面同意 | 发 summons 申请 leave，附标明改动的草稿，以证据解释新内容、何时发现及为何未早提出。 | 3＋表二胜算 |
 | 正在用有缺陷的申索陈述书申请简易判决 | 先撤回 O.14 传票。确定修改途径，修妥并送达再重新申请。不能只在誓章补写必要事实。 | 9＋1 或 3；详见 D10 |
 
@@ -2909,7 +2714,7 @@ A relevant conviction has been proved. The defendant is taken to have committed 
 | 临近正审才引入另一套事实 | 若须重找失联证人、重做专家报告或撤销审期，指出金钱为何不能补救。单凭“迟了”不足以代替说明损害。 | 5.1；代理对方加 5.2 |
 | 想在后续诉状直接改说与旧稿相反的事实 | O.18 r.10(1) 禁止 departure。若想保留两种版本，r.10(2) 容许修改或申请修改原诉状，再核 r.12A。 | 6 |
 | 想在同一诉状提出两个不一致的备选事实 | 依 r.12A 须有合理依据，并明确写作 alternatives。若只是新说法更有利，却没有材料支持两种版本，不应保留彼此冲突的叙述。 | 有依据 6.1；无依据 6.2 |
-| 题目另问新取得的录像是否须披露 | 先按现有诉状判断录像能否证明或引出有助或不利于某项争点的资料。若与现有争点无关，不因可能将来修改就自动相关。修订后重新核对。 | 6.3，再查 F1；涉及专家推算速度另查 F8 |
+| 题目另问新取得的录像是否须披露 | 先按现有诉状判断录像能否证明或引出有助或不利于某项争点的资料。若与现有争点无关，不因可能将来修改就自动相关。修订后重新核对。 | 6.3，再查 F1；涉及专家推算速度另查 F12 |
 
 **表三　时效届满后，究竟改了什么？**
 
@@ -3044,104 +2849,20 @@ I would ask what supports each account, when the evidence became available and w
 **连带考点**（题目同时问到才转）
 
 - 抗辩期限的其余算法：[C1](#c1-诉答期限与关闭)
-- 更换当事人：[C8](#c8-改令状与改认收)
+- 更换当事人：[C7](#c7-改令状与改认收)
 <!-- END:compiled C6 -->
 
 
-### C7 剔除与滥用
+### C7 改令状与改认收
 
 <!-- BEGIN:compiled C7 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
 **制度卡**：C 卡 · 0G.5 诉答修改（CO04-05-10；制度依据，详见该节）
 
 **判断次序**
-- **1. 先查能否用较窄命令替代（勿直接剔除）**：
- - 仅因未写清某次交易 → 先索取详情（[C5](#c5-详情与剔除)）（→ **C7.4**）。
- - 详情或修订即可补救、或存在真正事实争议 → 申请较窄命令或走 [D6](#d6-简易判决入口) 简易判决，不用剔除（→ **C7.4＋C7.4.1＋C7.5**）。
-- **2. 选定 O.18 r.19(1) 四项剔除理由（严格分开用，仅限清楚明显、必然失败的案件）**：
- - `(1)(a)` 无合理诉因或抗辩：把所述事实放到最高仍不成立；**只看诉状，不接纳证据（`r.19(2)`）**（→ **C7.1＋C7.1.1**）。
- - `(1)(b)` scandalous、frivolous 或 vexatious → **可附誓章**（→ **C7.2**）。
- - `(1)(c)` 妨碍、困扰或延误公平审讯 → **可附誓章**（→ **C7.2.1**）。
- - `(1)(d)` 滥用程序 → **可附誓章**（→ **C7.2.2**）。
-- **3. 履行程序前通知（PD 19.1 第 5 段）**：
- - 聆讯前至少 **5 个 clear working days** 书面告知对方申请的大致理由（发信日、聆讯日及非工作日均不计入）（→ **C7.3**）。
-
-**先看问句。** 问用哪一项、能不能看证据，看**表一**。问是不是该用较窄的命令，看**表二**。
-
-**表一　四项分开**
-
-| 诉状的问题 | 用哪一项 | 英文段号 |
-| --- | --- | --- |
-| 所述事实全部属实，仍然缺少诉因或抗辩 | 第 (1)(a) 项。只看诉状。不接纳证据。双方传票，不附誓章。 | 1 |
-| 还有些微胜诉可能，或事实有真正争议 | 不剔除。这项权力只用于清楚明显、必然失败的案件。 | 1.1 |
-| scandalous、frivolous 或 vexatious | 第 (1)(b) 项，附证据。 | 2 |
-| 妨碍、困扰或延误公平审讯 | 第 (1)(c) 项，附证据。 | 2.1 |
-| 已经有裁决，又把同一争点再诉 | 第 (1)(d) 项。指出先前裁决和实际的滥用，附证据。 | 2.2 |
-| 依 (a)、(b)、(c) 或 (d) 任何一项申请剔除 | 聆讯前至少 5 个 clear working days 书面告知大致理由（PD 19.1 第 5 段）。两端不计入，非工作日不计入。 | 3 |
-
-**表二　不要用剔除代替别的程序**
-
-| 缺陷能不能补 | 做法 | 英文段号 |
-| --- | --- | --- |
-| 补上详情或作有限度的修订就能成立 | 申请该较窄的命令。不就有争议的事实作简易裁决。 | 4 |
-| 缺的是证据，不是诉状不能成立 | 不用第 (1)(a) 项。 | 4.1 |
-
-**英文作答段落**
-
-<!-- 5 个 clear working days 按 PD 19.1 第 5 段的用语：两端不计入，非工作日不计入。没有把它改写成 O.3 的 5 个 clear days。 -->
-
-**C7.1　即使属实也不成立**
-
-I would strike out paragraph [number] under O.18 r.19(1)(a). Even taken at its highest, it does not plead [missing ingredient]. No evidence is admissible on that limb (r.19(2)). I would issue an inter partes summons without an affidavit. The power is drastic and is used sparingly, only in a plain and obvious case (New China Hong Kong Group Ltd v Ng Kwai Kai Kenneth).
-
-**C7.1.1　还有些微机会**
-
-The pleading is not bound to fail. A slim chance of success is enough to defeat the application. I would not strike it out (O.18 r.19(1)(a); *New China Hong Kong Group Ltd v Ng Kwai Kai Kenneth*).
-
-**C7.2　scandalous、frivolous 或 vexatious**
-
-I would rely on O.18 r.19(1)(b) and support it by affidavit. I would not use evidence admitted for this limb to prove limb (a).
-
-**C7.2.1　妨碍公平审讯**
-
-The pleading would prejudice, embarrass or delay the fair trial. I would rely on r.19(1)(c) and support it by affidavit.
-
-**C7.2.2　重复诉讼**
-
-I would rely separately on abuse of process under r.19(1)(d). I would produce the determination in [action] and identify [issue] as the issue already decided.
-
-**C7.3　五个完整工作日**
-
-The hearing is on [date]. I would write to the respondent with the broad grounds at least five clear working days before that day (PD 19.1 paragraph 5). The day of the letter and the hearing day are not counted. A day that is not a working day is not counted.
-
-**C7.4　可以补救**
-
-Particulars, or a properly limited amendment, can cure the defect. I would seek that narrower order. The court should not decide this disputed fact by striking out the pleading (O.18 r.12; O.20 r.5).
-
-**C7.4.1　缺的是证据**
-
-The defect is that the evidence has not yet been produced. The pleading, taken at its highest, is sustainable. Limb (a) is the wrong route (O.18 r.19(1)(a), (2)).
-
-**C7.5　策略评估：申请 Striking Out（O.18 r.19）是否合适（四层分析）**
-
-In advising whether to apply to strike out under O.18 r.19, I would weigh four considerations. First, on threshold and prospects, striking out is a draconian power reserved for plain and obvious cases where the pleading is bound to fail; if any triable issue or curable defect exists, the application will fail. Second, on timing and cost-benefit, success disposes of the claim or issue early and saves trial costs, whereas failure incurs wasted hearing costs and delays the main timetable. Third, on tactical risk, the opponent may cure the defect by amendment—resulting in no strike-out and adverse or wasted costs—and the application may prematurely educate the opponent on weaknesses in its case. Fourth, as alternatives, I would consider requesting Further and Better Particulars under O.18 r.12, seeking a targeted amendment, or applying for summary judgment under O.14 (where affidavit evidence on the merits is admissible, unlike r.19(1)(a)).
-
-**连带考点**（题目同时问到才转）
-
-- 先要详情：[C5](#c5-详情与剔除)
-- 修订：[C6](#c6-修改与过时效)
-- 简易判决：[D6](#d6-简易判决入口)
-<!-- END:compiled C7 -->
-
-### C8 改令状与改认收
-
-<!-- BEGIN:compiled C8 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
-**制度卡**：C 卡 · 0G.5 诉答修改（CO04-05-10；制度依据，详见该节）
-
-**判断次序**
 - **1. 区分修改对象**：
  - 诉答尚未关闭、首次修改诉状实质内容 → 查 [C6](#c6-修改与过时效)。
- - 修改**令状** → 仅改地址（且未用过一次免许可修订、诉答未关闭）可依 `O.20 r.1` 修改；已送达的修订本须再送达每一名被告（除非法院免除）。换人或改变身份**不能**用此捷径（→ **C8.1＋C8.1.1＋C8.1.2＋C8.3**）。
- - 修改**认收书** → 仅「不抗辩 ⇄ 抗辩」双向改选可在判决前不经许可重新提交（`O.20 r.2(2)`）；其他修改须先申请许可；**判决已作出后**改认收书不能除去判决（→ **C8.4＋C8.4.1＋C8.5**）。
+ - 修改**令状** → 仅改地址（且未用过一次免许可修订、诉答未关闭）可依 `O.20 r.1` 修改；已送达的修订本须再送达每一名被告（除非法院免除）。换人或改变身份**不能**用此捷径（→ **C7.1＋C7.1.1＋C7.1.2＋C7.3**）。
+ - 修改**认收书** → 仅「不抗辩 ⇄ 抗辩」双向改选可在判决前不经许可重新提交（`O.20 r.2(2)`）；其他修改须先申请许可；**判决已作出后**改认收书不能除去判决（→ **C7.4＋C7.4.1＋C7.5**）。
 
 **先看问句。** 问改的是令状上的什么，看**表一**。问改的是认收书，看**表二**。
 
@@ -3165,37 +2886,37 @@ In advising whether to apply to strike out under O.18 r.19, I would weigh four c
 
 **英文作答段落**
 
-<!-- 需索资料把「不抗辩改抗辩」写成须许可。给分句 C8-5 和常见错误写的是不需许可，但必须在判决前。其他修改才先求许可。考试端按 C8-5。 -->
+<!-- 需索资料把「不抗辩改抗辩」写成须许可。给分句 C7-5 和常见错误写的是不需许可，但必须在判决前。其他修改才先求许可。考试端按 C7-5。 -->
 
-**C8.1　只改地址**
+**C7.1　只改地址**
 
 The error is the address, [old address], and the correct address is [new address]. Pleadings have not closed, and the one amendment of the writ without leave has not been used. I would correct it under O.20 r.1.
 
-**C8.1.1　已经送达**
+**C7.1.1　已经送达**
 
 The writ has been served. I would serve the amended writ on each defendant, unless the court dispenses with service (O.20 r.1).
 
-**C8.1.2　捷径已经用完**
+**C7.1.2　捷径已经用完**
 
 The one amendment without leave has been used, or pleadings have closed. I would apply for leave. I would not amend again under r.1.
 
-**C8.2　同一个人的名称**
+**C7.2　同一个人的名称**
 
 The name on the writ is wrong, but it is the same person and the mistake was not misleading as to identity. I would not treat this as an address correction under r.1. I would correct the name. If limitation has expired, that correction is available only where the mistake was genuine and was not misleading as to identity.
 
-**C8.3　换成另一个人或改变身份**
+**C7.3　换成另一个人或改变身份**
 
 After service of the writ, O.20 r.1(3) excludes amendments adding, omitting or substituting a party, altering the capacity in which a party sues or is sued, adding or substituting a new cause of action, or amending a statement of claim indorsed on the writ (without prejudice to the right to amend the indorsed statement of claim once without leave before close of pleadings under O.20 r.3(1)). Written consent under O.20 r.12 cannot add, remove or substitute a party. Where r.1(3) applies and r.3(1) does not cover the amendment, I would apply for leave.
 
-**C8.4　不抗辩改为抗辩（或抗辩改为不抗辩）**
+**C7.4　不抗辩改为抗辩（或抗辩改为不抗辩）**
 
 Under O.20 r.2(2), a party may amend an acknowledgment of service without leave by substituting a statement that it intends to contest for one that it does not (provided the amendment is made before judgment is obtained), or vice versa. Here, judgment has not been entered, so I would lodge a fresh acknowledgment at the Registry under O.20 r.2(2)–(3) without leave.
 
-**C8.4.1　其他修改**
+**C7.4.1　其他修改**
 
 The proposed change is not a switch between intending to contest and not intending to contest under O.20 r.2(2). Under O.20 r.2(1), I would apply for leave before lodging a fresh amended acknowledgment.
 
-**C8.5　判决已经作出**
+**C7.5　判决已经作出**
 
 Judgment has been entered. Filing an amended acknowledgment will not set it aside. I would apply to set the judgment aside (O.20 r.2(2)).
 
@@ -3203,6 +2924,285 @@ Judgment has been entered. Filing an amended acknowledgment will not set it asid
 
 - 更正名称和已过时效的身份：[C6](#c6-修改与过时效)
 - 撤销缺席判决：[D3](#d3-撤销缺席判决)
+<!-- END:compiled C7 -->
+
+
+### C8 第三方与分担
+
+<!-- BEGIN:compiled C8 (来源：[CO04-05-10] Pleadings, Defence, Counterclaims and Third Party Proceedings.md 答题块，勿在此处修改) -->
+**制度卡**：C 卡 · 0F.5 O.16入口、实体基础及许可（CO04-05-10；制度依据，详见该节）
+
+**判断次序**
+- **1. 厘清两层责任结构**：
+ - 原告 P 向被告 D1 索赔；D1 可一面否认责任，一面主张即使 P 胜诉，也应由第三方承担全部或部分损失（法院在同一诉讼中处理两层责任）（→ **C8.1＋C8.3.1＋C8.3.2**）。
+ - **原则**：D1 向第三方追偿，通常**不会减少** P 有权向 D1 追讨的金额（→ **C8.1＋C8.4.1**）。
+- **2. 先认人，再按表选路径**（D1 = 我方被告，D2 = 已在案另一被告，T = 尚未加入的第三人）：
+ - 选文书和追偿依据 → **表一**；（→ **C8.2＋C8.2.1＋C8.2.2＋C8.2.3＋C8.3.1＋C8.3.2**）
+ - 能否现在发出及送达 → **表二**；（→ **C8.5＋C8.5.1＋C8.5.2＋C8.5.3＋C8.5.4**）
+ - 失责、入判、执行 → **表三**；（→ **C8.6.2＋C8.6.3＋C8.7.2**）
+ - 胜算先取结论再补理由 → **表四**；缺什么资料 → **表五**（→ **C8.8.1＋C8.8.2＋C8.8.4＋C8.9.1＋C8.10**）。
+
+**表一　钱原来是谁的损失？D 要向谁追讨？**
+
+| 先核对案卷中的关系 | 这项事实怎样决定文书或请求 | 英文段号 |
+| --- | --- | --- |
+| D1 要赔给 P 的钱，还是 D1 自己蒙受的损失？ | 例如两车相撞，D1 希望 D2 分担须赔给 P 的人身伤害，属于追偿。若 D1 要 P 和 D2 赔偿 D1 自己的车损，先查能否一起反申索。两笔损失可在同一案中分别处理。 | 1。交通事故加 3.2.1 |
+| D1 对 P 有反申索，D2 已在案 | 若 D2 与 P 对反申索标的共同向 D1 负责，或 D1 向 D2 要求的救济与原诉标的相关，可依 O.15 r.3 把 D2 加入反申索。能以反申索提出该请求，O.16 r.8(2) 就排除另发分担通知。 | 2.1。只符合第二项用 2.1.1 |
+| D2 已在案，但这项请求不能用反申索提出 | D1 已表明拟抗辩且请求符合 O.16 r.8(1)，可无须许可向 D2 发通知，写明理由或待决问题。D2 已认收原诉就不必再认收。不要套用下表针对新当事人 T 的许可期限。 | 2＋2.2 |
+| T 未在案，D 已向 P 反申索 | O.15 r.3 也允许把符合上述联系的 T 加入反申索。若 D 只要 T 承担 P 追讨的损失，继续看下列 third party notice 的依据。 | 加入反申索用 2.3；追偿选下列理由 |
+| 合同或法例约定 T 须补偿 D | 依 O.16 r.1(1)(a) 请求 indemnity。先找出弥偿条款，再证明具体风险和损失落入条款。分包商负责安装本身不能证明承诺全额弥偿。 | 3.1。分包加 3.1.1 |
+| D 和 T 可能都对 P 的同一损害负责 | 依 Cap.377 s.3(1) 请求 contribution，以 O.16 r.1(1)(a) 提出。法院按 s.4 比较责任，公平分配，可免除一方或判完全弥偿。条款只覆盖部分损失，余下部分另证同一损害，不能重复获偿。 | 3.2＋3.2.2。部分覆盖加 3.2.3；问性质加 3.3 |
+| 只有 T 在场的证据，还不知道 T 做了什么 | 找出 T 的行为、责任依据和因果关系。若职员滑倒但未碰到底座，仅凭两件事同时发生，无法认定其雇主须分担雕塑损失。 | 8.1.1＋3.2.4，取证用 9.7、9.8 |
+| 不是分担或弥偿，但 D 想取得与 P 所求实质相同的救济 | r.1(1)(b) 要求救济与原诉标的相关且实质相同。仅属同一项目不够。若还有应共同裁定的问题，可加下一行。 | 3.5 |
+| 同一争点也须在 P 或 D 与 T 之间裁定 | 依 r.1(1)(c) 具体指出该问题及为何应一并裁定。若既无弥偿或分担，也无相同救济或共同争点，不能发第三方通知。 | 有共同争点用 3.6；三项均无用 3.4 |
+| P 想向 T 直接收钱 | 通知只使 T 面对 D 的请求，不会替 P 建立诉因。P 须凭自己的诉因向 T 索赔。先回答通知的效果，再转 [C9](#c9-直接被告与第三方)。 | 4.1 |
+
+**表二　D 现在能否发出第三方通知？发出后怎样送达？**
+
+| 程序进度 | D 还要做什么 | 英文段号 |
+| --- | --- | --- |
+| 刚收到 writ，D 尚未正式表明拟抗辩 | 先提交载明拟抗辩的认收书。O.16 r.1(1) 的前提尚未满足，单凭申请发出许可不能补上。查明 Defence 期限，不因调查 T 而误期。 | 5＋9.3 |
+| D 已表明拟抗辩，以 writ 起诉，尚未向 P 送达 Defence | 此时发出 third party notice 无须许可。看的是送达 Defence 的时间，不是写好或存档的时间。 | 5.1 |
+| D 已送达 Defence，或主案并非以 writ 起诉 | 依 r.2 申请许可，可先 ex parte，法院可要求发 summons。誓章写明 P 所求、主案进度、对 T 的具体请求或争点及事实、T 姓名地址。迟申请另解释原因。 | 5.2 |
+| 通知准备送达 | 请求救济用 Form 20，只求裁定问题用 Form 21。随附原诉文书、已送达的诉状及调整后的 Form 14。在港认收通常为 14 日，包含送达日。算日见 [B8](#b8-期限计算)、Third Party Notice。 | 5.3 |
+| 须向境外的 T 送达 | 即使发出通知无须许可，向境外送达仍须另查 O.11。说明 T 为何是适当或必要一方，再转 [B6](#b6-境外送达)。 | 5.4 |
+
+**表三　T 收到通知后，谁能取得判决？什么时候能执行？**
+
+| 发生了什么 | 分清认责、入判和执行 | 英文段号 |
+| --- | --- | --- |
+| T 表明拟抗辩 | D 须向其余各方送达 summons 申请 directions。若 T 没有收到该传票，T 自表明拟抗辩起至少 7 日后可自行申请指示或撤销通知。后续转 [C10](#c10-第三方通知后的程序)。 | 6.1 |
+| T 未表明拟抗辩，或经命令仍未送达 Defence | r.5(1)(a) 视 T 承认通知内的请求。主案裁决在与通知相关的范围内约束 T。此时还不能断言 D 已有可执行的判决。 | 6.2 |
+| 上一行成立，且 P 在主案已对 D 取得缺席判决 | 依 r.5(1)(b)，D 清偿后可就 contribution 入判。清偿前入判须许可。若求通知内其他救济，包括 indemnity，另须许可。 | 6.2.1 |
+| 主案经审讯裁决，或未经审讯解决 | 依 r.7(1)，法院可在审讯时或之后决定 D 与 T 间的判决。未经审讯解决时，以 summons 申请。若 P 败诉而 D 只为转嫁责任，通常已无追偿需要。 | 6.3；P 败诉用 7.1 |
+| D 已取得对 T 的分担或弥偿判决 | 按 r.7(2)，D 通常须先清偿同一债务或损害的付款责任，才可强制执行，除非法院许可。P 不能因 D 无资力就执行 D 对 T 的判决。 | 7.2 |
+| 问 P 与 T 的披露，或第三方程序讼费 | P 虽未参加 D 对 T 的请求，法院仍可命 P 与 T 互相披露或质问。讼费通常随结果，法院可按公正需要另作命令。 | 披露 4.2，讼费 7.3 |
+
+**表四　问胜算时，先回答客户真正想知道的结果**
+
+| 决定性事实 | 应给的初步建议 | 英文段号 |
+| --- | --- | --- |
+| 双方责任有记录支持，或仍缺关键因果证据 | 同一损害及双方责任可证，分担有合理胜算。若仅知 T 在现场，暂不承诺能追回。发出通知是否需要许可另按表二判断。 | 8.1 或 8.1.1，再写 3.2.2 |
+| 弥偿条款明确覆盖该项风险 | 按条款范围追偿。条款只覆盖部分时，余下部分要另证 T 对同一损害负责。 | 8.2；余款加 3.2.3 |
+| 损失不同，且没有弥偿、相同救济或共同争点 | 代理 D 时不建议发出。代理 T 时，通知未发就反对许可，已发则申请撤销。 | 8.3 或 8.3.1 |
+| 对已在案的 D2 可提出反申索 | r.8(2) 排除分担通知。D1 应在反申索加入 D2。 | 8.4，再按联系选 2.1 或 2.1.1 |
+| 送达 Defence 后才找到 T | 说明为何现在才发现、共同审理能否节省时间、是否要押后审讯。迟延影响获准加入的机会，不改变 T 对损失的实体责任。 | 8.5；程序加 5.2 |
+
+**表五　还要向谁索取什么？**
+
+| 资料来源 | 可能怎样改变建议 | 英文段号 |
+| --- | --- | --- |
+| 客户的合同、弥偿条款、分工及免责条款 | 风险受保就依约追偿；不受保则另查分担权。 | 9.1 |
+| 经办律师的诉状及损失明细 | 同一损害才考虑分担；另项损失须找其他请求依据。 | 9.2 |
+| 经办律师的主案文书、认收及送达记录 | 已拟抗辩且 writ 案尚未送达 Defence，可免许可发出；已送达则先申请许可。 | 9.3 |
+| 客户提供的 T 住址和实际所在地 | 能在港送达就按域内程序；须在境外送达另求许可。 | 9.4 |
+| 主案当事人名单和各自的请求 | 已在案先查是否须反申索；P 要直接收款时另查其本人的诉因。 | 9.5 |
+| 相关事件、判决、协议日期和已知抗辩 | 核实请求是否及时。若有时效争议，先处理起算及抗辩。 | 9.6 |
+| 客户、场地管理人或承包商提供的人员、雇佣、工作和控制记录 | 查明谁负有相关责任。职员当时在执行职务与纯属私人行为，追偿对象可能不同。 | 9.7 |
+| 现场负责人保存的 CCTV、照片、证人及安装检验记录 | 能证明接触、碰撞或其他致损行为才支持因果关系；若损失全因我方施工，分担理由减弱。 | 9.8 |
+
+**刚接到令状，事故原因还不明。** 先用 8.1.1 说明尚缺因果证据，再用 3.2.4 和 3.2.2 说明若证明共同责任可追回多少。接着写 5，待 D 正式表明拟抗辩后按 5.1、5.3 和 6.1 交代程序。另问资料时取 9.7、9.8。若查明员工并未导致损害，不要照抄两人均负责任的结论。
+
+**英文作答段落**　D 为我方被告。涉及共同被告时改称 D1、D2。只取与本案相符的段落。
+
+<!-- EX01-K 独立编辑。依据 CO04-05-10 §0F.2–0F.6 与答题块 C8。O.16 r.1(2) 的免许可时点采用口径核查表：送达抗辩书之前发出。往届 MARK 笔记所称“另案再合并”不写入可见答案。运行 _workspace/compile_blocks.py 会覆盖本节。 -->
+<!-- CO04-05-10 §0F；库内 RHC O15 L36–53、O16 L16–60、L74–109。Cap.377 ss.3–4 及因果、人员与记录：SG10 Q3(a) L86、L226–230。 -->
+
+**C8.1　先分原告的损失与被告自己的损失**
+
+I would distinguish D’s claim to recover what it may have to pay P from D’s own claim for [separate loss]. The former may justify contribution or indemnity. For the latter I would consider a counterclaim against P and any other proper party (O.16 r.1(1)(a); O.15 rr.2–3).
+
+**C8.2　现有当事人之间如何选择**
+
+Where D can make the claim against an existing party by counterclaim, O.16 r.8(2) excludes a notice under r.8(1).
+
+**C8.2.1　D2 与 P 共同负责**
+
+D1 should join D2 to the counterclaim against P under O.15 r.3 because both are liable to D1 for [subject matter of the counterclaim]. I would add D2 to the title and serve D2 with the counterclaim within the period for serving the Defence on P. O.16 r.8(2) excludes a contribution notice.
+
+**C8.2.1.1　请求与原诉相关**
+
+D1 is counterclaiming against P. The relief sought against D2 concerns [original subject matter], so I would join D2 under O.15 r.3 even without joint liability. A notice under O.16 r.8 is therefore excluded.
+
+**C8.2.2　不能反申索时向现有当事人发通知**
+
+Having given notice of intention to defend, D1 may issue and serve a notice without leave under O.16 r.8(1). I would state the nature and grounds of [claim] or identify [connected question]. Under r.8(3), no further acknowledgment is needed if the recipient has already acknowledged service in the action or is a plaintiff.
+
+**C8.2.3　将尚未在案的 T 加入反申索**
+
+D is counterclaiming against P and seeks [connected relief] from T. Under O.15 r.3 I would add T to the title, issue the counterclaim out of the Registry and serve T with the sealed copy endorsed with Form 17, the modified Form 14, the originating process and the other pleadings already served.
+
+**C8.3.1　合同或法定弥偿**
+
+I would issue a third party notice under O.16 r.1(1)(a) seeking an indemnity under [clause or statutory provision]. It covers [specified risk], and P’s claim arises from [event within that risk]. Recovery is limited by the terms of the indemnity.
+
+**C8.3.1.1　分包工作**
+
+The indemnity is in the subcontract for [installation or supply]. I would limit the notice to the cost of putting right [defective work] allocated to the subcontractor (O.16 r.1(1)(a)).
+
+**C8.3.2　同一损害的分担**
+
+I would claim contribution from T under s.3(1) of the Civil Liability (Contribution) Ordinance (Cap.377) by a third party notice under O.16 r.1(1)(a). D and T are each liable to P for [same damage] because [D’s act] and [T’s act] both contributed to it. This does not reduce P’s rights against D.
+
+**C8.3.2.1　两名驾驶人**
+
+Both drivers are liable for the same injury to P arising from [collision]. D1 may seek contribution for P’s injury. D1’s own vehicle damage is a separate loss. If P and D2 are jointly liable to D1 for it, I would pursue that loss by counterclaim against both (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1); O.16 r.1(1)(a); O.15 r.3).
+
+**C8.3.2.2　如何定分担额**
+
+Under s.4(1) of Cap.377, the court fixes a just and equitable contribution having regard to the extent of each person’s responsibility for the damage. Under s.4(2), it may exempt a person from contribution or direct a complete indemnity.
+
+**C8.3.2.3　条款仅覆盖部分**
+
+I would seek an indemnity for [covered loss] and contribution for [uncovered balance] to the extent that T is also liable for that damage. D cannot recover the same loss twice (O.16 r.1(1)(a); Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1)).
+
+**C8.3.2.4　尚待证明共同责任**
+
+If the evidence establishes that T is also liable to P for the same damage, D may seek contribution from T under s.3(1) of Cap.377 by a third party notice under O.16 r.1(1)(a). This would not reduce D’s liability to P.
+
+**C8.3.3　分担的性质**
+
+Contribution rests on general principles of justice and does not arise from contract, although a contract may limit or qualify it (Dering v Earl of Winchelsea). I would plead any contractual limit separately from the statutory right.
+
+**C8.3.4　没有适用的第三方请求**
+
+I would not issue a third party notice. T owes no indemnity and [distinct loss] differs from [damage claimed by P]. The relief is not substantially the same and there is no connected question requiring determination with T. None of O.16 r.1(1)(a)–(c) applies.
+
+**C8.3.5　实质相同的救济**
+
+I would rely on O.16 r.1(1)(b). The relief sought against [person] relates to [subject matter of the action] and is substantially the same as [relief claimed by P]. A shared connection with the same company is not enough.
+
+**C8.3.6　共同问题**
+
+I would issue Form 21 under O.16 r.1(1)(c) identifying [precise question]. The court must determine that question between P and D, and it should also be determined between [party] and T because [connection with original subject matter].
+
+**C8.4.1　通知不给原告直接判决**
+
+By O.16 r.1(3), [person] is treated as sued by D, not by P. The notice creates no claim between P and [person]. If P wants judgment against [person], P must join [person] as a defendant and plead P’s own cause of action.
+
+**C8.4.2　原告与第三方之间的披露**
+
+P is not a party to the third party proceedings. The court may nevertheless order discovery or interrogatories between P and [person] (Eden v Weardale). I would apply for that order if [identified documents] are needed to decide the common question.
+
+**C8.5　尚未表示拟抗辩**
+
+I would first file the acknowledgment giving notice of intention to defend, as required by O.16 r.1(1). I would protect the Defence deadline while investigating T’s involvement.
+
+**C8.5.1　发出前已正式表示拟抗辩**
+
+Once D has given notice of intention to defend in this writ action, D can issue the third party notice without leave before serving the Defence on P (O.16 r.1(1)–(2)). I would issue it within that window if the facts support the claim.
+
+**C8.5.2　须申请发出许可**
+
+I would apply for leave under O.16 r.2. The application may be made ex parte, although the court may direct a summons. My affidavit would state the nature of P’s claim, the stage reached, D’s proposed claim or the precise issue for determination and the facts supporting it, and T’s name and address. I would explain [reason for delay] and issue within any period directed by the court.
+
+**C8.5.3　通知内容和送达**
+
+I would use Form 20 for relief or Form 21 for determination of a question, stating P’s claim and the grounds of D’s claim or the issue to be decided. Under O.16 r.3, I would serve it with the writ or originating summons, pleadings already served and a modified Form 14. For local service the ordinary acknowledgment period is 14 days including the day of service.
+
+**C8.5.4　境外送达**
+
+I would separately seek leave for service out under O.16 r.3(4) and O.11, showing why [T] is a necessary or proper party to the proceedings against D. Permission to issue the notice does not itself authorise service abroad.
+
+**C8.6.1　拟抗辩后的指示**
+
+Once T gives notice of intention to defend, D must apply for directions under O.16 r.4 by summons served on all other parties. I would seek directions for determining [common issues] and apportionment. If no such summons is served on T, T may, no earlier than seven days after giving that notice, apply by summons served on all other parties for directions or to set aside the notice.
+
+**C8.6.2　T 失责的直接效果**
+
+Under O.16 r.5(1)(a), T is deemed to admit the claim in the notice if T fails to give notice of intention to defend or fails to serve a defence when ordered. T is bound by any decision or judgment in the action, including a consent judgment, so far as relevant to the notice.
+
+**C8.6.2.1　主案亦有缺席判决**
+
+If P has obtained default judgment against D, O.16 r.5(1)(b) allows D to enter judgment against T for contribution after satisfying P’s judgment, or before satisfaction with leave. D needs leave for any other relief claimed in the notice, including an indemnity.
+
+**C8.6.3　通常如何入判**
+
+Under O.16 r.7(1), the court may enter the appropriate judgment between D and T at or after trial. If the main action was determined otherwise than by trial, I would apply by summons.
+
+**C8.7.1　原告败诉**
+
+If P’s claim fails, a third party claim which exists only to pass on D’s liability may no longer be viable. I would not continue it unless [person] has a separate issue which survives that result (O.16 r.1(3)).
+
+**C8.7.2　先清偿再执行**
+
+Under O.16 r.7(2)–(3), D normally must discharge the liability for the same debt or damage before enforcing a contribution or indemnity judgment against T. I would seek leave for earlier execution. The recovery belongs to D. D’s insolvency does not give P a right to enforce D’s judgment against T.
+
+**C8.7.3　讼费**
+
+I would ask the court to make such order for the costs of the third party proceedings as the justice of the case requires. The order normally follows the event, but it need not do so.
+
+**C8.8.1　胜算 · 同一损害有证据**
+
+D has reasonable prospects of recovering a contribution. [Record] shows how T’s breach of [duty] contributed to the very damage for which P seeks to hold D liable. The amount recoverable will depend on their respective responsibility (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1); O.16 r.1(1)(a)).
+
+**C8.8.1.1　胜算 · 只有在场证据**
+
+There is a potential contribution claim, but I cannot yet establish that T contributed to [damage]. Presence at the scene alone does not prove causation. If [record] shows that [act] caused or contributed to the damage, I would pursue T. If D’s own work was the sole cause, that claim is unlikely to succeed (Civil Liability (Contribution) Ordinance (Cap. 377) s.3(1)).
+
+**C8.8.2　胜算 · 弥偿**
+
+The indemnity claim has reasonable prospects because [clause] expressly covers liability arising from [work] and P seeks compensation for [loss within that risk]. I would check whether [exclusion or limit] restricts recovery (O.16 r.1(1)(a)).
+
+**C8.8.3　无适用依据**
+
+I would not issue a third party notice. [Distinct loss] is not the damage for which P sues D and T owes no indemnity. Neither substantially identical relief nor a common issue arises. The commercial connection alone does not satisfy O.16 r.1.
+
+**C8.8.3.1　代表 T 反对**
+
+I would oppose leave or, if the notice has already been issued, apply to set it aside under O.16 r.6 with costs. T owes no indemnity, [distinct loss] is different from P’s damage, and there is neither substantially identical relief nor a question requiring determination with T.
+
+**C8.8.4　胜算 · 改用反申索**
+
+D1 cannot use a contribution notice because this claim can be made by counterclaim under O.15 r.3. I would join D2 to the counterclaim instead.
+
+**C8.8.5　迟发通知的许可前景**
+
+Leave is reasonably likely if [new evidence] first identified T on [date], D acted promptly and the common issues can be tried together without disturbing [trial date]. Unexplained delay that would force an adjournment weighs against leave. An explanation for delay cannot cure the absence of a claim or issue within O.16 r.1.
+
+**C8.9.1　条款范围**
+
+I would obtain the contract, the allocation of work and any indemnity, exemption or limitation clauses. If the indemnity covers P’s claim, I would seek reimbursement within its limits. Otherwise I would investigate whether D and T are liable for the same damage.
+
+**C8.9.2　是不是同一损害**
+
+I would obtain the statement of claim and compare [damage claimed by P] with [loss attributed to the other person]. The same damage supports contribution. A distinct loss does not.
+
+**C8.9.3　许可时点**
+
+I would obtain the originating process, the acknowledgment and the records of service of the writ and Defence. I would check the Defence deadline. D must first give notice of intention to defend. In a writ action D may then issue without leave before serving the Defence. If the Defence has been served or the action was not begun by writ, I would seek leave (O.16 r.1(1)–(2)).
+
+**C8.9.4　送达地点**
+
+I would ask for T’s address and confirm where service can actually be effected. If T can be served in Hong Kong, I would arrange local service. If service abroad is required, I would first seek leave under O.11.
+
+**C8.9.5　当事人及请求**
+
+I would check the title and pleadings to identify the parties, any counterclaim by D against P and any cause of action P has against T. For an existing party I would test whether a counterclaim excludes a notice. P needs a claim of its own to obtain judgment against T (O.15 r.3; O.16 r.8(2)).
+
+**C8.9.6　时效与抗辩**
+
+I would obtain the dates of [relevant events], any judgment or settlement and the defences already raised. I would check limitation for each proposed claim and act promptly to preserve it. If time appears to have expired, I would address any available answer to the limitation defence before advising on recovery.
+
+**C8.9.7　责任主体**
+
+I would ask who employed [individual], what duties were being performed and who controlled [site or activity]. If the act occurred in the course of employment, I would investigate the employer’s liability. A purely personal act would call for a different basis of recovery.
+
+**C8.9.8　因果证据**
+
+I would obtain CCTV footage, photographs, witness accounts and the installation and inspection records. Evidence that [act] contributed to [damage] would support contribution. Evidence that D’s installation alone caused the loss would undermine it.
+
+**C8.10　策略评估：发出 Third Party Notice 是否合适（四层分析）**
+
+In advising whether [defendant] should issue a third-party notice against [T], I would weigh four considerations. First, on threshold and prospects, [defendant] must have a viable claim for contribution or indemnity (or substantially the same question/issue) against [T] under O.16 r.1 or the Civil Liability (Contribution) Ordinance (Cap. 377), and obtain leave if the Defence has already been served. Second, on timing and cost-benefit, joining [T] avoids multiplicity of proceedings and binds [T] to the main findings, but adds interlocutory steps, discovery and costs and risks delaying the main action. Third, on tactical risk, [T] may dispute liability, align with [plaintiff] on causation, or seek costs against [defendant] if the third-party claim fails, exposing [defendant] to two sets of adverse costs. Fourth, as an alternative, if the third-party claim is premature or separable, or [T] is insolvent, [defendant] may defend the main action first and pursue a separate contribution action later (within the two-year limitation period under s.6(1) of the Limitation Ordinance).
+
+**连带考点**（只在题目同时问到该事项时才转）
+
+- 抵销或向原告反申索：[C3](#c3-抵销与反申索)
+- 原告要直接判决：[C9](#c9-直接被告与第三方)
+- 通知后的程序：[C10](#c10-第三方通知后的程序)
+- 域外送达：[B6](#b6-境外送达)；认收与管辖权：[B7](#b7-认收送达与管辖权异议)；算日：[B8](#b8-期限计算)
+- 多方和解的可执行条款：[E3](#e3-命令和解及执行措辞)；第三方程序的讼费基础：[J3](#j3-讼费基础及即时评定)
 <!-- END:compiled C8 -->
 
 
@@ -3217,7 +3217,7 @@ Judgment has been entered. Filing an amended acknowledgment will not set it asid
  - 仅由被告向第三人追偿 → 被告发出**第三方通知**（仅在被告与第三人之间创设请求，法院不能判第三人直接向原告赔偿）（→ **C9.2＋C9.3.1**）。
 - **2. 审视胜败联动结果**：
  - 原告胜诉 → 判决只针对被告；被告胜诉 → 第三方通知对原告无用（→ **C9.4＋C9.5**）。
- - 第三方通知的发出与许可步骤详查 [C4](#c4-第三方与分担)。
+ - 第三方通知的发出与许可步骤详查 [C8](#c8-第三方与分担)。
 
 **先看问句。** 问谁要取得判决，看**表一**。问分担和弥偿是不是同一件事，看**表二**。
 
@@ -3280,7 +3280,7 @@ Under O.16 r.7 the court may give judgment for [defendant] against [third party]
 
 **连带考点**（题目同时问到才转）
 
-- 通知的实体依据和许可的其余条件：[C4](#c4-第三方与分担)
+- 通知的实体依据和许可的其余条件：[C8](#c8-第三方与分担)
 <!-- END:compiled C9 -->
 
 
@@ -3348,7 +3348,7 @@ The notice was served in Hong Kong on [date]. [Third party] must acknowledge ser
 **连带考点**（题目同时问到才转）
 
 - 通知不给原告判决：[C9](#c9-直接被告与第三方)
-- 分担和弥偿的依据：[C4](#c4-第三方与分担)
+- 分担和弥偿的依据：[C8](#c8-第三方与分担)
 <!-- END:compiled C10 -->
 
 ## D　审讯前取得判决与中期付款
@@ -3745,7 +3745,7 @@ The time for the defence has passed. [Plaintiff] has not obtained default judgme
 **连带考点**（题目同时问到才转）
 
 - 表格已经构成认责之后：[D9](#d9-认责失权与重新报价)
-- 不承认责任的正式付款：[I2](#i2-正式要约与付款)
+- 不承认责任的正式付款：[I3](#i3-正式要约与付款)
 <!-- END:compiled D4 -->
 
 
@@ -4045,7 +4045,7 @@ In advising whether [plaintiff] should apply for summary judgment under O.14, I 
 - 没有拟抗辩通知：[D1](#d1-未认收与不拟抗辩)
 - 被告的可审争议：[D7](#d7-抵御-o14)；附条件许可：[D10](#d10-诉状本身残缺与有条件许可)
 - 部分承认后的余额：[D5](#d5-承认事实直接入判)；中期付款：[D8](#d8-中期付款)
-- 算日：[B8](#b8-期限计算)；聆案官上诉：[M1](#m1-聆案官上诉)
+- 算日：[B8](#b8-期限计算)；聆案官上诉：[M2](#m2-聆案官上诉)
 <!-- END:compiled D6 -->
 
 
@@ -4290,7 +4290,7 @@ I would deduct HKD [contributory fault, set-off and counterclaim] from the likel
 
 - 同一套 10 个 clear days：[E1](#e1-普通传票与排期)
 - 公开承认入判：[D5](#d5-承认事实直接入判)
-- 已获中期付款后撤诉：[I7](#i7-撤诉与重诉)
+- 已获中期付款后撤诉：[I8](#i8-撤诉与重诉)
 <!-- END:compiled D8 -->
 
 ### D9 认责、失权与重新报价
@@ -4349,7 +4349,7 @@ Changing the offer to HK$[new sum] does not undo the admission and does not undo
 
 - 表格怎样选：[D4](#d4-正式承认与分期)
 - unless order 的其余条件：[G4](#g4-unless-order-与宽免)
-- 正式付款：[I2](#i2-正式要约与付款)
+- 正式付款：[I3](#i3-正式要约与付款)
 <!-- END:compiled D9 -->
 
 
@@ -4633,7 +4633,7 @@ The summons was dismissed without a hearing because the applicant did not attend
 - 日数的总方法：[B8](#b8-期限计算)
 - 禁令的通知和周五钟点：[H3](#h3-通知法院与聆讯)
 - 简易判决的 10 个 clear days：[D6](#d6-简易判决入口)
-- 聆案官命令的上诉：[M1](#m1-聆案官上诉)
+- 聆案官命令的上诉：[M2](#m2-聆案官上诉)
 - 能直接做成的同意命令：[E3](#e3-命令和解及执行措辞)
 <!-- END:compiled E1 -->
 
@@ -4813,7 +4813,7 @@ On appeal to the Court of Appeal, the respondent should first write requesting s
 
 In advising whether [defendant] should apply for security for costs, I would weigh four considerations. First, on threshold and prospects, a ground under O.23 r.1(1) or s.905(1) of the Companies Ordinance (Cap. 622) must be supported by credible evidence, and the court must consider it just to order security in all the circumstances (including merits, delay, Hong Kong assets, stifling, and whether [defendant] caused [plaintiff]’s impecuniosity). Second, on timing and cost-benefit, [defendant] should apply promptly for staged security with liberty to apply so costs are protected before major expenditure, weighing recoverable costs at risk against the costs of a contested summons. Third, on tactical risk, applying late or over-claiming risks refusal and adverse costs, and if [plaintiff] proves stifling or substantial Hong Kong assets, the court may refuse or grant only a modest staged sum. Fourth, as an alternative, [defendant] should first write requesting voluntary security to protect its costs position, and if only limited stages are at risk or [plaintiff] holds local assets, consider a staged order or relying on local enforcement.
 
-**连带考点**：F3 · G8 · I2 · J2
+**连带考点**：F3 · G8 · I3 · J2
 <!-- END:compiled E2 -->
 
 ### E3 命令、和解及执行措辞
@@ -4887,7 +4887,7 @@ The order was pronounced on [date]. It took effect then. The party with carriage
 **连带考点**（题目同时问到才转）
 
 - 未成年人的和解仍须批准：[A7](#a7-未成年人和解)
-- 盖印前重开：[M8](#m8-宣判后未盖印)
+- 盖印前重开：[M1](#m1-宣判后未盖印)
 <!-- END:compiled E3 -->
 
 
@@ -4919,14 +4919,14 @@ The order was pronounced on [date]. It took effect then. The party with carriage
 
 **判断次序**
 - **1. 逐份独立审查**（正文与附件分开判断；电邮、照片、录像及其他电子记录均属「文件」，`Cap. 1 s.3`）：（→ **F0.5＋F0.6.2**）
- - 文件只在案外人手上 → 不列入本方清单，转查 [F5](#f5-第三方资料)（→ **F0.4**）。
+ - 文件只在案外人手上 → 不列入本方清单，转查 [F7](#f7-第三方资料)（→ **F0.4**）。
 - **2. 每份文件问三步（相关性 → 特权 → 管有状态）**：
  - ① **是否与诉状争议有关**？→ 无关则**不列**（→ **F0.4**）。
  - ② **有无法律专业特权**（LPP）？→ 有关但有特权，列入 **Schedule I Part 2** 并反对查阅（特权判定见 [F2](#f2-保密与法律特权)）（→ **F0.2**）。
  - ③ **现在或曾经在谁手上**？
  - 有关、无特权、现由当事人管有 → **Schedule I Part 1**（→ **F0.1**）。
  - 正本已毁或曾管有但现已不再管有 → 正本入 **Schedule II**；若现持有副本，副本入 **Schedule I Part 1**（除非副本本身有特权）（→ **F0.3＋F0.1**）。
-- **3. 衔接下游**：查阅/使用限制见 [F3](#f3-检视真实性及使用)，漏列补强见 [F4](#f4-特定披露)。
+- **3. 衔接下游**：查阅/使用限制见 [F3](#f3-检视真实性及使用)，漏列补强见 [F5](#f5-特定披露)。
 
 **先看问句。** 问列在哪一栏，看**表一**。问是不是电子披露的特别指示，看**表二**。
 
@@ -4986,7 +4986,7 @@ The parties have agreed, or the court has directed, that the practice direction 
 
 - 清单期限和漏列：[F1](#f1-自动披露与遗失)
 - 特权是否成立：[F2](#f2-保密与法律特权)
-- 整份清单不可靠：[F9](#f9-清单不全与宣誓核实)
+- 整份清单不可靠：[F6](#f6-清单不全与宣誓核实)
 <!-- END:compiled F0 -->
 
 ### F1 自动披露与遗失
@@ -5081,7 +5081,7 @@ The court has limited discovery to documents directly relevant to [issue] (O.24 
 - 诉答何时关闭：[C1](#c1-诉答期限与关闭)
 - 查阅和另案使用：[F3](#f3-检视真实性及使用)
 - 特权：[F2](#f2-保密与法律特权)
-- 怀疑对方漏列后的特定披露：[F4](#f4-特定披露)
+- 怀疑对方漏列后的特定披露：[F5](#f5-特定披露)
 <!-- END:compiled F1 -->
 
 
@@ -5284,7 +5284,7 @@ I would describe the class, for example as confidential communications with soli
 
 | 是否承认文件是真迹 | 期限和效果 | 英文段号 |
 | --- | --- | --- |
-| 不承认清单文件的真伪 | 在实际查阅后或查阅期限届满后，以较迟者为准，21 日内依 O.27 r.4 发出通知，指明文件、不承认真伪，并要求在审讯中证明。通知的后续效力在 [F11](#f11-争议文件真伪)。 | 3 |
+| 不承认清单文件的真伪 | 在实际查阅后或查阅期限届满后，以较迟者为准，21 日内依 O.27 r.4 发出通知，指明文件、不承认真伪，并要求在审讯中证明。通知的后续效力在 [F4](#f4-争议文件真伪)。 | 3 |
 | 承认文件是真的，但否认内容属实 | 真伪通知解决的是文件是否伪造或未经授权作成。内容是否证明责任，另行用证据处理。 | 3.1 |
 
 **表四　还缺哪份记录**
@@ -5348,22 +5348,101 @@ I would ask what [client] wants to do with [document]. Use in this action can pr
 **连带考点**（题目同时问到才转）
 
 - 清单栏位：[F1](#f1-自动披露与遗失)
-- 真伪通知之后：[F11](#f11-争议文件真伪)
+- 真伪通知之后：[F4](#f4-争议文件真伪)
 - 特权：[F2](#f2-保密与法律特权)
 <!-- END:compiled F3 -->
 
 
-### F4 特定披露
+### F4 争议文件真伪
 
 <!-- BEGIN:compiled F4 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+**制度卡**：F 卡 · 0E.2 真实性（CO08；制度依据，详见该节）
+
+**判断次序**
+- **1. 查是否「视为承认真实性」**：
+ - 既未在诉状里否认，又未在 **21 日**期限内发通知质疑（期限算法见 [F3](#f3-检视真实性及使用)）→ 清单文件**视为真实**（→ **F4.1＋F4.2＋F4.2.1**）。
+- **2. 发出质疑通知后的举证责任**：
+ - 由**交出文件的一方**在审讯中证明文件是真实的（不是由质疑一方证明它是假的）（→ **F4.3**）。
+- **3. 区分真实性与实质内容**：
+ - 文件是真迹 ≠ 里面的数字或陈述属实（→ **F4.5**）。
+
+**先看问句。** 问清单文件还要不要争，看**表一**。问清单没有覆盖的文件，看**表二**。问只争内容，看**表三**。
+
+**表一　清单里的文件**
+
+21 日长于 7 日。实际查阅日和查阅期限届满日，取较迟的一天作为触发日，该日不计入。期间内的周六和公众假期计入。这不是 clear days。逐日顺延看 [B8](#b8-期限计算)。
+
+| 诉状和期限 | 真伪现在怎样 | 英文段号 |
+| --- | --- | --- |
+| 诉状已经否认这份文件的真伪 | 不必再发 O.27 r.4 通知。争议保留。交出文件的一方须证明它是真的。 | 1 |
+| 诉状没有否认，实际查阅或查阅期限届满尚未过 21 日 | 发出通知，指明文件，不承认真伪，并要求在审讯中证明。从两个日期中较迟的一天之后起算 21 日（O.27 r.4）。 | 2 |
+| 诉状没有否认，21 日已经过去 | 视为真实。不能再靠一份迟来的 r.4 通知推翻。 | 2.1 |
+| 通知已经有效发出 | 举证责任在交出文件的一方。质疑的一方准备来源证据，用来反驳对方的证明。 | 3 |
+
+**表二　r.4 没有覆盖的文件**
+
+| 通知走到哪一步 | 不回应的后果 | 英文段号 |
+| --- | --- | --- |
+| 案件排期之后 21 日内，一方依 O.27 r.5 要求对方承认不在 r.4 范围内的文件为真 | 收到的一方须在该通知送达后 21 日内回应。 | 4 |
+| 收到的一方在 21 日内没有回应 | **除非法院另有命令**（unless the court otherwise orders, O.27 r.5(3)），否则视为承认该文件为真；逾期可向法院申请许可或延期。真伪和内容是否属实仍然是两件事。 | 4.1 |
+
+**表三　承认是真的，只争内容**
+
+| 客户要争的是什么 | 要不要发真伪通知 | 英文段号 |
+| --- | --- | --- |
+| 不否认签名或作成方式，只否认数字、陈述或对方赋予的意思 | 不为这个目的发 O.27 r.4 通知。用证人或专家证据争内容。 | 5 |
+| 签名或版本本身是伪造或被改动的 | 这是真伪。按表一发通知或保留诉状里的否认。 | 1 或 2 |
+
+**英文作答段落**
+
+<!-- r.5 的「排期后 21 日要求承认、收到后 21 日不回应视为承认」来自答题块常见错误，不是本段另查的条文摘录。21 日按长于 7 日的期间计算，与 F1、C1 同一规则。 -->
+
+**F4.1　诉状已经否认**
+
+The pleading denies the authenticity of [document]. I would not serve a further notice under O.27 r.4. I would keep that denial. [Party] produced the document and must prove that it is authentic. I would gather the evidence of provenance for that contest.
+
+**F4.2　期限内的通知**
+
+Authenticity was not denied in the pleading. Inspection was on [date]. The time limited for inspection expired on [date]. I would serve notice under O.27 r.4 within 21 days after the later of those dates. That later day is not counted. Saturdays and general holidays inside the 21 days are counted. These are not clear days. The notice will identify [document], state that [client] does not admit its authenticity, and require [party] to prove it at trial.
+
+**F4.2.1　已经过了 21 日**
+
+The pleading does not deny authenticity, and the 21 days have expired. [Document] is deemed authentic (O.27 r.4). A late notice would not undo that.
+
+**F4.3　通知发出之后**
+
+A valid notice has been served. [Party], who produced [document], must prove that it is authentic. I would not accept a submission that [client] must prove that it is a forgery (O.27 r.4).
+
+**F4.4　r.4 以外的文件**
+
+[Document] is not covered by O.27 r.4. The action was set down on [date]. I would serve notice under O.27 r.5 within 21 days after setting down, requiring [party] to admit authenticity.
+
+**F4.4.1　收到 r.5 通知（O.27 r.5(3)）**
+
+[Party] served an O.27 r.5 notice on [date]. I would respond within 21 days after service, denying authenticity and requiring proof at trial. Unless the court otherwise orders, failure to serve the notice of non-admission within 21 days results in a deemed admission of authenticity under O.27 r.5(3). That admission would still not admit that the contents are true. If the 21 days have already expired, I would apply to the court for leave or an extension of time to serve the notice of non-admission.
+
+**F4.5　只争内容**
+
+[Client] does not dispute that [document] is genuine. The deemed admission under O.27 r.4 concerns authenticity only. I would not serve an O.27 r.4 notice in order to challenge the figures or the meaning alleged. I would challenge those contents with [witness or expert] evidence at trial.
+
+**连带考点**（题目同时问到才转）
+
+- 文件在哪一份清单：[F1](#f1-自动披露与遗失)
+- 查阅从哪一天起算：[F3](#f3-检视真实性及使用)
+<!-- END:compiled F4 -->
+
+
+### F5 特定披露
+
+<!-- BEGIN:compiled F5 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：F 卡 · 0F.2 Specific discovery（CO08；制度依据，详见该节）
 
 **判断次序**
 - **1. 核查入口前提（O.24 r.7）**：
- - 对方清单漏列**能够指明的文件或特定类别**（若只知对方一定还有文件但说不出类别，改走 [F9](#f9-清单不全与宣誓核实)）（→ **F4.6＋F4.6.1**）。
- - **禁止渔翁撒网**：不得用来探索是否有新指控可写进诉状（→ **F4.2＋F4.2.1**）。
+ - 对方清单漏列**能够指明的文件或特定类别**（若只知对方一定还有文件但说不出类别，改走 [F6](#f6-清单不全与宣誓核实)）（→ **F5.6＋F5.6.1**）。
+ - **禁止渔翁撒网**：不得用来探索是否有新指控可写进诉状（→ **F5.2＋F5.2.1**）。
 - **2. 走法定前置与申请步骤**：
- - **先去信要求** → 对方不提供，才以传票＋誓章申请命令，要求对方宣誓说明现时或曾经持有何物、缺失文件去向（→ **F4.1＋F4.3＋F4.4**）。
+ - **先去信要求** → 对方不提供，才以传票＋誓章申请命令，要求对方宣誓说明现时或曾经持有何物、缺失文件去向（→ **F5.1＋F5.3＋F5.4**）。
 
 **先看问句。** 问要不要先写信、申请前景如何，看**表一**。问对方已经宣誓说没有，或旧命令太宽，看**表二**。问还缺什么，看**表三**。
 
@@ -5379,7 +5458,7 @@ I would ask what [client] wants to do with [document]. Use in this action can pr
 | 诉状写了很多，经分析该项陈述与诉因或抗辩无关 | 不能靠把一切都写进诉状来制造相关性（Allington Investments v First Pacific Bancshares）。 | 2.3 |
 | 没有发票、周围情况或商业惯例支持文件存在 | 存在这一关没有过。 | 3.1 |
 | 要求过去多年的全部往来信件，类别巨大 | 可以拒绝。压迫性，也可以考虑文件的保密性（Tullett Prebon v Chan Yeung Fong）。保密不是特权。特权是否成立在 [F2](#f2-保密与法律特权)。 | 5.1 |
-| 清单、诉状或已列文件显示必有未披露的文件，但说不出类别 | 不依 r.7 申请一堆说不出名字的文件。申请进一步的清单（O.24 r.3(2)）。整份清单不可靠时的核实，在 [F9](#f9-清单不全与宣誓核实)。 | 6.1 |
+| 清单、诉状或已列文件显示必有未披露的文件，但说不出类别 | 不依 r.7 申请一堆说不出名字的文件。申请进一步的清单（O.24 r.3(2)）。整份清单不可靠时的核实，在 [F6](#f6-清单不全与宣誓核实)。 | 6.1 |
 
 **表二　对方怎样回应，旧命令能不能收窄**
 
@@ -5402,107 +5481,182 @@ I would ask what [client] wants to do with [document]. Use in this action can pr
 
 <!-- 事先去信：课堂说并非法定前提，无紧急情况仍应先写，否则对方交出后可能要付费用。可见答案同时写这两点。负担转移后法院仍有裁量，见制度卡 0F.2。 -->
 
-**F4.1　先去信，再申请**
+**F5.1　先去信，再申请**
 
 I would write to [party] requesting [class] for [dates]. If [party] does not provide them, I would apply by summons under O.24 r.7, supported by affidavit, for an affidavit stating what [party] holds or held and what became of any missing documents.
 
-**F4.1.1　没有先去信**
+**F5.1.1　没有先去信**
 
 There is no urgency. The rules do not make a prior letter a condition of the application. I would still write first. If I issue the summons and [party] then produces the documents, [party] may ask for the costs of the application.
 
-**F4.2　与已写明的争点有关**
+**F5.2　与已写明的争点有关**
 
 [Class] relates to [pleaded issue]. It may advance our case, damage [party]’s case, or lead to a train of inquiry with either result (Peruvian Guano). The burden of that test is on the applicant.
 
-**F4.2.1　用来找新指控**
+**F5.2.1　用来找新指控**
 
 The request is made to see whether a new allegation can be pleaded. I would not apply. Specific discovery cannot be used for that purpose (O.24 r.7).
 
-**F4.2.2　只为信誉**
+**F5.2.2　只为信誉**
 
 The only purpose is to impeach [party]’s credit and to give [party] a bad name. I would not expect an order (O.24 r.7).
 
-**F4.2.3　诉状里的句子其实无关**
+**F5.2.3　诉状里的句子其实无关**
 
 [Averment] is, on a proper analysis, irrelevant to the cause of action or the defence. Pleading it does not make [class] relevant (Allington Investments v First Pacific Bancshares).
 
-**F4.3　文件应存在**
+**F5.3　文件应存在**
 
 [Invoice] refers to [class]. That is a ground to believe the documents exist or existed. Business practice also supports that a document of this type would exist (Union Bank of India v General Nice Resources).
 
-**F4.3.1　没有存在的根据**
+**F5.3.1　没有存在的根据**
 
 Nothing in the papers or in ordinary business practice suggests that [class] exists or existed. I would not apply (*Union Bank of India v General Nice Resources*).
 
-**F4.4　在对方掌控中**
+**F5.4　在对方掌控中**
 
 [Class] is or was in [party]’s possession, custody or power. [Reason] is the ground for that belief (O.24 r.7).
 
-**F4.5　公平处理或节省费用**
+**F5.5　公平处理或节省费用**
 
 The documents go directly to [pleaded figure]. Production would avoid reconstructing those figures at trial. An order is necessary for fairly disposing of the matter or for saving costs (O.24 r.8(1)). I would also rely on proportionality (Sunny Tadjudin v Bank of America NA). On these facts I would expect the order.
 
-**F4.5.1　全部信件**
+**F5.5.1　全部信件**
 
 The request is for all correspondence over [period]. It is oppressive. I would resist it and ask that any order be confined to [narrower class] during [dates]. Confidentiality of the mass may be taken into account (Tullett Prebon v Chan Yeung Fong). Confidentiality is not privilege.
 
-**F4.6　类别已经指明**
+**F5.6　类别已经指明**
 
 The summons identifies [class] between [dates]. An application must identify the documents at least by a class (O.24 r.7).
 
-**F4.6.1　说不出是什么**
+**F5.6.1　说不出是什么**
 
 The list, the pleadings or the listed documents show that [party] must have further documents, but I cannot name the class. I would not apply under r.7 for an unidentified mass. I would apply for a further and better list (O.24 r.3(2)).
 
-**F4.7　对方同意**
+**F5.7　对方同意**
 
 [Party] has agreed. [Party] complies by serving a supplemental list, or by an affidavit stating that no such document exists or has ever been in [party]’s possession, custody or power. Listing is not the same step as providing copies for inspection.
 
-**F4.8　宣誓说没有，但誓章是错的**
+**F5.8　宣誓说没有，但誓章是错的**
 
 [Party] has sworn that [class] does not exist. [Pleading, the list, or another disclosed document] contradicts that affidavit. I would rely on that contradiction and apply again (Lee Sai Nam v Li Shu Chung).
 
-**F4.8.1　誓章站得住**
+**F5.8.1　誓章站得住**
 
 The affidavit has not been shown to be wrong or insufficient. For discovery, that is the end of the question. The remaining course is to cross-examine [party] on the affidavit at trial. I would not issue another application on suspicion alone (*Lee Sai Nam v Li Shu Chung*; *Lonhro plc v Al-Fayed (No.3)*).
 
-**F4.9　收窄过宽的命令**
+**F5.9　收窄过宽的命令**
 
 The existing order covers [wide class]. Compliance has proved difficult. I would apply to narrow it (O.24 r.17; Chan May May v Raymond Yu).
 
-**F4.9.1　同一申请里要求重审**
+**F5.9.1　同一申请里要求重审**
 
 This application asks the court to revisit the discovery decision it has just made. I would not expect a variation (Bruce James Stinson v Gu Ming Gao).
 
-**F4.10　策略评估：申请 Specific Discovery（O.24 r.7）是否合适（四层分析）**
+**F5.10　策略评估：申请 Specific Discovery（O.24 r.7）是否合适（四层分析）**
 
 In advising whether [party] should apply for specific discovery under O.24 r.7, I would weigh four considerations. First, on threshold and prospects, the documents must be specifically identified, relevant under Peruvian Guano (or directly relevant if restricted), likely in [opponent]’s possession, custody or power, and necessary for disposing fairly of the cause or saving costs under O.24 r.8(1). Second, on timing and cost-benefit, [party] should write first requesting voluntary disclosure before issuing, and weigh the evidential value of the missing class against summons costs and potential delay to the trial timetable. Third, on tactical risk, if [opponent] swears an affidavit that the documents do not exist and have never been in its possession, custody or power, that affidavit is generally conclusive for discovery unless contradicted on the face of the record. Fourth, as alternatives, where the defect is an incomplete or unverified list generally rather than a specific class, [party] may apply for a further and better list (O.24 r.3(2)) or verification by affidavit (O.24 r.2(7)); if the documents are held by a third party, [party] may apply for non-party discovery under s.42(1) of the High Court Ordinance.
 
 **连带考点**（题目同时问到才转）
 
 - 自己的清单漏了文件：[F1](#f1-自动披露与遗失)
-- 整份清单要宣誓核实：[F9](#f9-清单不全与宣誓核实)
+- 整份清单要宣誓核实：[F6](#f6-清单不全与宣誓核实)
 - 交出的文件能否用于他案：[F3](#f3-检视真实性及使用)
-<!-- END:compiled F4 -->
+<!-- END:compiled F5 -->
 
 
-### F5 第三方资料
+### F6 清单不全与宣誓核实
 
-<!-- BEGIN:compiled F5 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled F6 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+**制度卡**：F 卡 · 0F.1 对方清单不足时的两条补强路径对照（CO08；制度依据，详见该节）
+
+**判断次序**
+- **1. 先核 O.24 r.2 例外**：涉及第三方程序、指明碰撞诉讼或法定罚款案时，先查自动披露例外（→ **F6.7**）。
+- **2. 说得出具体遗漏文件/类别 → 不走本节**：
+ - 依 `O.24 r.7` 申请特定披露（五要件与理由见 [F5](#f5-特定披露)）（→ **F6.4**）。
+- **3. 说不出单项/类别，仅整份不可靠 → 按案件进度二选一**：
+ - **案件管理传票（CMS）尚未取出** → 依 `O.24 r.2(7)` 发通知要求用 **Form 27** 核实 Form 26 清单；对方须在通知送达后 **14 日内**作誓章、存档并送达副本（送达日不计入；> 7 日，中间周六计入；CMS 取出后即不可用）（→ **F6.1＋F6.2＋F6.3**）。
+ - **清单、诉状或文件显示必有未披露文件，但说不出类别** → 申请**进一步的清单（`O.24 r.3(2)`）**（仍由对方决定列入什么）（→ **F6.5**）。
+
+**先看问句。** 问整份清单怎么核实，看**表一**。问说得出还是说不出，看**表二**。
+
+**表一　核实通知**
+
+| 传票和清单 | 做法 | 英文段号 |
+| --- | --- | --- |
+| 整份不可靠，说不出漏了哪一项，案件管理传票尚未取出 | 发出核实通知。Form 27 核实 Form 26。 | 1 |
+| 通知已经送达 | 14 日内作出、存档并送达核实誓章。送达日不计入，周六计入。 | 2 |
+| 案件管理传票已经取出 | 不能再用这条通知。申请指示。说得出类别，才申请针对性披露。 | 3 |
+| 第三方程序、指明的碰撞诉讼，或法定罚款案 | 先核 O.24 r.2 的例外，再主张各方必须自动交换清单。 | 7 |
+
+**表二　说得出，还是只知道还有文件**
+
+| 能说什么 | 申请 | 英文段号 |
+| --- | --- | --- |
+| 能指出遗漏的类别 | 写明相信对方曾经或现在持有的理由，依 r.7 申请较窄的命令。 | 4 |
+| 清单、诉状或已列文件显示必有未披露的文件，但说不出类别 | 申请进一步的清单（r.3(2)）。不依 r.7 申请一堆说不出名字的文件。补交的清单仍由对方制作。 | 5 |
+| 并不紧急，还没有去信 | 规则没有把去信写成申请的法定前提。仍先去信。对方随后交出的，申请人可能要付这次申请的费用。 | 5.1 |
+| 清单已经宣誓核实，另有材料指出某一具体缺口 | 不再发一次核实通知。按该类别申请特定披露。 | 6 |
+
+**英文作答段落**
+
+<!-- 14 日沿用长于 7 日的算法：送达日不计入，周六计入。给分句的用语是 within 14 days of service。没有另抽 r.2(7) 全文。先去信与 F5.1.1 同一写法。 -->
+
+**F6.1　要求宣誓核实**
+
+The list as a whole is unreliable, and no particular omission can be identified. The case management summons has not been taken out. I would require [party] to verify the list before that summons is taken out (O.24 r.2(7)). Form 27 is the affidavit. Form 26 is the list.
+
+**F6.2　14 日**
+
+The notice was served on [date]. [Party] must make and file the verifying affidavit and serve a copy within 14 days (O.24 r.2). That day is not counted. Saturdays inside those 14 days are counted. The last day is [date].
+
+**F6.3　传票已经取出**
+
+The case management summons was taken out on [date]. The notice under O.24 r.2(7) is no longer available. I would seek directions. If the missing class can be named, I would seek discovery of that class.
+
+**F6.4　说得出类别**
+
+The missing documents are [class]. I would state the grounds for believing that [party] holds or held them, and I would seek the narrower order under O.24 r.7.
+
+**F6.5　说不出是什么**
+
+The list, the pleadings or the listed documents show that [party] must have further documents, but I cannot name the class. I would not apply under r.7 for an unidentified mass. I would apply for a further and better list (O.24 r.3(2)). The further list is still prepared by [party].
+
+**F6.5.1　先去信**
+
+There is no urgency. The rules do not make a prior letter a condition of the application. I would still write first and ask for the further list. If I issue the summons and [party] then serves the list, [party] may ask for the costs of the application.
+
+**F6.6　已经宣誓，又有反证**
+
+[Party] has already verified the list. [Document] contradicts that affidavit on [class]. I would identify that class and apply for specific discovery of it. I would not serve another verification notice (O.24 r.7; *Lee Sai Nam v Li Shu Chung*).
+
+**F6.7　先核例外**
+
+This is a third-party proceeding, or a specified collision claim, or a penalty claim. I would check the exceptions in O.24 r.2 before treating automatic discovery as required.
+
+**连带考点**（题目同时问到才转）
+
+- 特定披露的五要件：[F5](#f5-特定披露)
+- 自己的清单怎样列：[F1](#f1-自动披露与遗失)
+<!-- END:compiled F6 -->
+
+### F7 第三方资料
+
+<!-- BEGIN:compiled F7 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：F 卡 · 0F.7 诉前与第三方披露（CO08；制度依据，详见该节）
 
 **判断次序**
 - **1. 先定人（对方当事人 vs 案外第三方）与时点（诉前 vs 诉后）**：
- - **文件在对方当事人手上且诉讼已开始** → 走特定披露 [F4](#f4-特定披露)，不走本节。
- - **审讯时要求独立证人出示文件** → 用 `Subpoena duces tecum`（仅仅看见事件的独立证人不适用 Norwich Pharmacal）（→ **F5.2**）。
+ - **文件在对方当事人手上且诉讼已开始** → 走特定披露 [F5](#f5-特定披露)，不走本节。
+ - **审讯时要求独立证人出示文件** → 用 `Subpoena duces tecum`（仅仅看见事件的独立证人不适用 Norwich Pharmacal）（→ **F7.2**）。
 - **2. 案外人手上有资料时的三条路径**：
- - **A. Norwich Pharmacal 命令**：中介（即使不知情）卷入表面上不法的交易，且持有识别不法者或追踪款项所需的资料（→ **F5.1**）。
- - 先说明其他查询已失败、仅索取必要资料、提出支付合理遵从费用（通常由申请人承担）（→ **F5.1**）。
- - *边界*：只给资料，**不冻结账户**（冻结转 [H6](#h6-mareva-冻结)），也不确定实益拥有权（→ **F5.3**）。
- - **B. 诉前向将来当事人要文件** → 原诉传票（Form 10）依 `HCO s.41` / `DCO s.47A`（范围窄于 *Peruvian Guano*，限与潜在申索**直接相关**且可能用作证据或支持/不利一方的文件，`s.41(2)`）（→ **F5.4＋F5.5**）。
- - **C. 诉后向案外第三方要文件** → 传票依 `HCO s.42(1)` / `DCO s.47B`（适用较广的 *Peruvian Guano* 相关性，受 `O.24 r.15A` 限缩）（→ **F5.4.1＋F5.5**）。
+ - **A. Norwich Pharmacal 命令**：中介（即使不知情）卷入表面上不法的交易，且持有识别不法者或追踪款项所需的资料（→ **F7.1**）。
+ - 先说明其他查询已失败、仅索取必要资料、提出支付合理遵从费用（通常由申请人承担）（→ **F7.1**）。
+ - *边界*：只给资料，**不冻结账户**（冻结转 [H6](#h6-mareva-冻结)），也不确定实益拥有权（→ **F7.3**）。
+ - **B. 诉前向将来当事人要文件** → 原诉传票（Form 10）依 `HCO s.41` / `DCO s.47A`（范围窄于 *Peruvian Guano*，限与潜在申索**直接相关**且可能用作证据或支持/不利一方的文件，`s.41(2)`）（→ **F7.4＋F7.5**）。
+ - **C. 诉后向案外第三方要文件** → 传票依 `HCO s.42(1)` / `DCO s.47B`（适用较广的 *Peruvian Guano* 相关性，受 `O.24 r.15A` 限缩）（→ **F7.4.1＋F7.5**）。
 - **3. 法定要件与私隐**：
- - `s.41` / `s.42` 均须附誓章并满足必要性（`O.24 r.8(2)`）；第三方按法定机制披露不违反《个人资料（私隐）条例》（→ **F5.4＋F5.4.1＋F5.5.1**）。
+ - `s.41` / `s.42` 均须附誓章并满足必要性（`O.24 r.8(2)`）；第三方按法定机制披露不违反《个人资料（私隐）条例》（→ **F7.4＋F7.4.1＋F7.5.1**）。
 
 **先看问句。** 问中介是不是卷进了交易，看**表一**。问起诉前向谁要文件，看**表二**。
 
@@ -5524,54 +5678,54 @@ In advising whether [party] should apply for specific discovery under O.24 r.7, 
 
 **英文作答段落**
 
-**F5.1　参与交易的中介**
+**F7.1　参与交易的中介**
 
 The transfers show an arguable wrong. By processing [transfer], [bank] became mixed up in it, even if innocently, and holds the information needed to identify the wrongdoer or trace the funds. Other inquiries have failed. I would seek a Norwich Pharmacal order confined to [the account-opening and transfer records]. I would offer to pay [bank]’s reasonable costs of compliance. The applicant usually pays those costs.
 
-**F5.2　只是证人（并留备选）**
+**F7.2　只是证人（并留备选）**
 
 [Person] merely witnessed the event and, on the present facts, was not mixed up in the wrongdoing, so a Norwich Pharmacal order is not available; if the document is needed at trial, I would consider a *subpoena duces tecum* (O.38 r.14) or another route for production by a non-party. However, if further evidence shows that [person] facilitated or became mixed up in the arguable wrongdoing (even innocently), a Norwich Pharmacal order would become available to identify the wrongdoer or trace the funds.
 
-**F5.3　不冻结、不确权**
+**F7.3　不冻结、不确权**
 
 The order obtains information only. It does not freeze the account. It does not decide who beneficially owns the money.
 
-**F5.4　诉前向将来的当事人（HCO s.41 / DCO s.47A）**
+**F7.4　诉前向将来的当事人（HCO s.41 / DCO s.47A）**
 
 Proceedings have not been started. I would apply by originating summons in Form 10 under s.41 of the High Court Ordinance (or s.47A of the District Court Ordinance) and O.24 r.7A(1), naming [respondent] as defendant and supporting the application with an affidavit stating why [respondent] is likely to become a party. The documents sought must be directly relevant to an issue arising or likely to arise out of the potential claim (s.41(2)), and disclosure must be necessary for disposing fairly of the matter or saving costs (O.24 r.8(2)).
 
-**F5.4.1　诉后向第三方（HCO s.42(1) / DCO s.47B）**
+**F7.4.1　诉后向第三方（HCO s.42(1) / DCO s.47B）**
 
 [Person] is a non-party to existing proceedings. I would apply by summons under s.42(1) of the High Court Ordinance (or s.47B of the District Court Ordinance) and O.24 r.7A(2), serving the summons personally on [non-party] and on every other party to the proceedings. The supporting affidavit would identify the documents, explain their relevance under the wider Peruvian Guano test to [issue], and establish that [non-party] is likely to have or have had them in its possession, custody or power. I would also demonstrate why disclosure is necessary for disposing fairly of the proceedings or saving costs (O.24 r.8(2)).
 
-**F5.5　两种相关性门槛之别**
+**F7.5　两种相关性门槛之别**
 
 Unlike non-party discovery under s.42(1) (which applies the wider Peruvian Guano relevance test), pre-action discovery under s.41(2) is confined to documents directly relevant to an issue arising, or likely to arise, out of the potential claim, and likely to be relied on in evidence or to support or adversely affect a party’s case. Both applications require necessity under O.24 r.8(2).
 
-**F5.5.1　私隐条例**
+**F7.5.1　私隐条例**
 
 Disclosure by the third party under this statutory mechanism does not contravene the Personal Data (Privacy) Ordinance (Tse Lai Yin Lily v IO of Albert House).
 
 **连带考点**（题目同时问到才转）
 
-- 对方手上的特定文件：[F4](#f4-特定披露)
+- 对方手上的特定文件：[F5](#f5-特定披露)
 - 冻结账户：[H6](#h6-mareva-冻结)
 - 不愿出庭的证人：[F10](#f10-证人不愿作证)
-<!-- END:compiled F5 -->
+<!-- END:compiled F7 -->
 
-### F6 质问与不遵从
+### F8 质问与不遵从
 
-<!-- BEGIN:compiled F6 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled F8 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：F 卡 · 0F.8 Interrogatories（CO08；制度依据，详见该节）
 
 **判断次序**
 - **1. 核查用途与准入边界（O.26）**：
- - 质问只用来**让对方承认一项事实**以省去证人/证明；要账册或文件本身须用披露，不用质问（→ **F6.1＋F6.2**）。
- - 问题须与诉状争议有关（相关性与披露相同），且为公平处理案件或节省费用所必需（→ **F6.1**）。
- - **禁止问题**：问对方怎样证明、当作盘问、范围不清、或涉及特权（→ **F6.3＋F6.3.1**）。
+ - 质问只用来**让对方承认一项事实**以省去证人/证明；要账册或文件本身须用披露，不用质问（→ **F8.1＋F8.2**）。
+ - 问题须与诉状争议有关（相关性与披露相同），且为公平处理案件或节省费用所必需（→ **F8.1**）。
+ - **禁止问题**：问对方怎样证明、当作盘问、范围不清、或涉及特权（→ **F8.3＋F8.3.1**）。
 - **2. 区分免许可次数与时限**：
- - 不经命令的质问：可**免许可送达两次**（→ **F6.4**）。
- - 对方反对：**14 日内**提出；答复誓章：至少给 **28 日**（均 > 7 日，送达日不计入，中间周六和公众假期计入）（→ **F6.3＋F6.4**）。
+ - 不经命令的质问：可**免许可送达两次**（→ **F8.4**）。
+ - 对方反对：**14 日内**提出；答复誓章：至少给 **28 日**（均 > 7 日，送达日不计入，中间周六和公众假期计入）（→ **F8.3＋F8.4**）。
 
 **先看问句。** 问能不能问、怎样问，看**表一**。问不回答的后果，看**表二**。
 
@@ -5580,7 +5734,7 @@ Disclosure by the third party under this statutory mechanism does not contravene
 | 想要的东西 | 做法 | 英文段号 |
 | --- | --- | --- |
 | 一项重要事实是否发生，承认后可以省去证人 | 发出针对性的质问。可就双方之间的争议发出。 | 1 |
-| 要的是文件或记录 | 用披露。特定披露的条件在 [F4](#f4-特定披露)。 | 2 |
+| 要的是文件或记录 | 用披露。特定披露的条件在 [F5](#f5-特定披露)。 | 2 |
 | 问题是对方怎样证明、对某一点盘问，或范围压迫 | 收问方须在送达后 14 日内**向法院申请**变更或撤回（O.26 r.3(2)），仅发信反对无效。若回答将侵犯 **privilege**，在答复誓章中就特定问题提出特权异议（O.26 r.5(1)）。 | 3＋3.1 |
 | 取得证人身份及地址后仍需其出庭作证 | 先以质问（或特定披露）查明身份及地址；若证人不愿合作，发出 **subpoena ad testificandum**（Form 28，O.38 r.14）强制出庭，不可仅建议向其索取 witness statement。 | 7.2 |
 | 还没有命令 | 不经许可最多两次。答复须以誓章作出，质问书给予的时间不得少于送达后 28 日。 | 4 |
@@ -5597,74 +5751,74 @@ Disclosure by the third party under this statutory mechanism does not contravene
 
 **英文作答段落**
 
-**F6.1　问一项事实**
+**F8.1　问一项事实**
 
 I would serve a focused interrogatory asking whether [fact] occurred. It relates to an issue in the pleadings, it meets the same relevance test as discovery, and an admission is necessary to dispose of the matter fairly or to save costs (O.26 r.1(1)). An admission would remove the need for [witness or proof].
 
-**F6.2　要的是文件**
+**F8.2　要的是文件**
 
 What is required is [record]. I would not ask for it by interrogatory. I would use discovery (O.24; O.26).
 
-**F6.3　压迫或盘问：向法院申请变更或撤回**
+**F8.3　压迫或盘问：向法院申请变更或撤回**
 
 The questions ask how [party] will prove the case, or they cross-examine [party], or their extent is oppressive. I would apply to the court within 14 days after service under O.26 r.3(2) for the interrogatories to be varied or withdrawn. A letter objecting to the questions does not itself obtain that relief. The day of service is not counted; Saturdays and general holidays inside the 14 days are counted.
 
-**F6.3.1　特权异议（O.26 r.5(1)）**
+**F8.3.1　特权异议（O.26 r.5(1)）**
 
 In respect of interrogatory [number], I would expressly claim privilege in the answer under O.26 r.5(1), identifying the basis of the privilege without disclosing the protected information.
 
-**F6.4　两次和 28 日**
+**F8.4　两次和 28 日**
 
 These are the first or second interrogatories. Leave is not required. The time stated for the answer is at least 28 days from service. [Party] must answer each question by affidavit within that time, unless the court orders the interrogatories to be varied or withdrawn (O.26 rr.2(2), 3(2)).
 
-**F6.5　未经命令而不回答**
+**F8.5　未经命令而不回答**
 
 The interrogatories were served without an order and have not been answered. I would apply for a sanction, such as striking out or judgment. The court considers all the circumstances and decides what is just (O.26 r.6(1); Hui Sui Hop v Ng Chiu Construction).
 
-**F6.6　已有命令而不回答**
+**F8.6　已有命令而不回答**
 
 The court ordered the answers. They have not been given. [Party] may be cited for contempt (O.26 r.6(2)).
 
-**F6.6.1　送达律师**
+**F8.6.1　送达律师**
 
 The order was served on [party]’s solicitor. That service is sufficient to found an application for committal. [Party] may show that [party] had no notice or knowledge of the order. If the solicitor without reasonable excuse failed to tell the client, the solicitor is also liable to committal (O.26 r.6(3)–(4)). The same applies to a discovery order (O.24 r.16(3)–(4)).
 
-**F6.7　披露指示没有遵守**
+**F8.7　披露指示没有遵守**
 
 The breach is of a discovery direction, and no unless order has taken effect. I would apply under O.24 r.16 for compliance by [date], with a proportionate sanction if [party] does not comply.
 
-**F6.7.1　制裁已经生效**
+**F8.7.1　制裁已经生效**
 
 The unless order has taken effect. I would not apply again for an ordinary extension. I would apply for relief from the sanction within 14 days after the default (O.2 rr.4–5).
 
-**F6.7.2　取得证人身份与地址后的强制传召（F6 → F10）**
+**F8.7.2　取得证人身份与地址后的强制传召（F8 → F10）**
 
 Having obtained the witness’s identity by interrogatories (and address by interrogatories or specific discovery), where the witness is unwilling to cooperate voluntarily, merely requesting a witness statement is insufficient. I would issue and serve a subpoena ad testificandum in Form 28 under O.38 r.14 to compel attendance at trial. Where the witness’s willingness is not yet known, I would first seek voluntary cooperation and a witness statement, reserving a subpoena if he or she refuses.
 
-**F6.8　策略评估：发出 Interrogatories（O.26）是否合适（四层分析）**
+**F8.8　策略评估：发出 Interrogatories（O.26）是否合适（四层分析）**
 
 In advising whether [party] should serve interrogatories under O.26, I would weigh four considerations. First, on threshold and prospects, the questions must relate to a pleaded issue, meet the discovery relevance test, and be necessary for disposing fairly of the cause or saving costs (O.26 r.1(1)), without seeking documents, evidence or proof methods, or cross-examination. Second, on timing and cost-benefit, focused interrogatories can extract binding admissions on affidavit and eliminate witness or proof costs, whereas overbroad questions invite an O.26 r.3(2) variation or withdrawal application and adverse costs. Third, on tactical risk, [party] is limited to two sets without leave and must allow a minimum 28-day answer period, and [opponent] may claim privilege in its answer under O.26 r.5(1). Fourth, as alternatives, if documents are sought, [party] should use discovery; if admission of specific facts or document authenticity is sought, [party] should serve a Notice to Admit Facts under O.27 r.2 or use O.27 rr.4–5.
 
 **连带考点**（题目同时问到才转）
 
-- 特定披露：[F4](#f4-特定披露)
+- 特定披露：[F5](#f5-特定披露)
 - 宽免：[G4](#g4-unless-order-与宽免)
 - 强制证人出庭作证（subpoena）：[F10](#f10-证人不愿作证)
-<!-- END:compiled F6 -->
+<!-- END:compiled F8 -->
 
 
-### F7 新证人与传闻
+### F9 新证人与传闻
 
-<!-- BEGIN:compiled F7 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled F9 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：F 卡 · 0G.4 事实证人陈述（CO08；制度依据，详见该节）
 
 **判断次序**
 - **1. 核查实质内容（他能证明哪个争点）**：
- - 亲眼看到事故前的情况 ≠ 亲眼看到事故原因；先取得准确事实陈述（→ **F7.1＋F7.1.2**）。
+ - 亲眼看到事故前的情况 ≠ 亲眼看到事故原因；先取得准确事实陈述（→ **F9.1＋F9.1.2**）。
 - **2. 核查程序时间（能否按时使用）**：
- - 对照法院交换令与审期，决定直接交换或申请逾期许可（→ **F7.2＋F7.2.1**）。
+ - 对照法院交换令与审期，决定直接交换或申请逾期许可（→ **F9.2＋F9.2.1**）。
 - **3. 区分相关障碍**：
- - 证人拒签或拒绝出庭 → 查 [F10](#f10-证人不愿作证)；证人在境外 → 查 [F12](#f12-证人在境外)（→ **F7.2.6**）。
+ - 证人拒签或拒绝出庭 → 查 [F10](#f10-证人不愿作证)；证人在境外 → 查 [F11](#f11-证人在境外)（→ **F9.2.6**）。
 
 **先看问句。** 问陈述写什么，看**表一**。问期限已过还能不能用，看**表二**。问胜算，看**表三**。问还缺什么，看**表四**。
 
@@ -5714,547 +5868,105 @@ In advising whether [party] should serve interrogatories under O.26, I would wei
 
 **英文作答段落**
 
-**F7.1　亲历事实**
+**F9.1　亲历事实**
 
 I would take a dated statement now recording what [witness] personally saw and heard, identifying the time, place and persons involved. I would obtain the witness’s signature and a statement of truth signed by the witness under O.41A (O.38 r.2A(4)).
 
-**F7.1.1　出庭**
+**F9.1.1　出庭**
 
 Under O.38 r.1, facts at the trial of a writ action are normally proved by oral evidence in open court. I would call [witness] to adopt the statement and be available for cross-examination. In a non-jury trial the court may direct that all or part stand as evidence in chief under r.2A(7)(a). The opponent may choose not to cross-examine.
 
-**F7.1.2　传闻**
+**F9.1.2　传闻**
 
 [Witness] can give direct evidence that [speaker] said “[words]” on [occasion]. If the object is to show that the words were spoken, that is direct evidence of the utterance. If the object is to establish [fact asserted], I would treat the account as hearsay and try to call [speaker] (Evidence Ordinance (Cap. 8) s.46; O.38 r.2A(9)).
 
-**F7.1.3　物件与事故的联系**
+**F9.1.3　物件与事故的联系**
 
 I would establish whether [item inspected] was the very item involved in [incident]. As [witness] left before the incident, the witness can describe [observed condition] but cannot say from personal observation how the incident occurred. I would seek [photographs, footage or another witness] to establish that link.
 
-**F7.1.4　传闻能否接纳及通知**
+**F9.1.4　传闻能否接纳及通知**
 
 Under s.47 of the Evidence Ordinance (Cap.8), hearsay is not excluded merely because it is hearsay unless the opponent objects and the court is satisfied that exclusion would not prejudice the interests of justice. I would identify the maker and purpose, check whether notice is required under s.47A and the applicable rules, and give any required notice and particulars.
 
-**F7.1.5　传闻的分量**
+**F9.1.5　传闻的分量**
 
 Under s.49, I would assess reliability by asking whether it was reasonable and practicable to call the maker, how soon after the event the statement was made, how many people relayed it and whether anyone had a motive to distort it. I would look for a contemporaneous record to corroborate the account. Unexplained failure to call an available maker or repeated retelling would reduce its weight.
 
-**F7.1.6　反对方如何检验传闻**
+**F9.1.6　反对方如何检验传闻**
 
 If the maker is not called, I would apply under O.38 r.21 for permission to call and cross-examine the maker on [disputed point]. Either party may also seek permission to call further evidence bearing on reliability.
 
-**F7.1.7　虚假属实声明与藐视法庭（O.41A r.9）**
+**F9.1.7　虚假属实声明与藐视法庭（O.41A r.9）**
 
 Because [witness]’s witness statement had to be verified by a statement of truth under O.38 r.2A(4)(a) and O.41A, making a false statement in it without an honest belief in its truth exposes [witness] to contempt proceedings under O.41A r.9(1). As a person aggrieved, [client] may apply for the leave of the Court under O.41A r.9(2)(b) (ex parte to a Judge under O.52 r.2) to bring contempt proceedings, showing that punishment is proportionate and appropriate (r.9(3)). If found in contempt, [witness] may be penalised by a fine or imprisonment.
 
-**F7.2　期限内送达**
+**F9.2　期限内送达**
 
 If no exchange timetable has been fixed, I would identify [witness] promptly and seek directions. If the court has set a deadline which is still open, I would serve the statement by [date]. O.38 r.2A(2) excludes an extension by written agreement under O.3 r.5(3).
 
-**F7.2.1　逾期申请许可**
+**F9.2.1　逾期申请许可**
 
 I would apply promptly for leave under O.38 r.2A(10) and exhibit the signed statement. We found [witness] through [enquiry] on [date], after the exchange deadline. I would explain [earlier enquiries or reason for late discovery], the importance of [fact] and how the other side can investigate, respond and cross-examine without moving the trial.
 
-**F7.2.2　法院怎样衡量**
+**F9.2.2　法院怎样衡量**
 
 The court weighs the public interest in receiving relevant evidence against prejudice to the other party, disruption to trial and the objectives of the CJR. I would show how [response timetable] and an appropriate costs order could address the prejudice and whether any adjournment would still be necessary (O.38 r.2A).
 
-**F7.2.3　临近审讯**
+**F9.2.3　临近审讯**
 
 The application is made at the pre-trial review and the statement raises [new case]. Very strong or exceptional grounds are required. Late discovery of [evidence] can be such a ground. Convenience is not (PD 5.2 paras. 31, 34; *Parsad*; *Liu Chen v Chan Poon Wing*).
 
-**F7.2.4　不遵从指示**
+**F9.2.4　不遵从指示**
 
 [Party] did not serve statements as directed. The court may bar the witnesses, order costs, or strike out the claim or defence (O.32 r.11B; Chow Kwok Fai v Waysuntone Communication Ltd).
 
-**F7.2.5　最终不传召**
+**F9.2.5　最终不传召**
 
 Under O.38 r.2A(6), another party cannot simply put the exchanged statement in evidence when the serving party does not call the witness. Rule 2A(9) preserves the applicable statutory and hearsay provisions. I would check whether an independent basis for admission exists and what notice was served. Exchange alone does not ordinarily constitute the required notice.
 
-**F7.2.6　不能签署或拒绝出庭**
+**F9.2.6　不能签署或拒绝出庭**
 
 If [witness] will not sign, I would explain the attempts made and seek directions under O.38 r.2A(5) to supply the witness’s name and, unless otherwise ordered, the nature of the proposed evidence. If the exchange direction has already been breached, I would also seek leave under r.2A(10). If [witness] refuses to attend, I would separately consider a *subpoena ad testificandum* (O.38 r.14).
 
-**F7.3　许可的前景较好**
+**F9.3　许可的前景较好**
 
 I would expect leave. [Witness] was found on [date], after the exchange date, and the statement proves only [pleaded fact within the witness’s own knowledge]. [Opponent] can answer it and cross-examine before the trial on [date]. The explanation for the delay and the preserved trial date outweigh the lateness (O.38 r.2A).
 
-**F7.3.1　前景弱**
+**F9.3.1　前景弱**
 
 I would not expect leave. The statement was first produced at the pre-trial review and it advances [case not pleaded]. No exceptional reason is shown for leaving it so late (PD 5.2 paras. 31, 34).
 
-**F7.3.2　代表对方反对**
+**F9.3.2　代表对方反对**
 
 I act for [respondent]. I would oppose leave. [Applicant] has not said when [witness] was found, and the statement cannot be answered before the trial on [date]. If any evidence is allowed, I would ask that it be confined to [pleaded fact] and that [applicant] pay the costs of the application.
 
-**F7.4　看见还是听说**
+**F9.4　看见还是听说**
 
 I would ask which item [witness] inspected, where it was, what was observed and when the witness left. If the item can be identified, the observation may establish its condition at that time. Otherwise I would seek independent evidence linking that observation to the incident.
 
-**F7.4.1　日期**
+**F9.4.1　日期**
 
 I would obtain the exchange order, the date the witness was traced and the dates of the CMC, PTR and trial. If time remains, I would serve promptly. Otherwise I would seek leave and propose dates for investigation and evidence in response.
 
-**F7.4.2　原说话人**
+**F9.4.2　原说话人**
 
 I would ask who spoke, in what capacity, what was said, in whose presence and whether the maker can attend. If available, I would take the maker’s account directly. Otherwise I would establish why the maker is absent, trace each retelling and obtain any contemporaneous record.
 
-**F7.4.3　是否合作**
+**F9.4.3　是否合作**
 
 I would check [witness]’s location and willingness both to sign and to attend. Refusal to sign may require directions. Refusal to attend may require a subpoena in Hong Kong or an alternative means of taking evidence abroad.
 
-**F7.4.4　迟延原因**
+**F9.4.4　迟延原因**
 
 I would ask when the client first knew of [witness] and obtain the dates and results of earlier enquiries. Prompt efforts followed by late discovery support leave. Unexplained inactivity weakens the application.
 
 **连带考点**（题目同时问到才转）
 
 - 证人拒签或拒绝到庭：[F10](#f10-证人不愿作证)
-- 证人在境外：[F12](#f12-证人在境外)
+- 证人在境外：[F11](#f11-证人在境外)
 - 普通延期和里程碑：[G3](#g3-普通延期与里程碑)
-<!-- END:compiled F7 -->
-
-
-### F8 专家与第二意见
-
-<!-- BEGIN:compiled F8 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
-**制度卡**：F 卡 · 0G.5 专家证据（CO08；制度依据，详见该节）
-
-**先看问句。** 能否援引专家意见、拟聘人是否合适，查**表一**。从指示到呈堂、迟交或越界，查**表二**。委任或更换单一共同专家（single joint expert，SJE），查**表三**。质疑 SJE 的报告、申请第二意见及预测胜算，查**表四**。只问补充资料，直接查**表五**。新事实证人、诉状、案件管理和讼费等独立问点见文末。
-
-**表一　是否需要专家？能否呈堂？拟聘人是否合适？**
-
-| 题目给出的事实 | 法律判断与下一步 | 英文段号 |
-| --- | --- | --- |
-| 题目问某项资料怎样成为证据 | 证人亲身所见转 [F7](#f7-新证人与传闻)。问文件须否披露，转 [F0](#f0-先认文件类型披露题入口) 和 [F1](#f1-自动披露与遗失)。若要用专门知识解释事实，继续看本表。 | 先分流；专家意见用 1 |
-| 普通审讯要用专家意见 | O.38 r.36(1) 的通常路径是申请法院决定是否给 r.37 或 r.41 指示，并遵守已给指示。另有法院许可或各方同意时可按许可或同意的范围援引。只取得报告而未满足任何路径，不能直接宣读。 | 1。已有同意加 1.1，文件条件见 4.2 |
-| 获准以誓章提供证据，或陈述人不能或不宜出庭 | 前者由 r.36(2) 排除第 (1) 款，仍须核准许范围。后者可依 r.41 请求法院调整适用 rr.20–22。两者不能混用。 | 誓章 1.2，陈述 1.3 |
-| 法院认为需要专家，当事人不愿聘请 | 法院不能迫使一方取证。若该方负举证责任，又没有其他可接纳证据，便承担未能证明该争点的风险。 | 1.4 |
-| 双方争论交货标准、病因或损失算法 | 先从诉状找出双方真正争执的技术问题。申请方须说明没有专业意见为何难以解决。诉状未提出该争点，先看是否须修改。 | 支持用 2.4，需判例加 2.1 首句；反对用 2.1 末句，修改转 C6 |
-| 申请只写 liability 或 quantum | 要求把问题收窄至公平、合比例的范围。是非题或选择题便于界定范围，开放式问题足够具体也可以。 | 2.2；反对用 2.5 |
-| 文件或事实证人已能解决问题 | 申请人须证明意见必要、相关且有证明价值。若现有证据已足够，再聘专家缺乏必要性。法院也可限制人数。 | 支持用 2.3，反对取其首句＋2.5.1，限人数取 2.6 |
-| 候选人是业内名人、拍卖师，或仅目视检查货物 | 看具体工作经验能否证明他会处理本题的技术问题。无正式学历未必致命，行业身份或一般目测也不能代替专长。 | 3.1，资格不足加 3.1.1 |
-| 候选人曾与客户交易、听过单方陈述，客户期待有利数字 | 披露关系。区分客户期待和专家承诺。旧关系本身不排除资格，但密切关系加上要求支持本方的指示会削弱独立性。先评估证据权重，严重时反对接纳。 | 3.2＋4.1。建议换人加 3.3；曾购买其他作品加 3.4 |
-
-**表二　怎样准备报告？迟交、越界或失职怎么办？**
-
-| 当前阶段 | 应做什么，漏做有什么后果 | 英文段号 |
-| --- | --- | --- |
-| 从零开始，问怎样确保专家证据获接纳 | 先在 TQ 或 CMC 申报专业领域、姓名、争点及能否共聘。随后处理许可、资格和独立性、守则及报告、存档及交换。只问步骤用短版，问具体缺陷再选下列细段。 | 5.3＋5.1。若详问声明，用 4.2 替换 5.1 第三步 |
-| TQ 报过姓名，现在不拟传召 | 先查法院是否已给约束性指示。若计划改变，解释原因，必要时及时请求变更；不能只凭填过姓名推断仍须传召。 | 5.4 |
-| 许可前已花钱取报告 | 先取证者承担费用不能收回的风险。能否呈堂仍看 r.36 及现有指示。 | 5.2；另问呈堂加 1 |
-| 正要发出指示 | 专家首要职责是协助法院。聘方须尽快提供 Appendix D 守则，书面指示必须随附。法院命多方共聘时每一方均负该责。 | 4.1＋4.2 首两句 |
-| 报告缺声明、真实性陈述，或专家改作口头证供 | r.37C 声明须涵盖已读、受约束、明白职责、已经且将继续履行。书面报告另须 statement of truth。口头证供也要声明。获准以誓章提供意见时宜确认守则。 | 报告 4.2，口头 4.2.1，誓章 1.2 |
-| 问报告交换和专家会议 | 通常按指示披露及交换。法院可令专家在报告披露前或后举行 without prejudice 会议。联合声明逐项列明共识和分歧，并说明分歧原因。 | 4.3 |
-| 对方专家资格不足、不独立或超出许可 | 可在审前申请裁定可接纳性。只挑战受影响部分。若越界影响全份报告，可请求整份剔除。 | 4.5 后按缺陷选 4.5.1、4.5.2 或 4.4 |
-| 迟申请或迟交补充报告 | 交代取得日期、为何不能更早申请、意见如何改变争点、对方答复所需时间及对审期的影响。事实证人的申请另见 F7。 | 5.5 |
-| 专家严重失职，谁向谁追偿？ | 单纯意见不同不足以令专家支付对方讼费。指示方另向专家追究专业疏忽，须说明不同的职责和损失。 | 对方讼费 8.1；客户索偿 8.2 |
-
-**表三　是否共聘一名专家？谁决定人选、指示及费用？**
-
-| 争议 | 法院可以怎样处理 | 英文段号 |
-| --- | --- | --- |
-| 一方反对共聘 | O.38 r.4A(4)–(6) 要求先给反对方合理出庭陈词机会。法院衡量争点能否预定、争议程度、金额与争点重要性、分聘成本、既有开支及选人、指示、资料和设施的困难，再判断是否符合公正利益。 | 6.1；尚未听取意见加 6.1.1 |
-| 只有月租等狭窄估值争点，或专业知识已成熟 | 共同估值可减少重复费用。低额申索、人伤及复杂案件需牵头专家汇总意见时也可考虑。若方法争议大，要说明为何需要分别取证。 | 6.2 |
-| 同意共聘但选不出人 | 法院可从各方提供的名单选人，或指示选任方式。 | 6.2.1 |
-| 一方想私下发问，双方又不同意信件或费用安排 | 先查委任令。提出共同书面问题，争议未解则依 r.4A(3) 请求指示。收费争议先看委任条款，不凭发票抬头确定最终责任。 | 指示 6.4，费用 6.4.1 |
-| 双方各有专家，要检验已按同意令封存的物件 | 先看保存及检验令。原课堂例子可分别检验，不能推广到所有动产或伤者身体检查。分别出报告与其后联合声明按法院时间表处理。 | 6.5。会议另见 4.3 |
-| 报告已交，法院是否必须采纳？原委任已不适当怎么办？ | 法院可不接受意见。若共聘命令本身已不适当，可依 r.4A(7) 撤销并准各方另聘。若只想保留 SJE 并反驳某一点，转表四。 | 意见权重 6.3；撤销 6.3.1 |
-
-**表四　SJE 报告有问题，客户能否再请一名专家？**
-
-| 客户立场及事实 | 先后顺序与结论 | 英文段号 |
-| --- | --- | --- |
-| 只想私下咨询，帮助准备问题 | 咨询与在庭上援引另一份报告是两件事。若只问咨询，到此停止。 | 7.7 |
-| 只有数字不满意，找不到方法缺陷 | 我方想申请时建议暂不申请。若对方已申请，我方反对重复取证。 | 劝我方 7.2.1；反对对方 7.2。二选一 |
-| 报告似乎遗漏资料，尚未澄清 | 指出具体页码、假设、资料及影响，先请求解释和补算。若已解决，毋须第二份报告。这是节省费用的建议，不是独立法定前提。 | 7.1。估值加 7.1.1，医学、工程或会计选 7.1.2 对应一句 |
-| 想保留 SJE，只反驳一个实质问题 | 申请许可说明不满为何 **not fanciful**，限定所需证据。争点金额、方法缺陷、迟延、成本、审期及整体公正决定是否值得另取证据。 | 7.4＋7.3。详问权衡加 7.5，量化影响用 7.8 |
-| 数字令人失望，同时有可核实的技术缺陷 | 只靠方法缺陷支持申请。已有具体替代专家与预算时，用合并段替代 7.3、7.8。若要求撤销原委任，另证命令本身不适当。 | 7.4＋7.6。撤销另加 6.3.1 |
-| 问 application(s) and prospects | **先选结论**。缺陷重大且能及时、合比例地纠正，选 7.9。缺陷真实但全面重做过贵，选 7.10。两条程序均问及，另比较撤销前景。 | 7.9 或 7.10 起笔，再选上列依据；撤销前景 6.3.1 |
-| 同时问客户推荐的人是否合适 | 准许进一步证据不代表该人适合。核实专业能力、交易关系及是否预设结论。客户仍坚持时，补披露和报告要求。 | 3.1＋3.2，按事实加 3.3、3.4。坚持聘用加 4.1、4.2 |
-
-**同问报告与拟聘人时**，分两段答。先表态是否值得挑战，说明缺陷并请求澄清。若缺陷仍在，比较有限反驳与撤销共聘令。最后独立回答拟聘人是否合适。例如估值偏低、数据陈旧又拟聘旧买家，短答可取 **7.10 前两句 → 7.1.1 → 7.4 后两句 → 6.3.1 前两句 → 3.2 前三句 → 3.4 → 3.3 首句及第三句**。只问咨询或人选，跳过许可分析。
-
-**表五　What further information would you require?**
-
-只写题目没有交代的资料。每行英文同时说明资料用途和两种结果。只问索取什么时，取首句即可。
-
-| 向谁索取什么 | 哪两种结果会改变建议 | 英文段号 |
-| --- | --- | --- |
-| 向经办律师取诉状、已有文件及证人陈述 | 仍有待专业判断的争点才支持申请。若普通证据已足够，则反对重复取证。 | 9.1 |
-| 向候选人取履历、过往委托及交易记录 | 具备对应专长且独立可考虑聘用。专长不符或关系足以影响判断则另选人。 | 9.2 |
-| 向律师取许可令、指示信及附件、报告和真实性陈述 | 内容及形式都符合才按指示使用。缺声明先补正，越界则删减或另求许可。 | 9.3 |
-| 向 SJE 取原始数据、报告页码及遗漏因素的补算 | 澄清已解决问题便停止。如仍有重大缺陷，可论证有限度反驳。 | 9.4 |
-| 向双方取委任令、指示函及往来记录 | 已获授权的范围内提出问题。有争议或超出范围，先请求指示。 | 9.5 |
-| 向客户及拟聘专家核实金额、报价、发现缺陷日和最早交付日 | 争点重要且不会推迟审讯，较支持许可。额外费用及延误过大则倾向澄清。 | 9.6 |
-| 向律师取保存令、检验安排、聘约和发票 | 保存令容许时可分别检验。涉及人身检查或另有限制，须核相应授权。费用先依约定或命令，未定则请求指示。 | 9.7 |
-| 向经办律师取 TQ、后续命令及更换专家原因 | 法院已有明确指示时须遵守或申请变更。只在问卷列名时，先说明计划改变。 | 9.8 |
-| 客户综合问「用 SJE 还是各自专家，或报告不利时能否换/申第二专家」 | 权衡 SJE 省费省时 vs 失控风险，以及另聘/更换专家面临反 *expert shopping* 审查、可能交出旧报告草稿及延误审期的代价。 | 10 |
-
-**英文作答段落**　按问法选择。若已用完整步骤或合并段，不再重复其中的单句。
-
-<!-- EX01-K 独立编辑。依据 CO08 §0G.5、答题块 F8、§0G.6.3–0G.6.4、§0K.3 与 0J 行 6。新增分支的课堂存疑不并成一条规则。运行 _workspace/compile_blocks.py 会覆盖本节。 -->
-
-<!-- O.38 r.4A、rr.36–38、41：CO08 图例 CL12R L142–174、L368–416、L428–438。申报及专家资格 CL12 L148–190，责任与会议 L194–208，共同专家及后续证据 L210–246。费用风险见 CO11 CL15AX L112。独立性、替代申请及估值适用见 SG10 Q3(b) L234–242 与 Knowledge - Worked Papers L364–370。F8.7.1.2 为变换行业的自拟问法，9 系列为相应证据需求。 -->
-
-**F8.1　援引专家证据的通常程序**
-
-I would apply under O.38 r.36(1)(a) for the court to decide whether to give directions under r.37 or r.41 and comply with any directions given. Unless the court grants leave or all parties agree, a party that has not followed that procedure cannot adduce the evidence at trial or at the hearing.
-
-**F8.1.1　各方已同意**
-
-All parties have agreed to the use of expert evidence on [issue]. Separate leave under r.36(1) is unnecessary. I would confine the report to the agreed scope and comply with the report formalities.
-
-**F8.1.2　已获准用誓章作证**
-
-O.38 r.36(2) excludes evidence permitted to be given by affidavit from r.36(1). I would check the scope of that permission and ask the deponent to confirm agreement to the Code of Conduct (Chen Ha Ping Hepburn).
-
-**F8.1.3　陈述人不能或不宜传召**
-
-As [reason] prevents or makes it inappropriate to call [maker], I would ask the court under O.38 r.41 to apply rr.20–22 with appropriate modifications to the expert evidence in [statement].
-
-**F8.1.4　不愿聘请专家**
-
-The court cannot compel a party to obtain expert evidence even if it considers that evidence necessary (Yee Tung Fibre Glass). If [party] bears the burden on [issue], it risks failing to prove that issue unless other admissible evidence suffices.
-
-**F8.2.1　诉状上的实际争点**
-
-The party seeking expert evidence must show that it is required to resolve a live issue between the parties as revealed from the pleadings (China Gold Finance Ltd v CIL Holdings Ltd). I would read the pleadings and identify [pleaded technical issue]. If the pleadings disclose no such issue, I would oppose leave.
-
-**F8.2.2　范围和比例**
-
-Under Pak Ko Batteries Factory Ltd v New Leader Battery Industry Ltd, the scope must be fair, proportionate and consistent with the underlying objectives of the CJR. I would ask whether [specific mechanism] caused [identified result], preferably framing the issue as a yes-or-no or multiple-choice question. A general request to address liability or quantum does not define the issue adequately.
-
-**F8.2.3　必要性、相关性和证明价值**
-
-The applicant must show that the evidence is necessary, relevant and of probative value (Chan Kwok Ming v Hitachi Service Co Ltd and Ip Sau Lin v Hospital Authority). [Existing evidence] establishes [observed fact] but cannot explain [technical issue]. An expert in [field] can resolve that gap by [test or analysis].
-
-**F8.2.4　结论 · 申请许可**
-
-I would seek leave, or record the parties' agreement, to adduce expert evidence on [pleaded technical issue]. The evidence is necessary to resolve that live issue. It is relevant and of probative value, and the questions are limited to [precise issue] (O.38 r.36(1); *China Gold Finance Ltd v CIL Holdings Ltd*; *Chan Kwok Ming v Hitachi Service Co Ltd*; *Ip Sau Lin v Hospital Authority*).
-
-**F8.2.5　反对过宽的范围**
-
-I would oppose leave in the terms sought. The proposed questions extend beyond [pleaded technical issue]. If leave is granted, I would limit it to [specific question] (*Pak Ko Batteries Factory Ltd v New Leader Battery Industry Ltd*).
-
-**F8.2.5.1　反对重复取证**
-
-I would oppose leave because [fact in issue] is already established by [existing documents or testimony]. The proposed opinion adds no technical analysis necessary to decide it (*Chan Kwok Ming v Hitachi Service Co Ltd*).
-
-**F8.2.6　限制人数**
-
-Under O.38 r.4 the court may limit the number of experts called by each party. I would seek a limit of one expert per party in [field] because [identified overlap] would otherwise duplicate the evidence.
-
-**F8.3.1　专长与经验**
-
-The question is whether [name] has the expertise to address [precise issue] (Wong Hoi Fung). Formal qualifications are not indispensable in every trade. Relevant practical experience in [specialism] may establish expertise, but a job title or public profile alone does not.
-
-**F8.3.1.1　反对缺乏专长的意见**
-
-I would challenge [name]’s opinion on [issue]. Experience in [general trade] does not establish competence in [specialist task]. A visual description of [goods] without that expertise supplies no expert basis for [technical conclusion] (*Wong Hoi Fung*).
-
-<!-- 目视检查的名人评论员是原题面信号中的往届讲评例子。可采性规则依据 0G.5.3 Wong Hoi Fung，不另立一条“目视检查一律不是专家证据”。 -->
-
-**F8.3.2　独立性与权重**
-
-I would disclose [prior dealings] and ask whether [name] can give an unbiased opinion (Wong Hoi Fung and Toth v Jarman). A connection alone does not disqualify the expert. The client’s expectation of a favourable result is not a promise by the expert. A close connection coupled with instructions to reach a predetermined result would undermine the weight of the opinion and could, in an extreme case, lead to exclusion.
-
-<!-- 单有朋友关系不等于不可采、保证支持意见则风险上升：CO08 §0G.6.3–0G.6.4。 -->
-
-**F8.3.3　建议另选独立人选**
-
-I would advise against instructing [name]. Given [specific connection] and [identified concern about impartiality], the court may give the report little weight. I would instead instruct an independent specialist in [field] with no connection to the parties. If the client insists on [name], I would disclose the relationship and give neutral written instructions (O.38 r.35A).
-
-**F8.3.4　曾购买另一件作品**
-
-[Name] paid HK$[price] for a different work. Without evidence explaining why the works are comparable and what adjustments are necessary, that purchase does not establish the value of [work in issue]. Auction experience alone does not demonstrate expertise in valuing [type of work].
-
-**F8.4.1　首要职责**
-
-The expert’s overriding duty under O.38 r.35A is to assist the court on matters within the expert’s expertise. That duty prevails over any obligation to the instructing or paying party (The Ikarian Reefer and Chinachem Charitable Foundation).
-
-**F8.4.2　提供守则及签署报告**
-
-Under O.38 r.37B, I would supply the Appendix D Code of Conduct as soon as practicable, before the report is prepared, and enclose it with any written instructions. Where the court orders a joint appointment, this duty applies to each appointing party. Under r.37C(1), the report is inadmissible unless the expert declares that the expert has read the Code, agrees to be bound by it, understands the duty to the court, has complied with that duty and will continue to comply with it. The expert must also verify the report by a statement of truth under r.37A and O.41A.
-
-**F8.4.2.1　口头专家证供**
-
-Before giving oral evidence, the expert must declare that they have read the Code, agree to be bound by it, understand their duty to the court and have complied and will continue to comply with it. The declaration may be oral, written or otherwise. Without it the oral evidence is inadmissible under O.38 r.37C(2).
-
-**F8.4.3　交换、会议与联合声明**
-
-On a r.36 application concerning oral expert evidence, the court ordinarily directs disclosure of the substance of the evidence in a written report under O.38 r.37, subject to special reasons and r.37(2). I would file and exchange reports as directed. Under r.38 the court may direct a without-prejudice meeting before or after disclosure. The experts may prepare a joint statement identifying points of agreement and disagreement. I would ask them to explain each difference rather than merely present competing conclusions.
-
-<!-- 不同意须说明理由：本届课堂 CO08 §0G.6.3。Leung Wai Kee 只是往届笔记，不单独作为依据。 -->
-
-**F8.4.4　超出许可范围**
-
-I would apply to strike out paragraphs [numbers] because they address [topic] outside the permitted issue of [issue]. If the excess cannot be separated from the rest of the opinion, I would seek exclusion of the whole report (*Wong Hoi Fung*).
-
-**F8.4.5　审前提出异议**
-
-The court has inherent jurisdiction to determine admissibility before trial (Wong Hoi Fung). I would seek a ruling now to avoid preparing for trial on an inadmissible opinion.
-
-**F8.4.5.1　资格异议**
-
-I would seek exclusion because [name] lacks the expertise in [field] needed to answer [question], as shown by [specific gap in training or experience] (*Wong Hoi Fung*).
-
-**F8.4.5.2　独立性异议**
-
-I would seek exclusion because [specific conduct] shows that [name] cannot give an impartial opinion on [issue]. Alternatively, I would invite the court to give the opinion little weight (*Wong Hoi Fung*).
-
-**F8.5.1　完整步骤 · 接在 5.3 后**
-
-(1) I would obtain the necessary directions or leave, or record all parties’ agreement, confining the evidence to a live pleaded issue on which it is necessary, relevant and probative. (2) I would select an independent expert with demonstrated expertise in [field] and disclose any prior relationship. (3) I would provide the Appendix D Code promptly and with any written instructions, check the full O.38 r.37C declaration and obtain a signed statement of truth. (4) I would file and exchange the report as directed and comply with any directions for an experts’ meeting and a joint statement.
-
-**F8.5.2　许可前先取证的费用**
-
-A party obtaining expert evidence before leave does so at its own risk as to costs (PD 5.2 §20(2)). I would warn the client that it may not recover that expense even if it ultimately succeeds.
-
-**F8.5.3　TQ 或 CMC 申报**
-
-In the timetabling questionnaire or at the case management conference, I would identify [field], [proposed expert] and [precise question], preferably in yes-or-no or multiple-choice form. I would explain whether a single joint expert would suffice and give reasons for any objection (PD 5.2 §20 and Kam Hing Trading). I would apply early as permission can take months.
-
-<!-- 许可需时数月、问卷说明已聘请：CO08 §0G.5.5 所引 SG04 黄色块。录音 “induced” 疑为 adduced，不写入答案。 -->
-
-**F8.5.4　问卷列名后改变计划**
-
-I would check the directions made after the questionnaire and explain promptly why [expert] is no longer required. If the proposed change conflicts with an existing direction, I would apply to vary it and provide a revised timetable. I would not infer an obligation to call the expert from the questionnaire alone.
-
-<!-- 两说并列：CO08 §0G.4.1 与 §0K.3。 -->
-
-**F8.5.5　迟申请或补充报告**
-
-I would apply promptly for leave to adduce [new opinion] and any necessary variation of the timetable. The principles governing late witness statements also apply here (Chok Yick and Fung Chun Man). [Evidence] first became available on [date] because [reason]. It matters because it changes [technical conclusion]. I would offer [period] for a response and explain whether the trial date can be preserved.
-
-**F8.6.1　反对下仍可命令共聘**
-
-Under O.38 r.4A(1) and (4)–(6), the court may order two or more parties to appoint a single joint expert despite an objection if that is in the interests of justice. It must first give the objector a reasonable opportunity to appear and show cause. Relevant factors include whether the issues can be identified in advance, their nature and likely controversy, the value of the claim and importance of the issue relative to separate experts’ costs, expenditure already incurred and difficulties over selection, instructions, information or facilities.
-
-**F8.6.1.1　尚未给陈词机会**
-
-I would oppose an immediate order because [party] has not had a reasonable opportunity to appear and explain why separate evidence is needed on [issue] (O.38 r.4A(5)–(6)).
-
-**F8.6.2　共同专家是否合适**
-
-I would propose a joint expert on [narrow issue] because [shared data or established method] makes separate reports unlikely to justify their cost. A joint expert may also assist in low-value or personal injury claims, or act as a lead expert summarising specialist opinions in a complex case. If [competing methods] genuinely require different expertise, I would explain why a single opinion would not resolve that controversy (O.38 r.4A).
-
-<!-- 往届 2023-07 用共同专家估算月租，只作问法参考，不写入本段。 -->
-
-**F8.6.2.1　同意共聘但选不出人**
-
-Under O.38 r.4A(2), I would ask the court to select the joint expert from a list prepared or identified by the parties or direct how the expert is to be selected.
-
-**F8.6.3　意见权重**
-
-The court will ordinarily give due weight to the single joint expert’s opinion but is not bound to accept it (Coopers Payen). I would identify the specific assumption or reasoning that makes [conclusion] unreliable.
-
-**F8.6.3.1　撤销共聘命令的独立门槛**
-
-Under O.38 r.4A(7), the court may set aside the order and allow separate experts if satisfied that the joint appointment order is inappropriate. If the problem concerns only [correctable omission], clarification or limited rebuttal is more likely than setting aside the order. If [identified problem] makes a joint assessment unsuitable even after clarification, I would seek that wider relief.
-
-**F8.6.4　致函及指示争议**
-
-I would check the appointment order and instructions, circulate proposed written questions to the other parties and seek agreement before sending them. If agreement cannot be reached, I would seek directions under O.38 r.4A(3) on the scope of the instructions. Contact with the joint expert does not itself authorise a further report from another expert.
-
-<!-- 存疑保留：CO08 §0G.5.5 所引 SG10 Q3。 -->
-
-**F8.6.4.1　费用争议**
-
-I would check the order and the agreed terms of appointment rather than infer liability from the invoice alone. If payment remains in dispute, I would ask the court to direct how the joint expert’s fees and expenses are to be paid under O.38 r.4A(3).
-
-**F8.6.5　分别检验及联合声明**
-
-For the sealed [items] preserved under the consent order of [date], I would check its terms. On these facts the experts may inspect separately. The experts need not attend together. I would check the specific authority for any examination of an injured person rather than rely on that arrangement. I would follow the court’s timetable for the separate reports and any joint statement (O.38 r.38).
-
-<!-- 存疑保留：CO08 §0G.5.5 与 §0K.3。不把封存动产的例子推成通则。 -->
-
-**F8.7.1　先澄清缺陷**
-
-I would first ask the single joint expert to explain the assumptions, methodology and source material underlying [conclusion]. Page [page] appears to overlook [identified factor]. I would request the underlying data, an explanation of the effect of the omission and, if necessary, a supplemental report. If that resolves the issue, I would not seek a second report.
-
-**F8.7.1.1　估值补问**
-
-I would confirm what was valued and the valuation date. I would ask the joint expert in writing why the comparables from [date] remain representative and request a revised calculation allowing for [material, condition or other distinguishing feature].
-
-**F8.7.1.2　其他行业 · 只选对应一句**
-
-For causation, I would ask how [prior condition] affects the diagnosis and whether it offers an alternative explanation for [injury]. For an engineering opinion, I would ask whether [omitted test] could distinguish [cause A] from [cause B]. For an accounting opinion, I would request a recalculation using [correct period] and including [omitted cost].
-
-**F8.7.2　代理对方 · 反对重复取证**
-
-I would oppose leave. [Applicant] challenges the figure of HK$[amount] but identifies no material flaw in the expert’s reasoning. Clarification of [assumption] would address the concern without the cost and delay of a second report (*Daimler AG v Leiduck*).
-
-**F8.7.2.1　代理不满意的客户 · 暂不申请**
-
-I would advise [client] against applying for a second report merely because the result is disappointing. Without an identifiable defect, the application is unlikely to succeed. I would first ask the joint expert to explain [assumption] (*Daimler AG v Leiduck*).
-
-**F8.7.3　有限度反驳**
-
-I would seek leave under O.38 to call an independent expert solely on [unresolved issue]. The joint expert’s response does not address [defect], which could change [material conclusion]. I would disclose any prior dealings with [proposed expert], demonstrate independence and expertise in [field], and provide the amount at stake, a cost estimate and a timetable.
-
-**F8.7.4　许可门槛**
-
-Under Daimler AG v Leiduck, a party dissatisfied with the joint report has no automatic right to call its own expert. The court may allow rebuttal where the dissatisfaction is not fanciful. [Specific discrepancy] gives an objective reason to question [conclusion].
-
-<!-- 口头“不满不当然有权”与 Daimler 的 not fanciful 并列，不合并：CO08 §0G.5.5。 -->
-
-**F8.7.5　法院怎样权衡**
-
-The court will weigh the nature of the dispute, the number of expert issues and the reason for further evidence against the amount at stake. I would distinguish [delay in applying] from [delay to the trial] and address the effect on the conduct of the trial, any special features and overall justice to both parties (*Daimler AG v Leiduck*).
-
-**F8.7.6　一段交代缺陷、拟聘专家、费用与时间**
-
-I would seek leave limited to [technical issue]. My concern is not the result itself. Page [page] relies on [unsupported assumption] and omits [factor], which could alter [conclusion]. [Name] has expertise in [field]. I would disclose [prior dealings] and explain why the proposed expert can act independently. I would compare the HK$[amount in dispute] at stake with the cost of a further report and explain its effect on [procedural deadline] (O.38 r.4A; *Daimler AG v Leiduck*).
-
-**F8.7.7　私下咨询**
-
-The client may consult [name] privately to help frame questions without seeking leave merely to obtain advice. That advice does not itself confer permission to adduce a second report (O.38 r.36(1)).
-
-**F8.7.8　进一步报告能解决什么**
-
-A further expert could resolve [technical issue] by [specific test]. The report would take [period] and would affect [scheduled step] by [delay]. A different result alone would not demonstrate a defect in the original opinion.
-
-**F8.7.9　胜算 · 具体缺陷且可按时处理**
-
-A limited application has reasonable prospects. [Identified defect] could materially change the outcome, and a focused report can be obtained at a proportionate cost without disturbing [trial date]. I would apply promptly and allow [period] for a response.
-
-**F8.7.10　胜算 · 缺陷真实，但全面重做代价过高**
-
-Although the objection is not fanciful, I expect the court to prefer clarification or a supplemental report. The cost and disruption of a fresh assessment would be disproportionate to [amount or issue at stake]. If [material defect] remains unresolved, a narrow application on that issue has better prospects than replacing the joint expert.
-
-**F8.8.1　严重失职与对方讼费**
-
-An expert may be ordered to pay the opposite party’s costs for gross dereliction of duty (Philips v Symes (No.2)). Mere disagreement with the opinion does not establish such a breach.
-
-**F8.8.2　指示方追究专业疏忽**
-
-In Jones v Kaney, the UK Supreme Court held that an expert was not immune from suit by the instructing client. I would investigate whether [specific failure] fell below the standard of reasonable diligence and competence and caused [loss]. That claim is distinct from an order to pay the opponent’s costs.
-
-<!-- Jones v Kaney 是 CO08 §0G.5.4 所引的责任点，与 Philips v Symes 的讼费命令分开写。 -->
-
-**F8.9.1　争点与现有证据**
-
-I would obtain the pleadings, witness statements and documents addressing [issue]. If the material leaves a technical question unresolved, I would seek focused expert evidence. If it already proves the point, a further opinion is unnecessary.
-
-**F8.9.2　候选人的专长和关系**
-
-I would obtain [name]’s CV, details of comparable work, previous instructions and any financial or personal links with the parties. Relevant specialist experience and independence support appointment. If the expertise is unrelated or the relationship compromises impartiality, I would choose another expert.
-
-**F8.9.3　范围与报告手续**
-
-I would obtain the permission order, letter of instruction with its enclosures, report and signed statement of truth. If the instructions included the Code and the report complies with the permitted scope and declaration requirements, I would proceed as directed. Otherwise I would remedy any missing formalities before relying on it and remove excess material or seek wider leave (O.38 rr.37A–37C; O.41A; Appendix D).
-
-**F8.9.4　共同专家资料**
-
-I would request the source data for page [page], the assumptions used and a revised analysis addressing [omission]. If the explanation resolves the discrepancy, no further expert is needed. If the discrepancy remains material, I would consider limited rebuttal evidence.
-
-**F8.9.5　往来函件与授权**
-
-I would obtain the appointment order, agreed instructions and correspondence from both sides. If the proposed questions fall within the agreed procedure, I would use it. If their scope is disputed, I would seek directions before sending them.
-
-**F8.9.6　费用及迟延**
-
-I would ask when [client] discovered the defect, why the application was not made sooner, how much is at stake and when and at what cost a further report can be delivered. A focused report that preserves the trial date is easier to justify. Substantial delay or disproportionate expense favours clarification instead.
-
-**F8.9.7　检验与收费**
-
-I would obtain the preservation or examination order, inspection arrangements, terms of engagement and invoice. If separate inspection is authorised, I would arrange it accordingly. For a medical examination or a restricted inspection, I would check the specific authority first. If the order and terms do not resolve responsibility for payment, I would seek directions.
-
-**F8.9.8　问卷与实际命令**
-
-I would obtain the questionnaire and subsequent orders and ask why [expert] is no longer to be called. If the change conflicts with a direction, I would seek a variation. If the name appears only in the questionnaire, I would explain the change promptly.
-
-**F8.10　策略评估：SJE、各自专家与申请第二专家的利弊（Advice 型）**
-
-In advising [client] on expert strategy, three choices carry distinct trade-offs. First, a **single joint expert (O.38 r.4A)** saves substantial costs and hearing time where the issue is narrow, routine, or modest in value, though the parties give up partisan control and the SJE’s view carries heavy (though not conclusive) weight (*Coopers Payen*). Secondly, **separate experts (O.38 r.36)** preserve independent testing and cross-examination in high-value or contested technical disputes, but invite higher costs, duelling reports, and a court-directed without-prejudice meeting and joint statement (O.38 r.38). Thirdly, seeking a **second expert after an unfavourable SJE or party report (*Daimler AG v Leiduck*)** requires showing reasons that are not fanciful and overcoming the court’s hostility to “expert shopping”: the court weighs the sum at stake, delay to the trial date, and proportionality, and may require disclosure of the earlier report or draft as a condition of leave. Where a minor flaw can be fixed by written questions or a supplemental report, that narrower course is preferable.
-
-**连带考点**（只在题目同时问到该事项时才转；转去后用该题自己的选段表或原栏目）
-
-- 第三方通知或分担：C4
-- 把新论点写入诉状：C6
-- 改令状、改地址或改认收：C8
-- 先判断文件类型：F0；须否列入清单：F1
-- 新的事实证人或传闻：F7
-- 证人不愿出庭：F10
-- 诉答关闭后至案件管理传票：G1；普通延期会不会移动里程碑：G3
-- 正式要约或付款：I2；接受、撤回或提款：I3；被告付款与判决：I4
-- 讼费基础或即时评定：J3；费用获判后的评定与支付：J7
-<!-- END:compiled F8 -->
-
-### F9 清单不全与宣誓核实
-
-<!-- BEGIN:compiled F9 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
-**制度卡**：F 卡 · 0F.1 对方清单不足时的两条补强路径对照（CO08；制度依据，详见该节）
-
-**判断次序**
-- **1. 先核 O.24 r.2 例外**：涉及第三方程序、指明碰撞诉讼或法定罚款案时，先查自动披露例外（→ **F9.7**）。
-- **2. 说得出具体遗漏文件/类别 → 不走本节**：
- - 依 `O.24 r.7` 申请特定披露（五要件与理由见 [F4](#f4-特定披露)）（→ **F9.4**）。
-- **3. 说不出单项/类别，仅整份不可靠 → 按案件进度二选一**：
- - **案件管理传票（CMS）尚未取出** → 依 `O.24 r.2(7)` 发通知要求用 **Form 27** 核实 Form 26 清单；对方须在通知送达后 **14 日内**作誓章、存档并送达副本（送达日不计入；> 7 日，中间周六计入；CMS 取出后即不可用）（→ **F9.1＋F9.2＋F9.3**）。
- - **清单、诉状或文件显示必有未披露文件，但说不出类别** → 申请**进一步的清单（`O.24 r.3(2)`）**（仍由对方决定列入什么）（→ **F9.5**）。
-
-**先看问句。** 问整份清单怎么核实，看**表一**。问说得出还是说不出，看**表二**。
-
-**表一　核实通知**
-
-| 传票和清单 | 做法 | 英文段号 |
-| --- | --- | --- |
-| 整份不可靠，说不出漏了哪一项，案件管理传票尚未取出 | 发出核实通知。Form 27 核实 Form 26。 | 1 |
-| 通知已经送达 | 14 日内作出、存档并送达核实誓章。送达日不计入，周六计入。 | 2 |
-| 案件管理传票已经取出 | 不能再用这条通知。申请指示。说得出类别，才申请针对性披露。 | 3 |
-| 第三方程序、指明的碰撞诉讼，或法定罚款案 | 先核 O.24 r.2 的例外，再主张各方必须自动交换清单。 | 7 |
-
-**表二　说得出，还是只知道还有文件**
-
-| 能说什么 | 申请 | 英文段号 |
-| --- | --- | --- |
-| 能指出遗漏的类别 | 写明相信对方曾经或现在持有的理由，依 r.7 申请较窄的命令。 | 4 |
-| 清单、诉状或已列文件显示必有未披露的文件，但说不出类别 | 申请进一步的清单（r.3(2)）。不依 r.7 申请一堆说不出名字的文件。补交的清单仍由对方制作。 | 5 |
-| 并不紧急，还没有去信 | 规则没有把去信写成申请的法定前提。仍先去信。对方随后交出的，申请人可能要付这次申请的费用。 | 5.1 |
-| 清单已经宣誓核实，另有材料指出某一具体缺口 | 不再发一次核实通知。按该类别申请特定披露。 | 6 |
-
-**英文作答段落**
-
-<!-- 14 日沿用长于 7 日的算法：送达日不计入，周六计入。给分句的用语是 within 14 days of service。没有另抽 r.2(7) 全文。先去信与 F4.1.1 同一写法。 -->
-
-**F9.1　要求宣誓核实**
-
-The list as a whole is unreliable, and no particular omission can be identified. The case management summons has not been taken out. I would require [party] to verify the list before that summons is taken out (O.24 r.2(7)). Form 27 is the affidavit. Form 26 is the list.
-
-**F9.2　14 日**
-
-The notice was served on [date]. [Party] must make and file the verifying affidavit and serve a copy within 14 days (O.24 r.2). That day is not counted. Saturdays inside those 14 days are counted. The last day is [date].
-
-**F9.3　传票已经取出**
-
-The case management summons was taken out on [date]. The notice under O.24 r.2(7) is no longer available. I would seek directions. If the missing class can be named, I would seek discovery of that class.
-
-**F9.4　说得出类别**
-
-The missing documents are [class]. I would state the grounds for believing that [party] holds or held them, and I would seek the narrower order under O.24 r.7.
-
-**F9.5　说不出是什么**
-
-The list, the pleadings or the listed documents show that [party] must have further documents, but I cannot name the class. I would not apply under r.7 for an unidentified mass. I would apply for a further and better list (O.24 r.3(2)). The further list is still prepared by [party].
-
-**F9.5.1　先去信**
-
-There is no urgency. The rules do not make a prior letter a condition of the application. I would still write first and ask for the further list. If I issue the summons and [party] then serves the list, [party] may ask for the costs of the application.
-
-**F9.6　已经宣誓，又有反证**
-
-[Party] has already verified the list. [Document] contradicts that affidavit on [class]. I would identify that class and apply for specific discovery of it. I would not serve another verification notice (O.24 r.7; *Lee Sai Nam v Li Shu Chung*).
-
-**F9.7　先核例外**
-
-This is a third-party proceeding, or a specified collision claim, or a penalty claim. I would check the exceptions in O.24 r.2 before treating automatic discovery as required.
-
-**连带考点**（题目同时问到才转）
-
-- 特定披露的五要件：[F4](#f4-特定披露)
-- 自己的清单怎样列：[F1](#f1-自动披露与遗失)
 <!-- END:compiled F9 -->
+
 
 ### F10 证人不愿作证
 
@@ -6272,16 +5984,16 @@ This is a third-party proceeding, or a specified collision claim, or a penalty c
 
 | 案卷中的事实 | 律师下一步怎样做，为什么 | 英文段号 |
 | --- | --- | --- |
-| 找不到前雇员，对方当事人持有雇佣记录 | 先用 interrogatories 问最后住址，或申请 specific discovery 取得载有地址的记录。联系后分开问是否愿意签陈述及出庭。详细程序见 [F4](#f4-特定披露)、[F6](#f6-质问与不遵从)。 | 1 |
+| 找不到前雇员，对方当事人持有雇佣记录 | 先用 interrogatories 问最后住址，或申请 specific discovery 取得载有地址的记录。联系后分开问是否愿意签陈述及出庭。详细程序见 [F5](#f5-特定披露)、[F8](#f8-质问与不遵从)。 | 1 |
 | 地址在案外雇主手中 | 先请雇主转交联系请求。普通当事人之间的披露或质问不能仅因雇主知道地址就直接对其使用。不能自愿解决才另查对第三人的权源。 | 1.1 |
-| 证人在港，愿意签字也愿出庭 | 在期限内取得签署并附 statement of truth 的陈述，按令交换。若交换期已过，另按下列逾期情形处理。 | 1.2，陈述及迟交详见 [F7](#f7-新证人与传闻) |
+| 证人在港，愿意签字也愿出庭 | 在期限内取得签署并附 statement of truth 的陈述，按令交换。若交换期已过，另按下列逾期情形处理。 | 1.2，陈述及迟交详见 [F9](#f9-新证人与传闻) |
 | 证人不肯签，但愿意出庭 | 向法院解释取不到书面陈述的原因。依 O.38 r.2A(5) 请求以通知姓名及拟证内容的方式处理。不要声称已有签署陈述。 | 2.2；已违令加 5.2 |
 | 证人在港，拒绝出庭，不论是否已经签字 | 申请 subpoena ad testificandum 强制到庭。说明亲历事实为何重要。法官或聆案官先排除滥用、判断是否适合口头取证，不预先裁断证人可信性。 | 2＋2.1。也拒签加 2.2 |
 | 要求证人带特定文件，或既作证又带文件 | 用 subpoena duces tecum，写明文件、日期和保管人。识别要求较特定披露严格。“所有有关记录”过宽。也须作证时再加出庭传票。 | 仅文件 3；两项都要用 2＋3 |
 | 对方交换过陈述，后来决定不传证人 | 我方不能仅凭交换就把它当作自己的证据。若要其亲口作证，联系并在必要时申请传票。若想证明陈述内容属实，另查 r.2A(9) 及传闻通知。 | 4；问传闻加 4.1 |
 | 我方违反交换令，但现在拿到了签署陈述 | 依 r.2A(10) 申请许可，附上实际取得的陈述，解释迟延和如何让对方回应。双方私下同意不能延长法院指定的交换期。 | 5，问延长加 5.1 |
 | 我方已违反交换令，证人至今仍拒签 | 同时解决失权及取不到陈述。请求许可并交代拟证明事项、尝试取证经过及补救安排。不能假设有签妥的文件。 | 5.2＋2.2；拒绝到庭再加 2 |
-| 证人在境外，或拟提供的是专业意见 | 境外证人先查自愿来港或视频取证，不能照搬在港亲自送达。专业判断另查专家资格与许可。 | 境外 8.5 后转 [F12](#f12-证人在境外)；专家转 [F8](#f8-专家与第二意见) |
+| 证人在境外，或拟提供的是专业意见 | 境外证人先查自愿来港或视频取证，不能照搬在港亲自送达。专业判断另查专家资格与许可。 | 境外 8.5 后转 [F11](#f11-证人在境外)；专家转 [F12](#f12-专家与第二意见) |
 
 **表二　怎样取得和送达传票？**
 
@@ -6443,103 +6155,24 @@ I would ask where [name] is and whether they will sign a statement and attend vo
 
 **连带考点**（只在题目同时问到该事项时才转）
 
-- 新证人、传闻和逾期许可：[F7](#f7-新证人与传闻)
-- 证人在境外：[F12](#f12-证人在境外)
-- 为找地址而作的特定披露或质问：[F4](#f4-特定披露) · [F6](#f6-质问与不遵从)
+- 新证人、传闻和逾期许可：[F9](#f9-新证人与传闻)
+- 证人在境外：[F11](#f11-证人在境外)
+- 为找地址而作的特定披露或质问：[F5](#f5-特定披露) · [F8](#f8-质问与不遵从)
 - 算日：[B8](#b8-期限计算)
 <!-- END:compiled F10 -->
 
 
-### F11 争议文件真伪
+### F11 证人在境外
 
 <!-- BEGIN:compiled F11 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
-**制度卡**：F 卡 · 0E.2 真实性（CO08；制度依据，详见该节）
-
-**判断次序**
-- **1. 查是否「视为承认真实性」**：
- - 既未在诉状里否认，又未在 **21 日**期限内发通知质疑（期限算法见 [F3](#f3-检视真实性及使用)）→ 清单文件**视为真实**（→ **F11.1＋F11.2＋F11.2.1**）。
-- **2. 发出质疑通知后的举证责任**：
- - 由**交出文件的一方**在审讯中证明文件是真实的（不是由质疑一方证明它是假的）（→ **F11.3**）。
-- **3. 区分真实性与实质内容**：
- - 文件是真迹 ≠ 里面的数字或陈述属实（→ **F11.5**）。
-
-**先看问句。** 问清单文件还要不要争，看**表一**。问清单没有覆盖的文件，看**表二**。问只争内容，看**表三**。
-
-**表一　清单里的文件**
-
-21 日长于 7 日。实际查阅日和查阅期限届满日，取较迟的一天作为触发日，该日不计入。期间内的周六和公众假期计入。这不是 clear days。逐日顺延看 [B8](#b8-期限计算)。
-
-| 诉状和期限 | 真伪现在怎样 | 英文段号 |
-| --- | --- | --- |
-| 诉状已经否认这份文件的真伪 | 不必再发 O.27 r.4 通知。争议保留。交出文件的一方须证明它是真的。 | 1 |
-| 诉状没有否认，实际查阅或查阅期限届满尚未过 21 日 | 发出通知，指明文件，不承认真伪，并要求在审讯中证明。从两个日期中较迟的一天之后起算 21 日（O.27 r.4）。 | 2 |
-| 诉状没有否认，21 日已经过去 | 视为真实。不能再靠一份迟来的 r.4 通知推翻。 | 2.1 |
-| 通知已经有效发出 | 举证责任在交出文件的一方。质疑的一方准备来源证据，用来反驳对方的证明。 | 3 |
-
-**表二　r.4 没有覆盖的文件**
-
-| 通知走到哪一步 | 不回应的后果 | 英文段号 |
-| --- | --- | --- |
-| 案件排期之后 21 日内，一方依 O.27 r.5 要求对方承认不在 r.4 范围内的文件为真 | 收到的一方须在该通知送达后 21 日内回应。 | 4 |
-| 收到的一方在 21 日内没有回应 | **除非法院另有命令**（unless the court otherwise orders, O.27 r.5(3)），否则视为承认该文件为真；逾期可向法院申请许可或延期。真伪和内容是否属实仍然是两件事。 | 4.1 |
-
-**表三　承认是真的，只争内容**
-
-| 客户要争的是什么 | 要不要发真伪通知 | 英文段号 |
-| --- | --- | --- |
-| 不否认签名或作成方式，只否认数字、陈述或对方赋予的意思 | 不为这个目的发 O.27 r.4 通知。用证人或专家证据争内容。 | 5 |
-| 签名或版本本身是伪造或被改动的 | 这是真伪。按表一发通知或保留诉状里的否认。 | 1 或 2 |
-
-**英文作答段落**
-
-<!-- r.5 的「排期后 21 日要求承认、收到后 21 日不回应视为承认」来自答题块常见错误，不是本段另查的条文摘录。21 日按长于 7 日的期间计算，与 F1、C1 同一规则。 -->
-
-**F11.1　诉状已经否认**
-
-The pleading denies the authenticity of [document]. I would not serve a further notice under O.27 r.4. I would keep that denial. [Party] produced the document and must prove that it is authentic. I would gather the evidence of provenance for that contest.
-
-**F11.2　期限内的通知**
-
-Authenticity was not denied in the pleading. Inspection was on [date]. The time limited for inspection expired on [date]. I would serve notice under O.27 r.4 within 21 days after the later of those dates. That later day is not counted. Saturdays and general holidays inside the 21 days are counted. These are not clear days. The notice will identify [document], state that [client] does not admit its authenticity, and require [party] to prove it at trial.
-
-**F11.2.1　已经过了 21 日**
-
-The pleading does not deny authenticity, and the 21 days have expired. [Document] is deemed authentic (O.27 r.4). A late notice would not undo that.
-
-**F11.3　通知发出之后**
-
-A valid notice has been served. [Party], who produced [document], must prove that it is authentic. I would not accept a submission that [client] must prove that it is a forgery (O.27 r.4).
-
-**F11.4　r.4 以外的文件**
-
-[Document] is not covered by O.27 r.4. The action was set down on [date]. I would serve notice under O.27 r.5 within 21 days after setting down, requiring [party] to admit authenticity.
-
-**F11.4.1　收到 r.5 通知（O.27 r.5(3)）**
-
-[Party] served an O.27 r.5 notice on [date]. I would respond within 21 days after service, denying authenticity and requiring proof at trial. Unless the court otherwise orders, failure to serve the notice of non-admission within 21 days results in a deemed admission of authenticity under O.27 r.5(3). That admission would still not admit that the contents are true. If the 21 days have already expired, I would apply to the court for leave or an extension of time to serve the notice of non-admission.
-
-**F11.5　只争内容**
-
-[Client] does not dispute that [document] is genuine. The deemed admission under O.27 r.4 concerns authenticity only. I would not serve an O.27 r.4 notice in order to challenge the figures or the meaning alleged. I would challenge those contents with [witness or expert] evidence at trial.
-
-**连带考点**（题目同时问到才转）
-
-- 文件在哪一份清单：[F1](#f1-自动披露与遗失)
-- 查阅从哪一天起算：[F3](#f3-检视真实性及使用)
-<!-- END:compiled F11 -->
-
-
-### F12 证人在境外
-
-<!-- BEGIN:compiled F12 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
 **制度卡**：F 卡 · 0G.4 事实证人陈述（CO08；制度依据，详见该节）
 
 **判断次序**
 - **1. 先定目标与期限**：
- - 证人不是当事人，其离港**不停止**令状、诉答或交换陈述的期限；证人要离开香港，应尽量在**离港前取得签署的陈述**（→ **F12.1**）。
- - 只须处理文件的 → 可在境外给指示，由律师继续办理（→ **F12.2**）。
+ - 证人不是当事人，其离港**不停止**令状、诉答或交换陈述的期限；证人要离开香港，应尽量在**离港前取得签署的陈述**（→ **F11.1**）。
+ - 只须处理文件的 → 可在境外给指示，由律师继续办理（→ **F11.2**）。
 - **2. 须在审讯中口头作证时的选项**：
- - 尽早按 **PD 29** 申请视像作证（仅一名证人视像 ≠ 整场审讯改为远程）；但可信性是关键时亲自出庭较好，且法院通常**不会**为一名证人改审期（→ **F12.3＋F12.4＋F12.5**）。
+ - 尽早按 **PD 29** 申请视像作证（仅一名证人视像 ≠ 整场审讯改为远程）；但可信性是关键时亲自出庭较好，且法院通常**不会**为一名证人改审期（→ **F11.3＋F11.4＋F11.5**）。
  - *区分*：人仍在香港且可被送达但不愿出庭 → 走传召出庭令（[F10](#f10-证人不愿作证)）。
 
 **先看问句。** 问要不要到庭，看**表一**。问视像还是亲自出庭，看**表二**。
@@ -6561,32 +6194,399 @@ A valid notice has been served. [Party], who produced [document], must prove tha
 
 **英文作答段落**
 
-**F12.1　离港前取陈述**
+**F11.1　离港前取陈述**
 
 [Witness] will leave Hong Kong on [date]. I would take a signed statement before then. [Witness] is not the party. The absence does not suspend the time for [the writ, a pleading or exchange of statements].
 
-**F12.2　只须处理文书**
+**F11.2　只须处理文书**
 
 The evidence is in the documents. [Witness] can give instructions from [place]. I would obtain the signed statement and continue the action. I would not apply for a video link.
 
-**F12.3　须口头作证的争点**
+**F11.3　须口头作证的争点**
 
 Oral evidence is required on [issue]. I would identify that issue before asking for a video link or for personal attendance (PD 29).
 
-**F12.4　视像**
+**F11.4　视像**
 
 The hearing is in Hong Kong. I would check availability with the Clerk of Court, seek the other parties’ views and apply promptly under PD 29. [Witness] would give evidence from [place]. I would explain the facilities, the saving in cost, and how cross-examination on [issue] will be conducted. This is a link for one witness. It is not an order that the whole trial be heard remotely.
 
-**F12.5　可信性是关键**
+**F11.5　可信性是关键**
 
 The outcome turns on [witness]’s credibility on [issue]. Personal attendance is preferable. Remote testimony would prejudice cross-examination because [reason]. I would offer [dates] when [witness] can attend. I would not ask the court to move the trial to suit the witness (PD 29).
 
 **连带考点**（题目同时问到才转）
 
 - 不愿出庭、人在香港：[F10](#f10-证人不愿作证)
-- 交换证人陈述的期限：[F7](#f7-新证人与传闻)
-<!-- END:compiled F12 -->
+- 交换证人陈述的期限：[F9](#f9-新证人与传闻)
+<!-- END:compiled F11 -->
 
+
+### F12 专家与第二意见
+
+<!-- BEGIN:compiled F12 (来源：[CO08] Evidence Preparation System - Discovery Witnesses and Experts.md 答题块，勿在此处修改) -->
+**制度卡**：F 卡 · 0G.5 专家证据（CO08；制度依据，详见该节）
+
+**先看问句。** 能否援引专家意见、拟聘人是否合适，查**表一**。从指示到呈堂、迟交或越界，查**表二**。委任或更换单一共同专家（single joint expert，SJE），查**表三**。质疑 SJE 的报告、申请第二意见及预测胜算，查**表四**。只问补充资料，直接查**表五**。新事实证人、诉状、案件管理和讼费等独立问点见文末。
+
+**表一　是否需要专家？能否呈堂？拟聘人是否合适？**
+
+| 题目给出的事实 | 法律判断与下一步 | 英文段号 |
+| --- | --- | --- |
+| 题目问某项资料怎样成为证据 | 证人亲身所见转 [F9](#f9-新证人与传闻)。问文件须否披露，转 [F0](#f0-先认文件类型披露题入口) 和 [F1](#f1-自动披露与遗失)。若要用专门知识解释事实，继续看本表。 | 先分流；专家意见用 1 |
+| 普通审讯要用专家意见 | O.38 r.36(1) 的通常路径是申请法院决定是否给 r.37 或 r.41 指示，并遵守已给指示。另有法院许可或各方同意时可按许可或同意的范围援引。只取得报告而未满足任何路径，不能直接宣读。 | 1。已有同意加 1.1，文件条件见 4.2 |
+| 获准以誓章提供证据，或陈述人不能或不宜出庭 | 前者由 r.36(2) 排除第 (1) 款，仍须核准许范围。后者可依 r.41 请求法院调整适用 rr.20–22。两者不能混用。 | 誓章 1.2，陈述 1.3 |
+| 法院认为需要专家，当事人不愿聘请 | 法院不能迫使一方取证。若该方负举证责任，又没有其他可接纳证据，便承担未能证明该争点的风险。 | 1.4 |
+| 双方争论交货标准、病因或损失算法 | 先从诉状找出双方真正争执的技术问题。申请方须说明没有专业意见为何难以解决。诉状未提出该争点，先看是否须修改。 | 支持用 2.4，需判例加 2.1 首句；反对用 2.1 末句，修改转 C6 |
+| 申请只写 liability 或 quantum | 要求把问题收窄至公平、合比例的范围。是非题或选择题便于界定范围，开放式问题足够具体也可以。 | 2.2；反对用 2.5 |
+| 文件或事实证人已能解决问题 | 申请人须证明意见必要、相关且有证明价值。若现有证据已足够，再聘专家缺乏必要性。法院也可限制人数。 | 支持用 2.3，反对取其首句＋2.5.1，限人数取 2.6 |
+| 候选人是业内名人、拍卖师，或仅目视检查货物 | 看具体工作经验能否证明他会处理本题的技术问题。无正式学历未必致命，行业身份或一般目测也不能代替专长。 | 3.1，资格不足加 3.1.1 |
+| 候选人曾与客户交易、听过单方陈述，客户期待有利数字 | 披露关系。区分客户期待和专家承诺。旧关系本身不排除资格，但密切关系加上要求支持本方的指示会削弱独立性。先评估证据权重，严重时反对接纳。 | 3.2＋4.1。建议换人加 3.3；曾购买其他作品加 3.4 |
+
+**表二　怎样准备报告？迟交、越界或失职怎么办？**
+
+| 当前阶段 | 应做什么，漏做有什么后果 | 英文段号 |
+| --- | --- | --- |
+| 从零开始，问怎样确保专家证据获接纳 | 先在 TQ 或 CMC 申报专业领域、姓名、争点及能否共聘。随后处理许可、资格和独立性、守则及报告、存档及交换。只问步骤用短版，问具体缺陷再选下列细段。 | 5.3＋5.1。若详问声明，用 4.2 替换 5.1 第三步 |
+| TQ 报过姓名，现在不拟传召 | 先查法院是否已给约束性指示。若计划改变，解释原因，必要时及时请求变更；不能只凭填过姓名推断仍须传召。 | 5.4 |
+| 许可前已花钱取报告 | 先取证者承担费用不能收回的风险。能否呈堂仍看 r.36 及现有指示。 | 5.2；另问呈堂加 1 |
+| 正要发出指示 | 专家首要职责是协助法院。聘方须尽快提供 Appendix D 守则，书面指示必须随附。法院命多方共聘时每一方均负该责。 | 4.1＋4.2 首两句 |
+| 报告缺声明、真实性陈述，或专家改作口头证供 | r.37C 声明须涵盖已读、受约束、明白职责、已经且将继续履行。书面报告另须 statement of truth。口头证供也要声明。获准以誓章提供意见时宜确认守则。 | 报告 4.2，口头 4.2.1，誓章 1.2 |
+| 问报告交换和专家会议 | 通常按指示披露及交换。法院可令专家在报告披露前或后举行 without prejudice 会议。联合声明逐项列明共识和分歧，并说明分歧原因。 | 4.3 |
+| 对方专家资格不足、不独立或超出许可 | 可在审前申请裁定可接纳性。只挑战受影响部分。若越界影响全份报告，可请求整份剔除。 | 4.5 后按缺陷选 4.5.1、4.5.2 或 4.4 |
+| 迟申请或迟交补充报告 | 交代取得日期、为何不能更早申请、意见如何改变争点、对方答复所需时间及对审期的影响。事实证人的申请另见 F9。 | 5.5 |
+| 专家严重失职，谁向谁追偿？ | 单纯意见不同不足以令专家支付对方讼费。指示方另向专家追究专业疏忽，须说明不同的职责和损失。 | 对方讼费 8.1；客户索偿 8.2 |
+
+**表三　是否共聘一名专家？谁决定人选、指示及费用？**
+
+| 争议 | 法院可以怎样处理 | 英文段号 |
+| --- | --- | --- |
+| 一方反对共聘 | O.38 r.4A(4)–(6) 要求先给反对方合理出庭陈词机会。法院衡量争点能否预定、争议程度、金额与争点重要性、分聘成本、既有开支及选人、指示、资料和设施的困难，再判断是否符合公正利益。 | 6.1；尚未听取意见加 6.1.1 |
+| 只有月租等狭窄估值争点，或专业知识已成熟 | 共同估值可减少重复费用。低额申索、人伤及复杂案件需牵头专家汇总意见时也可考虑。若方法争议大，要说明为何需要分别取证。 | 6.2 |
+| 同意共聘但选不出人 | 法院可从各方提供的名单选人，或指示选任方式。 | 6.2.1 |
+| 一方想私下发问，双方又不同意信件或费用安排 | 先查委任令。提出共同书面问题，争议未解则依 r.4A(3) 请求指示。收费争议先看委任条款，不凭发票抬头确定最终责任。 | 指示 6.4，费用 6.4.1 |
+| 双方各有专家，要检验已按同意令封存的物件 | 先看保存及检验令。原课堂例子可分别检验，不能推广到所有动产或伤者身体检查。分别出报告与其后联合声明按法院时间表处理。 | 6.5。会议另见 4.3 |
+| 报告已交，法院是否必须采纳？原委任已不适当怎么办？ | 法院可不接受意见。若共聘命令本身已不适当，可依 r.4A(7) 撤销并准各方另聘。若只想保留 SJE 并反驳某一点，转表四。 | 意见权重 6.3；撤销 6.3.1 |
+
+**表四　SJE 报告有问题，客户能否再请一名专家？**
+
+| 客户立场及事实 | 先后顺序与结论 | 英文段号 |
+| --- | --- | --- |
+| 只想私下咨询，帮助准备问题 | 咨询与在庭上援引另一份报告是两件事。若只问咨询，到此停止。 | 7.7 |
+| 只有数字不满意，找不到方法缺陷 | 我方想申请时建议暂不申请。若对方已申请，我方反对重复取证。 | 劝我方 7.2.1；反对对方 7.2。二选一 |
+| 报告似乎遗漏资料，尚未澄清 | 指出具体页码、假设、资料及影响，先请求解释和补算。若已解决，毋须第二份报告。这是节省费用的建议，不是独立法定前提。 | 7.1。估值加 7.1.1，医学、工程或会计选 7.1.2 对应一句 |
+| 想保留 SJE，只反驳一个实质问题 | 申请许可说明不满为何 **not fanciful**，限定所需证据。争点金额、方法缺陷、迟延、成本、审期及整体公正决定是否值得另取证据。 | 7.4＋7.3。详问权衡加 7.5，量化影响用 7.8 |
+| 数字令人失望，同时有可核实的技术缺陷 | 只靠方法缺陷支持申请。已有具体替代专家与预算时，用合并段替代 7.3、7.8。若要求撤销原委任，另证命令本身不适当。 | 7.4＋7.6。撤销另加 6.3.1 |
+| 问 application(s) and prospects | **先选结论**。缺陷重大且能及时、合比例地纠正，选 7.9。缺陷真实但全面重做过贵，选 7.10。两条程序均问及，另比较撤销前景。 | 7.9 或 7.10 起笔，再选上列依据；撤销前景 6.3.1 |
+| 同时问客户推荐的人是否合适 | 准许进一步证据不代表该人适合。核实专业能力、交易关系及是否预设结论。客户仍坚持时，补披露和报告要求。 | 3.1＋3.2，按事实加 3.3、3.4。坚持聘用加 4.1、4.2 |
+
+**同问报告与拟聘人时**，分两段答。先表态是否值得挑战，说明缺陷并请求澄清。若缺陷仍在，比较有限反驳与撤销共聘令。最后独立回答拟聘人是否合适。例如估值偏低、数据陈旧又拟聘旧买家，短答可取 **7.10 前两句 → 7.1.1 → 7.4 后两句 → 6.3.1 前两句 → 3.2 前三句 → 3.4 → 3.3 首句及第三句**。只问咨询或人选，跳过许可分析。
+
+**表五　What further information would you require?**
+
+只写题目没有交代的资料。每行英文同时说明资料用途和两种结果。只问索取什么时，取首句即可。
+
+| 向谁索取什么 | 哪两种结果会改变建议 | 英文段号 |
+| --- | --- | --- |
+| 向经办律师取诉状、已有文件及证人陈述 | 仍有待专业判断的争点才支持申请。若普通证据已足够，则反对重复取证。 | 9.1 |
+| 向候选人取履历、过往委托及交易记录 | 具备对应专长且独立可考虑聘用。专长不符或关系足以影响判断则另选人。 | 9.2 |
+| 向律师取许可令、指示信及附件、报告和真实性陈述 | 内容及形式都符合才按指示使用。缺声明先补正，越界则删减或另求许可。 | 9.3 |
+| 向 SJE 取原始数据、报告页码及遗漏因素的补算 | 澄清已解决问题便停止。如仍有重大缺陷，可论证有限度反驳。 | 9.4 |
+| 向双方取委任令、指示函及往来记录 | 已获授权的范围内提出问题。有争议或超出范围，先请求指示。 | 9.5 |
+| 向客户及拟聘专家核实金额、报价、发现缺陷日和最早交付日 | 争点重要且不会推迟审讯，较支持许可。额外费用及延误过大则倾向澄清。 | 9.6 |
+| 向律师取保存令、检验安排、聘约和发票 | 保存令容许时可分别检验。涉及人身检查或另有限制，须核相应授权。费用先依约定或命令，未定则请求指示。 | 9.7 |
+| 向经办律师取 TQ、后续命令及更换专家原因 | 法院已有明确指示时须遵守或申请变更。只在问卷列名时，先说明计划改变。 | 9.8 |
+| 客户综合问「用 SJE 还是各自专家，或报告不利时能否换/申第二专家」 | 权衡 SJE 省费省时 vs 失控风险，以及另聘/更换专家面临反 *expert shopping* 审查、可能交出旧报告草稿及延误审期的代价。 | 10 |
+
+**英文作答段落**　按问法选择。若已用完整步骤或合并段，不再重复其中的单句。
+
+<!-- EX01-K 独立编辑。依据 CO08 §0G.5、答题块 F12、§0G.6.3–0G.6.4、§0K.3 与 0J 行 6。新增分支的课堂存疑不并成一条规则。运行 _workspace/compile_blocks.py 会覆盖本节。 -->
+
+<!-- O.38 r.4A、rr.36–38、41：CO08 图例 CL12R L142–174、L368–416、L428–438。申报及专家资格 CL12 L148–190，责任与会议 L194–208，共同专家及后续证据 L210–246。费用风险见 CO11 CL15AX L112。独立性、替代申请及估值适用见 SG10 Q3(b) L234–242 与 Knowledge - Worked Papers L364–370。F12.7.1.2 为变换行业的自拟问法，9 系列为相应证据需求。 -->
+
+**F12.1　援引专家证据的通常程序**
+
+I would apply under O.38 r.36(1)(a) for the court to decide whether to give directions under r.37 or r.41 and comply with any directions given. Unless the court grants leave or all parties agree, a party that has not followed that procedure cannot adduce the evidence at trial or at the hearing.
+
+**F12.1.1　各方已同意**
+
+All parties have agreed to the use of expert evidence on [issue]. Separate leave under r.36(1) is unnecessary. I would confine the report to the agreed scope and comply with the report formalities.
+
+**F12.1.2　已获准用誓章作证**
+
+O.38 r.36(2) excludes evidence permitted to be given by affidavit from r.36(1). I would check the scope of that permission and ask the deponent to confirm agreement to the Code of Conduct (Chen Ha Ping Hepburn).
+
+**F12.1.3　陈述人不能或不宜传召**
+
+As [reason] prevents or makes it inappropriate to call [maker], I would ask the court under O.38 r.41 to apply rr.20–22 with appropriate modifications to the expert evidence in [statement].
+
+**F12.1.4　不愿聘请专家**
+
+The court cannot compel a party to obtain expert evidence even if it considers that evidence necessary (Yee Tung Fibre Glass). If [party] bears the burden on [issue], it risks failing to prove that issue unless other admissible evidence suffices.
+
+**F12.2.1　诉状上的实际争点**
+
+The party seeking expert evidence must show that it is required to resolve a live issue between the parties as revealed from the pleadings (China Gold Finance Ltd v CIL Holdings Ltd). I would read the pleadings and identify [pleaded technical issue]. If the pleadings disclose no such issue, I would oppose leave.
+
+**F12.2.2　范围和比例**
+
+Under Pak Ko Batteries Factory Ltd v New Leader Battery Industry Ltd, the scope must be fair, proportionate and consistent with the underlying objectives of the CJR. I would ask whether [specific mechanism] caused [identified result], preferably framing the issue as a yes-or-no or multiple-choice question. A general request to address liability or quantum does not define the issue adequately.
+
+**F12.2.3　必要性、相关性和证明价值**
+
+The applicant must show that the evidence is necessary, relevant and of probative value (Chan Kwok Ming v Hitachi Service Co Ltd and Ip Sau Lin v Hospital Authority). [Existing evidence] establishes [observed fact] but cannot explain [technical issue]. An expert in [field] can resolve that gap by [test or analysis].
+
+**F12.2.4　结论 · 申请许可**
+
+I would seek leave, or record the parties' agreement, to adduce expert evidence on [pleaded technical issue]. The evidence is necessary to resolve that live issue. It is relevant and of probative value, and the questions are limited to [precise issue] (O.38 r.36(1); *China Gold Finance Ltd v CIL Holdings Ltd*; *Chan Kwok Ming v Hitachi Service Co Ltd*; *Ip Sau Lin v Hospital Authority*).
+
+**F12.2.5　反对过宽的范围**
+
+I would oppose leave in the terms sought. The proposed questions extend beyond [pleaded technical issue]. If leave is granted, I would limit it to [specific question] (*Pak Ko Batteries Factory Ltd v New Leader Battery Industry Ltd*).
+
+**F12.2.5.1　反对重复取证**
+
+I would oppose leave because [fact in issue] is already established by [existing documents or testimony]. The proposed opinion adds no technical analysis necessary to decide it (*Chan Kwok Ming v Hitachi Service Co Ltd*).
+
+**F12.2.6　限制人数**
+
+Under O.38 r.4 the court may limit the number of experts called by each party. I would seek a limit of one expert per party in [field] because [identified overlap] would otherwise duplicate the evidence.
+
+**F12.3.1　专长与经验**
+
+The question is whether [name] has the expertise to address [precise issue] (Wong Hoi Fung). Formal qualifications are not indispensable in every trade. Relevant practical experience in [specialism] may establish expertise, but a job title or public profile alone does not.
+
+**F12.3.1.1　反对缺乏专长的意见**
+
+I would challenge [name]’s opinion on [issue]. Experience in [general trade] does not establish competence in [specialist task]. A visual description of [goods] without that expertise supplies no expert basis for [technical conclusion] (*Wong Hoi Fung*).
+
+<!-- 目视检查的名人评论员是原题面信号中的往届讲评例子。可采性规则依据 0G.5.3 Wong Hoi Fung，不另立一条“目视检查一律不是专家证据”。 -->
+
+**F12.3.2　独立性与权重**
+
+I would disclose [prior dealings] and ask whether [name] can give an unbiased opinion (Wong Hoi Fung and Toth v Jarman). A connection alone does not disqualify the expert. The client’s expectation of a favourable result is not a promise by the expert. A close connection coupled with instructions to reach a predetermined result would undermine the weight of the opinion and could, in an extreme case, lead to exclusion.
+
+<!-- 单有朋友关系不等于不可采、保证支持意见则风险上升：CO08 §0G.6.3–0G.6.4。 -->
+
+**F12.3.3　建议另选独立人选**
+
+I would advise against instructing [name]. Given [specific connection] and [identified concern about impartiality], the court may give the report little weight. I would instead instruct an independent specialist in [field] with no connection to the parties. If the client insists on [name], I would disclose the relationship and give neutral written instructions (O.38 r.35A).
+
+**F12.3.4　曾购买另一件作品**
+
+[Name] paid HK$[price] for a different work. Without evidence explaining why the works are comparable and what adjustments are necessary, that purchase does not establish the value of [work in issue]. Auction experience alone does not demonstrate expertise in valuing [type of work].
+
+**F12.4.1　首要职责**
+
+The expert’s overriding duty under O.38 r.35A is to assist the court on matters within the expert’s expertise. That duty prevails over any obligation to the instructing or paying party (The Ikarian Reefer and Chinachem Charitable Foundation).
+
+**F12.4.2　提供守则及签署报告**
+
+Under O.38 r.37B, I would supply the Appendix D Code of Conduct as soon as practicable, before the report is prepared, and enclose it with any written instructions. Where the court orders a joint appointment, this duty applies to each appointing party. Under r.37C(1), the report is inadmissible unless the expert declares that the expert has read the Code, agrees to be bound by it, understands the duty to the court, has complied with that duty and will continue to comply with it. The expert must also verify the report by a statement of truth under r.37A and O.41A.
+
+**F12.4.2.1　口头专家证供**
+
+Before giving oral evidence, the expert must declare that they have read the Code, agree to be bound by it, understand their duty to the court and have complied and will continue to comply with it. The declaration may be oral, written or otherwise. Without it the oral evidence is inadmissible under O.38 r.37C(2).
+
+**F12.4.3　交换、会议与联合声明**
+
+On a r.36 application concerning oral expert evidence, the court ordinarily directs disclosure of the substance of the evidence in a written report under O.38 r.37, subject to special reasons and r.37(2). I would file and exchange reports as directed. Under r.38 the court may direct a without-prejudice meeting before or after disclosure. The experts may prepare a joint statement identifying points of agreement and disagreement. I would ask them to explain each difference rather than merely present competing conclusions.
+
+<!-- 不同意须说明理由：本届课堂 CO08 §0G.6.3。Leung Wai Kee 只是往届笔记，不单独作为依据。 -->
+
+**F12.4.4　超出许可范围**
+
+I would apply to strike out paragraphs [numbers] because they address [topic] outside the permitted issue of [issue]. If the excess cannot be separated from the rest of the opinion, I would seek exclusion of the whole report (*Wong Hoi Fung*).
+
+**F12.4.5　审前提出异议**
+
+The court has inherent jurisdiction to determine admissibility before trial (Wong Hoi Fung). I would seek a ruling now to avoid preparing for trial on an inadmissible opinion.
+
+**F12.4.5.1　资格异议**
+
+I would seek exclusion because [name] lacks the expertise in [field] needed to answer [question], as shown by [specific gap in training or experience] (*Wong Hoi Fung*).
+
+**F12.4.5.2　独立性异议**
+
+I would seek exclusion because [specific conduct] shows that [name] cannot give an impartial opinion on [issue]. Alternatively, I would invite the court to give the opinion little weight (*Wong Hoi Fung*).
+
+**F12.5.1　完整步骤 · 接在 5.3 后**
+
+(1) I would obtain the necessary directions or leave, or record all parties’ agreement, confining the evidence to a live pleaded issue on which it is necessary, relevant and probative. (2) I would select an independent expert with demonstrated expertise in [field] and disclose any prior relationship. (3) I would provide the Appendix D Code promptly and with any written instructions, check the full O.38 r.37C declaration and obtain a signed statement of truth. (4) I would file and exchange the report as directed and comply with any directions for an experts’ meeting and a joint statement.
+
+**F12.5.2　许可前先取证的费用**
+
+A party obtaining expert evidence before leave does so at its own risk as to costs (PD 5.2 §20(2)). I would warn the client that it may not recover that expense even if it ultimately succeeds.
+
+**F12.5.3　TQ 或 CMC 申报**
+
+In the timetabling questionnaire or at the case management conference, I would identify [field], [proposed expert] and [precise question], preferably in yes-or-no or multiple-choice form. I would explain whether a single joint expert would suffice and give reasons for any objection (PD 5.2 §20 and Kam Hing Trading). I would apply early as permission can take months.
+
+<!-- 许可需时数月、问卷说明已聘请：CO08 §0G.5.5 所引 SG04 黄色块。录音 “induced” 疑为 adduced，不写入答案。 -->
+
+**F12.5.4　问卷列名后改变计划**
+
+I would check the directions made after the questionnaire and explain promptly why [expert] is no longer required. If the proposed change conflicts with an existing direction, I would apply to vary it and provide a revised timetable. I would not infer an obligation to call the expert from the questionnaire alone.
+
+<!-- 两说并列：CO08 §0G.4.1 与 §0K.3。 -->
+
+**F12.5.5　迟申请或补充报告**
+
+I would apply promptly for leave to adduce [new opinion] and any necessary variation of the timetable. The principles governing late witness statements also apply here (Chok Yick and Fung Chun Man). [Evidence] first became available on [date] because [reason]. It matters because it changes [technical conclusion]. I would offer [period] for a response and explain whether the trial date can be preserved.
+
+**F12.6.1　反对下仍可命令共聘**
+
+Under O.38 r.4A(1) and (4)–(6), the court may order two or more parties to appoint a single joint expert despite an objection if that is in the interests of justice. It must first give the objector a reasonable opportunity to appear and show cause. Relevant factors include whether the issues can be identified in advance, their nature and likely controversy, the value of the claim and importance of the issue relative to separate experts’ costs, expenditure already incurred and difficulties over selection, instructions, information or facilities.
+
+**F12.6.1.1　尚未给陈词机会**
+
+I would oppose an immediate order because [party] has not had a reasonable opportunity to appear and explain why separate evidence is needed on [issue] (O.38 r.4A(5)–(6)).
+
+**F12.6.2　共同专家是否合适**
+
+I would propose a joint expert on [narrow issue] because [shared data or established method] makes separate reports unlikely to justify their cost. A joint expert may also assist in low-value or personal injury claims, or act as a lead expert summarising specialist opinions in a complex case. If [competing methods] genuinely require different expertise, I would explain why a single opinion would not resolve that controversy (O.38 r.4A).
+
+<!-- 往届 2023-07 用共同专家估算月租，只作问法参考，不写入本段。 -->
+
+**F12.6.2.1　同意共聘但选不出人**
+
+Under O.38 r.4A(2), I would ask the court to select the joint expert from a list prepared or identified by the parties or direct how the expert is to be selected.
+
+**F12.6.3　意见权重**
+
+The court will ordinarily give due weight to the single joint expert’s opinion but is not bound to accept it (Coopers Payen). I would identify the specific assumption or reasoning that makes [conclusion] unreliable.
+
+**F12.6.3.1　撤销共聘命令的独立门槛**
+
+Under O.38 r.4A(7), the court may set aside the order and allow separate experts if satisfied that the joint appointment order is inappropriate. If the problem concerns only [correctable omission], clarification or limited rebuttal is more likely than setting aside the order. If [identified problem] makes a joint assessment unsuitable even after clarification, I would seek that wider relief.
+
+**F12.6.4　致函及指示争议**
+
+I would check the appointment order and instructions, circulate proposed written questions to the other parties and seek agreement before sending them. If agreement cannot be reached, I would seek directions under O.38 r.4A(3) on the scope of the instructions. Contact with the joint expert does not itself authorise a further report from another expert.
+
+<!-- 存疑保留：CO08 §0G.5.5 所引 SG10 Q3。 -->
+
+**F12.6.4.1　费用争议**
+
+I would check the order and the agreed terms of appointment rather than infer liability from the invoice alone. If payment remains in dispute, I would ask the court to direct how the joint expert’s fees and expenses are to be paid under O.38 r.4A(3).
+
+**F12.6.5　分别检验及联合声明**
+
+For the sealed [items] preserved under the consent order of [date], I would check its terms. On these facts the experts may inspect separately. The experts need not attend together. I would check the specific authority for any examination of an injured person rather than rely on that arrangement. I would follow the court’s timetable for the separate reports and any joint statement (O.38 r.38).
+
+<!-- 存疑保留：CO08 §0G.5.5 与 §0K.3。不把封存动产的例子推成通则。 -->
+
+**F12.7.1　先澄清缺陷**
+
+I would first ask the single joint expert to explain the assumptions, methodology and source material underlying [conclusion]. Page [page] appears to overlook [identified factor]. I would request the underlying data, an explanation of the effect of the omission and, if necessary, a supplemental report. If that resolves the issue, I would not seek a second report.
+
+**F12.7.1.1　估值补问**
+
+I would confirm what was valued and the valuation date. I would ask the joint expert in writing why the comparables from [date] remain representative and request a revised calculation allowing for [material, condition or other distinguishing feature].
+
+**F12.7.1.2　其他行业 · 只选对应一句**
+
+For causation, I would ask how [prior condition] affects the diagnosis and whether it offers an alternative explanation for [injury]. For an engineering opinion, I would ask whether [omitted test] could distinguish [cause A] from [cause B]. For an accounting opinion, I would request a recalculation using [correct period] and including [omitted cost].
+
+**F12.7.2　代理对方 · 反对重复取证**
+
+I would oppose leave. [Applicant] challenges the figure of HK$[amount] but identifies no material flaw in the expert’s reasoning. Clarification of [assumption] would address the concern without the cost and delay of a second report (*Daimler AG v Leiduck*).
+
+**F12.7.2.1　代理不满意的客户 · 暂不申请**
+
+I would advise [client] against applying for a second report merely because the result is disappointing. Without an identifiable defect, the application is unlikely to succeed. I would first ask the joint expert to explain [assumption] (*Daimler AG v Leiduck*).
+
+**F12.7.3　有限度反驳**
+
+I would seek leave under O.38 to call an independent expert solely on [unresolved issue]. The joint expert’s response does not address [defect], which could change [material conclusion]. I would disclose any prior dealings with [proposed expert], demonstrate independence and expertise in [field], and provide the amount at stake, a cost estimate and a timetable.
+
+**F12.7.4　许可门槛**
+
+Under Daimler AG v Leiduck, a party dissatisfied with the joint report has no automatic right to call its own expert. The court may allow rebuttal where the dissatisfaction is not fanciful. [Specific discrepancy] gives an objective reason to question [conclusion].
+
+<!-- 口头“不满不当然有权”与 Daimler 的 not fanciful 并列，不合并：CO08 §0G.5.5。 -->
+
+**F12.7.5　法院怎样权衡**
+
+The court will weigh the nature of the dispute, the number of expert issues and the reason for further evidence against the amount at stake. I would distinguish [delay in applying] from [delay to the trial] and address the effect on the conduct of the trial, any special features and overall justice to both parties (*Daimler AG v Leiduck*).
+
+**F12.7.6　一段交代缺陷、拟聘专家、费用与时间**
+
+I would seek leave limited to [technical issue]. My concern is not the result itself. Page [page] relies on [unsupported assumption] and omits [factor], which could alter [conclusion]. [Name] has expertise in [field]. I would disclose [prior dealings] and explain why the proposed expert can act independently. I would compare the HK$[amount in dispute] at stake with the cost of a further report and explain its effect on [procedural deadline] (O.38 r.4A; *Daimler AG v Leiduck*).
+
+**F12.7.7　私下咨询**
+
+The client may consult [name] privately to help frame questions without seeking leave merely to obtain advice. That advice does not itself confer permission to adduce a second report (O.38 r.36(1)).
+
+**F12.7.8　进一步报告能解决什么**
+
+A further expert could resolve [technical issue] by [specific test]. The report would take [period] and would affect [scheduled step] by [delay]. A different result alone would not demonstrate a defect in the original opinion.
+
+**F12.7.9　胜算 · 具体缺陷且可按时处理**
+
+A limited application has reasonable prospects. [Identified defect] could materially change the outcome, and a focused report can be obtained at a proportionate cost without disturbing [trial date]. I would apply promptly and allow [period] for a response.
+
+**F12.7.10　胜算 · 缺陷真实，但全面重做代价过高**
+
+Although the objection is not fanciful, I expect the court to prefer clarification or a supplemental report. The cost and disruption of a fresh assessment would be disproportionate to [amount or issue at stake]. If [material defect] remains unresolved, a narrow application on that issue has better prospects than replacing the joint expert.
+
+**F12.8.1　严重失职与对方讼费**
+
+An expert may be ordered to pay the opposite party’s costs for gross dereliction of duty (Philips v Symes (No.2)). Mere disagreement with the opinion does not establish such a breach.
+
+**F12.8.2　指示方追究专业疏忽**
+
+In Jones v Kaney, the UK Supreme Court held that an expert was not immune from suit by the instructing client. I would investigate whether [specific failure] fell below the standard of reasonable diligence and competence and caused [loss]. That claim is distinct from an order to pay the opponent’s costs.
+
+<!-- Jones v Kaney 是 CO08 §0G.5.4 所引的责任点，与 Philips v Symes 的讼费命令分开写。 -->
+
+**F12.9.1　争点与现有证据**
+
+I would obtain the pleadings, witness statements and documents addressing [issue]. If the material leaves a technical question unresolved, I would seek focused expert evidence. If it already proves the point, a further opinion is unnecessary.
+
+**F12.9.2　候选人的专长和关系**
+
+I would obtain [name]’s CV, details of comparable work, previous instructions and any financial or personal links with the parties. Relevant specialist experience and independence support appointment. If the expertise is unrelated or the relationship compromises impartiality, I would choose another expert.
+
+**F12.9.3　范围与报告手续**
+
+I would obtain the permission order, letter of instruction with its enclosures, report and signed statement of truth. If the instructions included the Code and the report complies with the permitted scope and declaration requirements, I would proceed as directed. Otherwise I would remedy any missing formalities before relying on it and remove excess material or seek wider leave (O.38 rr.37A–37C; O.41A; Appendix D).
+
+**F12.9.4　共同专家资料**
+
+I would request the source data for page [page], the assumptions used and a revised analysis addressing [omission]. If the explanation resolves the discrepancy, no further expert is needed. If the discrepancy remains material, I would consider limited rebuttal evidence.
+
+**F12.9.5　往来函件与授权**
+
+I would obtain the appointment order, agreed instructions and correspondence from both sides. If the proposed questions fall within the agreed procedure, I would use it. If their scope is disputed, I would seek directions before sending them.
+
+**F12.9.6　费用及迟延**
+
+I would ask when [client] discovered the defect, why the application was not made sooner, how much is at stake and when and at what cost a further report can be delivered. A focused report that preserves the trial date is easier to justify. Substantial delay or disproportionate expense favours clarification instead.
+
+**F12.9.7　检验与收费**
+
+I would obtain the preservation or examination order, inspection arrangements, terms of engagement and invoice. If separate inspection is authorised, I would arrange it accordingly. For a medical examination or a restricted inspection, I would check the specific authority first. If the order and terms do not resolve responsibility for payment, I would seek directions.
+
+**F12.9.8　问卷与实际命令**
+
+I would obtain the questionnaire and subsequent orders and ask why [expert] is no longer to be called. If the change conflicts with a direction, I would seek a variation. If the name appears only in the questionnaire, I would explain the change promptly.
+
+**F12.10　策略评估：SJE、各自专家与申请第二专家的利弊（Advice 型）**
+
+In advising [client] on expert strategy, three choices carry distinct trade-offs. First, a **single joint expert (O.38 r.4A)** saves substantial costs and hearing time where the issue is narrow, routine, or modest in value, though the parties give up partisan control and the SJE’s view carries heavy (though not conclusive) weight (*Coopers Payen*). Secondly, **separate experts (O.38 r.36)** preserve independent testing and cross-examination in high-value or contested technical disputes, but invite higher costs, duelling reports, and a court-directed without-prejudice meeting and joint statement (O.38 r.38). Thirdly, seeking a **second expert after an unfavourable SJE or party report (*Daimler AG v Leiduck*)** requires showing reasons that are not fanciful and overcoming the court’s hostility to “expert shopping”: the court weighs the sum at stake, delay to the trial date, and proportionality, and may require disclosure of the earlier report or draft as a condition of leave. Where a minor flaw can be fixed by written questions or a supplemental report, that narrower course is preferable.
+
+**连带考点**（只在题目同时问到该事项时才转；转去后用该题自己的选段表或原栏目）
+
+- 第三方通知或分担：C8
+- 把新论点写入诉状：C6
+- 改令状、改地址或改认收：C7
+- 先判断文件类型：F0；须否列入清单：F1
+- 新的事实证人或传闻：F9
+- 证人不愿出庭：F10
+- 诉答关闭后至案件管理传票：G1；普通延期会不会移动里程碑：G3
+- 正式要约或付款：I3；接受、撤回或提款：I4；被告付款与判决：I5
+- 讼费基础或即时评定：J3；费用获判后的评定与支付：J7
+<!-- END:compiled F12 -->
 
 ## G　案管、违令与审讯
 
@@ -6798,7 +6798,7 @@ The conference did not produce a settlement. The Master or judge who conducted i
 | --- | --- | --- |
 | 规则给了存档或送达期限，法院没有另定案管时间表 | 先看该行为是否属于 O.3 r.5(3) 允许协议延长的范围，有无特别规则排除。允许时以书面协议写明新期限和工作。 | 1 |
 | CMC 命令明定某日完成一项审前工作，双方同意延后 | 法院已指定非里程碑日期，依 O.25 r.1B(4) 提交 consent summons 取得变更命令。仅有往来信件不够。 | 1.1 |
-| 命令规定某日交换 witness statements | O.38 r.2A(2) 排除单凭书面同意延长。双方同意仍须取得法院命令；有争议须说明充分理由。已违反交换令须另查 F7 的举证许可。 | 1.2＋1.1 或 1.3 |
+| 命令规定某日交换 witness statements | O.38 r.2A(2) 排除单凭书面同意延长。双方同意仍须取得法院命令；有争议须说明充分理由。已违反交换令须另查 F9 的举证许可。 | 1.2＋1.1 或 1.3 |
 | 对方不同意改动一项非里程碑工作日期 | 依 O.25 r.1B(5)–(6) 证明 sufficient grounds。交代申请时间、已做的工作、迟延原因、过去遵令记录、对方损害和可行的新时间表。获准时再写 unless order。 | 1.3＋1.4 |
 | 对方不同意，延长这项工作又必然要改审讯日或审讯期间 | r.1B(7) 禁止法院经第 (5) 款这项申请间接改变审期，即使理由充分也一样。若直接要求改审期，另须满足表二的特殊情况。 | 1.5；另求改审期加 2 |
 | 申请同时改两项工作，一项能在 CMC 前完成，另一项要到会后 | 分别计算新日期。跨过 CMC 可能妨碍法院检查进度，但不自动等于要改审期。反对方可要求缩短第二项；申请人可提出分阶段完成的替代方案。 | 代理反对方 1.6（及时／无前科加 1.6.2）；申请人 1.6.1 |
@@ -6976,7 +6976,7 @@ In advising [client] when a deadline is at risk or missed, the correct route dep
 | 期限尚未到，估计做不完 | 立刻申请更改期限，说明剩余工作及保护审期的安排。不能以为提出申请就暂停原期限。普通延期见 [G3](#g3-普通延期与里程碑)。 | 1.2 |
 | 命令写明逾期即剔除、禁止使用某项证据或入判 | 先按送达证明、指定时刻及有效延期核实何时违令。O.2 r.4 只使指定后果自动生效。不得把禁止使用一份誓章写成整案败诉。 | 1 |
 | 逾期后才补交 | 证明确已完成，并申请 relief from sanctions。补交本身不能解除制裁。 | 1.1＋3 |
-| 只写日期，未写自动后果 | 另查规则是否直接限制下一步。例如违反证人陈述交换令，另查 F7 的许可。若规则和命令均无对应制裁，才按普通延期或要求履行处理。 | 2 |
+| 只写日期，未写自动后果 | 另查规则是否直接限制下一步。例如违反证人陈述交换令，另查 F9 的许可。若规则和命令均无对应制裁，才按普通延期或要求履行处理。 | 2 |
 | 命令要求做某事，却没有订明送达后的期间或其他履行时间 | 核对 O.42 r.2(1) 及其例外。若未规定任何期限，质疑据此入判的基础。指定固定日期不等于没有期限。 | 5 |
 | 所求制裁过重 | 请求法院把制裁限于受影响的事项。若已经触发，同时处理宽免，不能只说不相称。 | 5.1 |
 
@@ -7007,7 +7007,7 @@ O.2 r.5(1) 要法院看全案。先写影响本案结果最大的事实。问完
 | --- | --- | --- |
 | 只有一项程序权利被限制 | 明确请求解除该项制裁，确认文件获准使用或诉状恢复的范围，以及新的履行安排。 | 6 |
 | 责任中间判决也已作出，客户曾误用 Form 16C 承认责任 | 不能假设取得宽免就自动撤销判决。宽免获准后另请求撤销责任判决，解释原承认及拟抗辩。详见 [D9](#d9-认责失权与重新报价)。 | 6.1 |
-| 客户希望保留抗辩并重新提出金钱和解 | 处理制裁及责任判决后，以 O.22 sanctioned payment 正式报价。重新填承认表格不能清除原后果。 | 6.2，具体手续见 I2 |
+| 客户希望保留抗辩并重新提出金钱和解 | 处理制裁及责任判决后，以 O.22 sanctioned payment 正式报价。重新填承认表格不能清除原后果。 | 6.2，具体手续见 I3 |
 
 **10 分题（2023 年 7 月 Q5(b)）。** 题设以 2023 年 8 月 4 日为违令日，8 月 5 日起算，14 日末日为 8 月 18 日。按 **3 → 6.1 → 6.2** 写宽免（4 分）、撤销责任中间判决（3 分）、正式付款（3 分）。只有题面确实已有判决和重新报价指示时才写完三步。
 
@@ -7021,7 +7021,7 @@ O.2 r.5(1) 要法院看全案。先写影响本案结果最大的事实。问完
 
 **英文作答段落**　按上表取段。同一事实只写一次，互斥的结论按案情选用。
 
-<!-- EX01-K 独立维护，重编会覆盖。CO11 §0E.3–0E.5，CL11M L679–709；RHC O42 r.2、O32 r.11B；2023 Jul Q5(b) Mark Sheet p.3；D9.4、I2.1。 -->
+<!-- EX01-K 独立维护，重编会覆盖。CO11 §0E.3–0E.5，CL11M L679–709；RHC O42 r.2、O32 r.11B；2023 Jul Q5(b) Mark Sheet p.3；D9.4、I3.1。 -->
 
 **G4.1　自动生效**
 
@@ -7245,7 +7245,7 @@ The order nisi was made on [date]. I would apply to vary it within 14 days. That
  - 原告未在命令期限内排期 → 被告可自行排期，或依 `O.34 r.2(2)` 申请以不积极进行诉讼为由驳回（→ **G6.2＋G6.2.1**）。
 - **2. 审讯文件册（PD 5.6）与真伪**：
  - 通常在开审前至少 **72 小时**交存（开审日、周六、周日及公众假期均不计入；非 O.3 clear days；法院另有指示从其指示）（→ **G6.3**）。
- - 文件册须编页并标出有争议文件（放入文件册不等于承认内容属实；真伪通知见 [F11](#f11-争议文件真伪)）（→ **G6.3.1**）。
+ - 文件册须编页并标出有争议文件（放入文件册不等于承认内容属实；真伪通知见 [F4](#f4-争议文件真伪)）（→ **G6.3.1**）。
  - 文件册冗余、未标重点或欠同意事实/专家材料 → 法院可自行押后审讯（→ **G6.3.2**）。
 - **3. 先决争点（Preliminary Issue）**：
  - 须尽早提出（拖迟可被拒审）；单独审理的争点已大致决定案件的，法院可驳回诉讼或作出公正判决（`O.33 r.7`）（→ **G6.4＋G6.4.1**）。
@@ -7309,7 +7309,7 @@ The separately tried issue substantially disposes of the action, or makes a tria
 **连带考点**（题目同时问到才转）
 
 - 缺席覆核：[G5](#g5-cmc-与缺席)
-- 文件真伪：[F11](#f11-争议文件真伪)
+- 文件真伪：[F4](#f4-争议文件真伪)
 - 移动里程碑：[G3](#g3-普通延期与里程碑)
 <!-- END:compiled G6 -->
 
@@ -7401,7 +7401,7 @@ This is a winding-up petition. It is not an action. O.35 r.2 does not apply (Fir
 **连带考点**（题目同时问到才转）
 
 - 覆核缺席的三个月：[G5](#g5-cmc-与缺席)
-- 证人陈述的交换：[F7](#f7-新证人与传闻)
+- 证人陈述的交换：[F9](#f9-新证人与传闻)
 - 没有认收的缺席判决：[D1](#d1-未认收与不拟抗辩)
 <!-- END:compiled G7 -->
 
@@ -8011,7 +8011,7 @@ The original order was ex parte. The later inter partes return does not cure a m
 
 **判断次序**
 - **1. 厘清性质（勿与讼费担保混淆）**：
- - 禁令申请人向**法院**作损害赔偿承诺（由法院执行，非双方合同）；不是一审讼费担保（[E2](#e2-讼费担保)）或上诉讼费担保（[M7](#m7-上诉讼费担保)）。
+ - 禁令申请人向**法院**作损害赔偿承诺（由法院执行，非双方合同）；不是一审讼费担保（[E2](#e2-讼费担保)）或上诉讼费担保（[M8](#m8-上诉讼费担保)）。
  - 禁令实体门槛见 [H1](#h1-禁止性临时禁令) 与 [H6](#h6-mareva-冻结)。
 - **2. 核查强化担保两项门槛**：
  - 无兑现能力证据时，法院可要求补充证据、强化担保或拒绝批令；批令后亦可要求强化担保（*Elegant Jump*）（→ **H5.3**）。
@@ -8293,7 +8293,7 @@ In advising whether to seek a Mareva injunction, I would assess four matters. Fi
 **常见错误**
 - 亲属或控股关系本身不足。
 - 普通银行收令须遵守已涵盖范围，通知不会自动扩大命令或令银行承担实体责任。
-- 资料另走 F5。
+- 资料另走 F7。
 
 **范文**
 
@@ -8316,7 +8316,7 @@ The evidence of [nominee or beneficial-ownership arrangement] gives good reason 
 
 > **事实改变时**　If D2 received the funds for its own benefit, examine the substantive claim against D2 first. Separate incorporation still matters even where D1 directs D2.
 
-**连带考点**：A5 · F5 · H6 · H8
+**连带考点**：A5 · F7 · H6 · H8
 <!-- END:compiled H7 -->
 
 ### H8 令后转账与藐视
@@ -8472,7 +8472,7 @@ Execution must follow the PD 11.2 safeguards, ideally under an independent super
 
 - 单方程序与通知：[H3](#h3-通知法院与聆讯)
 - 充分披露与撤令：[H4](#h4-充分披露与撤令)
-- 保全查验后申请专家证据（2023-07 Q4(b)）：[F8](#f8-专家与第二意见)
+- 保全查验后申请专家证据（2023-07 Q4(b)）：[F12](#f12-专家与第二意见)
 
 
 
@@ -8668,7 +8668,7 @@ A prohibition on dealing will not preserve [chattel]. I would seek an order for 
 
 **判断次序**
 - **1. 区分正式要约 vs 普通和解谈判**：
- - 正式要约/付款（Sanctioned Offer/Payment）→ 转 [I2](#i2-正式要约与付款)。
+ - 正式要约/付款（Sanctioned Offer/Payment）→ 转 [I3](#i3-正式要约与付款)。
 - **2. 核查 *without prejudice*（WP）特权是否成立（看实质，不看标题）**：
  - 双方就现有争议**真正在谈和解**（书面或口头皆同），不论是否标明 WP，均受保护（未经双方同意不得作证或用来证明责任）（→ **I1.1＋I1.1.1**）。
  - 只是要求全额付款、**无任何妥协** → 不受保护（标题本身不创设保护）；清单栏位检验见 [F2](#f2-保密与法律特权)（→ **I1.2**）。
@@ -8730,13 +8730,55 @@ Excluding the letter would cloak [perjury or blackmail]. I would not claim witho
 **连带考点**（题目同时问到才转）
 
 - 清单怎样列：[F2](#f2-保密与法律特权)
-- 正式要约和付款：[I2](#i2-正式要约与付款)
-- 不能取得同等保护时的 Calderbank：[I6](#i6-calderbank-与正式制度)
+- 正式要约和付款：[I3](#i3-正式要约与付款)
+- 不能取得同等保护时的 Calderbank：[I2](#i2-calderbank-与正式制度)
 <!-- END:compiled I1 -->
 
-### I2 正式要约与付款
+### I2 Calderbank 与正式制度
 
 <!-- BEGIN:compiled I2 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+**制度卡**：I 卡 · 7. Calderbank 与排除规则（CO14；答题块原文，深查看该节）
+
+| 考官问法或案情 | 依次选段（本题内） |
+| --- | --- |
+| 原审纯金钱 | 1 |
+| 特殊条件 | 2 |
+| 上诉提议 | 3 |
+| 只问原审费用 | 4 |
+| 客户综合问「用 O.22 正式要约/付款还是 Calderbank 信（含利弊）」 | 5 |
+
+**从题面取值**　付款以外的条件、费用条款、能否获得同等保护。 先核正式机制能否实现同等保护，不能仅凭信件标题或期限作结论。
+
+**I2.1　可由正式程序实现**
+
+[D] could have obtained equivalent protection by paying HK$[sum] into court. Under O.62 r.5(1)(d) the letter should be disregarded for this purpose (Wealthy Plus). Its label and the amount offered do not confer r.23 protection. A short deadline chosen by D does not itself make a sanctioned payment unavailable. Under O.22 r.2(4), the statutory consequences do not follow unless the court orders otherwise.
+
+**I2.2.1　服务、货物或混合履行**
+
+A proposal to supply [goods or services] can be made by written sanctioned offer. Where [defendant] will also pay [plaintiff], pay that amount into court. Only if O.22 mechanisms cannot together accommodate the proposed terms (for example, where non-monetary performance is offered in satisfaction of a pure money claim and cannot be valued within O.22) should [defendant] rely on a Calderbank letter instead.
+
+**I2.2.2　各自承担费用或第三人须履约（含象征性正式付款备选）**
+
+A drop-hands offer (that [plaintiff] discontinue/withdraw the claim with no order as to costs) cannot be made under O.22, because acceptance of a defendant’s sanctioned offer or payment automatically entitles [plaintiff] to costs up to acceptance under O.22 r.20 (Choi Tak Man). An inseparable obligation on [non-party] may likewise prevent equivalent formal protection. Accordingly, I would protect [defendant]’s costs position in two alternative ways: (1) serve a Calderbank letter marked “without prejudice save as to costs”, offering for [plaintiff] to discontinue the claim with no order as to costs (specifying performance, deadline and costs) and inviting the court to exercise its general costs discretion under O.62 (without assuming automatic O.22 protection); and/or (2) make a sanctioned payment of a nominal/token sum into court under O.22 rr.3 and 8 (CEP Ltd v Wuxi Jiacheng), so that if [plaintiff]’s claim is dismissed or [plaintiff] fails to beat the payment, [defendant] can seek indemnity costs and interest from expiry of the 28-day period under O.22 r.23 (and avoid exclusion under O.62 r.5(1)(d)).
+
+**I2.3　上诉中提出**
+
+I would send a Calderbank letter marked “without prejudice save as to costs”, stating [amount or performance], whether interest and costs are included, the deadline and how the appeal will be disposed of. O.22 applies to trials. The Court of Appeal may consider the letter in exercising its discretion over appeal costs (Ryder Industries v Chan Shui Woo).
+
+**I2.4　上诉改判，另问原审讼费**
+
+I would leave the first-instance costs order undisturbed. Although the award was reduced, [P] still had to sue to recover [amount]. The offer related only to the appeal. Any effective first-instance proposal must be considered separately when deciding costs below (O.59 r.10(1)).
+
+**I2.5　策略评估：O.22 正式要约／付款 vs Calderbank 信的利弊（Advice 型）**
+
+In advising [client] on structuring a settlement proposal, the key trade-off is between **automatic statutory protection under O.22** and **flexibility under a Calderbank letter**. Where a party can obtain the same protection under O.22 (for a pure money claim, a defendant must make a **sanctioned payment** into court; a plaintiff makes a **sanctioned offer**), O.22 should be used because: (a) beating or matching it triggers near-automatic costs and enhanced interest consequences under rr.23–24 unless unjust, and (b) under the exclusionary rule in O.62 r.5(1)(d), the court may not take a Calderbank letter into account if equivalent protection could have been achieved under O.22. Conversely, a **Calderbank letter** (“without prejudice save as to costs”) is valuable where O.22 cannot accommodate the terms—such as non-monetary relief, third-party obligations, instalment terms, drop-hands costs terms, or proposals on appeal (*Ryder Industries v Chan Shui Woo*)—though any costs protection remains wholly discretionary and carries no automatic enhanced interest. For an offeree facing a late offer made **less than 28 days before trial**, accepting requires the court’s leave unless costs liability is agreed (rr.15(2)(a), 16(2)(a)), so the offeree must weigh guaranteed recovery (with O.22 r.20 costs) against the risk of failing to beat the offer at trial.
+
+**连带考点**：I1 · I3 · I4 · I8
+<!-- END:compiled I2 -->
+
+### I3 正式要约与付款
+
+<!-- BEGIN:compiled I3 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：I 卡 · 4.2 谁用什么（CO14；答题块原文，深查看该节）
 
 | 考官问法或案情 | 依次选段（本题内） |
@@ -8746,38 +8788,38 @@ Excluding the letter would cloak [perjury or blackmail]. I would not claim witho
 | 范围和保密 | 3 |
 | 题设合规但方式存疑 | 4 |
 
-**从题面取值**　提议人、付款方向、非金钱条件、实际缴款、通知送达。 要各付讼费或已在上诉程序，先看 I6。对方已接受，转 I3。
+**从题面取值**　提议人、付款方向、非金钱条件、实际缴款、通知送达。 要各付讼费或已在上诉程序，先看 I2。对方已接受，转 I4。
 
-**I2.1　被告付钱**
+**I3.1　被告付钱**
 
 After commencement, D should pay HK$[sum] into court and serve Form 23 on [recipient] under O.22 rr.3 and 8. Specify the amount, scope, any sum already paid for another purpose and interest terms. A letter alone cannot secure equivalent protection. Under r.12 payment takes effect on service of the notice on [date].
 
-**I2.2.1　原告提出方案**
+**I3.2.1　原告提出方案**
 
 P should serve a written sanctioned offer under O.22 rr.4–5 setting out all terms, including the claims or issues covered, interest, [other performance] and acceptance arrangements. P need not pay money into court merely to offer to accept a sum.
 
-**I2.2.2　被告非金钱或混合方案**
+**I3.2.2　被告非金钱或混合方案**
 
 Use a written sanctioned offer under O.22 r.3(1) for [performance]. If D also proposes to pay HK$[amount], pay that component into court and specify how the two proposals operate together.
 
-**I2.3.1　反申索、法援与特殊条件**
+**I3.3.1　反申索、法援与特殊条件**
 
 Treat the counterclaimant as claimant on that claim. Specify whether the proposal covers both claims. A settlement confined to the main claim leaves the counterclaim outstanding. Serve the Director of Legal Aid where required. For complex performance obligations, consider a Tomlin order (O.22 r.2(1)–(2); O.42 r.5A).
 
-**I2.3.2　保密与象征性金额**
+**I3.3.2　保密与象征性金额**
 
 A sanctioned offer is treated as “without prejudice save as to costs” (O.22 r.25(1)), and the fact of a sanctioned payment must not be communicated to the trial judge or master until all questions of liability and quantum have been decided (O.22 r.25(2)). On appeal, any O.22 payment or relevant offer must likewise be kept from the Court of Appeal until liability and quantum have been decided (O.59 r.12A). Where disclosure would embarrass the court in deciding an interlocutory application, a sanctioned offer should also be kept confidential from the judge hearing that application (Tse Tsz Chong v Law Sze Man). A nominal sanctioned payment is not in itself unreasonable merely because it is small (CEP v Wuxi).
 
-**I2.4　题设合规但付款形式存疑**
+**I3.4　题设合规但付款形式存疑**
 
 On the express assumption that [proposal] attracts O.22 consequences, I would include it in the comparison at [date]. If the assumption concerns only the wording of the notice, I would check whether the defendant actually paid the money into court as required by r.3(2) before relying on r.23.
 
-**连带考点**：A1 · A2 · A7 · D9 · E2 · F3 · F8 · F11 · G4 · G8 · I3 · I4 · I5 · I6 · I8 · J2 · J4 · J5 · J7
-<!-- END:compiled I2 -->
+**连带考点**：A1 · A2 · A7 · D9 · E2 · F3 · F12 · F4 · G4 · G8 · I4 · I5 · I6 · I2 · I7 · J2 · J4 · J5 · J7
+<!-- END:compiled I3 -->
 
-### I3 接受、撤回及提款
+### I4 接受、撤回及提款
 
-<!-- BEGIN:compiled I3 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled I4 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：I 卡 · 5.5 逾期接受的讼费（CO14；答题块原文，深查看该节）
 
 | 考官问法或案情 | 依次选段（本题内） |
@@ -8791,94 +8833,94 @@ On the express assumption that [proposal] attracts O.22 consequences, I would in
 
 **从题面取值**　送达日、审期、接受日、撤回记录、讼费协议、事先警告。 先核提议是否仍有效。接受被告付款、接受原告要约各有自己的手续。
 
-**I3.1.1　原告及时接受整项付款**
+**I4.1.1　原告及时接受整项付款**
 
 [P] accepted on [date], within 28 days of service on [date]. As payment was made at least 28 days before trial, no leave was required under O.22 r.15. File and serve Form 24 and request payment out by Form 25 under r.17. The whole claim is stayed under r.22. Unless otherwise ordered, [D] pays [P]’s costs up to service of the acceptance notice on [date], to be taxed if not agreed (r.20).
 
-**I3.1.2　被告接受原告提议**
+**I4.1.2　被告接受原告提议**
 
 If the offer was made at least 28 days before trial, file and serve written acceptance by [service + 28 days] under O.22 r.16. Where the defendant accepts the plaintiff’s sanctioned offer, the defendant must settle the claim on those terms and pay the plaintiff’s costs up to the date of acceptance (O.22 r.21). The whole claim is stayed if settled in full.
 
-**I3.2.1　已超过普通期限或距开审不足 28 日**
+**I4.2.1　已超过普通期限或距开审不足 28 日**
 
 Expiry on [date] does not withdraw the proposal. Where the ordinary period has expired or the proposal was made less than 28 days before trial, obtain agreement on costs under O.22 rr.15–16 or seek leave and a costs order. Check withdrawal and any pending application first.
 
-**I3.2.2　申请逾期接受的胜算**
+**I4.2.2　申请逾期接受的胜算**
 
 The main criterion for leave to accept out of time is whether there has been a change of circumstances making it unjust for the offeree to benefit from the offer or payment. In deciding whether to permit acceptance out of time, the court may consider delay, the parties’ conduct, third-party interests and what justice requires. Here, [new evidence / change of circumstances] only became available on [date], and the application was made promptly on [date] without undue delay (O.22 rr.15–16; *ICICI Bank v Daimart*; *Rai Rana*).
 
-**I3.2.3　临审提议一直未接受**
+**I4.2.3　临审提议一直未接受**
 
 In theory, an offer made less than 28 days before trial may remain capable of acceptance until the last day before judgment is handed down. If an offer made less than 28 days before trial is not accepted, the O.22 costs consequences run only from the date when acceptance without leave ceases to be possible, ordinarily the date of judgment.
 
-**I3.3　申请撤回或减额**
+**I4.3　申请撤回或减额**
 
 Within 28 days of service, a sanctioned offer or sanctioned payment may not be withdrawn or diminished without the leave of the court (O.22 rr.7(1), 10(1)); for a sanctioned offer made less than 28 days before trial, leave is always required to withdraw or diminish it (r.7(2); there is no equivalent trial-timing rule for a sanctioned payment under r.10). Any withdrawal must be served in writing; a later offer alone does not withdraw an earlier one. On an application for leave to withdraw, the court considers whether there has been a change of circumstances making it unfair to allow the offeree to benefit from the offer (Flynn v Scougall), together with delay, the parties’ conduct and third-party interests. While an application to withdraw or diminish is subsisting, the offer or payment may not be accepted without leave of the court (rr.7(3), 10(2)).
 
-**I3.4　已准逾期接受 · 分段命令**
+**I4.4　已准逾期接受 · 分段命令**
 
 Under O.22 r.15(3), apply r.23(4)(a)–(b) unless unjust (Or Siu Lung v Fu Hong Home for the Elderly Co Ltd [2018] 1 HKLRD 872). D should pay P’s costs through [cut-off]. P should pay D’s indemnity costs from [next day] to [acceptance] with interest on those costs up to ten percentage points above judgment rate until payment. The applicant need not show special circumstances. A later adverse expert opinion alone does not make that split unjust.
 
-**I3.5.1　被告希望降低费用 · 接受前**
+**I4.5.1　被告希望降低费用 · 接受前**
 
 I would warn [P] in writing when making the payment that [D] will invite the court under r.20(1) to award costs on the District Court scale, identifying [evidence that the case belonged there]. D must establish exceptional circumstances. A low settlement alone is insufficient, especially if the original valuation or complexity justified High Court proceedings (Etratech Asia-Pacific Ltd v Leader Printed Circuit Boards Ltd). A settlement far below HK$3 million may support the request where High Court proceedings were unnecessary (Wong Chim Hing v Discovery Bay Transit Services Ltd). I would also identify any pre-action offer that would have achieved the same result (Wong Ka Chi v Cheung Li Glass Engineering Co Ltd).
 
-**I3.5.2　接受后才提出 · 评税尺度**
+**I4.5.2　接受后才提出 · 评税尺度**
 
 I would obtain the covering letter and check what warning was given before acceptance. If no warning was given, [P] could not price the proposed costs departure into its decision. I would expect the ordinary High Court scale to apply. [D] can still challenge unreasonable items on taxation. Settlement below HK$3 million does not itself displace the High Court scale (Oriental Daily Publisher Ltd v Ming Pao Holdings Ltd).
 
-**I3.6　仅部分和解**
+**I4.6　仅部分和解**
 
 This acceptance settles only [the identified claim or issue]. If [plaintiff] abandons the balance on serving notice of acceptance, [plaintiff] ordinarily recovers costs up to service of acceptance under O.22 r.20(2). Otherwise, the action is stayed only as to the settled part or issue, and I would seek court directions on the surviving issues and liability for costs (O.22 r.22(3)(a), (c)).
 
-**连带考点**：C1 · C3 · C4 · C6 · F2 · F8 · G8 · I2 · I4 · I6 · I8 · J3 · M2
-<!-- END:compiled I3 -->
+**连带考点**：C1 · C3 · C8 · C6 · F2 · F12 · G8 · I3 · I5 · I2 · I7 · J3 · M3
+<!-- END:compiled I4 -->
 
-### I4 被告付款与判决
+### I5 被告付款与判决
 
-<!-- BEGIN:compiled I4 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled I5 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：I 卡 · 6.2 原告未胜过被告的要约或付款（CO14；答题块原文，深查看该节）
 
 | 考官问法或案情 | 依次选段（本题内） |
 | --- | --- |
-| 多轮付款 | 先在 I8 确定被告付款及比较日 |
+| 多轮付款 | 先在 I7 确定被告付款及比较日 |
 | 低于或打平 | 1＋3 |
 | 原告胜过 | 2 |
 | 判后变更 | 4、J7 |
 
 **从题面取值**　被告有效金额、可比判额、截止日、当时可得资料。 先区分损害赔偿利息和讼费利息，再写前后两段费用。
 
-**I4.1　原告未胜过 · r.23**
+**I5.1　原告未胜过 · r.23**
 
 At [cut-off], P recovered HKD [comparable amount], no more than D’s HKD [payment]. Under O.22 r.23(2)–(5), unless unjust, D should pay P’s ordinary costs through [cut-off]. P should pay D’s indemnity costs from [next day]. I would seek disallowance of all or part of P’s subsequent pre-judgment interest and interest on D’s later costs at up to ten percentage points above judgment rate. The maximum is not automatic. Costs should be taxed if not agreed. Even a small shortfall counts (Charm Marine Incorporated v Elborne Mitchell). Later improvements do not move the first effective cut-off (Novo Steel, Rai Rana and Hung Sau Fung).
 
-**I4.2　原告严格胜过**
+**I5.2　原告严格胜过**
 
 P obtained HK$[amount] more than the payment on the relevant comparison. Rule 23 is not engaged by this payment. I would examine the next subsisting proposal before advising on the final costs order. The de minimis rule does not apply when comparing the judgment with a sanctioned offer or payment (Charm Marine Incorporated v Elborne Mitchell; Antwerp Diamond Bank NV v Brink’s Inc (No.2)).
 
-**I4.3　抵抗通常后果 · 不公由反对方说明**
+**I5.3　抵抗通常后果 · 不公由反对方说明**
 
 The party resisting the usual order must show injustice. I would consider the terms, the stage reached, the information then available and each party’s conduct in supplying or withholding it. P would rely on the absence of [material information] before [expiry] and explain why it prevented a fair assessment. D would point to [document already available] and the time allowed to consider it. Under r.23 the issue is whether the usual order would be unjust. I would give greatest weight to what the parties could reasonably assess at the time.
 
-**I4.4　判后变更**
+**I5.4　判后变更**
 
 Under r.25 keep the payment from the trial judge until liability and quantum have been determined. Then write promptly to the court and the other side enclosing the comparison and draft order. Apply in time to vary any costs order nisi.
 
-**连带考点**：C6 · F8 · G8 · I2 · I3 · I8 · J2 · J3 · J4 · J5 · J7
-<!-- END:compiled I4 -->
+**连带考点**：C6 · F12 · G8 · I3 · I4 · I7 · J2 · J3 · J4 · J5 · J7
+<!-- END:compiled I5 -->
 
-### I5 原告要约与平局
+### I6 原告要约与平局
 
-<!-- BEGIN:compiled I5 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled I6 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：I 卡 · 6.3 被告未胜过原告的要约（CO14；制度依据，详见该节）
 
 **判断次序**
-- **1. 比较判决与要约方向（同口径比较；被告付款后果见 [I4](#i4-被告付款与判决)）**：
- - **原告正式要约（`O.22 r.24`）** → 判决必须**严格高于**原告要约才触发（相等或更低**不触发**）（→ **I5.1＋I5.3**）。
- - *对照*：被告付款（`O.22 r.23`）→ 原告未严格高于（包括打平）即触发（→ **I5.3.1**）。
-- **2. 确定比较起算日（逐轮截止日见 [I8](#i8-连续报价计算)）**：
- - **普通截止日**：要约送达后 **28 日**（送达日不计入；> 7 日，中间周六**计入**）（→ **I5.1.1**）。
- - **开审前不足 28 日的要约**：仅在双方就讼费责任达成协议时方可免许可接受，否则须许可（`rr.15(2)(a), 16(2)(a)`）；若维持至判决前仍未接受且原告胜过要约，加强后果从**判决日**起算（非第 28 日）（→ **I5.1.2**）。
+- **1. 比较判决与要约方向（同口径比较；被告付款后果见 [I5](#i5-被告付款与判决)）**：
+ - **原告正式要约（`O.22 r.24`）** → 判决必须**严格高于**原告要约才触发（相等或更低**不触发**）（→ **I6.1＋I6.3**）。
+ - *对照*：被告付款（`O.22 r.23`）→ 原告未严格高于（包括打平）即触发（→ **I6.3.1**）。
+- **2. 确定比较起算日（逐轮截止日见 [I7](#i7-连续报价计算)）**：
+ - **普通截止日**：要约送达后 **28 日**（送达日不计入；> 7 日，中间周六**计入**）（→ **I6.1.1**）。
+ - **开审前不足 28 日的要约**：仅在双方就讼费责任达成协议时方可免许可接受，否则须许可（`rr.15(2)(a), 16(2)(a)`）；若维持至判决前仍未接受且原告胜过要约，加强后果从**判决日**起算（非第 28 日）（→ **I6.1.2**）。
 
 **先看问句。** 问判决有没有严格胜过原告的要约，看**表一**。问利率给多少，看**表二**。
 
@@ -8901,102 +8943,148 @@ Under r.25 keep the payment from the trial judge until liability and quantum hav
 
 **英文作答段落**
 
-<!-- r.24 须严格更高，与 I8.1 相同。打平的被告付款走 r.23，句子与 I4.1 相同。28 日沿用长于 7 日的算法。不足 28 日的截止日与 I3.2.3 相同。十个百分点是上限，不是自动的 18%。判定利率见 L5。 -->
+<!-- r.24 须严格更高，与 I7.1 相同。打平的被告付款走 r.23，句子与 I5.1 相同。28 日沿用长于 7 日的算法。不足 28 日的截止日与 I4.2.3 相同。十个百分点是上限，不是自动的 18%。判定利率见 L5。 -->
 
-**I5.1　严格胜过**
+**I6.1　严格胜过**
 
 The plaintiff offered to accept HKD [offer]. On the same basis the judgment is HKD [amount], exceeding the offer by HKD [difference]. Under O.22 r.24(2)–(4) (specifically r.24(2), (3)(a)–(b) and (4)), unless unjust, I would seek ordinary costs through [cut-off] and indemnity costs thereafter. I would seek enhanced interest on the damages, excluding interest, and interest on those indemnity costs. Each rate is capped at ten percentage points above judgment rate.
 
-**I5.1.1　普通的 28 日**
+**I6.1.1　普通的 28 日**
 
 The offer was served on [date], at least 28 days before trial. The cut-off is 28 days after service. That day is not counted. Saturdays inside the 28 days are counted (O.22 rr.12, 16(1)).
 
-**I5.1.2　开审前不足 28 日**
+**I6.1.2　开审前不足 28 日**
 
 The offer was served less than 28 days before trial. Under O.22 r.15(2)(a) or r.16(2)(a), it may be accepted without leave only if the parties agree on the liability for costs (otherwise leave is required). Because acceptance without leave (with costs agreement) remains theoretically possible until judgment (Tsoi Hak Kong Herbert v Kok Wai Chun), the O.22 costs consequences run only from the date of judgment, not from 28 days after service.
 
-**I5.2　所求利率**
+**I6.2　所求利率**
 
 The ceiling is not automatic. By [date], the defendant had [material] and [period] in which to assess the offer. I would rely on that opportunity and on [conduct] to justify the rate sought (O.22 r.24(2), (3)(b), (4)–(5)).
 
-**I5.2.1　资料当时没有**
+**I6.2.1　资料当时没有**
 
 Essential information was withheld before the cut-off. The defendant should explain why the usual consequences would be unjust, or why a lower rate is appropriate (O.22 r.24(4)–(5)).
 
-**I5.3　持平或更低**
+**I6.3　持平或更低**
 
 On a like-for-like comparison the plaintiff obtained the same amount, or less. Rule 24 requires a more advantageous result. It is not engaged. The plaintiff may still recover ordinary costs as the successful party, subject to any effective proposal by the defendant and the court’s discretion on costs (O.22 r.24(1); O.62 r.3(2)).
 
-**I5.3.1　打平的是被告付款**
+**I6.3.1　打平的是被告付款**
 
 The judgment is no more than the defendant’s payment. The plaintiff has not beaten it. Rule 24 does not apply. Unless unjust, the defendant should pay the plaintiff’s ordinary costs through [cut-off], and the plaintiff should pay the defendant’s indemnity costs from the next day. I would seek disallowance of all or part of the plaintiff’s subsequent pre-judgment interest, and interest on the defendant’s later costs at up to ten percentage points above judgment rate. The maximum is not automatic. Even a small shortfall counts (O.22 r.23(2)–(5); *Charm Marine Incorporated v Elborne Mitchell*; *Antwerp Diamond Bank NV v Brink’s Inc (No.2)* [2015] 4 HKLRD 628).
 
 **连带考点**（题目同时问到才转）
 
-- 要约怎样做成：[I2](#i2-正式要约与付款)
-- 被告付款没有被胜过：[I4](#i4-被告付款与判决)
-- 每一轮的截止日：[I8](#i8-连续报价计算)
-<!-- END:compiled I5 -->
+- 要约怎样做成：[I3](#i3-正式要约与付款)
+- 被告付款没有被胜过：[I5](#i5-被告付款与判决)
+- 每一轮的截止日：[I7](#i7-连续报价计算)
+<!-- END:compiled I6 -->
 
-### I6 Calderbank 与正式制度
+### I7 连续报价计算
 
-<!-- BEGIN:compiled I6 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
-**制度卡**：I 卡 · 7. Calderbank 与排除规则（CO14；答题块原文，深查看该节）
+<!-- BEGIN:compiled I7 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+**制度卡**：I 卡 · 6.1 怎样比较（CO14；答题块原文，深查看该节）
 
 | 考官问法或案情 | 依次选段（本题内） |
 | --- | --- |
-| 原审纯金钱 | 1 |
-| 特殊条件 | 2 |
-| 上诉提议 | 3 |
-| 只问原审费用 | 4 |
-| 客户综合问「用 O.22 正式要约/付款还是 Calderbank 信（含利弊）」 | 5 |
+| 逐轮比较 | 先填 1，再按金额状态选 2–4 |
+| 确定起算点 | 5 |
+| 拟令 | 6 或 7 |
+| 非正式函 | 8 |
+| **考场直接抄写（统一 4 步填空总模板）** | **9（含 4 选 1 结局命令段）** |
 
-**从题面取值**　付款以外的条件、费用条款、能否获得同等保护。 先核正式机制能否实现同等保护，不能仅凭信件标题或期限作结论。
+**从题面取值**　逐轮记提议人、范围、送达日、截止日、累计金额、利息口径及存续状态。 每轮独立算截止日，先按 I3 核形式。已接受时停止判后比较，改查 I4。假设改变时重画一行。
 
-**I6.1　可由正式程序实现**
+| # | 提议及身份 | 形式/含息校验 | 送达日 | 免许可接受末日 | 该日判决名义额 | 提议额 | 是否触发 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [sanctioned payment HK$金额] | [金钱案须付款入庭；未写明=含息] | [日期] | [通知送达后 28 日] | [本金＋至该日利息] | [金额] | [原告未胜过则触发 r.23] |
+| 2 | [plaintiff's sanctioned offer HK$金额] | [书面要约；写明含/不含息] | [日期] | [要约送达后 28 日] | [同上，按此末日另算] | [金额] | [原告严格胜过才触发 r.24] |
+| 3 | [追加或替换] | [核累计还是替换；含息口径] | [通知送达日] | [本轮末日] | [同口径判额或范围] | [累计或替换总额] | [先查最早触发轮次] |
+| 4 | [金钱案 D 只发 Offer / WPSATC 信] | [未付款入庭→不触发 O.22；O.62 r.5(1)(d) 排除] | [日期] | [28 日 / 信中所定期限] | [仅对照用] | [金额] | [无 O.22 后果，亦受 r.5(1)(d) 排除] |
 
-[D] could have obtained equivalent protection by paying HK$[sum] into court. Under O.62 r.5(1)(d) the letter should be disregarded for this purpose (Wealthy Plus). Its label and the amount offered do not confer r.23 protection. A short deadline chosen by D does not itself make a sanctioned payment unavailable. Under O.22 r.2(4), the statutory consequences do not follow unless the court orders otherwise.
+**I7.1　日期与比较方向**
 
-**I6.2.1　服务、货物或混合履行**
+Under O.22 r.12, [proposal] took effect on service on [date]. The ordinary 28-day period ended on [date]. Compare each subsisting proposal covering the same relief at its own cut-off (Novo Steel). Equality engages r.23 for D’s payment. Only a strictly better result for P engages r.24 on P’s offer.
 
-A proposal to supply [goods or services] can be made by written sanctioned offer. Where [defendant] will also pay [plaintiff], pay that amount into court. Only if O.22 mechanisms cannot together accommodate the proposed terms (for example, where non-monetary performance is offered in satisfaction of a pure money claim and cannot be valued within O.22) should [defendant] rely on a Calderbank letter instead.
+**I7.2　追加与替换**
 
-**I6.2.2　各自承担费用或第三人须履约（含象征性正式付款备选）**
+The notice describes HKD [increase] as an additional sum. The cumulative payment is HKD [previous deposit] plus HKD [increase], giving HKD [total]. If the notice instead states a replacement total, use that total once. I would not deduct the deposit again from the judgment merely because it was paid into court.
 
-A drop-hands offer (that [plaintiff] discontinue/withdraw the claim with no order as to costs) cannot be made under O.22, because acceptance of a defendant’s sanctioned offer or payment automatically entitles [plaintiff] to costs up to acceptance under O.22 r.20 (Choi Tak Man). An inseparable obligation on [non-party] may likewise prevent equivalent formal protection. Accordingly, I would protect [defendant]’s costs position in two alternative ways: (1) serve a Calderbank letter marked “without prejudice save as to costs”, offering for [plaintiff] to discontinue the claim with no order as to costs (specifying performance, deadline and costs) and inviting the court to exercise its general costs discretion under O.62 (without assuming automatic O.22 protection); and/or (2) make a sanctioned payment of a nominal/token sum into court under O.22 rr.3 and 8 (CEP Ltd v Wuxi Jiacheng), so that if [plaintiff]’s claim is dismissed or [plaintiff] fails to beat the payment, [defendant] can seek indemnity costs and interest from expiry of the 28-day period under O.22 r.23 (and avoid exclusion under O.62 r.5(1)(d)).
+**I7.3.1　本金另加利息**
 
-**I6.3　上诉中提出**
+The award of HK$[principal] is exclusive of interest. I need the payment notice and the amount of interest accrued by [cut-off]. If the payment includes interest, add that accrued interest to the principal. Until those figures are available I cannot tell whether P beat the payment (O.22 r.26).
 
-I would send a Calderbank letter marked “without prejudice save as to costs”, stating [amount or performance], whether interest and costs are included, the deadline and how the appeal will be disposed of. O.22 applies to trials. The Court of Appeal may consider the letter in exercising its discretion over appeal costs (Ryder Industries v Chan Shui Woo).
+**I7.3.2　判额已含利息**
 
-**I6.4　上诉改判，另问原审讼费**
+Under O.22 r.26, absent contrary terms, compare the payment with principal plus interest to [cut-off]. Starting from HKD [judgment including interest], deduct only the interest accruing after that date. Obtain the principal, rate and accrual dates. If the resulting figure exceeds HKD [payment], r.23 does not apply to that payment. Equality or a lower figure engages it.
 
-I would leave the first-instance costs order undisturbed. Although the award was reduced, [P] still had to sue to recover [amount]. The offer related only to the appeal. Any effective first-instance proposal must be considered separately when deciding costs below (O.59 r.10(1)).
+**I7.3.3　明示排息或能确定金额上限**
 
-**I6.5　策略评估：O.22 正式要约／付款 vs Calderbank 信的利弊（Advice 型）**
+Assuming non-negative interest on the same claim, the earlier inclusive figure cannot exceed the final inclusive award of HK$[award]. A valid higher payment therefore suffices. For an expressly interest-exclusive offer, inspect the separate interest terms under r.26(2) and compare principal with principal. A higher offer by P cannot be beaten if even the final inclusive award falls below it.
 
-In advising [client] on structuring a settlement proposal, the key trade-off is between **automatic statutory protection under O.22** and **flexibility under a Calderbank letter**. Where a party can obtain the same protection under O.22 (for a pure money claim, a defendant must make a **sanctioned payment** into court; a plaintiff makes a **sanctioned offer**), O.22 should be used because: (a) beating or matching it triggers near-automatic costs and enhanced interest consequences under rr.23–24 unless unjust, and (b) under the exclusionary rule in O.62 r.5(1)(d), the court may not take a Calderbank letter into account if equivalent protection could have been achieved under O.22. Conversely, a **Calderbank letter** (“without prejudice save as to costs”) is valuable where O.22 cannot accommodate the terms—such as non-monetary relief, third-party obligations, instalment terms, drop-hands costs terms, or proposals on appeal (*Ryder Industries v Chan Shui Woo*)—though any costs protection remains wholly discretionary and carries no automatic enhanced interest. For an offeree facing a late offer made **less than 28 days before trial**, accepting requires the court’s leave unless costs liability is agreed (rr.15(2)(a), 16(2)(a)), so the offeree must weigh guaranteed recovery (with O.22 r.20 costs) against the risk of failing to beat the offer at trial.
+**I7.4　利息未知 · 倒算临界值**
 
-**连带考点**：I1 · I2 · I3 · I7
-<!-- END:compiled I6 -->
+The difference between the inclusive award and the deposit is HK$[award less deposit]. If interest accruing after [cut-off] equals or exceeds that difference, P did not beat the deposit. If it is smaller, P beat it. I would obtain the interest breakdown before fixing the first effective date.
 
-### I7 撤诉与重诉
+**I7.5　选首个触发日**
 
-<!-- BEGIN:compiled I7 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
+The proposal of [date] did not trigger the costs consequences because [comparison]. The first effective trigger is [proposal] if [comparison] is established. Otherwise consider [next proposal]. Later improvements do not restart an earlier effective split (Rai Rana, Hung Sau Fung).
+
+**I7.6　被告付款未被胜过 · 费用与利息**
+
+As the comparable judgment of HKD [sum] did not exceed D’s payment of HKD [amount], I would seek P’s ordinary costs through [cut-off] and D’s indemnity costs from [next day], unless unjust under r.23. Seek disallowance of P’s subsequent damages interest and interest on D’s later costs up to ten percentage points above judgment rate.
+
+**I7.7　原告严格胜过自己的要约**
+
+P recovered HKD [sum], exceeding its HKD [offer] on the same basis. Unless unjust under r.24, seek ordinary costs through [cut-off] and indemnity costs from [next day], with enhanced interest on damages excluding interest and on those costs, each up to ten percentage points above judgment rate.
+
+**I7.8　非正式数字**
+
+A negotiating figure is not a deposit. Where a sanctioned payment could have given equivalent protection, disregard the Calderbank letter marked “without prejudice save as to costs” under O.62 r.5(1)(d).
+
+**I7.9　考场统一 4 步填空总模板（直接抄写版）**
+
+- **Step 1　固定基准段（零改动直接抄）**
+
+Under O.22 r.26, sanctioned offers and payments are deemed to be inclusive of interest unless otherwise stated. To compare a subsisting sanctioned offer or payment with the judgment, the court compares it with what the plaintiff would notionally have obtained under the judgment by the last day for accepting it without leave (Novo Steel (HK) Ltd v Peako Engineering Co Ltd). Where multiple offers or payments are made, each subsisting proposal covering the same relief is tested at its own cut-off date, and later proposals do not restart an earlier effective split (Rai Rana; Hung Sau Fung).
+
+- **Step 2　逐轮套写句（按题面轮次选抄，只填日期与金额）**
+ - *D 付款入庭（追加写累计）*：On [service date], D paid HKD [amount] (bringing the cumulative payment to HKD [total], [inclusive/exclusive] of interest) into court; the 28-day period expired on [cut-off date]. Because the comparable judgment of HKD [sum] [exceeded / did not exceed] HKD [total], O.22 r.23 [does not apply / is engaged].
+ - *P 发出要约*：On [service date], P served a sanctioned offer of HKD [amount] ([inclusive/exclusive] of interest); the 28-day period expired on [cut-off date]. Because P’s comparable judgment of HKD [sum] [strictly exceeded / did not strictly exceed] HKD [amount], O.22 r.24 [is engaged / does not apply]. (Where P’s offer of HKD [amount] exceeds the inclusive judgment of HKD [award], P failed to beat its own offer and the offer is ignored: it neither entitles P to r.24 consequences nor assists D in varying the costs order nisi.)
+ - *D 在金钱申索只发 Offer（未付款入庭）或 Calderbank*：On [service date], D served a [sanctioned offer / Calderbank letter] of HKD [amount] ([inclusive/exclusive] of interest) without paying into court. In a money claim, a defendant must make a sanctioned payment into court (O.22 r.3); under O.22 r.2(4), a mere offer by D does not carry the O.22 costs consequences even if it exceeds the judgment sum. Moreover, where a sanctioned payment could have given equivalent protection, the resulting Calderbank offer is disregarded under the exclusionary rule in O.62 r.5(1)(d).
+
+- **Step 3　利息口径补充（题目只给含息总判额、或只给不含息本金时加抄）**
+
+Starting from the inclusive judgment of HKD [award], only interest accruing after [cut-off date] is deducted. Even without deducting post-cut-off interest, the inclusive judgment of HKD [award] already falls below HKD [higher offer/payment], so P cannot have beaten it. Conversely, for a lower payment of HKD [lower payment], deduct post-cut-off interest first (or compare the shortfall HKD [award less payment] against post-cut-off interest); P only beats the payment if post-cut-off interest is smaller than that difference (whereas if the judgment of HKD [principal] is exclusive of interest, even without adding pre-cut-off interest it already exceeds a lower payment of HKD [lower payment]; where no principal or interest rate is provided to compute post-cut-off interest and the short period cannot bridge that difference, the payment still fails to beat the judgment and is ignored).
+
+- **Step 4　结局命令段（4 选 1 直接抄）**
+ - **A. D 付款未被 P 胜过（O.22 r.23）**：The proper order is: (1) D to pay P’s costs on a party-and-party basis up to [cut-off date]; (2) P to pay D’s costs on an indemnity basis from [next day] to judgment (O.22 r.23); (3) P’s interest on damages after [cut-off date] be disallowed, and P to pay interest on D’s costs from [next day] at up to 10% above judgment rate, unless unjust.
+ - **B. P 严格胜过自己的要约（O.22 r.24）**：The proper order is: (1) D to pay P’s costs on a party-and-party basis up to [cut-off date]; (2) D to pay P’s costs on an indemnity basis from [next day] to judgment (O.22 r.24); (3) D to pay enhanced interest on the principal sum and on P’s costs from [next day] at up to 10% above judgment rate, unless unjust.
+ - **C. 金钱案 D 仅发 Offer / Calderbank（受 O.62 r.5(1)(d) 排除）**：Because D’s money-claim offer was not accompanied by a payment into court under O.22 r.3, it does not engage O.22 r.23 (O.22 r.2(4)), and under the exclusionary rule in O.62 r.5(1)(d) the court will disregard it where a sanctioned payment could have been made. Accordingly, D is unlikely to succeed in varying the costs order nisi, and costs should follow the event under O.62 r.3.
+ - **D. 全部未触发（回归一般规则）**：As none of the offers or payments engaged O.22 rr.23–24 (and any non-compliant offer is disregarded under O.62 r.5(1)(d)), costs should follow the event under O.62 r.3, with D paying P’s costs on a party-and-party basis, to be taxed if not agreed.
+
+**算例 · 同额换提议人**　假设本金 HK$900,000，自 1 月 1 日每月计息 HK$6,000，9 月 15 日判决。3 月 10 日送达，4 月 7 日为普通接受末日。按 O.22 r.26(1) 计至普通接受末日 4 月 7 日（含当日），整月加 3 × 6,000，不足月按当月天数加 6,000 × 7/30，可比金额为 HK$919,400。若被告付 HK$950,000，适用 r.23，前段至 4 月 7 日，后段自 4 月 8 日起。若相同数字由原告提出，原告没有严格胜过，r.24 不触发。
+
+**连带考点**：A1 · F10 · G8 · I3 · I4 · I5 · I6 · J4 · M9
+<!-- END:compiled I7 -->
+
+### I8 撤诉与重诉
+
+<!-- BEGIN:compiled I8 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
 **制度卡**：I 卡 · 3. O.21（CO14；制度依据，详见该节）
 
 **判断次序**
 - **1. 区分终止（discontinuance）、撤回（withdrawal）与接受正式付款**：
- - 接受正式付款不是撤诉，转 [I3](#i3-接受撤回及提款)。
- - 被告撤回抗辩书或其一部分 → **随时可做**，不受 14 日限制（→ **I7.1.3**）。
+ - 接受正式付款不是撤诉，转 [I4](#i4-接受撤回及提款)。
+ - 被告撤回抗辩书或其一部分 → **随时可做**，不受 14 日限制（→ **I8.1.3**）。
 - **2. 免许可终止／撤回的 14 日窗口（送达日不计入；> 7 日，周六计入；非 clear days）**：
- - **前提阻却**：已经判给自己**中期付款**的一方，即使在 14 日内亦须先得其他各方同意或法院许可（→ **I7.2**）。
- - **令状案件（原告）**：最后一份抗辩书送达后 **14 日内**（若有被告尚未交抗辩书且其抗辩期更迟，从较迟日算起），可免许可向受影响被告送达通知（→ **I7.1＋I7.1.1**）。
- - **反申索（被告）**：反申索抗辩送达后 **14 日内**（同算法）（→ **I7.1.2**）。
- - **原诉传票案件**：被告依 `O.28 r.1A(2)` 存档的誓章证据**送达**原告后 **14 日内**（→ **I7.1.4**）。
+ - **前提阻却**：已经判给自己**中期付款**的一方，即使在 14 日内亦须先得其他各方同意或法院许可（→ **I8.2**）。
+ - **令状案件（原告）**：最后一份抗辩书送达后 **14 日内**（若有被告尚未交抗辩书且其抗辩期更迟，从较迟日算起），可免许可向受影响被告送达通知（→ **I8.1＋I8.1.1**）。
+ - **反申索（被告）**：反申索抗辩送达后 **14 日内**（同算法）（→ **I8.1.2**）。
+ - **原诉传票案件**：被告依 `O.28 r.1A(2)` 存档的誓章证据**送达**原告后 **14 日内**（→ **I8.1.4**）。
 - **3. 逾期后或撤回已发出的传票**：
- - 过 14 日期限 → 审讯前提交全体签署的**同意书**，否则依 `O.21 r.3` 申请许可（若 CMS 已排期可一并提出，通知至少提前 **7 日**，算法同 [G5](#g5-cmc-与缺席)）（→ **I7.3＋I7.3.1**）。
- - 撤回已发出的传票 → 须另得许可（→ **I7.3.2**）。
+ - 过 14 日期限 → 审讯前提交全体签署的**同意书**，否则依 `O.21 r.3` 申请许可（若 CMS 已排期可一并提出，通知至少提前 **7 日**，算法同 [G5](#g5-cmc-与缺席)）（→ **I8.3＋I8.3.1**）。
+ - 撤回已发出的传票 → 须另得许可（→ **I8.3.2**）。
 
 **先看问句。** 问还要不要许可、从哪一天起 14 日，看**表一**。问讼费和再诉，看**表二**。
 
@@ -9029,159 +9117,71 @@ In advising [client] on structuring a settlement proposal, the key trade-off is 
 
 <!-- 14 日是 after service，送达日不计入，周六计入。讲义一处写 filing，规则引文和给分句写 service。可见答案用送达。7 日与 G5.4 相同。r.5 的暂缓是应申请，不是自动支付全部讼费。Sanderson 与 Bullock 只点名，不展开构成。 -->
 
-**I7.1　令状案件，14 日内**
+**I8.1　令状案件，14 日内**
 
 This is an action begun by writ. The defence last served was served on [date]. No interim payment has been ordered in the plaintiff’s favour. The plaintiff may, without leave, serve notice on [defendant] discontinuing [the action or the identified claim] within 14 days after that service (O.21 r.2(1)). That day is not counted. Saturdays inside the 14 days are counted. These are not clear days.
 
-**I7.1.1　有人尚未答辩**
+**I8.1.1　有人尚未答辩**
 
 [Defendant] has not served a defence. The time for that defence expires on [later date], after the defence last served. The 14 days run from that later date (O.21 r.2(3)). That day is not counted. Saturdays inside the 14 days are counted.
 
-**I7.1.2　反申索**
+**I8.1.2　反申索**
 
 The defence to counterclaim was served on [date]. The defendant may discontinue the counterclaim within 14 days after that service (O.21 r.2(2)). That day is not counted. Saturdays inside the 14 days are counted.
 
-**I7.1.3　只撤回抗辩书**
+**I8.1.3　只撤回抗辩书**
 
 The defendant withdraws the defence, or a part of it. That may be done at any time (O.21 r.2(2)(a)). The 14 days do not apply.
 
-**I7.1.4　原诉传票**
+**I8.1.4　原诉传票**
 
 This claim was begun by originating summons. The defendant’s affidavit evidence filed under O.28 r.1A(2) was served on the plaintiff on [date]. Subject to O.21 r.2(2A), the plaintiff may discontinue without leave within 14 days after that service (or, where there are two or more defendants, after the affidavit evidence last served or any later expiry of time under O.21 rr.2(3A)–(3B)). That day is not counted. Saturdays inside the 14 days are counted.
 
-**I7.1.5　八月**
+**I8.1.5　八月**
 
 In the High Court, August is excluded from the 14 days and from the seven days unless the court otherwise directs. The District Court does not exclude August.
 
-**I7.2　已有中期付款**
+**I8.2　已有中期付款**
 
 An interim payment has been ordered in favour of the party who now wishes to discontinue. Even within the 14 days, that party needs the consent of all other parties or the leave of the court (O.21 r.2(2A)).
 
-**I7.3　已经超过 14 日**
+**I8.3　已经超过 14 日**
 
 The 14 days have expired. Before trial I would file the written consent of every party. Otherwise I would apply by summons for leave on terms (O.21 r.3). If the defendant maintains the counterclaim, I would seek agreement or directions for it to continue separately.
 
-**I7.3.1　搭案件管理传票**
+**I8.3.1　搭案件管理传票**
 
 A case management summons is already listed. I would apply for leave by notice under O.25 r.7, served at least seven days before the time fixed. That day is not counted. A Saturday, general holiday or gale or black rainstorm warning day inside those seven days is excluded. These are not clear days. The notice would specify the order sought.
 
-**I7.3.2　撤回已经发出的传票**
+**I8.3.2　撤回已经发出的传票**
 
 The document to be withdrawn is a summons that has already been issued. Leave is required (O.21 r.6). The 14 days for discontinuing the action do not authorise that withdrawal.
 
-**I7.4　通常的讼费**
+**I8.4　通常的讼费**
 
 The plaintiff discontinues. The general rule is that the discontinuing party pays the other party’s costs (Ta Tung China & Arts Ltd v Fontana Restaurant Ltd).
 
-**I7.4.1　例外情况**
+**I8.4.1　例外情况**
 
 The circumstances are exceptional. The court may depart from the usual costs order and may receive evidence on costs. There should not be a trial solely to determine costs (Townmens Investment Co Ltd v Wider River Ltd).
 
-**I7.5　再诉**
+**I8.5　再诉**
 
 Leave was granted without a term barring a further action. Discontinuance is not a defence to a later action for the same, or substantially the same, cause of action (O.21 r.4). I would check limitation before issuing again. Discontinuance does not extend the limitation period.
 
-**I7.5.1　前案讼费未付**
+**I8.5.1　前案讼费未付**
 
 The earlier costs remain unpaid and the new action is on the same matter. On application, the court may stay the new action until those costs are paid (O.21 r.5). The stay is not an automatic obligation to pay every cost of the defence.
 
-**I7.6　只终止对部分被告**
+**I8.6　只终止对部分被告**
 
 The plaintiff discontinues against [defendant] only. The claim against the other defendants continues. There is no agreement on costs. The court decides those costs (O.21 r.3; *Sanderson* / *Bullock* costs order).
 
 **连带考点**（题目同时问到才转）
 
-- 接受付款和撤回要约：[I3](#i3-接受撤回及提款)
+- 接受付款和撤回要约：[I4](#i4-接受撤回及提款)
 - 能直接做成的同意命令：[E3](#e3-命令和解及执行措辞)
 - 再诉的时效：[A2](#a2-时效与保护性令状)
-<!-- END:compiled I7 -->
-
-### I8 连续报价计算
-
-<!-- BEGIN:compiled I8 (来源：[CO14] Settlement, Sanctioned Offers and Discontinuance.md 答题块，勿在此处修改) -->
-**制度卡**：I 卡 · 6.1 怎样比较（CO14；答题块原文，深查看该节）
-
-| 考官问法或案情 | 依次选段（本题内） |
-| --- | --- |
-| 逐轮比较 | 先填 1，再按金额状态选 2–4 |
-| 确定起算点 | 5 |
-| 拟令 | 6 或 7 |
-| 非正式函 | 8 |
-| **考场直接抄写（统一 4 步填空总模板）** | **9（含 4 选 1 结局命令段）** |
-
-**从题面取值**　逐轮记提议人、范围、送达日、截止日、累计金额、利息口径及存续状态。 每轮独立算截止日，先按 I2 核形式。已接受时停止判后比较，改查 I3。假设改变时重画一行。
-
-| # | 提议及身份 | 形式/含息校验 | 送达日 | 免许可接受末日 | 该日判决名义额 | 提议额 | 是否触发 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [sanctioned payment HK$金额] | [金钱案须付款入庭；未写明=含息] | [日期] | [通知送达后 28 日] | [本金＋至该日利息] | [金额] | [原告未胜过则触发 r.23] |
-| 2 | [plaintiff's sanctioned offer HK$金额] | [书面要约；写明含/不含息] | [日期] | [要约送达后 28 日] | [同上，按此末日另算] | [金额] | [原告严格胜过才触发 r.24] |
-| 3 | [追加或替换] | [核累计还是替换；含息口径] | [通知送达日] | [本轮末日] | [同口径判额或范围] | [累计或替换总额] | [先查最早触发轮次] |
-| 4 | [金钱案 D 只发 Offer / WPSATC 信] | [未付款入庭→不触发 O.22；O.62 r.5(1)(d) 排除] | [日期] | [28 日 / 信中所定期限] | [仅对照用] | [金额] | [无 O.22 后果，亦受 r.5(1)(d) 排除] |
-
-**I8.1　日期与比较方向**
-
-Under O.22 r.12, [proposal] took effect on service on [date]. The ordinary 28-day period ended on [date]. Compare each subsisting proposal covering the same relief at its own cut-off (Novo Steel). Equality engages r.23 for D’s payment. Only a strictly better result for P engages r.24 on P’s offer.
-
-**I8.2　追加与替换**
-
-The notice describes HKD [increase] as an additional sum. The cumulative payment is HKD [previous deposit] plus HKD [increase], giving HKD [total]. If the notice instead states a replacement total, use that total once. I would not deduct the deposit again from the judgment merely because it was paid into court.
-
-**I8.3.1　本金另加利息**
-
-The award of HK$[principal] is exclusive of interest. I need the payment notice and the amount of interest accrued by [cut-off]. If the payment includes interest, add that accrued interest to the principal. Until those figures are available I cannot tell whether P beat the payment (O.22 r.26).
-
-**I8.3.2　判额已含利息**
-
-Under O.22 r.26, absent contrary terms, compare the payment with principal plus interest to [cut-off]. Starting from HKD [judgment including interest], deduct only the interest accruing after that date. Obtain the principal, rate and accrual dates. If the resulting figure exceeds HKD [payment], r.23 does not apply to that payment. Equality or a lower figure engages it.
-
-**I8.3.3　明示排息或能确定金额上限**
-
-Assuming non-negative interest on the same claim, the earlier inclusive figure cannot exceed the final inclusive award of HK$[award]. A valid higher payment therefore suffices. For an expressly interest-exclusive offer, inspect the separate interest terms under r.26(2) and compare principal with principal. A higher offer by P cannot be beaten if even the final inclusive award falls below it.
-
-**I8.4　利息未知 · 倒算临界值**
-
-The difference between the inclusive award and the deposit is HK$[award less deposit]. If interest accruing after [cut-off] equals or exceeds that difference, P did not beat the deposit. If it is smaller, P beat it. I would obtain the interest breakdown before fixing the first effective date.
-
-**I8.5　选首个触发日**
-
-The proposal of [date] did not trigger the costs consequences because [comparison]. The first effective trigger is [proposal] if [comparison] is established. Otherwise consider [next proposal]. Later improvements do not restart an earlier effective split (Rai Rana, Hung Sau Fung).
-
-**I8.6　被告付款未被胜过 · 费用与利息**
-
-As the comparable judgment of HKD [sum] did not exceed D’s payment of HKD [amount], I would seek P’s ordinary costs through [cut-off] and D’s indemnity costs from [next day], unless unjust under r.23. Seek disallowance of P’s subsequent damages interest and interest on D’s later costs up to ten percentage points above judgment rate.
-
-**I8.7　原告严格胜过自己的要约**
-
-P recovered HKD [sum], exceeding its HKD [offer] on the same basis. Unless unjust under r.24, seek ordinary costs through [cut-off] and indemnity costs from [next day], with enhanced interest on damages excluding interest and on those costs, each up to ten percentage points above judgment rate.
-
-**I8.8　非正式数字**
-
-A negotiating figure is not a deposit. Where a sanctioned payment could have given equivalent protection, disregard the Calderbank letter marked “without prejudice save as to costs” under O.62 r.5(1)(d).
-
-**I8.9　考场统一 4 步填空总模板（直接抄写版）**
-
-- **Step 1　固定基准段（零改动直接抄）**
-
-Under O.22 r.26, sanctioned offers and payments are deemed to be inclusive of interest unless otherwise stated. To compare a subsisting sanctioned offer or payment with the judgment, the court compares it with what the plaintiff would notionally have obtained under the judgment by the last day for accepting it without leave (Novo Steel (HK) Ltd v Peako Engineering Co Ltd). Where multiple offers or payments are made, each subsisting proposal covering the same relief is tested at its own cut-off date, and later proposals do not restart an earlier effective split (Rai Rana; Hung Sau Fung).
-
-- **Step 2　逐轮套写句（按题面轮次选抄，只填日期与金额）**
- - *D 付款入庭（追加写累计）*：On [service date], D paid HKD [amount] (bringing the cumulative payment to HKD [total], [inclusive/exclusive] of interest) into court; the 28-day period expired on [cut-off date]. Because the comparable judgment of HKD [sum] [exceeded / did not exceed] HKD [total], O.22 r.23 [does not apply / is engaged].
- - *P 发出要约*：On [service date], P served a sanctioned offer of HKD [amount] ([inclusive/exclusive] of interest); the 28-day period expired on [cut-off date]. Because P’s comparable judgment of HKD [sum] [strictly exceeded / did not strictly exceed] HKD [amount], O.22 r.24 [is engaged / does not apply]. (Where P’s offer of HKD [amount] exceeds the inclusive judgment of HKD [award], P failed to beat its own offer and the offer is ignored: it neither entitles P to r.24 consequences nor assists D in varying the costs order nisi.)
- - *D 在金钱申索只发 Offer（未付款入庭）或 Calderbank*：On [service date], D served a [sanctioned offer / Calderbank letter] of HKD [amount] ([inclusive/exclusive] of interest) without paying into court. In a money claim, a defendant must make a sanctioned payment into court (O.22 r.3); under O.22 r.2(4), a mere offer by D does not carry the O.22 costs consequences even if it exceeds the judgment sum. Moreover, where a sanctioned payment could have given equivalent protection, the resulting Calderbank offer is disregarded under the exclusionary rule in O.62 r.5(1)(d).
-
-- **Step 3　利息口径补充（题目只给含息总判额、或只给不含息本金时加抄）**
-
-Starting from the inclusive judgment of HKD [award], only interest accruing after [cut-off date] is deducted. Even without deducting post-cut-off interest, the inclusive judgment of HKD [award] already falls below HKD [higher offer/payment], so P cannot have beaten it. Conversely, for a lower payment of HKD [lower payment], deduct post-cut-off interest first (or compare the shortfall HKD [award less payment] against post-cut-off interest); P only beats the payment if post-cut-off interest is smaller than that difference (whereas if the judgment of HKD [principal] is exclusive of interest, even without adding pre-cut-off interest it already exceeds a lower payment of HKD [lower payment]; where no principal or interest rate is provided to compute post-cut-off interest and the short period cannot bridge that difference, the payment still fails to beat the judgment and is ignored).
-
-- **Step 4　结局命令段（4 选 1 直接抄）**
- - **A. D 付款未被 P 胜过（O.22 r.23）**：The proper order is: (1) D to pay P’s costs on a party-and-party basis up to [cut-off date]; (2) P to pay D’s costs on an indemnity basis from [next day] to judgment (O.22 r.23); (3) P’s interest on damages after [cut-off date] be disallowed, and P to pay interest on D’s costs from [next day] at up to 10% above judgment rate, unless unjust.
- - **B. P 严格胜过自己的要约（O.22 r.24）**：The proper order is: (1) D to pay P’s costs on a party-and-party basis up to [cut-off date]; (2) D to pay P’s costs on an indemnity basis from [next day] to judgment (O.22 r.24); (3) D to pay enhanced interest on the principal sum and on P’s costs from [next day] at up to 10% above judgment rate, unless unjust.
- - **C. 金钱案 D 仅发 Offer / Calderbank（受 O.62 r.5(1)(d) 排除）**：Because D’s money-claim offer was not accompanied by a payment into court under O.22 r.3, it does not engage O.22 r.23 (O.22 r.2(4)), and under the exclusionary rule in O.62 r.5(1)(d) the court will disregard it where a sanctioned payment could have been made. Accordingly, D is unlikely to succeed in varying the costs order nisi, and costs should follow the event under O.62 r.3.
- - **D. 全部未触发（回归一般规则）**：As none of the offers or payments engaged O.22 rr.23–24 (and any non-compliant offer is disregarded under O.62 r.5(1)(d)), costs should follow the event under O.62 r.3, with D paying P’s costs on a party-and-party basis, to be taxed if not agreed.
-
-**算例 · 同额换提议人**　假设本金 HK$900,000，自 1 月 1 日每月计息 HK$6,000，9 月 15 日判决。3 月 10 日送达，4 月 7 日为普通接受末日。按 O.22 r.26(1) 计至普通接受末日 4 月 7 日（含当日），整月加 3 × 6,000，不足月按当月天数加 6,000 × 7/30，可比金额为 HK$919,400。若被告付 HK$950,000，适用 r.23，前段至 4 月 7 日，后段自 4 月 8 日起。若相同数字由原告提出，原告没有严格胜过，r.24 不触发。
-
-**连带考点**：A1 · F10 · G8 · I2 · I3 · I4 · I5 · J4 · M6
 <!-- END:compiled I8 -->
 
 ## J　讼费与评税
@@ -9261,7 +9261,7 @@ The defendant discontinued the counterclaim, or withdrew the claim, by written n
 **连带考点**（题目同时问到才转）
 
 - 无理拒绝调解：[G2](#g2-调解与早期和解)
-- 哪一份要约触发：[I8](#i8-连续报价计算)
+- 哪一份要约触发：[I7](#i7-连续报价计算)
 - 申请许可修订的聆讯讼费：[C6](#c6-修改与过时效)
 <!-- END:compiled J1 -->
 
@@ -9290,7 +9290,7 @@ The defendant discontinued the counterclaim, or withdrew the claim, by written n
 - **4. 已经有权取讼费，但还没算金额？**
  - 权利（entitlement）不等于数额（amount），须经评定或协议后才能执行具体金额（→ **J2.4.4**；算定与支付见 [J7](#j7-费用获判评定与支付)）
 
-> 注：判决附 `costs order nisi` 不服在宣判后 14 日内依 `O.42 r.5B(6)` 以传票申请变更，见 [J7.2](#j7-费用获判评定与支付)；和解要约与付款的判后讼费后果见 [I3](#i3-接受撤回及提款)／[I4](#i4-被告付款与判决)。
+> 注：判决附 `costs order nisi` 不服在宣判后 14 日内依 `O.42 r.5B(6)` 以传票申请变更，见 [J7.2](#j7-费用获判评定与支付)；和解要约与付款的判后讼费后果见 [I4](#i4-接受撤回及提款)／[I5](#i5-被告付款与判决)。
 
 **英文作答段落**
 
@@ -9517,7 +9517,7 @@ The taxing master has reviewed the disputed items under O.62 r.34, written reaso
 **制度卡**：J 卡 · 4.3 O.62A 评税要约（CO17；制度依据，详见该节）
 
 **判断次序**
-> 先分清两笔钱：争的是讼费账单应付多少＋评税费用（`costs of taxation`）由谁承担，适用 **O.62A**；若还在谈本案赔偿金额，转 [I2](#i2-正式要约与付款) 的 O.22。步骤 1–3 中的 paying party 指原本须付讼费方，receiving party 指获判讼费方。
+> 先分清两笔钱：争的是讼费账单应付多少＋评税费用（`costs of taxation`）由谁承担，适用 **O.62A**；若还在谈本案赔偿金额，转 [I3](#i3-正式要约与付款) 的 O.22。步骤 1–3 中的 paying party 指原本须付讼费方，receiving party 指获判讼费方。
 
 - **0. 先排除例外**
  - 有人在本案现曾接受法律援助 → `O.62A r.1(2)` 排除其适用，勿把普通协商当作享有 O.62A 后果（→ **J5.3**）
@@ -9658,7 +9658,7 @@ I would reconcile receipts, interim payments and the court ledger. A sum already
 **连带考点**（题目同时问到才转）
 
 - 正式评税的程序：[J4](#j4-正式评税与复核)
-- 诉讼标的的正式付款：[I2](#i2-正式要约与付款)
+- 诉讼标的的正式付款：[I3](#i3-正式要约与付款)
 <!-- END:compiled J5 -->
 
 
@@ -9717,7 +9717,7 @@ The expense followed the client’s instruction despite proper advice. Defeat al
 **制度卡**：J 卡 · 4.1 简易评估（CO17；答题块原文，深查看该节）
 
 **判断次序**
-> **从题面取值**：宣判日、书面命令、保留费用范围、申请期限、拟替代命令。判后和解比较另查 [I8](#i8-连续报价计算)；正式评税复核转 [J4](#j4-正式评税与复核)。
+> **从题面取值**：宣判日、书面命令、保留费用范围、申请期限、拟替代命令。判后和解比较另查 [I7](#i7-连续报价计算)；正式评税复核转 [J4](#j4-正式评税与复核)。
 
 - **1. 判决附 `costs order nisi`：问命令的效果与怎么变更？**
  - 先交代归属、范围（含明确涵盖的 `costs reserved`）及默认 `party-and-party` 评税基准（`O.62 r.28(2)`）→ **J7.1**
@@ -9755,7 +9755,7 @@ Where O.62 r.9B(1) applies to a direction under r.9(4)(b) or an order under r.9A
 
 Where the court makes an unconditional summary assessment under O.62 r.9A(1)(a), neither party has a right to elect taxation. Only where the court makes a conditional order under O.62 r.9A(1)(b) is either party entitled to have the costs taxed under r.9A(2). Under r.9A(4)–(5), if the amount paid equals or exceeds the taxed costs, or the taxed costs do not materially exceed the amount paid (including where the excess is disproportionate to the costs of taxation), the taxing master may impose an adverse order as to the costs of taxation.
 
-**连带考点**：B4 · B8 · D1 · D3 · F8 · I2 · I4 · J2 · J3 · J4 · Master「算日方法」
+**连带考点**：B4 · B8 · D1 · D3 · F12 · I3 · I5 · J2 · J3 · J4 · Master「算日方法」
 <!-- END:compiled J7 -->
 
 ## L　执行及回收
@@ -9794,7 +9794,7 @@ Where the court makes an unconditional summary assessment under O.62 r.9A(1)(a),
  - **依 `O.49B r.1B(3)`（违反 `r.1B(2)` 分期付款令）** → 以 **Form 105** 提前至少 **2 个 clear days** 通知，由债务人证明 `good cause`（→ **L1.4**）。
 - **4. 不出席讯问与上诉分流**：
  - 不按令出席可构成藐视：先向法官单方申请许可（附陈述书＋誓章）→ 许可后 **14 日内**将原诉传票排期（许可日不计入，周六计入），并于聆讯前至少 **8 个 clear days** 亲自送达（两端不计入，> 7 日周六计入）（→ **L1.5＋L1.5.1**）。
- - `O.49B` 命令**直上上诉法庭**（不走聆案官→内庭法官，见 [M1](#m1-聆案官上诉)）。
+ - `O.49B` 命令**直上上诉法庭**（不走聆案官→内庭法官，见 [M2](#m2-聆案官上诉)）。
 
 **先看问句。** 问讯问谁、监禁的门槛，看**表一**。问不出庭和讼费，看**表二**。
 
@@ -9820,7 +9820,7 @@ Where the court makes an unconditional summary assessment under O.62 r.9A(1)(a),
 
 **英文作答段落**
 
-<!-- 8 clear days 长于 7 日，中间周六计入，与 2 个 clear days 不同。14 日与其他长于 7 日的期间相同。O.49B 的上诉路线用 M1.2，不在本题重写期限。 -->
+<!-- 8 clear days 长于 7 日，中间周六计入，与 2 个 clear days 不同。14 日与其他长于 7 日的期间相同。O.49B 的上诉路线用 M2.2，不在本题重写期限。 -->
 
 **L1.1　先核余额和暂缓**
 
@@ -9873,7 +9873,7 @@ The examination produced nothing. I would expect no order as to costs (*Trading 
 **连带考点**（题目同时问到才转）
 
 - 选出手段之后的执行：[L5](#l5-收款策略与竞合)
-- O.49B 命令的上诉：[M1](#m1-聆案官上诉)
+- O.49B 命令的上诉：[M2](#m2-聆案官上诉)
 <!-- END:compiled L1 -->
 
 ### L2 扣押动产
@@ -9914,7 +9914,7 @@ The examination produced nothing. I would expect no order as to costs (*Trading 
 | 已按令状出售 | 买家取得良好业权（HCO s.21D(2)）。 | 5 |
 | 有特殊情况使执行不适宜，或债务人无力支付，并有资力证据和可行的付款建议 | 可以暂缓。判决时口头申请，或其后传票加誓章。回讯日前不少于 **4 个 clear days** 送达债权人（O.47 r.1(4)）。 | 6＋6.1 |
 | 高等法院，这 4 日经过八月 | 期间不超过一个月。除非法院另有指示，八月不计入。区域法院不剔除八月。 | 6.2 |
-| 判输后想 **delay enforcement / pay by instalments**（暂缓执行或分期） | **固定组合套路**：认责阶段用 **O.13A**（[D4](#d4-正式承认与分期)）；已入判无力一次付清，依 **O.47 r.1** 申请 **stay of execution + instalments**（交完整资力证据＋可行付款方案，回讯前不少于 **4 个 clear days** 送达）；正上诉须另申 **stay pending appeal**（[M5](#m5-stay-与逾期)）。 | 6＋6.1（高院跨 8 月加 6.2） |
+| 判输后想 **delay enforcement / pay by instalments**（暂缓执行或分期） | **固定组合套路**：认责阶段用 **O.13A**（[D4](#d4-正式承认与分期)）；已入判无力一次付清，依 **O.47 r.1** 申请 **stay of execution + instalments**（交完整资力证据＋可行付款方案，回讯前不少于 **4 个 clear days** 送达）；正上诉须另申 **stay pending appeal**（[M7](#m7-stay-与逾期)）。 | 6＋6.1（高院跨 8 月加 6.2） |
 
 **英文作答段落**
 
@@ -10423,19 +10423,89 @@ The company has been wound up (or the debtor has been adjudged bankrupt). An att
 - **DC Judge驳回简易判决。** 往届讲评：题目写明是法官而不是Master，上诉由DC Judge到CA：先向该法官申请上诉许可，被拒再向CA申请；驳回简易判决属非正审决定，考生误用正审的 28 天。除非明文规定不得上诉，任何决定都可以复核或上诉。
 - **上诉只改赔偿额时的原审讼费。** 往届讲评：上诉只就赔偿额获部分胜诉，原告仍是原审胜方，原审讼费仍按结果判给原告。
 
-### M1 聆案官上诉
+### M1 宣判后未盖印
 
 <!-- BEGIN:compiled M1 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 2.1 往届给分的操作顺序（CO19；制度依据，详见该节）
 
 **判断次序**
+- 宣判后还没盖印，命令生效了吗？上诉期开始算了吗？
+ - **通常已生效**，上诉期也从**宣告日**起算，不等盖印（→ **M1.3**）。
+- 能不能请原审法官重新考虑（*In re L*）？
+ - **盖印前** → 可以请原审重开已提出但未处理的救济（有权 ≠ 必改）；但这**不代替上诉，也不暂停执行**（→ **M1.1／M1.4**）。
+ - **盖印后** → 不能再靠这条盖印前的重开权（→ **M1.2**）。
+
+**先看问句。** 问盖印了没有、命令何时生效，看**表一**。问上诉期限还在不在，看**表二**。
+
+**表一　盖印前后**
+
+| 书面命令的状态 | 可以做什么 | 英文段号 |
+| --- | --- | --- |
+| 尚未盖印，漏判的是诉状已经请求、证据已经在卷的救济 | 立即请原审法官在盖印前重新考虑（In re L）。指出权利依据、卷内协议、期间和建议措辞，并说明为何现在更正是合理的。 | 1 |
+| 法官有权重开 | 这只是有权考虑。仍须说明更正为何合理。不是必然改判。 | 1.1 |
+| 已经盖印，错误是笔误 | 用 slip rule 更正偶然的文字错误。不再用盖印前的重开。 | 2 |
+| 已经盖印，漏掉的是一项实质救济 | 盖印前的重开不再是途径。按上诉处理，并保住期限。 | 2.1 |
+| 不论是否已经盖印 | 命令通常在宣告时生效（O.42 r.3）。不要把尚未盖印当成判决尚未生效。 | 3 |
+
+**表二　期限**
+
+28 日长于 7 日。宣告日不计入，中间的周六和公众假期计入。
+
+| 要保住的期限 | 从哪一天起 | 英文段号 |
+| --- | --- | --- |
+| CFI终局判决的上诉通知 | 宣告后 28 日内送达（O.59 r.4(1)(c)）。不等盖印。请法官重开不停止这 28 日。 | 4 |
+| 执行已经开始 | 另行申请暂缓。重开申请本身不是暂缓。 | 4.1 |
+
+**英文作答段落**
+
+**M1.1　盖印前**
+
+The order has not been sealed. The judgment omitted [interest or other relief] which was claimed and supported by the evidence. I would ask the trial judge promptly to reconsider that omission before sealing (In re L). I would identify the pleaded entitlement, [document] already in evidence, the period, the proposed wording, and the calculation of HK$[sum].
+
+**M1.1.1　有权考虑，不是必定改判**
+
+The judge has power to reconsider the order before it is sealed. That power does not mean the omission must be corrected. I would explain why a correction is justified now.
+
+**M1.2　盖印后的笔误**
+
+The order was sealed on [date]. The error is an accidental clerical slip. I would ask for it to be corrected under the slip rule. I would not rely on the jurisdiction to reconsider an unsealed order.
+
+**M1.2.1　盖印后漏掉实质救济**
+
+The order was sealed. The omission is a substantive award, not a clerical slip. I would not ask the judge to use the pre-sealing jurisdiction. I would challenge the order by appeal and keep the appeal deadline.
+
+**M1.3　宣告时生效**
+
+The judge pronounced the order on [date]. It took effect then (O.42 r.3). I would not treat it as ineffective merely because it has not been sealed.
+
+**M1.4　28 日**
+
+This is a final judgment of the Court of First Instance. I would serve the notice of appeal within 28 days after [date] (O.59 r.4(1)(c)). That day is not counted. Saturdays and general holidays inside the 28 days are counted. I would not wait for sealing. An application to reconsider the order does not stop this period.
+
+**M1.4.1　执行**
+
+[Winner] has started enforcement. I would apply separately for a stay. The request that the judge reconsider the order is not a stay.
+
+**连带考点**（题目同时问到才转）
+
+- 暂缓的条件：[M7](#m7-stay-与逾期)
+- 法官的上诉路线：[M3](#m3-cfi-法官与区院上诉)
+<!-- END:compiled M1 -->
+
+
+### M2 聆案官上诉
+
+<!-- BEGIN:compiled M2 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+**制度卡**：M 卡 · 2.1 往届给分的操作顺序（CO19；制度依据，详见该节）
+
+**判断次序**
 - 谁作的决定？
- - 法官的决定 → 转 [M2](#m2-cfi-法官与区院上诉)。
- - 司法常务官就「公司由董事代表出庭」批出/拒绝/撤销许可 → **不准上诉**（→ **M1.3**）。
- - Master 依 `O.58 r.2` 列明的终局类决定（或 `O.49B` 命令）→ 免许可直上 **CA**（→ **M1.2**）。
- - Master 的其他普通决定 → **免许可**上诉至 **Judge in Chambers**（→ **M1.1**）。
+ - 法官的决定 → 转 [M3](#m3-cfi-法官与区院上诉)。
+ - 司法常务官就「公司由董事代表出庭」批出/拒绝/撤销许可 → **不准上诉**（→ **M2.3**）。
+ - Master 依 `O.58 r.2` 列明的终局类决定（或 `O.49B` 命令）→ 免许可直上 **CA**（→ **M2.2**）。
+ - Master 的其他普通决定 → **免许可**上诉至 **Judge in Chambers**（→ **M2.1**）。
 - 走普通路线（Master → Judge in Chambers）的期限？
- - 决定后 **14 日内**发出上诉通知（决定日不算，周六计入）；发出后 **5 日内**送达（≤7 日排除指定日）；送达后至少隔 **2 个 clear days** 才聆讯（→ **M1.1.1**）。
+ - 决定后 **14 日内**发出上诉通知（决定日不算，周六计入）；发出后 **5 日内**送达（≤7 日排除指定日）；送达后至少隔 **2 个 clear days** 才聆讯（→ **M2.1.1**）。
 
 **先看问句。** 问上诉到哪里、要不要许可，看**表一**。问聆讯和新证据，看**表二**。
 
@@ -10459,64 +10529,64 @@ The company has been wound up (or the debtor has been adjudged bankrupt). An att
 
 **英文作答段落**
 
-**M1.1　CFI Master**
+**M2.1　CFI Master**
 
 [Master]’s decision is an ordinary interlocutory decision. I would appeal as of right to a Judge in Chambers under RHC O.58 r.1(1). Unless the court otherwise orders, I would issue the notice within 14 days after the decision and serve it on every other party within five days after issue; the appeal cannot be heard sooner than two clear days after service (RHC O.58 r.1(3)). The day of the decision is not counted, and Saturdays inside those 14 days are counted; the 5 days and two clear days exclude specified days, and clear days exclude both ends.
 
-**M1.1.1　DC Master**
+**M2.1.1　DC Master**
 
 A District Court master made the decision. I would appeal as of right to a District Judge under RDC O.58 r.1(1). Unless the court otherwise orders, I would issue the notice within 14 days after the decision and serve it within five days after issue; the appeal cannot be heard sooner than two clear days after service (RDC O.58 r.1(3)). I would not apply for leave under O.59, and I would not appeal to the Court of Appeal.
 
-**M1.2　O.58 r.2**
+**M2.2　O.58 r.2**
 
 The decision is a non-interlocutory decision listed in O.58 r.2: [trial under O.14 r.6(2) or O.36 r.1, assessment of damages, O.84A r.3, O.49B, a winding-up or bankruptcy petition, or an issue under O.17 r.11(2)]. The appeal lies to the Court of Appeal, not to a Judge in Chambers.
 
-**M1.3　不准上诉**
+**M2.3　不准上诉**
 
 The Registrar gave, refused or revoked leave under O.5 r.6 or O.12 r.1 for a director to represent the company. No appeal lies. I would not issue a 14-day notice of appeal.
 
-**M1.4　重新审理**
+**M2.4　重新审理**
 
 The appellant opens. The hearing is a rehearing. The Judge may consider the Master’s view and is not bound by it.
 
-**M1.5　决定前的证据**
+**M2.5　决定前的证据**
 
 [Record] predates the Master’s decision and was not put before the Master. No special ground explains why it could not have been produced then. Further evidence is not received (RHC O.58 r.1(5) / RDC O.58 r.1(4)).
 
-**M1.5.1　决定之后**
+**M2.5.1　决定之后**
 
 [Event] occurred after the Master’s decision. Evidence of that later matter may be received. Special grounds are not required for that category (RHC O.58 r.1(5) / RDC O.58 r.1(4)).
 
-**M1.6　暂缓和两级讼费**
+**M2.6　暂缓和两级讼费**
 
 Filing the notice does not stay the order. I would apply separately for a stay. I would ask for the costs of the hearing before the Master and of this appeal (O.58 r.1(4); O.62 r.4(2)).
 
 **连带考点**（题目同时问到才转）
 
-- 法官的许可和 28 日：[M2](#m2-cfi-法官与区院上诉)
-- 暂缓的条件：[M5](#m5-stay-与逾期)
-- 上诉讼费担保：[M7](#m7-上诉讼费担保)
-<!-- END:compiled M1 -->
+- 法官的许可和 28 日：[M3](#m3-cfi-法官与区院上诉)
+- 暂缓的条件：[M7](#m7-stay-与逾期)
+- 上诉讼费担保：[M8](#m8-上诉讼费担保)
+<!-- END:compiled M2 -->
 
 
-### M2 CFI 法官与区院上诉
+### M3 CFI 法官与区院上诉
 
-<!-- BEGIN:compiled M2 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled M3 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 1.1 CA拒绝向CA上诉的许可（CO19；制度依据，详见该节）
 
 **判断次序**
 - 先看是谁作的什么决定（**不等盖印**，从作出日起算）：
- - **CFI Judge 终局判决**或 `O.59 r.21` 法定非中间 → 免许可，**28 日内**送达上诉通知（→ **M2.1**；法定非中间见 **M2.2.11**）。
- - **CFI Judge 普通中间决定**（含驳回简易判决）或 `s.14(3)(e)` 例外 → 须许可，**14 日内**先向原审申请（→ **M2.2**）。
- - **DC Judge 决定** → 一律须许可，不经 CFI 直上 CA：终局／`r.4` 非中间 **28 日**，中间 **14 日**（→ **M2.3／M2.3.1**）。
- - **Master 普通决定** → 免许可上诉至 Judge in Chambers，14 日发出＋5 日送达（→ **M2.4**）。
+ - **CFI Judge 终局判决**或 `O.59 r.21` 法定非中间 → 免许可，**28 日内**送达上诉通知（→ **M3.1**；法定非中间见 **M3.2.11**）。
+ - **CFI Judge 普通中间决定**（含驳回简易判决）或 `s.14(3)(e)` 例外 → 须许可，**14 日内**先向原审申请（→ **M3.2**）。
+ - **DC Judge 决定** → 一律须许可，不经 CFI 直上 CA：终局／`r.4` 非中间 **28 日**，中间 **14 日**（→ **M3.3／M3.3.1**）。
+ - **Master 普通决定** → 免许可上诉至 Judge in Chambers，14 日发出＋5 日送达（→ **M3.4**）。
 - 需要许可但被拒、或仅在纸上决定时怎么办？
- - 原审拒绝 → **14 日内**向 CA 再申请（`O.59 r.2B(3)`）（→ **M2.2.1**）。
- - CA 书面决定 → 获通知后 **7 日内**要求口头复议（`r.2A(7)`）（→ **M2.2.3**）；若是 single JA 拒绝，另从拒绝日起 **7 日内**向 2-judge CA 重新申请（`r.2C`）（→ **M2.2.7**）。
- - 获批之后 → 通常 **7 日内**送达上诉通知（→ **M2.2.6**）。
- - CA 拒绝「向 CA 上诉」的许可 → `HCO s.14AB` 终局，**不能再去 CFA**（→ **M2.6**）。
+ - 原审拒绝 → **14 日内**向 CA 再申请（`O.59 r.2B(3)`）（→ **M3.2.1**）。
+ - CA 书面决定 → 获通知后 **7 日内**要求口头复议（`r.2A(7)`）（→ **M3.2.3**）；若是 single JA 拒绝，另从拒绝日起 **7 日内**向 2-judge CA 重新申请（`r.2C`）（→ **M3.2.7**）。
+ - 获批之后 → 通常 **7 日内**送达上诉通知（→ **M3.2.6**）。
+ - CA 拒绝「向 CA 上诉」的许可 → `HCO s.14AB` 终局，**不能再去 CFA**（→ **M3.6**）。
 
-**先看问句。** 原判看表一。许可被拒、需要复议或已获许可看表二。上诉资格看表三。问向CA交什么、为什么应获许可看表四，详细胜算转 [M3](#m3-许可事实与裁量)。若只问能否把 CA 拒绝许可一事上诉至 CFA，直接写 6。
+**先看问句。** 原判看表一。许可被拒、需要复议或已获许可看表二。上诉资格看表三。问向CA交什么、为什么应获许可看表四，详细胜算转 [M4](#m4-许可事实与裁量)。若只问能否把 CA 拒绝许可一事上诉至 CFA，直接写 6。
 
 **表一　路线和第一段期限**
 
@@ -10544,9 +10614,9 @@ Filing the notice does not stay the order. I would apply separately for a stay. 
 | **CA 禁止复议** | CA 认定申请 totally without merit | r.2A(8) 允许法院明令禁止依第 (7) 款口头复议。仅凭批评措辞不能断言已有禁令。即使有禁令，也要查 r.2C。 | 2.4 |
 | **single JA 拒绝** | 单一上诉法官拒绝 r.2A(1)、r.2B(3) 或 r.2BA(1) 范围内的申请 | 不论有无聆讯，受影响一方可依 r.2C 自**拒绝日**后 7 日内向 CA 提出 fresh application，由两名法官处理。不得等收到通知后才开始算。 | 2.7 |
 | **对方反对** | 对方收到双方程序的上诉许可申请，希望反对 | 自该申请送达后 14 日内向 CA 存档并向申请人送达反对陈述（r.2A(4)）。 | 2.5 |
-| **获批之后** | 普通须许可上诉已获批准 | 适用 O.59 r.4 的 7 日类别时，自**获批日**后算 7 日送达上诉通知。清盘、破产等须另核特别类别。 | 2.6，后续 M9 |
+| **获批之后** | 普通须许可上诉已获批准 | 适用 O.59 r.4 的 7 日类别时，自**获批日**后算 7 日送达上诉通知。清盘、破产等须另核特别类别。 | 2.6，后续 M5 |
 | **逾期补救** | 申请许可的期限已过 | 原审法院或CA可在届满前或届满后延长（O.59 r.2B(6)）。上诉通知本身逾期，是另一项申请。 | 5 |
-| **终局死胡同** | 客户想把 CA 拒绝向其上诉的许可一事再上诉至 CFA | HCO s.14AB 阻止对该拒绝向 CFA 上诉。这不排除 CA 内部依法复议或重新申请。针对 CA 实体判决另查 M6。 | 只问 CFA 用 6；问还能怎么办加 2.3 或 2.7 |
+| **终局死胡同** | 客户想把 CA 拒绝向其上诉的许可一事再上诉至 CFA | HCO s.14AB 阻止对该拒绝向 CFA 上诉。这不排除 CA 内部依法复议或重新申请。针对 CA 实体判决另查 M9。 | 只问 CFA 用 6；问还能怎么办加 2.3 或 2.7 |
 
 
 
@@ -10568,123 +10638,123 @@ Filing the notice does not stay the order. I would apply separately for a stay. 
 | --- | --- | --- |
 | 原审拒绝后再申请 | 备 summons 和书面 statement，说明应获许可的原因。原程序为 inter partes 时，申请也按双方程序办理。 | 2.1＋2.8 |
 | 已过期 | 分开核对申请许可和提出上诉本身的期限。前者申请延长许可期间；后者已过则在许可申请中一并请求延长并说明迟延原因。 | 5、2.9，按逾期项目选用 |
-| CFI中间上诉有何胜算 | 依 HCO s.14AA 指出哪项错误使上诉有合理成功机会，或指出为何司法公正另有要求。两者择适用者。 | 2.10，详见 M3 |
+| CFI中间上诉有何胜算 | 依 HCO s.14AA 指出哪项错误使上诉有合理成功机会，或指出为何司法公正另有要求。两者择适用者。 | 2.10，详见 M4 |
 
 **英文作答段落**
 
 <!-- EX01-K 独立维护。Cap4 s14 L16–25、s14AA，RHC O59 L25–48、64–74、86–92、110–125，O3 r.2；2025 Aug Q4 L460–472。s.14AB 的终局性有条文和往届评分；本届讲义正文未讲授。旧表中的延期限制仅取 s.14(3)(a) 所指事项。 -->
 
-**M2.1　CFI的终局判决**
+**M3.1　CFI的终局判决**
 
 [Judge] gave a final judgment on [date]. Leave is not required. I would serve the notice of appeal within 28 days after that day (O.59 r.4(1)(c)). The day of judgment is not counted. Saturdays and general holidays inside the 28 days are counted. I would not wait for the order to be sealed.
 
-**M2.1.1　法定排除**
+**M3.1.1　法定排除**
 
 This order falls within HCO s.14(3)(e) because [it was made by consent or it concerns only discretionary costs]. I would first seek leave from the court below within 14 days of the order under O.59 r.2B.
 
-**M2.1.2　批准延长上诉期限**
+**M3.1.2　批准延长上诉期限**
 
 No appeal lies under HCO s.14(3)(a) from this order of the Court of First Instance allowing an extension of time to appeal. Applying for leave would not overcome that statutory bar.
 
-**M2.2　中间决定**
+**M3.2　中间决定**
 
 This interlocutory decision requires leave under HCO s.14AA. Under O.59 r.2B, I would apply to the court below within 14 days after [decision date], to the same judge where practicable, with draft grounds of appeal. A refusal of summary judgment is interlocutory.
 
-**M2.2.1　原审拒绝**
+**M3.2.1　原审拒绝**
 
 Leave was refused on [date]. I would renew the application to the Court of Appeal within 14 days after that day (O.59 r.2B(3)).
 
-**M2.2.2　跳过原审**
+**M3.2.2　跳过原审**
 
 There are no exceptional circumstances. I would not apply first to the Court of Appeal. A direct application made contrary to the requirement to apply below will be refused without consideration of the merits (O.59 r.2B(4); PD 4.1 para.18).
 
-**M2.2.3　书面决定**
+**M3.2.3　书面决定**
 
 The Court of Appeal decided the application on written submissions alone on [decision date]. Under O.59 r.2A(7), unless barred by an order under r.2A(8), I would request reconsideration at an inter partes oral hearing by [deadline], seven days after [date notice of the determination was given to the client]. The notice date itself is excluded.
 
-**M2.2.4　完全没有理据**
+**M3.2.4　完全没有理据**
 
 The Court of Appeal considers the leave application totally without merit. It may order that no party may request oral reconsideration (O.59 r.2A(8)).
 
-**M2.2.5　反对许可**
+**M3.2.5　反对许可**
 
 The leave application was served on [date]. I would file and serve a statement of opposition within 14 days after that day (O.59 r.2A(4)).
 
-**M2.2.6　许可已批**
+**M3.2.6　许可已批**
 
 Leave was granted on [date]. Under the applicable seven-day provision of O.59 r.4, I would serve the notice of appeal by [deadline], excluding the grant date and applicable specified days.
 
-**M2.2.7　单一上诉法官拒绝后的重新申请**
+**M3.2.7　单一上诉法官拒绝后的重新申请**
 
 The refusal by a single Justice of Appeal on [date] falls within O.59 r.2C. Whether or not there was a hearing, I would make a fresh application to the Court of Appeal by [deadline], within seven days after the refusal itself. This route remains available notwithstanding r.2A(8). Two Justices of Appeal will determine it and the original judge may sit.
 
-**M2.2.8　向CA提交的文书**
+**M3.2.8　向CA提交的文书**
 
 Under O.59 r.2A(1)–(2), I would issue a summons supported by a statement setting out why leave should be granted. If the proceedings below were inter partes, I would make this application inter partes as well.
 
-**M2.2.9　提出上诉的期间已过**
+**M3.2.9　提出上诉的期间已过**
 
 As the time for appealing expired on [date], I would include the necessary application for an extension under O.59 r.2A(3) and explain in the supporting statement why the application was not made in time. If the delay is unexplained (even if not serious), the merits threshold rises from a reasonable prospect to a real prospect of success (*KNM v HTF & Ors*, HCMP 288/2011, §§19–20).
 
-**M2.2.10　CFI中间决定的许可标准**
+**M3.2.10　CFI中间决定的许可标准**
 
 Under HCO s.14AA, the appeal has a reasonable prospect of success because [identified error] materially affected [result]. Alternatively, [specific reason concerning the interests of justice] warrants hearing the appeal.
 
-**M2.2.11　简易方式决定实体权利等法定非中间命令（RHC O.59 r.21 / RDC O.58 r.4）**
+**M3.2.11　简易方式决定实体权利等法定非中间命令（RHC O.59 r.21 / RDC O.58 r.4）**
 
 An order determining a party’s substantive rights in a summary way — including summary judgment under O.14 or O.86, striking out under O.18 r.19, a judgment pursuant to an unless order, an order refusing to set aside a default judgment, or judgment on admissions under O.27 r.3 — as well as orders under O.44A r.3(1), O.49B imprisonment, or O.52 committal, is treated as non-interlocutory. In the Court of First Instance, s.14AA does not apply and an appeal lies as of right within 28 days (RHC O.59 rr.21(1)–(2), 4(1)(c)). In the District Court, leave is still required but the period to apply to the District Judge is 28 days under RDC O.58 rr.2(4)(b) and 4(1)–(2) (whereas dismissing a summary judgment application does not determine substantive rights in a summary way and remains interlocutory, subject to the 14-day period in r.2(4)(c)).
 
-**M2.3　DC Judge的终局决定**
+**M3.3　DC Judge的终局决定**
 
 A District Judge gave a final decision on [date]. Leave is required. The appeal goes to the Court of Appeal, not through the Court of First Instance. I would apply to that judge within 28 days, with draft grounds (RDC O.58 r.2).
 
-**M2.3.1　DC Judge的中间决定**
+**M3.3.1　DC Judge的中间决定**
 
 The District Judge’s decision is interlocutory. I would apply to that judge for leave within 14 days under RDC O.58 r.2(4)(c). If leave is refused, I would renew the application to the Court of Appeal within 14 days from the date of refusal under RDC O.58 r.2(4A).
 
-**M2.4　Master**
+**M3.4　Master**
 
 [Master] made the decision, not a judge. I would not apply for leave under O.59. I would issue a notice of appeal to a Judge in Chambers within 14 days after the decision. The day of the decision is not counted, and Saturdays inside those 14 days are counted. I would serve the notice within 5 days after issue. Those 5 days exclude specified days. The appeal will not be heard sooner than two clear days after service. Both the day of service and the hearing day are excluded, and a specified day falling between them is excluded as well.
 
-**M2.5　许可期限已过**
+**M3.5　许可期限已过**
 
 The time for applying for leave expired on [date]. The court below or the Court of Appeal may extend that period before or after expiry (O.59 r.2B(6)). I would explain the length of the delay, the reason, the merits and the prejudice. If the delay is unexplained (even if not serious), the applicant must show a real prospect of success rather than merely a reasonable prospect (*KNM v HTF & Ors*, HCMP 288/2011, §§19–20).
 
-**M2.6　拒绝向CA上诉的许可**
+**M3.6　拒绝向CA上诉的许可**
 
 No appeal lies to the Court of Final Appeal against the Court of Appeal’s refusal of leave to appeal to it. That refusal is final for this purpose under HCO s.14AB. Any available reconsideration or fresh application within the Court of Appeal is a different procedure.
 
-**M2.7　没有法律利益**
+**M3.7　没有法律利益**
 
 [Person] has no legal interest in the proceedings. Commercial effect alone does not make [person] an appellant.
 
-**M2.7.1　第三方**
+**M3.7.1　第三方**
 
 An order says that [third party] is bound by the proceedings between the plaintiff and the defendant. [Third party] may appeal. Without that order, [third party] may not.
 
 **连带考点**（题目同时问到才转）
 
-- 上诉通知本身逾期：[M5](#m5-stay-与逾期)
-- 获准之后的程序：[M9](#m9-许可之后的上诉程序)
-- CFA的许可：[M6](#m6-被上诉人与终审法院)
-<!-- END:compiled M2 -->
+- 上诉通知本身逾期：[M7](#m7-stay-与逾期)
+- 获准之后的程序：[M5](#m5-许可之后的上诉程序)
+- CFA的许可：[M9](#m9-被上诉人与终审法院)
+<!-- END:compiled M3 -->
 
 
-### M3 许可、事实与裁量
+### M4 许可、事实与裁量
 
-<!-- BEGIN:compiled M3 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled M4 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 3.1 许可门槛（CO19；制度依据，详见该节）
 
 **判断次序**
-- 本节管什么？管「**许可门槛**」与「**上诉怎么挑毛病**」（要不要许可和期限查 [M2](#m2-cfi-法官与区院上诉)；想交新证据查 [M4](#m4-新证据与新论点)）。
+- 本节管什么？管「**许可门槛**」与「**上诉怎么挑毛病**」（要不要许可和期限查 [M3](#m3-cfi-法官与区院上诉)；想交新证据查 [M6](#m6-新证据与新论点)）。
 - 能不能拿到许可？
- - 须证明上诉有 **`reasonable prospect of success`**（高于空想 *fanciful*，不必到 *probable*），或有其他符合公正利益的理由（→ **M3.1**）；DC 决定同标准（→ **M3.1.2**）。
- - 只是不同意结果、指不出错误 → 许可不太可能批出（→ **M3.1.1**）。
- - **逾期申请且迟延无合理解释**（即使不严重）→ 门槛升至 **`real prospect of success`**（→ **M3.1.3**；延期程序见 [M5](#m5-stay-与逾期)）。
+ - 须证明上诉有 **`reasonable prospect of success`**（高于空想 *fanciful*，不必到 *probable*），或有其他符合公正利益的理由（→ **M4.1**）；DC 决定同标准（→ **M4.1.2**）。
+ - 只是不同意结果、指不出错误 → 许可不太可能批出（→ **M4.1.1**）。
+ - **逾期申请且迟延无合理解释**（即使不严重）→ 门槛升至 **`real prospect of success`**（→ **M4.1.3**；延期程序见 [M7](#m7-stay-与逾期)）。
 - 你要推翻的是法官的哪一种结论？
- - **看证人神态得出的主要事实** → 除非 `plainly wrong`，否则不推翻；要靠同期文件直接矛盾去突破（→ **M3.3／M3.3.1**）。
- - **纯推论**（与神态或亲身听证无关）→ 不用 `plainly wrong` 标准（→ **M3.3.2**）。
- - **酌情决定** → 须抓住原则错、漏重要因素、看无关因素或结果明显站不住（→ **M3.4**）。
+ - **看证人神态得出的主要事实** → 除非 `plainly wrong`，否则不推翻；要靠同期文件直接矛盾去突破（→ **M4.3／M4.3.1**）。
+ - **纯推论**（与神态或亲身听证无关）→ 不用 `plainly wrong` 标准（→ **M4.3.2**）。
+ - **酌情决定** → 须抓住原则错、漏重要因素、看无关因素或结果明显站不住（→ **M4.4**）。
 
 **先看问句。** 问有没有合理机会，看**表一**。问攻击的是事实还是裁量，看**表二**。
 
@@ -10695,7 +10765,7 @@ An order says that [third party] is bound by the proceedings between the plainti
 | 有多于空想的胜诉机会，或其他符合公正利益的理由 | 可以申请许可。不必证明很可能胜诉。 | 1 |
 | 只是不同意认定，指不出错误 | 许可不太可能批出。 | 1.1 |
 | DC的决定 | 合理机会是法律适用或事实认定有可争辩的错误。 | 1.2 |
-| **逾期申请**且迟延无可解释（即使不严重） | 门槛提高：须证明 **`real prospect of success`**，而非仅 `reasonable prospect`（*KNM v HTF* §§19–20）；延期程序转 [M5](#m5-stay-与逾期)。 | 1.3 |
+| **逾期申请**且迟延无可解释（即使不严重） | 门槛提高：须证明 **`real prospect of success`**，而非仅 `reasonable prospect`（*KNM v HTF* §§19–20）；延期程序转 [M7](#m7-stay-与逾期)。 | 1.3 |
 
 **表二　上诉怎么审、要推翻哪一种结论（审查标准）**
 
@@ -10710,66 +10780,142 @@ An order says that [third party] is bound by the proceedings between the plainti
 
 **英文作答段落**
 
-**M3.1　合理机会**
+**M4.1　合理机会**
 
 The proposed appeal has a reasonable prospect of success, or there is some other reason in the interests of justice. A reasonable prospect is more than fanciful. It need not be shown to be probable (KNM v HTF).
 
-**M3.1.1　只是不同意**
+**M4.1.1　只是不同意**
 
 The complaint is disagreement with “[finding]” at page [page]. It identifies no error. Leave is unlikely (HCO s.14AA(4); DCO s.63A(2); *楊嬡 v 南華金融*).
 
-**M3.1.2　DC**
+**M4.1.2　DC**
 
 The decision is a District Court decision. A reasonable prospect means an arguable case of a mistake in the application of the law, or a mistake in the finding of fact (楊嬡 v 南華金融控股有限公司).
 
-**M3.1.3　逾期且无可解释（门槛抬升）**
+**M4.1.3　逾期且无可解释（门槛抬升）**
 
 The application for leave is made out of time and the delay is unexplained. Even where the delay is not serious, the merits threshold rises from a reasonable prospect to a real prospect of success (*KNM v HTF & Ors*, HCMP 288/2011, §§19–20). Because [appellant] relies only on [bare disagreement / unsupported ground], it fails to meet that heightened threshold.
 
-**M3.2　按卷宗重审**
+**M4.2　按卷宗重审**
 
 The appellate court reviews the record on a rehearing. It does not hear all the witnesses again.
 
-**M3.3　神态和主要事实**
+**M4.3　神态和主要事实**
 
 The finding is based on demeanour, or partly on demeanour and partly on inherent probabilities. It is a finding of primary fact. It can be overturned only if it is plainly wrong (Ageas).
 
-**M3.3.1　客观矛盾**
+**M4.3.1　客观矛盾**
 
 [Document] records “[words]”. That record directly contradicts “[finding]”. If the judge overlooked it, that is a specific basis for disturbing the finding and reconsidering [relief]. It is not a request to prefer another witness (*KNM v HTF*; *Ageas Insurance Co (Asia) Ltd v Lam Hau Wah Inneo*).
 
-**M3.3.2　纯粹推论**
+**M4.3.2　纯粹推论**
 
 The finding is based purely on inference. It has nothing to do with demeanour or with the judge’s firsthand receipt of evidence. The plainly wrong test does not apply (Ageas).
 
-**M3.4　裁量**
+**M4.4　裁量**
 
 The challenge is to the exercise of discretion. I would identify a wrong principle, a material factor that was omitted, an irrelevant consideration, or a result that is plainly untenable. A preferable result is not enough. I would show why the omission of [document] affected [relief].
 
-**M3.5　策略评估：申请 Leave to Appeal 是否合适（四层分析）**
+**M4.5　策略评估：申请 Leave to Appeal 是否合适（四层分析）**
 
 In advising whether to seek leave to appeal, I would address four considerations: (1) Threshold and prospects — the appeal must show a reasonable prospect of success (more than fanciful, though need not be probable) or another reason in the interests of justice, and challenges to primary factual findings based on demeanour or to judicial discretion face high hurdles. (2) Timing and cost-benefit — strict deadlines apply (14 days for interlocutory decisions; 28 days for final decisions), an appeal does not automatically stay execution, and the sum or principle at stake must be weighed against appellate costs and the risk of an order for security for the costs of the appeal under O.59 r.10(5). (3) Tactical risk — a weak appeal risks refusal of leave, adverse costs (potentially on the indemnity basis if wholly devoid of merit), and further delay. (4) Alternatives — if the order has not yet been sealed and relief was omitted, I would promptly invite the trial judge to reconsider (*In re L*); if immediate enforcement is the concern, I would apply promptly for a stay in the court below or explore settlement pending appeal.
 
 **连带考点**（题目同时问到才转）
 
-- 要不要许可、多少日：[M2](#m2-cfi-法官与区院上诉)
-- Master的普通决定：[M1](#m1-聆案官上诉)
-- 原审当时可以取得的证据：[M4](#m4-新证据与新论点)
-<!-- END:compiled M3 -->
+- 要不要许可、多少日：[M3](#m3-cfi-法官与区院上诉)
+- Master的普通决定：[M2](#m2-聆案官上诉)
+- 原审当时可以取得的证据：[M6](#m6-新证据与新论点)
+<!-- END:compiled M4 -->
 
-### M4 新证据与新论点
+### M5 许可之后的上诉程序
 
-<!-- BEGIN:compiled M4 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled M5 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+**制度卡**：M 卡 · 6. CA的程序与结果（CO19；制度依据，详见该节）
+
+**判断次序**
+- 拿到许可之后，依次走哪几步？
+ - **① 送达上诉通知**（期限查 [M3](#m3-cfi-法官与区院上诉)）：写明质疑哪部分、逐项理由及请求的命令（通知外理由须另取许可）（→ **M5.1**）。
+ - **② 送达后 7 日内交档排期**（`O.59 r.5(1)`）：向司法常务官交盖印命令、判决理由（如有）及两份通知（≤7 日排除指定日）（→ **M5.2**）。
+ - **③ 排期后 4 日内通知已送达的人**（`O.59 r.5(3)`）（≤7 日排除指定日；跨八月另核 `HCO s.31(1)`）（→ **M5.3**）。
+- 上诉人不排期或不想继续怎么办？
+ - 对方不排期 → 可传票申请剔除并要讼费（→ **M5.4**）；上诉人放弃 → 通常驳回并判讼费（→ **M5.5**）；被上诉人通知见 [M9](#m9-被上诉人与终审法院)。
+
+**先看问句。** 问通知写什么、几日内交文件，看**表一**。问排期之后和不继续，看**表二**。
+
+**表一　通知和送交司法常务官**
+
+| 步骤 | 期限和内容 | 英文段号 |
+| --- | --- | --- |
+| 草拟上诉通知 | 写明质疑的部分、理由和要求代替的命令。送达所有直接受影响的人。 | 1 |
+| 理由不在通知里 | 先取得许可。只攻击数额的，通常不能改攻责任。 | 1.1 |
+| 通知已经送达 | 7 日内向司法常务官提交盖印命令、理由（如有）和两份通知。一份背书缴费，一份背书送达证明。送达日不计入，指定日不计入。 | 2 |
+| 这 7 日或其后的 4 日经过八月 | O.59 r.5 属高等法院（CA）程序，期间不超过一个月；除非法院另有指示，八月不计入（HCO s.31(1)），即使原审来自DC亦同。仅在DC内依 RDC O.58 进行的步骤不剔除八月。 | 2.1 |
+
+**表二　排期和不继续**
+
+| 之后发生的事 | 结果 | 英文段号 |
+| --- | --- | --- |
+| 已经排期 | 4 日内通知所有已送达的人。排期日不计入，指定日不计入。 | 3 |
+| 送达了通知但不排期 | 被上诉人可以传票申请剔除，并要求讼费。 | 4 |
+| 通知无效或无理 | CA可以剔除。 | 4.1 |
+| 上诉人不想继续 | 上诉通常被驳回并判给讼费，并从案件表剔除。 | 5 |
+
+**英文作答段落**
+
+<!-- 送交司法常务官的 7 日从上诉通知送达起算。许可后送达上诉通知的 7 日是另一段，在 M3。两段都是不超过 7 日，指定日不计入。4 日同样。 -->
+
+**M5.1　通知正文**
+
+I would appeal against [the part of the order] and ask the court to [the substituted order]. Each ground would be stated precisely (O.59 r.3). I would serve everyone directly affected.
+
+**M5.1.1　通知以外的理由**
+
+The proposed ground is outside the notice. I would obtain leave before pursuing it. A notice that attacks only quantum will not ordinarily permit an attack on liability without that leave (O.59 r.3).
+
+**M5.2　送达后 7 日**
+
+The notice of appeal was served on [date]. Within seven days after that day I would lodge with the Registrar the sealed order, the reasoned decision if any, and two copies of the notice. That day is not counted. A Saturday, general holiday or gale or black rainstorm warning day inside those seven days is excluded. These are not clear days. One copy would be endorsed with the fee. The other would be endorsed with the certificate of service (O.59 r.5(1)).
+
+**M5.2.1　八月**
+
+Each of these periods under RHC O.59 r.5 does not exceed one month and applies to proceedings in the Court of Appeal (part of the High Court), including an appeal from the District Court (O.59 r.1(2)). Unless the court otherwise directs, August is excluded from the computation (High Court Ordinance s.31(1)). (By contrast, steps taken in the District Court under RDC O.58 do not exclude August.)
+
+**M5.3　排期后 4 日**
+
+The appeal was set down on [date]. Within four days after that day I would notify everyone who was served. That day is not counted. A specified day inside those four days is excluded. These are not clear days (O.59 r.5(3)).
+
+**M5.4　不排期**
+
+The appellant served a notice of appeal and has not set the appeal down. The respondent may apply by summons to strike it out, with costs (O.59 r.5).
+
+**M5.4.1　无效或无理**
+
+The notice of appeal is incompetent, or it is frivolous. The Court of Appeal may strike it out (O.18 r.19).
+
+**M5.5　不想继续**
+
+The appellant asks not to proceed. The appeal is ordinarily dismissed with costs and struck out of the list (PD 4.1 paragraph 74).
+
+**连带考点**（题目同时问到才转）
+
+- 许可后送达上诉通知的期限：[M3](#m3-cfi-法官与区院上诉)
+- 被上诉人要改判或增加理由：[M9](#m9-被上诉人与终审法院)
+- 许可的门槛：[M4](#m4-许可事实与裁量)
+<!-- END:compiled M5 -->
+
+### M6 新证据与新论点
+
+<!-- BEGIN:compiled M6 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 4.1 审讯前已存在的新证据（CO19；制度依据，详见该节）
 
 **判断次序**
 - 证据是什么时候发生的？上诉到哪一级？
- - **判决／决定之后**才发生的新事 → Master 上诉可直接接收，无须 *special grounds*（→ **M4.4.1**）；CA 层级另行处理（→ **M4.2**）。
- - **决定之前已存在**，在 Master → Judge in Chambers 上诉中提出 → 原则上不收，除非有 `special grounds`（结合 *Ladd v Marshall*）（→ **M4.4**）。
+ - **判决／决定之后**才发生的新事 → Master 上诉可直接接收，无须 *special grounds*（→ **M6.4.1**）；CA 层级另行处理（→ **M6.2**）。
+ - **决定之前已存在**，在 Master → Judge in Chambers 上诉中提出 → 原则上不收，除非有 `special grounds`（结合 *Ladd v Marshall*）（→ **M6.4**）。
 - 要在 **CA** 提交决定前就已存在的证据，必须依次过 *Ladd v Marshall* 三关（第一关不过就停）：
- - ① 当时以合理勤勉**拿不到**（→ **M4.1.1**）；
- - ② 很可能对结果有**重要影响**（不必决定性）（→ **M4.1.2**）；
- - ③ 表面上**可信**（不必无可争辩）（→ **M4.1.3**）。
+ - ① 当时以合理勤勉**拿不到**（→ **M6.1.1**）；
+ - ② 很可能对结果有**重要影响**（不必决定性）（→ **M6.1.2**）；
+ - ③ 表面上**可信**（不必无可争辩）（→ **M6.1.3**）。
 
 **先看问句。** 问旧证据能不能加，看**表一**。问是Master上诉还是新论点，看**表二**。
 
@@ -10798,68 +10944,68 @@ In advising whether to seek leave to appeal, I would address four considerations
 
 <!-- A Solicitor v Law Society：第一条件不符，剩余裁量仍准许加入，讲义只讲到第一条件。考试端按制度卡的裁判写，并写明不是一般放宽。Grade One：欺诈取得判决时第一条件可放宽，第二、三项仍要。 -->
 
-**M4.1　三项都符合**
+**M6.1　三项都符合**
 
 I would seek permission by affidavit to adduce [record]. It could not with reasonable diligence have been obtained for the hearing below. The search is [steps], and it became available only on [date]. It would probably have an important influence on the result, though it need not be decisive. It is apparently credible, and [person] can authenticate it (Ladd v Marshall).
 
-**M4.1.1　当时可以搜到**
+**M6.1.1　当时可以搜到**
 
 [Record] was in the appellant’s own files, or its contents were already known, before the decision. Reasonable diligence would have produced it. The first condition fails, so the *Ladd v Marshall* test is not satisfied and importance or credibility cannot rescue it under the ordinary test. The evidence will only be admitted if the appellant brings the case within the court’s exceptional residual discretion (typically requiring a strong public interest, *A Solicitor v Law Society*) or the fraud exception where the judgment is credibly alleged to have been obtained by fraud (*Grade One v Chow Chin Yui Angela*).
 
-**M4.1.2　不会影响结果**
+**M6.1.2　不会影响结果**
 
 The record would not probably have an important influence on the result. I would not expect permission. An important influence need not be decisive (*Ladd v Marshall*).
 
-**M4.1.3　改口的证人**
+**M6.1.3　改口的证人**
 
 [Witness] now says the evidence below was false. There is no satisfactory explanation for that evidence. A later retraction does not make it apparently credible (*Ladd v Marshall*).
 
-**M4.2　判决之后才发生**
+**M6.2　判决之后才发生**
 
 [Event] occurred after judgment. I would not test it as evidence that should have been obtained below. I would explain separately why it is relevant to the appeal (*A Solicitor v The Law Society of Hong Kong*).
 
-**M4.3　剩余酌情权**
+**M6.3　剩余酌情权**
 
 The Ladd v Marshall conditions are not all met. The circumstances are exceptional, and refusing the evidence would conflict with the interests of justice. The burden is on the applicant. I would not treat this as a general relaxation. It is usually confined to a controversy with a strong public interest.
 
-**M4.3.1　判决被指以欺诈取得**
+**M6.3.1　判决被指以欺诈取得**
 
 The appeal is that the judgment was obtained by fraud. [Evidence] gives a reasonable prospect of showing that the court was deliberately misled. I would not apply the first condition with full vigour. The evidence must still be likely to have an important influence and be apparently credible. Peripheral material is not enough (*Grade One Ltd v Chow Chin Yui Angela*).
 
-**M4.4　Master上诉里的旧文件**
+**M6.4　Master上诉里的旧文件**
 
 This is an appeal from the Master to a Judge in Chambers (or District Judge). [Record] predates the Master’s decision and was not put before the Master. No special ground — applying the *Ladd v Marshall* criteria — explains why it could not with reasonable diligence have been produced before the Master, so *Ladd v Marshall* is not satisfied. Further evidence is therefore not received (RHC O.58 r.1(5) / RDC O.58 r.1(4)), and [appellant] should not be permitted to rely on it.
 
-**M4.4.1　决定之后才发生**
+**M6.4.1　决定之后才发生**
 
 [Event] occurred after the Master’s decision. Evidence of that later matter may be received on the appeal. Special grounds are not required for that category (RHC O.58 r.1(5) / RDC O.58 r.1(4)).
 
-**M4.5　新论点需要对方的证据**
+**M6.5　新论点需要对方的证据**
 
 [Point] was not taken below. If it had been, [respondent] would have called [evidence]. I would resist its being taken now (Flywin).
 
-**M4.5.1　纯法律论点**
+**M6.5.1　纯法律论点**
 
 [Point] is a question of law. [Respondent] would not have called any other evidence if it had been raised below. I would not resist it on the ground that evidence was lost (*Flywin Co Ltd v Strong & Associates Ltd*).
 
 **连带考点**（题目同时问到才转）
 
-- 逾期是因为才发现这份证据：[M5](#m5-stay-与逾期)
-<!-- END:compiled M4 -->
+- 逾期是因为才发现这份证据：[M7](#m7-stay-与逾期)
+<!-- END:compiled M6 -->
 
 
-### M5 Stay 与逾期
+### M7 Stay 与逾期
 
-<!-- BEGIN:compiled M5 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled M7 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 5. 暂缓执行（CO19；制度依据，详见该节）
 
 **判断次序**
 - 上诉后对方要执行，怎么暂缓？
- - 上诉**不会**自动暂停执行，须尽快先向作出命令的 Master 或法官申请暂缓（除非不可能或不切实际，不得先去 CA）（→ **M5.1**）。
- - 要证明上诉至少可争辩，且不暂缓的话胜诉也**收不回成果**（→ **M5.2**）；对方还得起钱时，无争议部分不整笔暂停（→ **M5.2.1**）。
+ - 上诉**不会**自动暂停执行，须尽快先向作出命令的 Master 或法官申请暂缓（除非不可能或不切实际，不得先去 CA）（→ **M7.1**）。
+ - 要证明上诉至少可争辩，且不暂缓的话胜诉也**收不回成果**（→ **M7.2**）；对方还得起钱时，无争议部分不整笔暂停（→ **M7.2.1**）。
 - 已经逾期了怎么办？
- - 错过**终局判决 28 日上诉通知** → 先向原审依 `O.59 r.15` 申请延期（→ **M5.3**）。
- - 错过**申请许可的 14 日** → CFI 依 `O.59 r.2B(6)` 向原审或 CA 申请延期；无解释迟延门槛升至 **`real prospect`**（→ **M5.3.1**）。
+ - 错过**终局判决 28 日上诉通知** → 先向原审依 `O.59 r.15` 申请延期（→ **M7.3**）。
+ - 错过**申请许可的 14 日** → CFI 依 `O.59 r.2B(6)` 向原审或 CA 申请延期；无解释迟延门槛升至 **`real prospect`**（→ **M7.3.1**）。
 
 **先看问句。** 问执不执行，看**表一**。问期限已经过了，看**表二**。
 
@@ -10879,133 +11025,65 @@ This is an appeal from the Master to a Judge in Chambers (or District Judge). [R
 | --- | --- | --- | --- |
 | **逾期：终局通知** | 终局判决的上诉通知期限已过 | **先向原审法院**依 O.59 r.15（连同 O.59 r.14(4)）申请延期，除非向原审申请不可能或不切实际。说明延误期间与原因、发现后迅速行动、上诉合理胜算，以及无不可补救的损害。 | 3 |
 | **逾期：许可期限** | 申请许可的 14 日已过 | 原审法院或CA可在届满前或届满后延长（O.59 r.2B(6)）。 | 3.1 |
-| **逾期：新证据** | 延误是因为才发现新证据 | 同一项申请里一并请求接纳该证据。三项条件按 [M4](#m4-新证据与新论点)。 | 4 |
+| **逾期：新证据** | 延误是因为才发现新证据 | 同一项申请里一并请求接纳该证据。三项条件按 [M6](#m6-新证据与新论点)。 | 4 |
 | **综合建议题** | 客户综合问「上诉期间应否申请 Stay Pending Appeal 及其利弊」 | 权衡上诉胜诉落空风险（nugatory）vs 缴存法院／担保条件与败诉讼费风险。 | 5 |
 
 **英文作答段落**
 
-**M5.1　先向原审申请暂缓**
+**M7.1　先向原审申请暂缓**
 
 A notice of appeal has been filed. [Winner] has started enforcement. The notice does not stay enforcement. I would apply promptly for a stay to [the master or judge who made the order]. That judge or master heard the argument and can assess the prospects (Source View Development v Café Happy Post).
 
-**M5.1.1　不要先向CA**
+**M7.1.1　不要先向CA**
 
 It is not impossible or impracticable to apply to the court below. I would not make the first application to the Court of Appeal (O.59 r.14(4)).
 
-**M5.1.2　Master拒绝暂缓**
+**M7.1.2　Master拒绝暂缓**
 
 The Master refused the stay. I would appeal against that refusal to a Judge in Chambers under O.58 r.1(1).
 
-**M5.2　上诉会落空**
+**M7.2　上诉会落空**
 
 The appeal is at least arguable. [Evidence] shows that if [sum] is paid, it will not be recovered if the appeal succeeds. A successful appeal would be nugatory. I would offer payment into court, or security, of the disputed sum so that the winner is protected if the appeal fails (O.59 r.13; *Source View Development Ltd v Café Happy Post Ltd*).
 
-**M5.2.1　对方能够偿还**
+**M7.2.1　对方能够偿还**
 
 [Respondent] can repay. The appeal does not justify withholding the undisputed part of the judgment. I would allow execution of that part and would not ask for a stay of the whole sum (O.59 r.13).
 
-**M5.3　终局判决的上诉通知已过期（先向原审法院申请）**
+**M7.3　终局判决的上诉通知已过期（先向原审法院申请）**
 
 I would first apply to the court below under O.59 r.15 (read with O.59 r.14(4)) for an extension of time to serve the notice of appeal, unless applying to the court below is impossible or impracticable. The deadline expired on [date]. The delay of [period] resulted from [reason], and [client] acted promptly upon discovering [event]. The proposed appeal has reasonable prospects because [identified error]. The respondent would suffer no irremediable prejudice, and any additional expense could be compensated by costs.
 
-**M5.3.1　错过的是许可期限**
+**M7.3.1　错过的是许可期限**
 
 The missed period is the 14 days for applying for leave, not the time for serving a notice of appeal from a final judgment. The court below or the Court of Appeal may extend that period before or after it expired (O.59 r.2B(6)). If the delay is unexplained (even if not serious), the threshold rises from a reasonable prospect to a real prospect of success (*KNM v HTF & Ors*, HCMP 288/2011, §§19–20).
 
-**M5.4　延误是因为新证据**
+**M7.4　延误是因为新证据**
 
 The delay is explained by the discovery of [record] on [date]. I would include, in the same application, a request to adduce that record. It could not with reasonable diligence have been obtained below, it would probably have an important influence on the result, and it is apparently credible (*Ladd v Marshall*; O.59 rr.2A(3), 15).
 
-**M5.5　策略评估：应否申请 Stay Pending Appeal 的利弊（Advice 型）**
+**M7.5　策略评估：应否申请 Stay Pending Appeal 的利弊（Advice 型）**
 
 In advising [appellant] whether to apply for a stay of execution pending appeal under O.59 r.13 (or O.58 r.1(4) / RDC O.58 r.3), three practical factors apply. First, **why a stay may be essential**: an appeal does not automatically stay execution, so without a stay [respondent] can enforce immediately; if [respondent] is insolvent or outside the jurisdiction so that any sum paid could not be recovered back if the appeal succeeds, the appeal would be rendered nugatory (*Source View Development*). Secondly, **the burden and conditions**: [appellant] must first apply promptly to the court below (unless impossible or impracticable: O.59 r.14(4)), show at least an arguable appeal, and be prepared for the court to impose conditions—such as paying the judgment sum into court or providing a bank guarantee—while allowing execution of any undisputed portion. Thirdly, **cost-benefit**: if [respondent] is plainly solvent and able to repay upon reversal, a stay application is unlikely to succeed and risks adverse interlocutory costs.
 
 **连带考点**（题目同时问到才转）
 
-- 上诉讼费的担保：[M7](#m7-上诉讼费担保)
-- 新证据的三项条件：[M4](#m4-新证据与新论点)
-<!-- END:compiled M5 -->
+- 上诉讼费的担保：[M8](#m8-上诉讼费担保)
+- 新证据的三项条件：[M6](#m6-新证据与新论点)
+<!-- END:compiled M7 -->
 
 
-### M6 被上诉人与终审法院
+### M8 上诉讼费担保
 
-<!-- BEGIN:compiled M6 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
-**制度卡**：M 卡 · 7. CFA（CO19；制度依据，详见该节）
-
-**判断次序**
-- 我方是**被上诉人**，想改判或补额外理由维持原判？
- - 送达 **Respondent's Notice**：中间上诉 **14 日**，其他上诉 **21 日**（自上诉通知送达起算，周六计入）（→ **M6.1**）。
- - 送达后 **2 日内**把两份交司法常务官（≤7 日排除指定日）（→ **M6.1.1**）。
-- 败方想再上诉到 **CFA**？
- - 针对 CA **实体判决** → 先在 28 日内、给 7 日通知向 CA 申请许可（`HKCFAO s.24(1)–(2)`）（→ **M6.2**）。
- - 针对 CA **拒绝向 CA 上诉的许可** → `HCO s.14AB` 终局，**不能再去 CFA**（→ **M6.3**）。
-
-**先看问句。** 问被上诉人要不要通知，看**表一**。问是不是CFA，看**表二**。
-
-**表一　被上诉人通知**
-
-| 被上诉人要做什么 | 期限 | 英文段号 |
-| --- | --- | --- |
-| 更改命令，或用上诉人没有提出的理由维持原判 | 依 O.59 r.6 送达被上诉人通知。中间上诉 14 日，其他上诉 21 日，都从上诉通知送达起算。 | 1 |
-| 通知已经送达 | 2 日内把两份送交司法常务官。 | 1.1 |
-
-**表二　CFA**
-
-| 要上诉的是哪一项决定 | 许可 | 英文段号 |
-| --- | --- | --- |
-| CA的实体判决 | 先在判决后 28 日内、给予 7 日通知，向CA申请许可。须先有合理可争辩的案，再指出具有重大广泛或公众重要性的具体问题，或其他应予考虑的理由。被拒后 28 日内向CFA再申请。 | 2＋2.1 |
-| CA拒绝给予向CA上诉的许可 | 该项拒绝是终局的（《高等法院条例》第 14AB 条）。不能就这项拒绝再向上CFA。 | 3 |
-| 特殊及非常情况，要从CFI直接向上CFA上诉 | 依《香港CFA条例》第 27A 至 27F 条。这不是普通路径。 | 4 |
-| 许可已经批出 | 标准担保是另一项命令。 | 5 |
-
-**英文作答段落**
-
-**M6.1　被上诉人通知**
-
-[Respondent] seeks to vary [part of the order], or to affirm it on a ground not relied on by the appellant. I would serve a respondent’s notice under O.59 r.6. The notice of appeal was served on [date]. If the appeal is interlocutory, the respondent’s notice is due within 14 days after that service. If it is not, the notice is due within 21 days. The day of service is not counted. Saturdays and general holidays inside the period are counted.
-
-**M6.1.1　两份送交司法常务官**
-
-The respondent’s notice was served on [date]. I would lodge two copies with the Registrar within 2 days after that day. Those 2 days exclude Saturdays, general holidays and gale or black rainstorm warning days (O.59 r.6).
-
-**M6.2　先向CA申请赴CFA的许可**
-
-This is a substantive judgment of the Court of Appeal, given on [date]. I would apply first to the Court of Appeal by Notice of Motion for leave to appeal to the Court of Final Appeal under HKCFAO ss.22(1)(b), 23 and 24(1)–(2). The Notice of Motion must be filed within 28 days from the date of judgment (excluding the judgment date; Saturdays and general holidays inside the 28 days are counted under Cap. 1 s.71(1)(a)), and the applicant must give the opposite party 7 days’ notice of the intended application at any time during that 28-day period (s.24(2); as a 7-day statutory period for giving notice to a party under an Ordinance, it exceeds the 6-day threshold in Cap. 1 s.71(1)(d) and does not exclude Saturdays or general holidays). There is a reasonably arguable case (Lee Kin Pong v HKSAR). I would identify the question, “[question]”, and explain why it is of great general or public importance, or why the matter otherwise ought to be considered by the Court of Final Appeal.
-
-**M6.2.1　CA拒绝赴CFA的许可**
-
-The Court of Appeal refused leave to appeal to the Court of Final Appeal on [date]. I would apply to the Court of Final Appeal within 28 days after that refusal (HKCFAO ss.23, 24).
-
-**M6.3　拒绝的是向CA上诉的许可**
-
-The Court of Appeal refused leave to appeal to it. No appeal lies from that refusal (High Court Ordinance s.14AB). I would not take that refusal to the Court of Final Appeal. A substantive judgment of the Court of Appeal is a different decision.
-
-**M6.4　CFI直接上诉**
-
-The circumstances are particular and extraordinary. I would consider a direct appeal from the Court of First Instance to the Court of Final Appeal under ss.27A to 27F of the Hong Kong Court of Final Appeal Ordinance. I would not use that route for an ordinary appeal.
-
-**M6.5　许可批出之后的担保**
-
-Leave has been granted. The standard order for security for the prosecution of the appeal is a separate direction. It is not part of the leave test (PD 2.3).
-
-**连带考点**（题目同时问到才转）
-
-- 向CA的路线：[M2](#m2-cfi-法官与区院上诉)
-- CFA的标准担保：[M7](#m7-上诉讼费担保)
-<!-- END:compiled M6 -->
-
-
-### M7 上诉讼费担保
-
-<!-- BEGIN:compiled M7 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
+<!-- BEGIN:compiled M8 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
 **制度卡**：M 卡 · 5. 暂缓执行（CO19；制度依据，详见该节）
 
 **判断次序**
-- 先确认这是不是「上诉讼费担保」？（别和一审担保 [E2](#e2-讼费担保)、暂缓执行缴款 [M5](#m5-stay-与逾期) 混掉）
- - **Master → Judge in Chambers** 上诉 → **没有** `O.59 r.10(5)` 这项权力（→ **M7.3**）。
- - **CA** 层级上诉 → 只保障**上诉本身的讼费**（→ **M7.1**）。
+- 先确认这是不是「上诉讼费担保」？（别和一审担保 [E2](#e2-讼费担保)、暂缓执行缴款 [M7](#m7-stay-与逾期) 混掉）
+ - **Master → Judge in Chambers** 上诉 → **没有** `O.59 r.10(5)` 这项权力（→ **M8.3**）。
+ - **CA** 层级上诉 → 只保障**上诉本身的讼费**（→ **M8.1**）。
 - 怎么在 CA 申请？
- - 先去信要求 → 被拒后附「实际付不起上诉讼费」的证据＋讼费估算申请，并证明 **special circumstances**（→ **M7.1.1**；光说付不起原审判决债不够，→ **M7.4**）。
+ - 先去信要求 → 被拒后附「实际付不起上诉讼费」的证据＋讼费估算申请，并证明 **special circumstances**（→ **M8.1.1**；光说付不起原审判决债不够，→ **M8.4**）。
 
 **先看问句。** 问上诉到哪一层、能不能要求担保，看**表一**。问未付判决和CFA的标准命令，看**表二**。
 
@@ -11032,186 +11110,108 @@ Leave has been granted. The standard order for security for the prosecution of t
 
 <!-- HK$400,000 是答题块所载的标准许可命令数额，这次没有另核 PD 2.3 的现行附表。 -->
 
-**M7.1　向CA**
+**M8.1　向CA**
 
 This is an appeal to the Court of Appeal. I wrote on [date] asking for security. There was no satisfactory reply. [Accounts] show that [appellant] cannot meet the estimated appeal costs of HK$[sum]. I would apply under O.59 r.10(5). Those facts are the special circumstances.
 
-**M7.1.1　没有先去信**
+**M8.1.1　没有先去信**
 
 I have not yet asked by letter. The rule does not make the letter a condition of the application. I would write first. If I apply without doing so, I may not recover the costs of the application.
 
-**M7.2　CFA许可担保三个月未履行（PD 2.3 Schedule 1）**
+**M8.2　CFA许可担保三个月未履行（PD 2.3 Schedule 1）**
 
 Leave to appeal to the Court of Final Appeal was granted on [date] on condition that security be given (or agreed security provided within seven days). Three months have passed and the security has not been given. Under PD 2.3 Schedule 1, leave is rescinded and the application stands dismissed, with costs to the respondent. By contrast, default on security for costs ordered by the Court of Appeal under O.59 r.10(5) is governed by the terms of that court’s order (such as a stay or unless order), not PD 2.3 Schedule 1.
 
-**M7.3　不是向CA**
+**M8.3　不是向CA**
 
 The appeal is from [master] to a Judge in Chambers. It is not an appeal to the Court of Appeal. O.59 r.10(5) gives no power to order security for the costs of this appeal.
 
-**M7.4　只是未付判决**
+**M8.4　只是未付判决**
 
 [Appellant] cannot pay the judgment of HKD [sum]. That does not by itself show an inability to pay the estimated appeal costs of HKD [appeal costs]. I would not treat the unpaid judgment as the special circumstances (O.59 r.10(5)).
 
-**M7.4.1　暂缓所附的担保**
+**M8.4.1　暂缓所附的担保**
 
 The condition offered on a stay is there to protect the fruits of the judgment if the appeal fails. It does not answer whether security should be ordered for the costs of the appeal (O.59 r.13; O.59 r.10(5)).
 
-**M7.5　CFA的标准命令**
+**M8.5　CFA的标准命令**
 
 Leave to appeal to the Court of Final Appeal is granted on the standard terms. [Applicant] must, within 14 days, pay HK$400,000 into court for each respondent as security for the prosecution of the appeal and the costs (PD 2.3 Schedule 1). The day of the order is not counted. Saturdays and general holidays inside the 14 days are counted.
 
 **连带考点**（题目同时问到才转）
 
-- 暂缓执行：[M5](#m5-stay-与逾期)
+- 暂缓执行：[M7](#m7-stay-与逾期)
 - 一审的讼费担保：[E2](#e2-讼费担保)
-<!-- END:compiled M7 -->
-
-
-### M8 宣判后未盖印
-
-<!-- BEGIN:compiled M8 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
-**制度卡**：M 卡 · 2.1 往届给分的操作顺序（CO19；制度依据，详见该节）
-
-**判断次序**
-- 宣判后还没盖印，命令生效了吗？上诉期开始算了吗？
- - **通常已生效**，上诉期也从**宣告日**起算，不等盖印（→ **M8.3**）。
-- 能不能请原审法官重新考虑（*In re L*）？
- - **盖印前** → 可以请原审重开已提出但未处理的救济（有权 ≠ 必改）；但这**不代替上诉，也不暂停执行**（→ **M8.1／M8.4**）。
- - **盖印后** → 不能再靠这条盖印前的重开权（→ **M8.2**）。
-
-**先看问句。** 问盖印了没有、命令何时生效，看**表一**。问上诉期限还在不在，看**表二**。
-
-**表一　盖印前后**
-
-| 书面命令的状态 | 可以做什么 | 英文段号 |
-| --- | --- | --- |
-| 尚未盖印，漏判的是诉状已经请求、证据已经在卷的救济 | 立即请原审法官在盖印前重新考虑（In re L）。指出权利依据、卷内协议、期间和建议措辞，并说明为何现在更正是合理的。 | 1 |
-| 法官有权重开 | 这只是有权考虑。仍须说明更正为何合理。不是必然改判。 | 1.1 |
-| 已经盖印，错误是笔误 | 用 slip rule 更正偶然的文字错误。不再用盖印前的重开。 | 2 |
-| 已经盖印，漏掉的是一项实质救济 | 盖印前的重开不再是途径。按上诉处理，并保住期限。 | 2.1 |
-| 不论是否已经盖印 | 命令通常在宣告时生效（O.42 r.3）。不要把尚未盖印当成判决尚未生效。 | 3 |
-
-**表二　期限**
-
-28 日长于 7 日。宣告日不计入，中间的周六和公众假期计入。
-
-| 要保住的期限 | 从哪一天起 | 英文段号 |
-| --- | --- | --- |
-| CFI终局判决的上诉通知 | 宣告后 28 日内送达（O.59 r.4(1)(c)）。不等盖印。请法官重开不停止这 28 日。 | 4 |
-| 执行已经开始 | 另行申请暂缓。重开申请本身不是暂缓。 | 4.1 |
-
-**英文作答段落**
-
-**M8.1　盖印前**
-
-The order has not been sealed. The judgment omitted [interest or other relief] which was claimed and supported by the evidence. I would ask the trial judge promptly to reconsider that omission before sealing (In re L). I would identify the pleaded entitlement, [document] already in evidence, the period, the proposed wording, and the calculation of HK$[sum].
-
-**M8.1.1　有权考虑，不是必定改判**
-
-The judge has power to reconsider the order before it is sealed. That power does not mean the omission must be corrected. I would explain why a correction is justified now.
-
-**M8.2　盖印后的笔误**
-
-The order was sealed on [date]. The error is an accidental clerical slip. I would ask for it to be corrected under the slip rule. I would not rely on the jurisdiction to reconsider an unsealed order.
-
-**M8.2.1　盖印后漏掉实质救济**
-
-The order was sealed. The omission is a substantive award, not a clerical slip. I would not ask the judge to use the pre-sealing jurisdiction. I would challenge the order by appeal and keep the appeal deadline.
-
-**M8.3　宣告时生效**
-
-The judge pronounced the order on [date]. It took effect then (O.42 r.3). I would not treat it as ineffective merely because it has not been sealed.
-
-**M8.4　28 日**
-
-This is a final judgment of the Court of First Instance. I would serve the notice of appeal within 28 days after [date] (O.59 r.4(1)(c)). That day is not counted. Saturdays and general holidays inside the 28 days are counted. I would not wait for sealing. An application to reconsider the order does not stop this period.
-
-**M8.4.1　执行**
-
-[Winner] has started enforcement. I would apply separately for a stay. The request that the judge reconsider the order is not a stay.
-
-**连带考点**（题目同时问到才转）
-
-- 暂缓的条件：[M5](#m5-stay-与逾期)
-- 法官的上诉路线：[M2](#m2-cfi-法官与区院上诉)
 <!-- END:compiled M8 -->
 
 
-### M9 许可之后的上诉程序
+### M9 被上诉人与终审法院
 
 <!-- BEGIN:compiled M9 (来源：[CO19] Civil Appeals, Leave and Stay.md 答题块，勿在此处修改) -->
-**制度卡**：M 卡 · 6. CA的程序与结果（CO19；制度依据，详见该节）
+**制度卡**：M 卡 · 7. CFA（CO19；制度依据，详见该节）
 
 **判断次序**
-- 拿到许可之后，依次走哪几步？
- - **① 送达上诉通知**（期限查 [M2](#m2-cfi-法官与区院上诉)）：写明质疑哪部分、逐项理由及请求的命令（通知外理由须另取许可）（→ **M9.1**）。
- - **② 送达后 7 日内交档排期**（`O.59 r.5(1)`）：向司法常务官交盖印命令、判决理由（如有）及两份通知（≤7 日排除指定日）（→ **M9.2**）。
- - **③ 排期后 4 日内通知已送达的人**（`O.59 r.5(3)`）（≤7 日排除指定日；跨八月另核 `HCO s.31(1)`）（→ **M9.3**）。
-- 上诉人不排期或不想继续怎么办？
- - 对方不排期 → 可传票申请剔除并要讼费（→ **M9.4**）；上诉人放弃 → 通常驳回并判讼费（→ **M9.5**）；被上诉人通知见 [M6](#m6-被上诉人与终审法院)。
+- 我方是**被上诉人**，想改判或补额外理由维持原判？
+ - 送达 **Respondent's Notice**：中间上诉 **14 日**，其他上诉 **21 日**（自上诉通知送达起算，周六计入）（→ **M9.1**）。
+ - 送达后 **2 日内**把两份交司法常务官（≤7 日排除指定日）（→ **M9.1.1**）。
+- 败方想再上诉到 **CFA**？
+ - 针对 CA **实体判决** → 先在 28 日内、给 7 日通知向 CA 申请许可（`HKCFAO s.24(1)–(2)`）（→ **M9.2**）。
+ - 针对 CA **拒绝向 CA 上诉的许可** → `HCO s.14AB` 终局，**不能再去 CFA**（→ **M9.3**）。
 
-**先看问句。** 问通知写什么、几日内交文件，看**表一**。问排期之后和不继续，看**表二**。
+**先看问句。** 问被上诉人要不要通知，看**表一**。问是不是CFA，看**表二**。
 
-**表一　通知和送交司法常务官**
+**表一　被上诉人通知**
 
-| 步骤 | 期限和内容 | 英文段号 |
+| 被上诉人要做什么 | 期限 | 英文段号 |
 | --- | --- | --- |
-| 草拟上诉通知 | 写明质疑的部分、理由和要求代替的命令。送达所有直接受影响的人。 | 1 |
-| 理由不在通知里 | 先取得许可。只攻击数额的，通常不能改攻责任。 | 1.1 |
-| 通知已经送达 | 7 日内向司法常务官提交盖印命令、理由（如有）和两份通知。一份背书缴费，一份背书送达证明。送达日不计入，指定日不计入。 | 2 |
-| 这 7 日或其后的 4 日经过八月 | O.59 r.5 属高等法院（CA）程序，期间不超过一个月；除非法院另有指示，八月不计入（HCO s.31(1)），即使原审来自DC亦同。仅在DC内依 RDC O.58 进行的步骤不剔除八月。 | 2.1 |
+| 更改命令，或用上诉人没有提出的理由维持原判 | 依 O.59 r.6 送达被上诉人通知。中间上诉 14 日，其他上诉 21 日，都从上诉通知送达起算。 | 1 |
+| 通知已经送达 | 2 日内把两份送交司法常务官。 | 1.1 |
 
-**表二　排期和不继续**
+**表二　CFA**
 
-| 之后发生的事 | 结果 | 英文段号 |
+| 要上诉的是哪一项决定 | 许可 | 英文段号 |
 | --- | --- | --- |
-| 已经排期 | 4 日内通知所有已送达的人。排期日不计入，指定日不计入。 | 3 |
-| 送达了通知但不排期 | 被上诉人可以传票申请剔除，并要求讼费。 | 4 |
-| 通知无效或无理 | CA可以剔除。 | 4.1 |
-| 上诉人不想继续 | 上诉通常被驳回并判给讼费，并从案件表剔除。 | 5 |
+| CA的实体判决 | 先在判决后 28 日内、给予 7 日通知，向CA申请许可。须先有合理可争辩的案，再指出具有重大广泛或公众重要性的具体问题，或其他应予考虑的理由。被拒后 28 日内向CFA再申请。 | 2＋2.1 |
+| CA拒绝给予向CA上诉的许可 | 该项拒绝是终局的（《高等法院条例》第 14AB 条）。不能就这项拒绝再向上CFA。 | 3 |
+| 特殊及非常情况，要从CFI直接向上CFA上诉 | 依《香港CFA条例》第 27A 至 27F 条。这不是普通路径。 | 4 |
+| 许可已经批出 | 标准担保是另一项命令。 | 5 |
 
 **英文作答段落**
 
-<!-- 送交司法常务官的 7 日从上诉通知送达起算。许可后送达上诉通知的 7 日是另一段，在 M2。两段都是不超过 7 日，指定日不计入。4 日同样。 -->
+**M9.1　被上诉人通知**
 
-**M9.1　通知正文**
+[Respondent] seeks to vary [part of the order], or to affirm it on a ground not relied on by the appellant. I would serve a respondent’s notice under O.59 r.6. The notice of appeal was served on [date]. If the appeal is interlocutory, the respondent’s notice is due within 14 days after that service. If it is not, the notice is due within 21 days. The day of service is not counted. Saturdays and general holidays inside the period are counted.
 
-I would appeal against [the part of the order] and ask the court to [the substituted order]. Each ground would be stated precisely (O.59 r.3). I would serve everyone directly affected.
+**M9.1.1　两份送交司法常务官**
 
-**M9.1.1　通知以外的理由**
+The respondent’s notice was served on [date]. I would lodge two copies with the Registrar within 2 days after that day. Those 2 days exclude Saturdays, general holidays and gale or black rainstorm warning days (O.59 r.6).
 
-The proposed ground is outside the notice. I would obtain leave before pursuing it. A notice that attacks only quantum will not ordinarily permit an attack on liability without that leave (O.59 r.3).
+**M9.2　先向CA申请赴CFA的许可**
 
-**M9.2　送达后 7 日**
+This is a substantive judgment of the Court of Appeal, given on [date]. I would apply first to the Court of Appeal by Notice of Motion for leave to appeal to the Court of Final Appeal under HKCFAO ss.22(1)(b), 23 and 24(1)–(2). The Notice of Motion must be filed within 28 days from the date of judgment (excluding the judgment date; Saturdays and general holidays inside the 28 days are counted under Cap. 1 s.71(1)(a)), and the applicant must give the opposite party 7 days’ notice of the intended application at any time during that 28-day period (s.24(2); as a 7-day statutory period for giving notice to a party under an Ordinance, it exceeds the 6-day threshold in Cap. 1 s.71(1)(d) and does not exclude Saturdays or general holidays). There is a reasonably arguable case (Lee Kin Pong v HKSAR). I would identify the question, “[question]”, and explain why it is of great general or public importance, or why the matter otherwise ought to be considered by the Court of Final Appeal.
 
-The notice of appeal was served on [date]. Within seven days after that day I would lodge with the Registrar the sealed order, the reasoned decision if any, and two copies of the notice. That day is not counted. A Saturday, general holiday or gale or black rainstorm warning day inside those seven days is excluded. These are not clear days. One copy would be endorsed with the fee. The other would be endorsed with the certificate of service (O.59 r.5(1)).
+**M9.2.1　CA拒绝赴CFA的许可**
 
-**M9.2.1　八月**
+The Court of Appeal refused leave to appeal to the Court of Final Appeal on [date]. I would apply to the Court of Final Appeal within 28 days after that refusal (HKCFAO ss.23, 24).
 
-Each of these periods under RHC O.59 r.5 does not exceed one month and applies to proceedings in the Court of Appeal (part of the High Court), including an appeal from the District Court (O.59 r.1(2)). Unless the court otherwise directs, August is excluded from the computation (High Court Ordinance s.31(1)). (By contrast, steps taken in the District Court under RDC O.58 do not exclude August.)
+**M9.3　拒绝的是向CA上诉的许可**
 
-**M9.3　排期后 4 日**
+The Court of Appeal refused leave to appeal to it. No appeal lies from that refusal (High Court Ordinance s.14AB). I would not take that refusal to the Court of Final Appeal. A substantive judgment of the Court of Appeal is a different decision.
 
-The appeal was set down on [date]. Within four days after that day I would notify everyone who was served. That day is not counted. A specified day inside those four days is excluded. These are not clear days (O.59 r.5(3)).
+**M9.4　CFI直接上诉**
 
-**M9.4　不排期**
+The circumstances are particular and extraordinary. I would consider a direct appeal from the Court of First Instance to the Court of Final Appeal under ss.27A to 27F of the Hong Kong Court of Final Appeal Ordinance. I would not use that route for an ordinary appeal.
 
-The appellant served a notice of appeal and has not set the appeal down. The respondent may apply by summons to strike it out, with costs (O.59 r.5).
+**M9.5　许可批出之后的担保**
 
-**M9.4.1　无效或无理**
-
-The notice of appeal is incompetent, or it is frivolous. The Court of Appeal may strike it out (O.18 r.19).
-
-**M9.5　不想继续**
-
-The appellant asks not to proceed. The appeal is ordinarily dismissed with costs and struck out of the list (PD 4.1 paragraph 74).
+Leave has been granted. The standard order for security for the prosecution of the appeal is a separate direction. It is not part of the leave test (PD 2.3).
 
 **连带考点**（题目同时问到才转）
 
-- 许可后送达上诉通知的期限：[M2](#m2-cfi-法官与区院上诉)
-- 被上诉人要改判或增加理由：[M6](#m6-被上诉人与终审法院)
-- 许可的门槛：[M3](#m3-许可事实与裁量)
+- 向CA的路线：[M3](#m3-cfi-法官与区院上诉)
+- CFA的标准担保：[M8](#m8-上诉讼费担保)
 <!-- END:compiled M9 -->
+
 
 ## 附　往届与本届口径冲突、易错选路（知识卷）
 
@@ -11221,18 +11221,18 @@ The appellant asks not to proceed. The appeal is ordinarily dismissed with costs
 | --- | --- | --- |
 | 押后聆讯指示中的日期规则号 | 往届 2024-01 Q3(b) 评分表把「from today 起 21 日」的依据写作 O.3 r.2(3)，「5 clear days」写作 O.3 r.2(4)。现行 RHC O.3 r.2(2) 才是「after or from a specified date」，r.2(3) 是「before a specified date」。写 O.3 r.2(2)，并说明 5 clear days 依 r.2(4)、r.2(5) 排除周六及公众假期。日期结论与评分表一致：26 January 2024、18 March 2024。 | [H10](#h10-冻结解除及判后追收) · [B8](#b8-期限计算) |
 | 自然人邮寄和公司注册处 | 往届 2025-08 Q1(b) 给 6 月 20 日。按本届自然人挂号送达规则由 6 月 2 日加七日，AOS 期末为周日。登记处次日重开，确认未认收后最早 24 日入判。 | [B9](#b9-送达不当的后果) · [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
-| 改地址与加诉因 | 先查何时送达，再看改令状还是改 pleading。修订 SoC 后的 Defence 比较原期限及修订送达后 14 日。不要照着幻灯的简写直接减掉剩余时间。 | [C6](#c6-修改与过时效) · [C8](#c8-改令状与改认收) |
+| 改地址与加诉因 | 先查何时送达，再看改令状还是改 pleading。修订 SoC 后的 Defence 比较原期限及修订送达后 14 日。不要照着幻灯的简写直接减掉剩余时间。 | [C6](#c6-修改与过时效) · [C7](#c7-改令状与改认收) |
 | O.19 入判警告 | r.8A(2) 明文为法院已指定或延长有关期限，或无记录律师兼无境内送达地址。不能仅因为 AOS 一栏空白就套这个例外。 | [D2](#d2-未交-defence) · [D3](#d3-撤销缺席判决) |
-| Dotcon 三次换工具 | 往届 2023-07 Q5 先认责，后有 unless。先解除已触发的制裁，再求撤判。对方伪造副本的质疑还须另保 O.27 r.4 权利。 | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [F11](#f11-争议文件真伪) |
+| Dotcon 三次换工具 | 往届 2023-07 Q5 先认责，后有 unless。先解除已触发的制裁，再求撤判。对方伪造副本的质疑还须另保 O.27 r.4 权利。 | [D9](#d9-认责失权与重新报价) · [G4](#g4-unless-order-与宽免) · [F4](#f4-争议文件真伪) |
 | 两次 O.14 阻断 | 往届 2023-01 的诽谤先卡适用范围。2025-01 的瑕疵是原告诉状不完整。后者可以补正后重发传票。 | [D6](#d6-简易判决入口) · [D10](#d10-诉状本身残缺与有条件许可) |
-| 文件不是同一件事 | 表列文件不等于交付全部副本。往届 Rainbow 的法律意见请求与附上的检测报告分开列。对方要求整类往来时另论必要性及范围。 | [F1](#f1-自动披露与遗失) · [F2](#f2-保密与法律特权) · [F4](#f4-特定披露) |
+| 文件不是同一件事 | 表列文件不等于交付全部副本。往届 Rainbow 的法律意见请求与附上的检测报告分开列。对方要求整类往来时另论必要性及范围。 | [F1](#f1-自动披露与遗失) · [F2](#f2-保密与法律特权) · [F5](#f5-特定披露) |
 | Eton 的五分与十分 | 往届讲师明示失分来自绕开题末疑点。先说明风险证据不足，再说明售股后金钱仍可执行。程序、undertaking、送令和复讯留给下一问。 | [H6](#h6-mareva-冻结) · [H3](#h3-通知法院与聆讯) |
 | 撤销与重新批出 | 往届 2024-01 先处理单方欠披露，再独立判断双方到庭后能否重批。问对原令如何处置，不去列无关的附带救济。 | [H4](#h4-充分披露与撤令) · [H8](#h8-令后转账与藐视) |
 | 承诺数额 | 本届实录按净利润，不按营业额。10 万乘 12 个月为 120 万。28 日取自示例命令，并非每一案的强制期限。 | [H5](#h5-赔偿承诺与强化) |
-| 连续提议 | 往届 2025-08 评分用各个接受期末的名义本息逐次比较。初次被告付款未触发，不妨碍原告稍后的有效要约触发 r.24。 | [I8](#i8-连续报价计算) · [I5](#i5-原告要约与平局) |
+| 连续提议 | 往届 2025-08 评分用各个接受期末的名义本息逐次比较。初次被告付款未触发，不妨碍原告稍后的有效要约触发 r.24。 | [I7](#i7-连续报价计算) · [I6](#i6-原告要约与平局) |
 | 未成年人及清盘 | 往届 common fund 批注用于未成年人的和解。另一问清盘传闻只提示风险，须继续查集体程序是否已开始或迫在眉睫。 | [A7](#a7-未成年人和解) · [L6](#l6-境外存款与集体清偿) |
-| 同一 Rainbow 案改变法院 | 往届原题由 Judge 作决定，向 CA 上诉先求 leave。本届改编由 Master 作决定，普通上诉转 Judge in Chambers。不能同时写两个结论。 | [M1](#m1-聆案官上诉) · [M2](#m2-cfi-法官与区院上诉) · [M9](#m9-许可之后的上诉程序) |
-| 上诉层级 | 往届 2024-01 的区院 Master 上诉不能借用 CA 的 O.59 r.10(5) 请求担保。2025-08 两级均拒绝向 CA 上诉许可，不能改向 CFA 复争该项拒绝。 | [M7](#m7-上诉讼费担保) · [M6](#m6-被上诉人与终审法院) |
+| 同一 Rainbow 案改变法院 | 往届原题由 Judge 作决定，向 CA 上诉先求 leave。本届改编由 Master 作决定，普通上诉转 Judge in Chambers。不能同时写两个结论。 | [M2](#m2-聆案官上诉) · [M3](#m3-cfi-法官与区院上诉) · [M5](#m5-许可之后的上诉程序) |
+| 上诉层级 | 往届 2024-01 的区院 Master 上诉不能借用 CA 的 O.59 r.10(5) 请求担保。2025-08 两级均拒绝向 CA 上诉许可，不能改向 CFA 复争该项拒绝。 | [M8](#m8-上诉讼费担保) · [M9](#m9-被上诉人与终审法院) |
 
 **联网核查后的口径（2026-12-16）**
 
@@ -11244,16 +11244,16 @@ The appellant asks not to proceed. The appeal is ordinarily dismissed with costs
 | 无保留认收是否等于服从管辖 | 只有在抗辩期限内没有依 O.12 r.8(1) 或 (2) 申请、且未经许可撤回认收时，认收才视为服从管辖。 | [B7](#b7-认收送达与管辖权异议) |
 | 合伙送达未用 O.81 r.3 方法 | 送达不规则，但法院可依 O.2 r.1 补救（3D-Gold v PwC）。 | [B3](#b3-对公司合伙海外公司与无行为能力人送达) · [B9](#b9-送达不当的后果) |
 | 有限公司能否用 O.10 r.1(2) | 可以；与《公司条例》s.827 并行。 | [B3](#b3-对公司合伙海外公司与无行为能力人送达) |
-| 第三方通知的时点 | 无须许可的条件是在送达抗辩书之前发出（O.16 r.1(2)）。 | [C4](#c4-第三方与分担) |
+| 第三方通知的时点 | 无须许可的条件是在送达抗辩书之前发出（O.16 r.1(2)）。 | [C8](#c8-第三方与分担) |
 | 修订抗辩书后诉答关闭 | 无明文：原告在修订抗辩书送达后 14 日内送达 Reply 的，从该 Reply 起算；否则己方期限按原抗辩书的较早日期，并写明另一种算法。 | [C1](#c1-诉答期限与关闭) |
 | 不规则判决 | 作为权利撤销，无须审查抗辩理由；法院保留剩余裁量权，可拒绝撤销或附加条件（Po Kwong Marble；Seres Properties [2025] HKCFI 5750）。 | [D3](#d3-撤销缺席判决) |
-| 撤诉 14 日的起算 | 抗辩书送达后，不是提交后（O.21 r.2(1)）。 | [I7](#i7-撤诉与重诉) |
+| 撤诉 14 日的起算 | 抗辩书送达后，不是提交后（O.21 r.2(1)）。 | [I8](#i8-撤诉与重诉) |
 | 判定债项利率 | 自 2026-04-01 起年息 8.000%；讲义 8.25% 已过时。 | [L5](#l5-收款策略与竞合) |
 | 不合理拒绝调解 | 可作不利讼费命令；PD 31 第 5 段两种情形除外。 | [J1](#j1-谁是真正胜方) · [G2](#g2-调解与早期和解) |
 | 第三债务人与押记的绝对命令 | 属法院酌情，举证责任在债务人；仅有无力偿债不足以拒绝；呈请已提出时一般不让债权人取得优先；公司清盘时须在清盘开始（即呈请提出，Cap. 32 s.184(2)）前完成执行才可对抗清盘人（s.269）——第三债务人扣债以**实际收款**为完成，土地押记令以**作出 nisi** 为完成（absolute 溯及 nisi）。 | [L3](#l3-garnishee-银行扣债) · [L4](#l4-押记与出售) · [L6](#l6-境外存款与集体清偿) |
-| 上诉许可申请期限的延长 | 原审法院或上诉庭均可在期限届满前后延长（O.59 r.2B(6)）。 | [M2](#m2-cfi-法官与区院上诉) · [M5](#m5-stay-与逾期) |
-| 聆案官决定的上诉分流 | 一般上诉至内庭法官；只有 O.58 r.2 所列的非中间决定上诉至上诉庭。 | [M1](#m1-聆案官上诉) |
-| 区域法院上诉许可条号 | RDC O.58 r.2(4)(b)–(c)、(4A)。 | [M2](#m2-cfi-法官与区院上诉) |
+| 上诉许可申请期限的延长 | 原审法院或上诉庭均可在期限届满前后延长（O.59 r.2B(6)）。 | [M3](#m3-cfi-法官与区院上诉) · [M7](#m7-stay-与逾期) |
+| 聆案官决定的上诉分流 | 一般上诉至内庭法官；只有 O.58 r.2 所列的非中间决定上诉至上诉庭。 | [M2](#m2-聆案官上诉) |
+| 区域法院上诉许可条号 | RDC O.58 r.2(4)(b)–(c)、(4A)。 | [M3](#m3-cfi-法官与区院上诉) |
 
 **答案出现以下现象时**
 
@@ -11274,35 +11274,35 @@ The appellant asks not to proceed. The appeal is ordinarily dismissed with costs
 | [A3 潜在损害与迟知](#a3-潜在损害与迟知) | 0 | [E1 普通传票与排期](#e1-普通传票与排期) | 0 | [H10 冻结解除及判后追收](#h10-冻结解除及判后追收) | 0 |
 | [A4 人伤、死亡与未成年](#a4-人伤死亡与未成年) | 2 | [E2 讼费担保](#e2-讼费担保) | 1 | [H11 境外冻结与资产披露](#h11-境外冻结与资产披露) | 0 |
 | [A5 诉前信与调解](#a5-诉前信与调解) | 1 | [E3 命令、和解及执行措辞](#e3-命令和解及执行措辞) | 1 | [I1 和解通信](#i1-和解通信) | 0 |
-| [A6 费用与诉讼资格](#a6-费用与诉讼资格) | 3 | [F0 先认文件类型（披露题入口）](#f0-先认文件类型披露题入口) | 0 | [I2 正式要约与付款](#i2-正式要约与付款) | 5（6 题） |
-| [A7 未成年人和解](#a7-未成年人和解) | 1 | [F1 自动披露与遗失](#f1-自动披露与遗失) | 3 | [I3 接受、撤回及提款](#i3-接受撤回及提款) | 5 |
-| [B1 令状有效期与续期](#b1-令状有效期与续期) | 0 | [F2 保密与法律特权](#f2-保密与法律特权) | 2 | [I4 被告付款与判决](#i4-被告付款与判决) | 3 |
-| [B2 对个人送达的方式](#b2-对个人送达的方式) | 2 | [F3 检视、真实性及使用](#f3-检视真实性及使用) | 3 | [I5 原告要约与平局](#i5-原告要约与平局) | 0 |
-| [B3 对公司、合伙、海外公司与无行为能力人送达](#b3-对公司合伙海外公司与无行为能力人送达) | 0 | [F4 特定披露](#f4-特定披露) | 2 | [I6 Calderbank 与正式制度](#i6-calderbank-与正式制度) | 1 |
-| [B4 推定送达日与反证](#b4-推定送达日与反证) | 2 | [F5 第三方资料](#f5-第三方资料) | 0 | [I7 撤诉与重诉](#i7-撤诉与重诉) | 0 |
-| [B5 替代送达](#b5-替代送达) | 3 | [F6 质问与不遵从](#f6-质问与不遵从) | 1 | [I8 连续报价计算](#i8-连续报价计算) | 2 |
-| [B6 境外送达](#b6-境外送达) | 2 | [F7 新证人与传闻](#f7-新证人与传闻) | 3 | [J1 谁是真正胜方](#j1-谁是真正胜方) | 0 |
-| [B7 认收送达与管辖权异议](#b7-认收送达与管辖权异议) | 1 | [F8 专家与第二意见](#f8-专家与第二意见) | 6 | [J2 中间费用词义](#j2-中间费用词义) | 3 |
-| [B8 期限计算](#b8-期限计算) | 1 | [F9 清单不全与宣誓核实](#f9-清单不全与宣誓核实) | 0 | [J3 讼费基础及即时评定](#j3-讼费基础及即时评定) | 1 |
+| [A6 费用与诉讼资格](#a6-费用与诉讼资格) | 3 | [F0 先认文件类型（披露题入口）](#f0-先认文件类型披露题入口) | 0 | [I2 Calderbank 与正式制度](#i2-calderbank-与正式制度) | 1 |
+| [A7 未成年人和解](#a7-未成年人和解) | 1 | [F1 自动披露与遗失](#f1-自动披露与遗失) | 3 | [I3 正式要约与付款](#i3-正式要约与付款) | 5（6 题） |
+| [B1 令状有效期与续期](#b1-令状有效期与续期) | 0 | [F2 保密与法律特权](#f2-保密与法律特权) | 2 | [I4 接受、撤回及提款](#i4-接受撤回及提款) | 5 |
+| [B2 对个人送达的方式](#b2-对个人送达的方式) | 2 | [F3 检视、真实性及使用](#f3-检视真实性及使用) | 3 | [I5 被告付款与判决](#i5-被告付款与判决) | 3 |
+| [B3 对公司、合伙、海外公司与无行为能力人送达](#b3-对公司合伙海外公司与无行为能力人送达) | 0 | [F4 争议文件真伪](#f4-争议文件真伪) | 2 | [I6 原告要约与平局](#i6-原告要约与平局) | 0 |
+| [B4 推定送达日与反证](#b4-推定送达日与反证) | 2 | [F5 特定披露](#f5-特定披露) | 2 | [I7 连续报价计算](#i7-连续报价计算) | 2 |
+| [B5 替代送达](#b5-替代送达) | 3 | [F6 清单不全与宣誓核实](#f6-清单不全与宣誓核实) | 0 | [I8 撤诉与重诉](#i8-撤诉与重诉) | 0 |
+| [B6 境外送达](#b6-境外送达) | 2 | [F7 第三方资料](#f7-第三方资料) | 0 | [J1 谁是真正胜方](#j1-谁是真正胜方) | 0 |
+| [B7 认收送达与管辖权异议](#b7-认收送达与管辖权异议) | 1 | [F8 质问与不遵从](#f8-质问与不遵从) | 1 | [J2 中间费用词义](#j2-中间费用词义) | 3 |
+| [B8 期限计算](#b8-期限计算) | 1 | [F9 新证人与传闻](#f9-新证人与传闻) | 3 | [J3 讼费基础及即时评定](#j3-讼费基础及即时评定) | 1 |
 | [B9 送达不当的后果](#b9-送达不当的后果) | 1 | [F10 证人不愿作证](#f10-证人不愿作证) | 4 | [J4 正式评税与复核](#j4-正式评税与复核) | 2 |
-| [C1 诉答期限与关闭](#c1-诉答期限与关闭) | 2 | [F11 争议文件真伪](#f11-争议文件真伪) | 2 | [J5 评税要约与净额](#j5-评税要约与净额) | 1 |
-| [C2 逐段回应与 Reply](#c2-逐段回应与-reply) | 1 | [F12 证人在境外](#f12-证人在境外) | 1 | [J6 非当事人与律师责任](#j6-非当事人与律师责任) | 0 |
+| [C1 诉答期限与关闭](#c1-诉答期限与关闭) | 2 | [F11 证人在境外](#f11-证人在境外) | 1 | [J5 评税要约与净额](#j5-评税要约与净额) | 1 |
+| [C2 逐段回应与 Reply](#c2-逐段回应与-reply) | 1 | [F12 专家与第二意见](#f12-专家与第二意见) | 6 | [J6 非当事人与律师责任](#j6-非当事人与律师责任) | 0 |
 | [C3 抵销与反申索](#c3-抵销与反申索) | 1 | [G1 诉答关闭至 CMS](#g1-诉答关闭至-cms) | 3 | [J7 费用获判、评定与支付](#j7-费用获判评定与支付) | 2 |
-| [C4 第三方与分担](#c4-第三方与分担) | 4 | [G2 调解与早期和解](#g2-调解与早期和解) | 0 | [L1 判后资产与问询](#l1-判后资产与问询) | 0 |
-| [C5 详情与剔除](#c5-详情与剔除) | 0 | [G3 普通延期与里程碑](#g3-普通延期与里程碑) | 3 | [L2 扣押动产](#l2-扣押动产) | 0 |
+| [C4 详情与剔除](#c4-详情与剔除) | 0 | [G2 调解与早期和解](#g2-调解与早期和解) | 0 | [L1 判后资产与问询](#l1-判后资产与问询) | 0 |
+| [C5 剔除与滥用](#c5-剔除与滥用) | 0 | [G3 普通延期与里程碑](#g3-普通延期与里程碑) | 3 | [L2 扣押动产](#l2-扣押动产) | 0 |
 | [C6 修改与过时效](#c6-修改与过时效) | 1 | [G4 Unless order 与宽免](#g4-unless-order-与宽免) | 1 | [L3 Garnishee 银行扣债](#l3-garnishee-银行扣债) | 0 |
-| [C7 剔除与滥用](#c7-剔除与滥用) | 0 | [G5 CMC 与缺席](#g5-cmc-与缺席) | 0 | [L4 押记与出售](#l4-押记与出售) | 2 |
-| [C8 改令状与改认收](#c8-改令状与改认收) | 1 | [G6 PTR 与审讯文件](#g6-ptr-与审讯文件) | 0 | [L5 收款策略与竞合](#l5-收款策略与竞合) | 0 |
+| [C7 改令状与改认收](#c7-改令状与改认收) | 1 | [G5 CMC 与缺席](#g5-cmc-与缺席) | 0 | [L4 押记与出售](#l4-押记与出售) | 2 |
+| [C8 第三方与分担](#c8-第三方与分担) | 4 | [G6 PTR 与审讯文件](#g6-ptr-与审讯文件) | 0 | [L5 收款策略与竞合](#l5-收款策略与竞合) | 0 |
 | [C9 直接被告与第三方](#c9-直接被告与第三方) | 1 | [G7 正审与缺席](#g7-正审与缺席) | 0 | [L6 境外存款与集体清偿](#l6-境外存款与集体清偿) | 2 |
-| [C10 第三方通知后的程序](#c10-第三方通知后的程序) | 0 | [G8 把审讯控制在估时内](#g8-把审讯控制在估时内) | 3 | [M1 聆案官上诉](#m1-聆案官上诉) | 1 |
-| [D1 未认收与不拟抗辩](#d1-未认收与不拟抗辩) | 4 | [G9 认收之后到审讯的全部步骤](#g9-认收之后到审讯的全部步骤) | 0 | [M2 CFI 法官与区院上诉](#m2-cfi-法官与区院上诉) | 2 |
-| [D2 未交 Defence](#d2-未交-defence) | 0 | [H1 禁止性临时禁令](#h1-禁止性临时禁令) | 2 | [M3 许可、事实与裁量](#m3-许可事实与裁量) | 0 |
-| [D3 撤销缺席判决](#d3-撤销缺席判决) | 3 | [H2 强制令与实质终局](#h2-强制令与实质终局) | 1 | [M4 新证据与新论点](#m4-新证据与新论点) | 2 |
-| [D4 正式承认与分期](#d4-正式承认与分期) | 1 | [H3 通知、法院与聆讯](#h3-通知法院与聆讯) | 2 | [M5 Stay 与逾期](#m5-stay-与逾期) | 1 |
-| [D5 承认事实直接入判](#d5-承认事实直接入判) | 0 | [H4 充分披露与撤令](#h4-充分披露与撤令) | 2 | [M6 被上诉人与终审法院](#m6-被上诉人与终审法院) | 1 |
-| [D6 简易判决入口](#d6-简易判决入口) | 4 | [H5 赔偿承诺与强化](#h5-赔偿承诺与强化) | 1 | [M7 上诉讼费担保](#m7-上诉讼费担保) | 2 |
-| [D7 抵御 O.14](#d7-抵御-o14) | 3 | [H6 Mareva 冻结](#h6-mareva-冻结) | 2 | [M8 宣判后未盖印](#m8-宣判后未盖印) | 1 |
-| [D8 中期付款](#d8-中期付款) | 0 | [H7 财产权、收款公司与银行](#h7-财产权收款公司与银行) | 0 | [M9 许可之后的上诉程序](#m9-许可之后的上诉程序) | 0 |
+| [C10 第三方通知后的程序](#c10-第三方通知后的程序) | 0 | [G8 把审讯控制在估时内](#g8-把审讯控制在估时内) | 3 | [M1 宣判后未盖印](#m1-宣判后未盖印) | 1 |
+| [D1 未认收与不拟抗辩](#d1-未认收与不拟抗辩) | 4 | [G9 认收之后到审讯的全部步骤](#g9-认收之后到审讯的全部步骤) | 0 | [M2 聆案官上诉](#m2-聆案官上诉) | 1 |
+| [D2 未交 Defence](#d2-未交-defence) | 0 | [H1 禁止性临时禁令](#h1-禁止性临时禁令) | 2 | [M3 CFI 法官与区院上诉](#m3-cfi-法官与区院上诉) | 2 |
+| [D3 撤销缺席判决](#d3-撤销缺席判决) | 3 | [H2 强制令与实质终局](#h2-强制令与实质终局) | 1 | [M4 许可、事实与裁量](#m4-许可事实与裁量) | 0 |
+| [D4 正式承认与分期](#d4-正式承认与分期) | 1 | [H3 通知、法院与聆讯](#h3-通知法院与聆讯) | 2 | [M5 许可之后的上诉程序](#m5-许可之后的上诉程序) | 0 |
+| [D5 承认事实直接入判](#d5-承认事实直接入判) | 0 | [H4 充分披露与撤令](#h4-充分披露与撤令) | 2 | [M6 新证据与新论点](#m6-新证据与新论点) | 2 |
+| [D6 简易判决入口](#d6-简易判决入口) | 4 | [H5 赔偿承诺与强化](#h5-赔偿承诺与强化) | 1 | [M7 Stay 与逾期](#m7-stay-与逾期) | 1 |
+| [D7 抵御 O.14](#d7-抵御-o14) | 3 | [H6 Mareva 冻结](#h6-mareva-冻结) | 2 | [M8 上诉讼费担保](#m8-上诉讼费担保) | 2 |
+| [D8 中期付款](#d8-中期付款) | 0 | [H7 财产权、收款公司与银行](#h7-财产权收款公司与银行) | 0 | [M9 被上诉人与终审法院](#m9-被上诉人与终审法院) | 1 |
 
 <!-- END:past-freq -->
 

@@ -208,7 +208,7 @@ flowchart TD
 | [0F. Security for Costs 申请与裁量](#0f-security-for-costs-申请与裁量) | D10 诉状本身残缺与有条件许可 · E2 讼费担保 |
 | [0B. 中间申请、命令与 security for costs 总框架](#0b-中间申请命令与-security-for-costs-总框架) | E1 普通传票与排期 |
 | [0D. Consent Order 与 Tomlin Order](#0d-consent-order-与-tomlin-order) | E3 命令、和解及执行措辞 |
-| [0K. SG 实务应用与导师讲法](#0k-sg-实务应用与导师讲法) | M7 上诉讼费担保 |
+| [0K. SG 实务应用与导师讲法](#0k-sg-实务应用与导师讲法) | M8 上诉讼费担保 |
 
 ## 0B. 中间申请、命令与 security for costs 总框架
 
@@ -557,7 +557,7 @@ Seek an express abridgment with reasons or a new hearing date. Do not assume the
 
 > **事实改变时**　If the specific rule requires ten clear days, two clear days will not suffice even though the matter is commenced by summons. <small style="opacity: 0.55">〔CO07 L401 "0C. Summons 起草、证据与 2 clear days"〕〔M1 L73–L76 "两端均不计，短期不计规定非工作日；周五聆讯在无假期时通常最迟周二送；"〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；M2 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block E1 -->
 
 ## 0D. Consent Order 与 Tomlin Order
@@ -685,7 +685,7 @@ Apply to enforce the scheduled bargain. The contractual term is not itself a pen
 **往届考法**
 - 2022-08 Q3：先分析转嫁责任，再把多方和解做成可执行条款。 <small style="opacity: 0.55">〔PPC L25 "2022-08 Q3"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；C4 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；C8 第三方与分担（2022-08 Q3）；I1 和解通信（和解分期付款，要保密且违约即可执行）；M2 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block E3 -->
 
 ## 0F. Security for Costs 申请与裁量
@@ -901,7 +901,7 @@ On appeal to the Court of Appeal, the respondent should first write requesting s
 **往届考法**
 - 2024-07 Q4：逐项回应担保、限时、视频及上诉后原审费用。 <small style="opacity: 0.55">〔PPC L46 "2024-07 Q4"·往届仅参考〕</small>
 
-**连带考点**：F3 检视、真实性及使用（2024-07 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I2 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）
+**连带考点**：F3 检视、真实性及使用（2024-07 Q4）；G8 把审讯控制在估时内（2024-07 Q4）；I3 正式要约与付款（2024-07 Q4）；J2 中间费用词义（2024-07 Q4）
 <!-- END:answer-block E2 -->
 
 ### 0F.3 讼费担保判例出处对照

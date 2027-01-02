@@ -16,19 +16,19 @@ updated: "2026-12-13"
 | 题目 | 对应 EX01-K 子题 |
 | --- | --- |
 | [Set 1 Q1(a) · Small Island｜三份诉答](#set-1-q1a--small-island三份诉答) | B8 期限计算 · C1 诉答期限与关闭 · C3 抵销与反申索 |
-| [Set 1 Q1(b) · Small Island｜事实认定上诉](#set-1-q1b--small-island事实认定上诉) | M2 CFI 法官与区院上诉 · M3 许可、事实与裁量 |
+| [Set 1 Q1(b) · Small Island｜事实认定上诉](#set-1-q1b--small-island事实认定上诉) | M3 CFI 法官与区院上诉 · M4 许可、事实与裁量 |
 | [Set 1 Q2(a) · Rainbow｜邮件与两个报告](#set-1-q2a--rainbow邮件与两个报告) | F1 自动披露与遗失 · F2 保密与法律特权 |
-| [Set 1 Q2(b) · Rainbow｜Master 作出决定](#set-1-q2b--rainbowmaster-作出决定) | M1 聆案官上诉 · M4 新证据与新论点 · M5 Stay 与逾期 |
+| [Set 1 Q2(b) · Rainbow｜Master 作出决定](#set-1-q2b--rainbowmaster-作出决定) | M2 聆案官上诉 · M6 新证据与新论点 · M7 Stay 与逾期 |
 | [Set 1 Q2(c) · Rainbow｜三笔费用](#set-1-q2c--rainbow三笔费用) | J1 谁是真正胜方 · J2 中间费用词义 · J3 讼费基础及即时评定 |
-| [Set 2 Q1(a) · Fitz｜迟接受 7 分](#set-2-q1a--fitz迟接受-7-分) | I3 接受、撤回及提款 · I4 被告付款与判决 |
-| [Set 2 Q1(b) · Fitz｜另函 8 分](#set-2-q1b--fitz另函-8-分) | I4 被告付款与判决 · I6 Calderbank 与正式制度 |
-| [Set 2 Q1(c) · Fitz｜期内提款 7 分](#set-2-q1c--fitz期内提款-7-分) | I3 接受、撤回及提款 |
-| [Set 2 Q1(d) · Fitz｜正式付款反超 6 分](#set-2-q1d--fitz正式付款反超-6-分) | I4 被告付款与判决 · J2 中间费用词义 |
+| [Set 2 Q1(a) · Fitz｜迟接受 7 分](#set-2-q1a--fitz迟接受-7-分) | I4 接受、撤回及提款 · I5 被告付款与判决 |
+| [Set 2 Q1(b) · Fitz｜另函 8 分](#set-2-q1b--fitz另函-8-分) | I5 被告付款与判决 · I2 Calderbank 与正式制度 |
+| [Set 2 Q1(c) · Fitz｜期内提款 7 分](#set-2-q1c--fitz期内提款-7-分) | I4 接受、撤回及提款 |
+| [Set 2 Q1(d) · Fitz｜正式付款反超 6 分](#set-2-q1d--fitz正式付款反超-6-分) | I5 被告付款与判决 · J2 中间费用词义 |
 | [Set 2 Q2(a) · Richard｜为何证据不足 5 分](#set-2-q2a--richard为何证据不足-5-分) | H6 Mareva 冻结 |
 | [Set 2 Q2(b) · Richard｜补证 10 分](#set-2-q2b--richard补证-10-分) | H6 Mareva 冻结 · H7 财产权、收款公司与银行 |
 | [Set 2 Q2(c) · Richard｜程序 10 分](#set-2-q2c--richard程序-10-分) | H3 通知、法院与聆讯 · H4 充分披露与撤令 · H5 赔偿承诺与强化 · H6 Mareva 冻结 |
 | [Set 2 Q2(d) · Eton｜银行未收令 5 分](#set-2-q2d--eton银行未收令-5-分) | H8 令后转账与藐视 |
-| [Set 2 Q2(e) · Eton｜失实陈述欠详情 5 分](#set-2-q2e--eton失实陈述欠详情-5-分) | C5 详情与剔除 |
+| [Set 2 Q2(e) · Eton｜失实陈述欠详情 5 分](#set-2-q2e--eton失实陈述欠详情-5-分) | C4 详情与剔除 |
 | [Set 2 Q2(f) · Richard｜Reply 5 分](#set-2-q2f--richardreply-5-分) | C2 逐段回应与 Reply |
 | [Set 2 Q2(g) · Richard｜三次独立假设 10 分](#set-2-q2g--richard三次独立假设-10-分) | C6 修改与过时效 |
 | [SG10 · Q1(a) Two deadlines](#sg10--q1a-two-deadlines) | C1 诉答期限与关闭 · F1 自动披露与遗失 · G1 诉答关闭至 CMS |
@@ -39,13 +39,13 @@ updated: "2026-12-13"
 | [SG10 · Q2(c) Cross-undertaking](#sg10--q2c-cross-undertaking) | H5 赔偿承诺与强化 |
 | [SG10 · Q2(d)(1) Costs](#sg10--q2d1-costs) | J2 中间费用词义 |
 | [SG10 · Q2(d)(2) Return hearing](#sg10--q2d2-return-hearing) | H3 通知、法院与聆讯 |
-| [SG10 · Q3(a) Reducing liability](#sg10--q3a-reducing-liability) | C4 第三方与分担 |
-| [SG10 · Q3(b) Joint expert](#sg10--q3b-joint-expert) | F8 专家与第二意见 |
-| [SG10 · Q3(c) Ronald](#sg10--q3c-ronald) | F7 新证人与传闻 |
+| [SG10 · Q3(a) Reducing liability](#sg10--q3a-reducing-liability) | C8 第三方与分担 |
+| [SG10 · Q3(b) Joint expert](#sg10--q3b-joint-expert) | F12 专家与第二意见 |
+| [SG10 · Q3(c) Ronald](#sg10--q3c-ronald) | F9 新证人与传闻 |
 | [SG10 · Q4(a) Advice and further information](#sg10--q4a-advice-and-further-information) | C2 逐段回应与 Reply · I1 和解通信 |
-| [SG10 · Q4(b) Five-year services proposal](#sg10--q4b-five-year-services-proposal) | I2 正式要约与付款 · E3 命令、和解及执行措辞 |
+| [SG10 · Q4(b) Five-year services proposal](#sg10--q4b-five-year-services-proposal) | I3 正式要约与付款 · E3 命令、和解及执行措辞 |
 | [SG10 · Q4(c) Meaning of the costs order](#sg10--q4c-meaning-of-the-costs-order) | J2 中间费用词义 |
-| [SG10 · Q4(d) Minimising ServerX's costs liability](#sg10--q4d-minimising-serverxs-costs-liability) | I4 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额 |
+| [SG10 · Q4(d) Minimising ServerX's costs liability](#sg10--q4d-minimising-serverxs-costs-liability) | I5 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额 |
 
 ## Set 1 Q1(a) · Small Island｜三份诉答
 
@@ -69,7 +69,7 @@ Under s.63A(2) of the District Court Ordinance the appeal must have a reasonable
 
 A bare disagreement with the judge’s view of the evidence does not show that the findings were plainly wrong, particularly where credibility mattered (Ageas Insurance v Lam Hau Wah Inneo). Identify any overlooked contemporary document contradicting the findings. None is identified here and no other reason for leave appears. <small style="opacity: 0.55">〔K1 L36 "Prospects: poor — the CA will not disturb findings of fact, especially credibility-based ones,"〕〔📄CL19 p.14〕</small>
 
-对应 EX01-K 子题：M2 CFI 法官与区院上诉 · M3 许可、事实与裁量
+对应 EX01-K 子题：M3 CFI 法官与区院上诉 · M4 许可、事实与裁量
 
 ## Set 1 Q2(a) · Rainbow｜邮件与两个报告
 
@@ -93,7 +93,7 @@ The order remains effective under r.1(4). Seek a stay promptly if compliance wou
 
 Rainbow opens the rehearing. The Judge may take account of the Master’s decision but determines the application afresh. Rainbow should identify which manufacturing documents genuinely bear on the alleged defect and explain why the demand for all correspondence goes beyond what is necessary. <small style="opacity: 0.55">〔K1 L52 "LG19 Outline para.3, White Book 2027 58/1/2"〕〔O24 L71–L78 "Order for discovery of particular documents (O. 24, r. 7)"〕</small>
 
-对应 EX01-K 子题：M1 聆案官上诉 · M4 新证据与新论点 · M5 Stay 与逾期
+对应 EX01-K 子题：M2 聆案官上诉 · M6 新证据与新论点 · M7 Stay 与逾期
 
 ## Set 1 Q2(c) · Rainbow｜三笔费用
 
@@ -113,7 +113,7 @@ Fitz can still accept the HK$800,000 on 1 December 2021 if the payment remains a
 
 Seek leave to accept out of time and a stay of the claim upon acceptance. In the absence of injustice George should pay Fitz’s costs through 29 September 2020. Fitz should pay George’s costs from 30 September 2020 to 1 December 2021 because accepting in time would have avoided them. File and serve Form 24 and use Form 25 for payment out. <small style="opacity: 0.55">〔K2 L43–L50 "Slide 5 — Question 1(a) (7 marks)"〕</small>
 
-对应 EX01-K 子题：I3 接受、撤回及提款 · I4 被告付款与判决
+对应 EX01-K 子题：I4 接受、撤回及提款 · I5 被告付款与判决
 
 ## Set 2 Q1(b) · Fitz｜另函 8 分
 
@@ -123,7 +123,7 @@ George should pay Fitz’s costs of the action, to be taxed if not agreed. Fitz 
 
 George’s later HK$1.2 million letter was a Calderbank proposal. Although Fitz did worse than its terms, George could have secured equivalent protection by increasing his sanctioned payment. O.62 r.5(1)(d) therefore excludes reliance on the letter. Under Wealthy Plus the result might differ for terms incapable of accommodation under O.22. This was simply a monetary compromise with costs. The ordinary rule under O.62 r.3 applies. <small style="opacity: 0.55">〔K2 L62–L66 "George’s letter is a Calderbank offer (“without prejudice save as to costs”) offering to settle"〕</small>
 
-对应 EX01-K 子题：I4 被告付款与判决 · I6 Calderbank 与正式制度
+对应 EX01-K 子题：I5 被告付款与判决 · I2 Calderbank 与正式制度
 
 ## Set 2 Q1(c) · Fitz｜期内提款 7 分
 
@@ -133,7 +133,7 @@ Fitz needs no leave. He accepted on 21 September 2020, before the 29 September d
 
 Acceptance of the whole payment stays further proceedings under r.22. Under r.20(1) Fitz is entitled to costs down to service of the acceptance notice on 21 September, to be taxed if not agreed. The costs period does not continue to 29 September. <small style="opacity: 0.55">〔K2 L79–L81 "All further proceedings are stayed (O.22 r.22),"〕</small>
 
-对应 EX01-K 子题：I3 接受、撤回及提款
+对应 EX01-K 子题：I4 接受、撤回及提款
 
 ## Set 2 Q1(d) · Fitz｜正式付款反超 6 分
 
@@ -143,7 +143,7 @@ George should seek the consequences under O.22 r.23. The last date for acceptanc
 
 Unless Fitz shows injustice, George should pay Fitz’s costs to 29 September. From 30 September seek George’s costs on the indemnity basis, disallowance of interest on Fitz’s damages for that later period and interest on George’s costs at up to ten percentage points above judgment rate. The maximum is not automatic. <small style="opacity: 0.55">〔K2 L94–L98 "(i) George pays Fitz’s costs up to 29 September 2020;"〕</small>
 
-对应 EX01-K 子题：I4 被告付款与判决 · J2 中间费用词义
+对应 EX01-K 子题：I5 被告付款与判决 · J2 中间费用词义
 
 ## Set 2 Q2(a) · Richard｜为何证据不足 5 分
 
@@ -193,7 +193,7 @@ Eton should request further and better particulars by letter under O.18 r.12(6).
 
 If Richard refuses, seek an order under r.12(3A). Under r.12(3B) the particulars are necessary for fair disposal or saving costs because Eton made numerous public appearances and cannot identify the particular broadcast to admit or deny. Ask for particulars of the allegation, not Richard’s evidence. <small style="opacity: 0.55">〔K2 L151–L154 "first request further and better particulars by letter (O.18 r.12(6))."〕</small>
 
-对应 EX01-K 子题：C5 详情与剔除
+对应 EX01-K 子题：C4 详情与剔除
 
 ## Set 2 Q2(f) · Richard｜Reply 5 分
 
@@ -357,7 +357,7 @@ Counterclaim and set-off. If the HK$45,000 balance is due, Grandivities can coun
 
 Further information. We need the date of service of the writ; the employee's identity, employer and duties; who controlled the entrance and was responsible for the water; any CCTV, photographs or witnesses showing whether the employee touched the pedestal; the installation and inspection records; the contract terms, including any limitation clause and the terms for the balance; evidence of the repair cost and value; and details of any insurance. <small style="opacity: 0.55">〔J3 L230 "We need the date of service of the writ; the employee's identity, employer and duties;"〕</small>
 
-对应 EX01-K 子题：C4 第三方与分担
+对应 EX01-K 子题：C8 第三方与分担
 
 ## SG10 · Q3(b) Joint expert
 
@@ -371,7 +371,7 @@ Applications and prospects. If real defects remain after clarification, there ar
 
 Mr Chan. Under Order 38 rule 35A, an expert's duty is to help the court on matters within his expertise, and that duty overrides any obligation to the party who instructs him, as recognised in The Ikarian Reefer and Chinachem. A connection with a party does not automatically disqualify an expert; the key question is whether his opinion is independent: Toth v Jarman. A perception of bias affects the weight of the evidence and, in extreme cases, its admissibility. Here Mr Chan bought Mandy's first sculpture, Mandy has already explained the case to him, and she expects a valuation five times higher than Dr Man's. Mr Chan has not promised that figure, but Mandy is plainly looking for a supportive opinion rather than an independent one. His purchase price relates to a different work, and auction experience does not prove expertise in valuing this kind of sculpture. I would therefore tell Mandy frankly that Mr Chan is unlikely to be accepted as independent, and that his report could be given little weight or even excluded. Mandy should instead instruct an unconnected, independent valuer. If she insists on Mr Chan, the relationship must be disclosed, and he must receive the Code of Conduct, declare in his report that he is bound by it, and verify the report by a statement of truth. <small style="opacity: 0.55">〔J3 L242 "Under Order 38 rule 35A, an expert's duty is to help the court on matters"〕</small>
 
-对应 EX01-K 子题：F8 专家与第二意见
+对应 EX01-K 子题：F12 专家与第二意见
 
 ## SG10 · Q3(c) Ronald
 
@@ -387,7 +387,7 @@ Timetable and leave. Under RDC Order 38 rule 2A(2), the court directs the exchan
 
 Other steps. If the shortage of screws is not already pleaded, Mandy should seek leave to amend the statement of claim under Order 20 to add that particular of negligence. These steps should be completed before the conference, and the listing questionnaire should reflect them. <small style="opacity: 0.55">〔J3 L256 "If the shortage of screws is not already pleaded, Mandy should seek leave to amend"〕</small>
 
-对应 EX01-K 子题：F7 新证人与传闻
+对应 EX01-K 子题：F9 新证人与传闻
 
 ## SG10 · Q4(a) Advice and further information
 
@@ -417,7 +417,7 @@ Making the proposal. ServerX should put the proposal in a without prejudice lett
 
 Implementation. If DataC agrees, the settlement should be recorded in a Tomlin order. Order 42 rule 5A describes a Tomlin order as a stay of proceedings on terms scheduled to the order but not otherwise part of it. The order stays all further proceedings except for carrying the scheduled terms into effect, with liberty to apply for that purpose. This suits ongoing obligations over five years, because a party can return to court in the same action to enforce the schedule without starting a new action. The schedule can also be kept confidential. Matters that require a court order, such as costs, must go in the body of the order. The schedule is a contract, not a judgment. If ServerX defaults, DataC must first apply under the liberty to apply for an order, such as an order to perform or to pay an agreed sum, and then enforce that order. A notice of discontinuance would be unsuitable, because DataC would need fresh proceedings on default. A consent judgment suits a fixed payment, not five years of services. <small style="opacity: 0.55">〔J4 L299 "If DataC agrees, the settlement should be recorded in a Tomlin order. Order 42 rule"〕</small>
 
-对应 EX01-K 子题：I2 正式要约与付款 · E3 命令、和解及执行措辞
+对应 EX01-K 子题：I3 正式要约与付款 · E3 命令、和解及执行措辞
 
 ## SG10 · Q4(c) Meaning of the costs order
 
@@ -451,7 +451,7 @@ Step 2: taxation. ServerX still pays DataC's costs up to 29 September 2026, but 
 
 Step 3: Order 62A. ServerX can make a sanctioned payment into court in respect of the costs before the taxation date, under Order 62A rule 3, by a Form 93 notice under rule 8. DataC has 14 days to accept under rule 13, not the 28 days under Order 22. If DataC refuses and then fails to beat the payment on taxation, rule 19 allows the taxing master to disallow DataC's interest on costs and to order DataC to pay the later costs of the taxation on the indemnity basis, unless that would be unjust. Finally, under Order 62 rule 18, the costs payable each way can be set off so that only the balance is paid. <small style="opacity: 0.55">〔J4 L329 "ServerX can make a sanctioned payment into court in respect of the costs before the"〕</small>
 
-对应 EX01-K 子题：I4 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额
+对应 EX01-K 子题：I5 被告付款与判决 · J4 正式评税与复核 · J5 评税要约与净额
 
 <!-- BEGIN:cite-legend -->
 > [!info]- 引注图例

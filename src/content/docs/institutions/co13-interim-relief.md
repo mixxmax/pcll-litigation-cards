@@ -387,7 +387,7 @@ Compare the irreversible consequences either way. Preserving [申请前无争议
 - 2022-08 Q4：先识别要制止的行为，再为海外证人准备替代方案。 <small style="opacity: 0.55">〔PPC L26 "2022-08 Q4"·往届仅参考〕</small>
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：F4 特定披露（2022-08 Q4）；F7 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；F12 证人在境外（2022-08 Q4）；H2 强制令与实质终局（2026-01 Q2、离职员工的不招揽、不竞争条款「限制性条款、营业限制」、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
+**连带考点**：F5 特定披露（2022-08 Q4）；F9 新证人与传闻（2022-08 Q4）；F10 证人不愿作证（2022-08 Q4）；F11 证人在境外（2022-08 Q4）；H2 强制令与实质终局（2026-01 Q2、离职员工的不招揽、不竞争条款「限制性条款、营业限制」、要求）；H3 通知、法院与聆讯（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；J2 中间费用词义（2026-01 Q2、子题内引用）
 <!-- END:answer-block H1 -->
 
 ### 0B.5 相对实力与强制性临时禁制令
@@ -653,7 +653,7 @@ File the writ or give the urgent undertaking to issue, supporting affidavit, ske
 - 2023-01 Q4：变现仍可在本地执行，五分问不应重写整个实体案。 <small style="opacity: 0.55">〔PPC L31 "2023-01 Q4"·往届仅参考〕</small>
 - 2026-01 Q2：按两组玩具分开比较，续写承诺、费用与复讯。 <small style="opacity: 0.55">〔PPC L57 "2026-01 Q2"·往届仅参考〕</small>
 
-**连带考点**：B8 期限计算（期限计算）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；H6 Mareva 冻结（2023-01 Q4、Eton 的五分与十分）；J2 中间费用词义（2026-01 Q2）；M1 聆案官上诉（子题内引用）；Master「算日方法」
+**连带考点**：B8 期限计算（期限计算）；H1 禁止性临时禁令（2026-01 Q2）；H2 强制令与实质终局（2026-01 Q2）；H5 赔偿承诺与强化（2026-01 Q2）；H6 Mareva 冻结（2023-01 Q4、Eton 的五分与十分）；J2 中间费用词义（2026-01 Q2）；M2 聆案官上诉（子题内引用）；Master「算日方法」
 <!-- END:answer-block H3 -->
 
 ### 0D.2 重要事实、合理查询与持续披露
@@ -1159,7 +1159,7 @@ The statement “[代持或归属原文]” gives good reason to suppose that th
 
 > **事实改变时**　If D2 received the funds for its own benefit, examine the substantive claim against D2 first. Separate incorporation still matters even where D1 directs D2. <small style="opacity: 0.55">〔CO13 L780–L850 "The Applicant must show both a good arguable case on the merits and a real"〕〔M0 L100–L104 "在适用的 AOS 期届满后发 summons；return day "〕〔CO13 L247 "申请人通常通知持有被告资产的银行，无须仅为通知而将银行列为被告；银行"〕</small>
 
-**连带考点**：A5 诉前信与调解（担心发诉前信会让对方转移资产）；F5 第三方资料（子题内引用）；H6 Mareva 冻结（担心发诉前信会让对方转移资产、防止对方转移资产）；H8 令后转账与藐视（防止对方转移资产）
+**连带考点**：A5 诉前信与调解（担心发诉前信会让对方转移资产）；F7 第三方资料（子题内引用）；H6 Mareva 冻结（担心发诉前信会让对方转移资产、防止对方转移资产）；H8 令后转账与藐视（防止对方转移资产）
 <!-- END:answer-block H7 -->
 
 ## 0G. 搜索令：准入、标准条款及执行
